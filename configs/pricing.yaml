@@ -1,0 +1,7 @@
+# USD per million tokens, used by scripts/summarize.py to compute cost per game.
+# Fill in the models you run, using the provider's current pricing page.
+# Keys must match the --model name exactly. Models missing here show cost as n/a.
+#
+# example-model-name:
+#   input_per_mtok: 0.00
+#   output_per_mtok: 0.00

@@ -1,0 +1,54 @@
+"""Play a single game and print every move. Good for the demo video and for debugging.
+
+  python scripts/play.py --agent tool --model gpt-4o-mini --split hard --game 5
+  python scripts/play.py --agent greedy --split medium --game 12
+"""
+
+import argparse
+import sys
+from pathlib import Path
+
+from dotenv import load_dotenv
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from wikiagent.agents import AGENTS, build_agent  # noqa: E402
+from wikiagent.data import ROOT, load_graph  # noqa: E402
+from wikiagent.runner import run_game  # noqa: E402
+
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("--agent", choices=AGENTS, required=True)
+    p.add_argument("--model")
+    p.add_argument("--provider", choices=["openai", "anthropic"])
+    p.add_argument("--tools", default="all")
+    p.add_argument("--embedder", default="sbert")
+    p.add_argument("--split", default="hard")
+    p.add_argument("--game", type=int, default=0)
+    p.add_argument("--max-steps", type=int, default=30)
+    p.add_argument("--show-tools", action="store_true", help="also print each tool call and the model's text")
+    args = p.parse_args()
+    load_dotenv(ROOT / ".env")
+
+    agent = build_agent(args.agent, model=args.model, provider=args.provider, tools=args.tools,
+                        embedder=args.embedder)
+    graph = load_graph()
+    out = ROOT / "results" / "play" / f"{args.agent}_{args.split}_{args.game:03d}.jsonl"
+    r = run_game(agent, graph, args.split, args.game, out, max_steps=args.max_steps, verbose=True)
+    if args.show_tools:
+        import json
+
+        for line in out.read_text().splitlines():
+            rec = json.loads(line)
+            if rec["type"] != "step":
+                continue
+            print(f"\nmove {rec['step']}: {rec['from']} -> {rec['to']}")
+            for t in rec["agent"].get("text", []):
+                print("  model:", t.strip()[:400])
+            for c in rec["agent"].get("tool_calls", []):
+                print(f"  tool {c['name']}({c['args']}) -> {str(c.get('result', ''))[:150]}")
+    print(f"\nShortest possible path ({r['shortest_path_len']} moves) was available. Log: {out}")
+
+
+if __name__ == "__main__":
+    main()
