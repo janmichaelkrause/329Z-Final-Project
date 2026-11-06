@@ -65,7 +65,8 @@ def test_tool_agent_backtrack_and_memory(graph, fake_llm):
     assert "Pages you can backtrack to: Banana" in obs and "[visited]" in obs
     agent.act(g)
     assert g.current_title == "Banana" and g.moves[-1].kind == "backtrack"
-    assert "WARNING" in agent.observation(g) and "dead ends" in agent.observation(g)
+    # A deliberate backtrack lists the page left as a dead end but does not trigger the loop warning.
+    assert "WARNING" not in agent.observation(g) and "dead ends" in agent.observation(g)
 
 
 def test_tool_agent_without_memory_hides_markers(graph, fake_llm):

@@ -72,8 +72,8 @@ def main():
         agent.embedder.save_cache()
     for split in games:
         s = summarize([r for r in results if r["split"] == split], cfg.get("model"))
-        print(f"{split}: n={s['n']} success={s['success']:.0%} loop/limit/err="
-              f"{s['fail_loop']}/{s['fail_step_limit']}/{s['fail_error']}")
+        print(f"{split}: n={s['n']} success={s['success']:.0%} loop/dead_end/limit/err="
+              f"{s['fail_loop']}/{s['fail_dead_end']}/{s['fail_step_limit']}/{s['fail_error']}")
     print(f"Logs in {run_dir}. Run scripts/summarize.py for the full table.")
 
 

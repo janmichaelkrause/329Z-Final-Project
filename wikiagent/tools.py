@@ -12,13 +12,14 @@ from .env import WikiRaceGame
 def memory_summary(game: WikiRaceGame) -> str:
     """Explicit state the bare benchmark prompt lacks: revisit counts and known dead ends."""
     lines = []
-    repeated = [(game.title(p), c) for p, c in game.visit_counts.items() if c > 1]
+    # Count click arrivals only, so a deliberate backtrack does not make a page look like a loop.
+    repeated = [(game.title(p), c) for p, c in game.click_visits.items() if c > 1]
     if repeated:
         lines.append("Pages visited more than once: " + ", ".join(f"{t} (x{c})" for t, c in repeated))
     if game.backtracked_from:
         dead = list(dict.fromkeys(game.title(p) for p in game.backtracked_from))
         lines.append("Pages you backtracked away from (treat as dead ends): " + ", ".join(dead))
-    if game.visit_counts[game.current_id] > 1:
+    if game.click_visits[game.current_id] > 1 and not game.last_move_was_backtrack:
         lines.append(
             f"WARNING: you have been on '{game.current_title}' before. You may be looping; choose a different route."
         )

@@ -2,6 +2,12 @@
 
 Log layout: results/<run_name>/config.json and results/<run_name>/<split>/game_<id>.jsonl
 Each JSONL file has a "game" header line, one "step" line per move, and a final "result" line.
+
+Result fields used for failure analysis (see metrics.failure_category):
+    revisits        clicks onto an already-visited page (backtracks excluded)
+    max_visits      most times any page was entered by a click (the start page counts once)
+    best_dist       closest true distance to the target reached during the game
+    best_dist_step  move at which best_dist was first reached (0 = start page)
 """
 
 from __future__ import annotations
@@ -85,15 +91,18 @@ def run_game(
             arrow = "<-" if m.kind == "backtrack" else "->"
             tools = [c["name"] for c in info.get("tool_calls", [])[:-1]]
             extra = f"  tools: {', '.join(tools)}" if tools else ""
-            print(f"  {m.step:2d} {arrow} {game.title(m.to_id)}  (dist {m.dist_after:.0f}){' [revisit]' if m.revisit else ''}{extra}")
+            rev = " [revisit]" if m.revisit and m.kind == "click" else ""
+            print(f"  {m.step:2d} {arrow} {game.title(m.to_id)}  (dist {m.dist_after:.0f}){rev}{extra}")
 
     result = {
         "type": "result", "split": split, "game_id": game_id,
         "status": game.status, "fail_reason": game.fail_reason,
         "steps": game.steps, "shortest_path_len": game.shortest_path_len,
         "revisits": game.revisits, "backtracks": sum(m.kind == "backtrack" for m in game.moves),
-        "max_visits": max(game.visit_counts.values()),
+        "max_visits": game.max_click_visits,
         "final_dist": game.dist(game.current_id),
+        "best_dist": game.best_dist,
+        "best_dist_step": game.best_dist_step,
         "progress_moves": sum(m.dist_after < m.dist_before for m in game.moves),
         "wall_time": round(time.time() - t0, 2),
         "path": game.path_titles,

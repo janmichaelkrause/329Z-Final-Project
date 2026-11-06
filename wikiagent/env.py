@@ -56,7 +56,8 @@ class WikiRaceGame:
     current_id: int = field(init=False)
     path_ids: list[int] = field(init=False)
     moves: list[Move] = field(init=False)
-    visit_counts: Counter = field(init=False)
+    visit_counts: Counter = field(init=False)  # arrivals by any move (used for [visited] markers)
+    click_visits: Counter = field(init=False)  # arrivals by click only, start counts once (used for loops)
     backtracked_from: list[int] = field(init=False)
     status: str = field(init=False)
     fail_reason: str | None = field(init=False)
@@ -73,6 +74,7 @@ class WikiRaceGame:
         self.path_ids = [self.start_id]
         self.moves = []
         self.visit_counts = Counter({self.start_id: 1})
+        self.click_visits = Counter({self.start_id: 1})
         self.backtracked_from = []
         self.status = "in progress"
         self.fail_reason = None
@@ -107,7 +109,29 @@ class WikiRaceGame:
 
     @property
     def revisits(self) -> int:
-        return sum(m.revisit for m in self.moves)
+        """Clicks onto an already-visited page. Backtracks always land on a visited page, so they don't count."""
+        return sum(m.revisit for m in self.moves if m.kind == "click")
+
+    @property
+    def max_click_visits(self) -> int:
+        return max(self.click_visits.values())
+
+    @property
+    def best_dist(self) -> float:
+        """Closest the agent has been to the target (true distance)."""
+        return min([self.dist(self.start_id)] + [m.dist_after for m in self.moves])
+
+    @property
+    def best_dist_step(self) -> int:
+        """Move at which best_dist was first reached (0 = the start page)."""
+        best = self.best_dist
+        if self.dist(self.start_id) == best:
+            return 0
+        return next(m.step for m in self.moves if m.dist_after == best)
+
+    @property
+    def last_move_was_backtrack(self) -> bool:
+        return bool(self.moves) and self.moves[-1].kind == "backtrack"
 
     def dist(self, page_id: int) -> float:
         """True shortest-path distance to the target (oracle, for logging only)."""
@@ -188,6 +212,8 @@ class WikiRaceGame:
         self.current_id = to_id
         self.path_ids.append(to_id)
         self.visit_counts[to_id] += 1
+        if kind == "click":
+            self.click_visits[to_id] += 1
         if to_id == self.target_id:
             self.status = "completed"
         elif self.steps >= self.max_steps:

@@ -85,11 +85,17 @@ Tool agent components (`--tools`):
 Computed by `scripts/summarize.py` from the trajectory logs:
 
 - **Success rate**: reached the target within 30 moves (the benchmark's budget).
-- **Path ratio**: moves used / shortest path length, over successful games (median).
-- **Revisits** and **backtracks** per game.
+- **Path ratio**: moves used / shortest path length (median). Shown over each method's own wins and over
+  the games every compared run solved, since own-wins medians favor methods that only solve easy games.
+  `summarize.py --pairwise` compares every pair of runs on the games both solved.
+- **Revisits** (clicks onto an already-visited page; backtracks don't count) and **backtracks** per game.
 - **Progress**: share of moves that reduced the true distance to the target.
 - **Tokens and cost** per game. OpenRouter runs log the real cost; for other providers fill in `configs/pricing.yaml`.
-- **Failure type**: `loop` (some page visited 3+ times), `step_limit` (ran out of moves otherwise), `error`.
+- **Failure type**, checked in this order:
+  - `error`: the agent or API raised.
+  - `loop`: some page was entered by a click 3+ times (backtracks don't count).
+  - `dead_end`: not looping, but no new closest distance to the target in the last 10+ moves.
+  - `step_limit`: still making progress when the moves ran out.
 
 ## Repo layout
 
