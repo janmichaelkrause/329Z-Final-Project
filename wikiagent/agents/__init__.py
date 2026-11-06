@@ -13,6 +13,7 @@ def build_agent(
     embedder: str = "sbert",
     temperature: float | None = None,
     max_tokens: int = 4096,
+    reasoning_effort: str | None = None,
     seed: int = 0,
     llm=None,
 ) -> Agent:
@@ -27,7 +28,8 @@ def build_agent(
 
     if llm is None:
         assert model, f"--model is required for the '{kind}' agent"
-        llm = LLMClient(model, provider=provider, temperature=temperature, max_tokens=max_tokens)
+        llm = LLMClient(model, provider=provider, temperature=temperature, max_tokens=max_tokens,
+                        reasoning_effort=reasoning_effort)
     if kind == "bare":
         return BareLLMAgent(llm)
     if kind == "tool":

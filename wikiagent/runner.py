@@ -58,6 +58,7 @@ def run_game(
         print(f"[{split} #{game_id}] {game.current_title} -> {game.target_title} (shortest {game.shortest_path_len})")
 
     totals = {"input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0}
+    cost_usd = None  # summed from provider-reported costs; stays None if the provider reports none
     t0 = time.time()
     while not game.done:
         n_links = len(game.candidates())
@@ -72,6 +73,8 @@ def run_game(
         for k in ("input_tokens", "output_tokens", "llm_calls"):
             totals[k] += int(info.get(k, 0))
         totals["tool_calls"] += len(info.get("tool_calls", []))
+        if info.get("cost") is not None:
+            cost_usd = (cost_usd or 0.0) + float(info["cost"])
         records.append({
             "type": "step", "step": m.step, "kind": m.kind,
             "from": game.title(m.from_id), "to": game.title(m.to_id),
@@ -95,6 +98,7 @@ def run_game(
         "wall_time": round(time.time() - t0, 2),
         "path": game.path_titles,
         **totals,
+        "cost_usd": cost_usd,
     }
     records.append(result)
     if verbose:

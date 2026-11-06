@@ -78,11 +78,12 @@ class BareLLMAgent(Agent):
             "text": resp.text,
             "input_tokens": resp.input_tokens,
             "output_tokens": resp.output_tokens,
+            "cost": resp.cost,
             "llm_calls": 1,
         }
 
     def config(self) -> dict:
-        return {"agent": self.name, "model": self.llm.model, "provider": self.llm.provider}
+        return {"agent": self.name, **self.llm.describe()}
 
 
 def parse_choice(answer: str, titles: list[str]) -> int:

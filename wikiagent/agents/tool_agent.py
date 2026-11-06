@@ -125,8 +125,7 @@ class ToolAgent(Agent):
     def config(self) -> dict:
         return {
             "agent": self.name,
-            "model": self.llm.model,
-            "provider": self.llm.provider,
+            **self.llm.describe(),
             "tools": sorted(self.enabled),
             "embedder": self.embedder.name if self.embedder else None,
             "max_tool_calls_per_move": self.max_tool_calls,
@@ -195,6 +194,8 @@ class ToolAgent(Agent):
             log["llm_calls"] += 1
             log["input_tokens"] += resp.input_tokens
             log["output_tokens"] += resp.output_tokens
+            if resp.cost is not None:
+                log["cost"] = log.get("cost", 0.0) + resp.cost
             if resp.text:
                 log["text"].append(resp.text)
 
