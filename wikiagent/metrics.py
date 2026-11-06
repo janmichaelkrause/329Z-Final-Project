@@ -30,6 +30,7 @@ def failure_category(r: dict) -> str | None:
     """Why a failed game failed. Checked in this order:
 
     error       the agent or API raised
+    gave_up     a human player quit
     loop        the agent clicked into the same page LOOP_VISITS+ times (backtracks don't count)
     dead_end    not looping, but stuck: the closest distance to the target was last improved
                 STUCK_MOVES or more moves before the end
@@ -40,6 +41,8 @@ def failure_category(r: dict) -> str | None:
     reason = str(r.get("fail_reason") or "")
     if reason.startswith("error"):
         return "error"
+    if reason == "gave_up":
+        return "gave_up"
     if r.get("max_visits", 1) >= LOOP_VISITS:
         return "loop"
     if "best_dist_step" in r and r["steps"] - r["best_dist_step"] >= STUCK_MOVES:
@@ -106,6 +109,7 @@ def summarize(results: list[dict], model: str | None = None, pricing: dict | Non
         "fail_dead_end": fails.count("dead_end"),
         "fail_step_limit": fails.count("step_limit"),
         "fail_error": fails.count("error"),
+        "fail_gave_up": fails.count("gave_up"),
     }
 
 
@@ -118,12 +122,21 @@ def label(cfg: dict) -> str:
         return s
     if agent == "greedy":
         return f"greedy:{cfg.get('embedder')}"
+    if agent == "human":
+        return f"human:{cfg.get('player')}"
     return agent
+
+
+def labels(run_dirs: list[Path], cfgs: list[dict]) -> list[str]:
+    """Method labels, with the run folder name appended when two runs would share a label."""
+    base = [label(c) for c in cfgs]
+    return [f"{b} [{Path(d).name}]" if base.count(b) > 1 else b for b, d in zip(base, run_dirs)]
 
 
 def table(run_dirs: list[Path]) -> tuple[str, list[dict]]:
     """Markdown table with one row per (run, split), plus the raw rows for CSV export."""
     runs = [(Path(d), *load_run(d)) for d in run_dirs]
+    names = dict(zip((d for d, _, _ in runs), labels([d for d, _, _ in runs], [c for _, c, _ in runs])))
     rows = []
     for split in ("easy", "medium", "hard"):
         per_run = [(d, cfg, [r for r in results if r["split"] == split]) for d, cfg, results in runs]
@@ -132,7 +145,7 @@ def table(run_dirs: list[Path]) -> tuple[str, list[dict]]:
         common = set.intersection(*(set(solved(rs)) for _, _, rs in per_run)) if per_run else set()
         for d, cfg, rs in per_run:
             wins = solved(rs)
-            rows.append({"run": d.name, "method": label(cfg), "split": split,
+            rows.append({"run": d.name, "method": names[d], "split": split,
                          **summarize(rs, cfg.get("model")),
                          "path_ratio_common": median(path_ratio(wins[k]) for k in common) if common else None,
                          "n_common": len(common)})
@@ -162,7 +175,9 @@ def pairwise(run_dirs: list[Path]) -> tuple[str, list[dict]]:
     Reports who solved what (the "only A" / "only B" counts are the discordant pairs a McNemar
     test uses) and the median path ratio of each run on the games both solved.
     """
-    runs = [(label(cfg), {game_key(r): r for r in results}) for cfg, results in map(load_run, run_dirs)]
+    loaded = [load_run(d) for d in run_dirs]
+    runs = [(name, {game_key(r): r for r in results})
+            for name, (_, results) in zip(labels(run_dirs, [c for c, _ in loaded]), loaded)]
     rows = []
     for (la, ra), (lb, rb) in combinations(runs, 2):
         for split in ("easy", "medium", "hard"):

@@ -71,3 +71,13 @@ def test_path_ratio_on_commonly_solved_games(tmp_path):
     _, pr = pairwise([tmp_path / "a", tmp_path / "b"])
     assert pr == [{"a": "random", "b": "greedy:None", "split": "hard", "n": 2, "both": 1, "only_a": 1,
                    "only_b": 0, "neither": 0, "ratio_a": 1.0, "ratio_b": 2.0}]
+
+
+def test_duplicate_methods_get_run_names(tmp_path):
+    # A classmate's rerun of the same method must be distinguishable from the committed run.
+    _write_run(tmp_path / "ours", "greedy", {0: ("completed", 4, 4)})
+    _write_run(tmp_path / "my_greedy", "greedy", {0: ("failed", 30, 4)})
+    md, rows = table([tmp_path / "ours", tmp_path / "my_greedy"])
+    assert [r["method"] for r in rows] == ["greedy:None [ours]", "greedy:None [my_greedy]"]
+    _, pr = pairwise([tmp_path / "ours", tmp_path / "my_greedy"])
+    assert pr[0]["a"] == "greedy:None [ours]" and pr[0]["only_a"] == 1

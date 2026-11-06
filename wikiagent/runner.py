@@ -65,9 +65,12 @@ def run_game(
 
     totals = {"input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0}
     cost_usd = None  # summed from provider-reported costs; stays None if the provider reports none
+    think_time = None  # human players only
+    info: dict = {}
     t0 = time.time()
     while not game.done:
         n_links = len(game.candidates())
+        n_moves = game.steps
         try:
             info = agent.act(game)
         except Exception as e:
@@ -75,12 +78,16 @@ def run_game(
             if verbose:
                 print(f"  ERROR {type(e).__name__}: {e}")
             break
+        if game.steps == n_moves:  # the agent ended the game without moving (e.g. a human gave up)
+            break
         m = game.moves[-1]
         for k in ("input_tokens", "output_tokens", "llm_calls"):
             totals[k] += int(info.get(k, 0))
         totals["tool_calls"] += len(info.get("tool_calls", []))
         if info.get("cost") is not None:
             cost_usd = (cost_usd or 0.0) + float(info["cost"])
+        if "think_time" in info:
+            think_time = (think_time or 0.0) + float(info["think_time"])
         records.append({
             "type": "step", "step": m.step, "kind": m.kind,
             "from": game.title(m.from_id), "to": game.title(m.to_id),
@@ -108,6 +115,8 @@ def run_game(
         "path": game.path_titles,
         **totals,
         "cost_usd": cost_usd,
+        **({"think_time": round(think_time, 1)} if think_time is not None else {}),
+        **({"n_plans": info.get("plan", {}).get("n_plans")} if "plan" in info else {}),
     }
     records.append(result)
     if verbose:
@@ -127,6 +136,7 @@ def run_many(
     run_dir: Path,
     workers: int = 1,
     resume: bool = True,
+    progress: bool = True,
     **game_kwargs,
 ) -> list[dict]:
     """Run every (split, game_id). With resume, games that already finished without an error are skipped."""
@@ -144,7 +154,9 @@ def run_many(
     try:
         from tqdm import tqdm
     except ImportError:
-        tqdm = lambda x, **_: x
+        tqdm = None
+    if tqdm is None or not progress:
+        tqdm = lambda x, **_: x  # noqa: E731
 
     def _one(job):
         split, gid, out = job
@@ -159,6 +171,19 @@ def run_many(
             for f in tqdm(as_completed(futs), total=len(futs)):
                 results.append(f.result())
     return results
+
+
+def config_conflict(run_dir: Path, cfg: dict) -> dict:
+    """Settings that differ from the config.json of an existing run (ignoring the game selection).
+
+    Resuming into a folder written with different settings would silently mix two configurations.
+    """
+    f = Path(run_dir) / "config.json"
+    if not f.exists():
+        return {}
+    old = json.loads(f.read_text())
+    keys = (set(old) | set(cfg)) - {"games"}
+    return {k: (old.get(k), cfg.get(k)) for k in sorted(keys) if old.get(k) != cfg.get(k)}
 
 
 def _json_default(o):
