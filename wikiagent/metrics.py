@@ -45,6 +45,9 @@ def load_run(run_dir: Path) -> tuple[dict, list[dict]]:
 
 
 def cost(r: dict, model: str | None, pricing: dict) -> float | None:
+    """Provider-reported cost if the log has it (OpenRouter), else tokens x configs/pricing.yaml."""
+    if r.get("cost_usd") is not None:
+        return r["cost_usd"]
     p = pricing.get(model) if model else None
     if not p:
         return None

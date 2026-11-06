@@ -2,8 +2,8 @@
 
 Examples:
   python scripts/run_eval.py --agent greedy --splits medium,hard
-  python scripts/run_eval.py --agent bare --model gpt-4o-mini --splits hard --games 0-4
-  python scripts/run_eval.py --agent tool --model gpt-4o-mini --tools memory,backtrack,rank --workers 4
+  python scripts/run_eval.py --agent bare --model openai/gpt-6-luna --splits hard --games 0-4
+  python scripts/run_eval.py --agent tool --model openai/gpt-6-luna --tools memory,backtrack,rank --workers 4
 """
 
 import argparse
@@ -23,8 +23,11 @@ from wikiagent.runner import run_many  # noqa: E402
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--agent", choices=AGENTS, required=True)
-    p.add_argument("--model", help="LLM name, e.g. gpt-4o-mini or a claude-* model")
-    p.add_argument("--provider", choices=["openai", "anthropic"], help="default: inferred from model name")
+    p.add_argument("--model", help="LLM name, e.g. openai/gpt-6-luna (OpenRouter), gpt-4o-mini, or claude-*")
+    p.add_argument("--provider", choices=["openrouter", "openai", "anthropic"],
+                   help="default: inferred from model name ('vendor/model' -> openrouter)")
+    p.add_argument("--reasoning-effort", help="OpenRouter reasoning effort (default: $WIKIAGENT_REASONING_EFFORT "
+                   "or low; 'none' to omit)")
     p.add_argument("--tools", default="all", help="tool agent components: all, none, or a comma list of "
                    "memory,backtrack,rank,read,lookahead")
     p.add_argument("--embedder", default="sbert", help="sbert | openai | hash")
@@ -44,12 +47,14 @@ def main():
 
     agent = build_agent(args.agent, model=args.model, provider=args.provider, tools=args.tools,
                         embedder=args.embedder, temperature=args.temperature,
-                        max_tokens=args.max_tokens, seed=args.seed)
+                        max_tokens=args.max_tokens, reasoning_effort=args.reasoning_effort, seed=args.seed)
     cfg = {**agent.config(), "max_steps": args.max_steps, "max_choices": args.max_choices,
            "seed": args.seed, "games": args.games}
 
+    effort = getattr(getattr(agent, "llm", None), "reasoning_effort", None)
     name = args.run_name or "_".join(
         x for x in [args.agent, (args.model or "").replace("/", "-"),
+                    f"r{effort}" if effort else "",
                     args.tools.replace(",", "+") if args.agent == "tool" else "",
                     args.embedder if args.agent == "greedy" else "",
                     f"s{args.seed}"] if x)

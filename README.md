@@ -16,7 +16,8 @@ Requires Python 3.10+. Setup downloads the benchmark's graph snapshot from Huggi
 git clone https://github.com/janmichaelkrause/329Z-Final-Project.git
 cd 329Z-Final-Project
 bash scripts/setup.sh        # clones the benchmark into external/, installs deps, downloads the graph
-cp .env.example .env         # then add OPENAI_API_KEY and/or ANTHROPIC_API_KEY
+cp .env.example .env         # then paste your OPENROUTER_API_KEY
+python scripts/check_llm.py  # one test call: checks the key and tool calling
 python -m pytest -q tests    # offline tests on a toy graph, no keys needed
 ```
 
@@ -32,28 +33,32 @@ Evaluate on the fixed 30-game subsets (`data/subsets/dev30.json`) of medium and 
 
 ```bash
 python scripts/run_eval.py --agent greedy                                   # embedding-greedy baseline
-python scripts/run_eval.py --agent bare --model gpt-4o-mini --workers 4     # bare benchmark prompt
-python scripts/run_eval.py --agent tool --model gpt-4o-mini --workers 4     # full agent
+python scripts/run_eval.py --agent bare --model openai/gpt-6-luna --workers 4     # bare benchmark prompt
+python scripts/run_eval.py --agent tool --model openai/gpt-6-luna --workers 4     # full agent
 python scripts/summarize.py                                                 # results table + results/summary.csv
 ```
 
 Ablations: pick tool agent components with `--tools`:
 
 ```bash
-python scripts/run_eval.py --agent tool --model gpt-4o-mini --tools none
-python scripts/run_eval.py --agent tool --model gpt-4o-mini --tools memory
-python scripts/run_eval.py --agent tool --model gpt-4o-mini --tools memory,backtrack,rank
+python scripts/run_eval.py --agent tool --model openai/gpt-6-luna --tools none
+python scripts/run_eval.py --agent tool --model openai/gpt-6-luna --tools memory
+python scripts/run_eval.py --agent tool --model openai/gpt-6-luna --tools memory,backtrack,rank
 ```
 
 Watch one game move by move, with the model's reasoning and tool calls (used for the demo):
 
 ```bash
-python scripts/play.py --agent tool --model gpt-4o-mini --split hard --game 5 --show-tools
+python scripts/play.py --agent tool --model openai/gpt-6-luna --split hard --game 5 --show-tools
 ```
 
 Useful flags: `--games` (`dev30`, `all`, `0-9`, `1,5,7`), `--splits easy,medium,hard`,
-`--embedder sbert|openai|hash`, `--max-steps 30`, `--provider anthropic` (inferred for `claude-*`
-models). Any OpenAI-compatible endpoint works via `OPENAI_BASE_URL` in `.env`. Runs resume
+`--embedder sbert|openai|hash`, `--max-steps 30`, `--reasoning-effort low|medium|high|none`.
+
+Models: `vendor/model` names (e.g. `openai/gpt-6-luna`, `openai/gpt-6-sol`, see
+[openrouter.ai/models](https://openrouter.ai/models)) go through OpenRouter with `OPENROUTER_API_KEY`, and
+OpenRouter's reported cost is logged per game. `claude-*` names go to Anthropic directly, others to OpenAI
+(or `OPENAI_BASE_URL`). Override with `--provider openrouter|openai|anthropic`. Runs resume
 automatically: rerunning the same command skips finished games and retries errored ones.
 
 ## Methods compared
@@ -83,7 +88,7 @@ Computed by `scripts/summarize.py` from the trajectory logs:
 - **Path ratio**: moves used / shortest path length, over successful games (median).
 - **Revisits** and **backtracks** per game.
 - **Progress**: share of moves that reduced the true distance to the target.
-- **Tokens and cost** per game (fill in `configs/pricing.yaml` for cost).
+- **Tokens and cost** per game. OpenRouter runs log the real cost; for other providers fill in `configs/pricing.yaml`.
 - **Failure type**: `loop` (some page visited 3+ times), `step_limit` (ran out of moves otherwise), `error`.
 
 ## Repo layout
@@ -94,11 +99,11 @@ wikiagent/
   data.py           graph, splits, fixed subsets
   tools.py          memory summary, similarity ranking, lookahead, page reading
   embeddings.py     sbert / openai / hash title embedders with disk cache
-  llm.py            OpenAI + Anthropic chat client with tool calling
+  llm.py            OpenRouter / OpenAI / Anthropic chat client with tool calling and cost
   agents/           random, greedy, bare, tool agents
   runner.py         runs games, writes results/<run>/<split>/game_<id>.jsonl
   metrics.py        aggregation and results table
-scripts/            setup.sh, run_eval.py, play.py, summarize.py
+scripts/            setup.sh, check_llm.py, run_eval.py, play.py, summarize.py
 data/subsets/       fixed evaluation subsets
 configs/            pricing.yaml
 tests/              offline tests on a toy graph

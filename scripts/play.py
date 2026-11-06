@@ -1,6 +1,6 @@
 """Play a single game and print every move. Good for the demo video and for debugging.
 
-  python scripts/play.py --agent tool --model gpt-4o-mini --split hard --game 5
+  python scripts/play.py --agent tool --model openai/gpt-6-luna --split hard --game 5
   python scripts/play.py --agent greedy --split medium --game 12
 """
 
@@ -20,7 +20,8 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("--agent", choices=AGENTS, required=True)
     p.add_argument("--model")
-    p.add_argument("--provider", choices=["openai", "anthropic"])
+    p.add_argument("--provider", choices=["openrouter", "openai", "anthropic"])
+    p.add_argument("--reasoning-effort")
     p.add_argument("--tools", default="all")
     p.add_argument("--embedder", default="sbert")
     p.add_argument("--split", default="hard")
@@ -31,7 +32,7 @@ def main():
     load_dotenv(ROOT / ".env")
 
     agent = build_agent(args.agent, model=args.model, provider=args.provider, tools=args.tools,
-                        embedder=args.embedder)
+                        embedder=args.embedder, reasoning_effort=args.reasoning_effort)
     graph = load_graph()
     out = ROOT / "results" / "play" / f"{args.agent}_{args.split}_{args.game:03d}.jsonl"
     r = run_game(agent, graph, args.split, args.game, out, max_steps=args.max_steps, verbose=True)

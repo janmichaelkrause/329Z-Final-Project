@@ -1,5 +1,11 @@
 """Thin chat client over OpenAI-compatible and Anthropic APIs, with tool calling and token counts.
 
+Providers:
+    openrouter  OpenRouter via the OpenAI SDK (OPENROUTER_API_KEY). Model names carry a
+                provider prefix, e.g. "openai/gpt-6-luna". Reports the real cost of each call.
+    openai      OpenAI, or any OpenAI-compatible endpoint set in OPENAI_BASE_URL (OPENAI_API_KEY)
+    anthropic   Anthropic API (ANTHROPIC_API_KEY)
+
 Tools are declared once in a neutral format:
     {"name": ..., "description": ..., "parameters": <JSON schema>}
 and converted per provider. Agents keep a provider-native message list and use
@@ -28,10 +34,19 @@ class LLMResponse:
     input_tokens: int
     output_tokens: int
     raw: object = field(default=None, repr=False)
+    cost: float | None = None  # USD, when the provider reports it (OpenRouter does)
+
+
+OPENROUTER_BASE_URL = "https://openrouter.ai/api/v1"
 
 
 def infer_provider(model: str) -> str:
-    return "anthropic" if model.startswith("claude") else "openai"
+    """claude-* -> anthropic; "vendor/model" -> openrouter (unless OPENAI_BASE_URL is set); else openai."""
+    if model.startswith("claude"):
+        return "anthropic"
+    if "/" in model and not os.getenv("OPENAI_BASE_URL"):
+        return "openrouter"
+    return "openai"
 
 
 class LLMClient:
@@ -43,9 +58,16 @@ class LLMClient:
         max_tokens: int = 4096,
         extra_params: dict | None = None,
         max_retries: int = 4,
+        reasoning_effort: str | None = None,
     ):
         self.model = model
         self.provider = provider or infer_provider(model)
+        # OpenRouter only. Default from WIKIAGENT_REASONING_EFFORT, else "low"; "none" sends no reasoning field.
+        effort = None
+        if self.provider == "openrouter":
+            effort = reasoning_effort or os.getenv("WIKIAGENT_REASONING_EFFORT") or "low"
+            effort = None if effort.lower() in ("none", "off") else effort
+        self.reasoning_effort = effort
         self.temperature = temperature
         self.max_tokens = max_tokens
         self.extra_params = extra_params or {}
@@ -58,6 +80,13 @@ class LLMClient:
             from openai import OpenAI
 
             self.client = OpenAI(base_url=os.getenv("OPENAI_BASE_URL") or None)
+        elif self.provider == "openrouter":
+            from openai import OpenAI
+
+            key = os.getenv("OPENROUTER_API_KEY")
+            if not key:
+                raise RuntimeError("OPENROUTER_API_KEY is empty. Paste your key into .env at the repo root.")
+            self.client = OpenAI(base_url=OPENROUTER_BASE_URL, api_key=key, timeout=120)
         else:
             raise ValueError(f"Unknown provider '{self.provider}'")
 
@@ -67,7 +96,7 @@ class LLMClient:
             try:
                 if self.provider == "anthropic":
                     return self._chat_anthropic(system, messages, tools)
-                return self._chat_openai(system, messages, tools)
+                return self._chat_openai(system, messages, tools)  # also OpenRouter
             except Exception as e:  # rate limits, timeouts, transient 5xx
                 if attempt == self.max_retries - 1 or not _retryable(e):
                     raise
@@ -92,8 +121,15 @@ class LLMClient:
         kwargs = dict(
             model=self.model,
             messages=[{"role": "system", "content": system}, *messages],
-            max_completion_tokens=self.max_tokens,
         )
+        if self.provider == "openrouter":
+            kwargs["max_tokens"] = self.max_tokens
+            body = {"usage": {"include": True}}  # puts the call's cost in resp.usage
+            if self.reasoning_effort:
+                body["reasoning"] = {"effort": self.reasoning_effort}
+            kwargs["extra_body"] = body
+        else:
+            kwargs["max_completion_tokens"] = self.max_tokens
         if self.temperature is not None:
             kwargs["temperature"] = self.temperature
         if tools:
@@ -115,7 +151,14 @@ class LLMClient:
                 args = {"_unparsed": tc.function.arguments}
             calls.append(ToolCall(tc.id, tc.function.name, args))
         usage = resp.usage
-        return LLMResponse(msg.content or "", calls, usage.prompt_tokens, usage.completion_tokens, resp)
+        cost = getattr(usage, "cost", None)
+        return LLMResponse(msg.content or "", calls, usage.prompt_tokens, usage.completion_tokens, resp,
+                           cost=float(cost) if cost is not None else None)
+
+    def describe(self) -> dict:
+        """Settings worth recording in run configs."""
+        return {"model": self.model, "provider": self.provider,
+                "reasoning_effort": getattr(self, "reasoning_effort", None)}
 
     # ------------------------------------------------------- message helpers
     @staticmethod
