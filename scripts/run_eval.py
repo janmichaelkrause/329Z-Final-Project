@@ -4,6 +4,8 @@ Examples:
   python scripts/run_eval.py --agent greedy --splits medium,hard
   python scripts/run_eval.py --agent bare --model openai/gpt-6-luna --splits hard --games 0-4
   python scripts/run_eval.py --agent tool --model openai/gpt-6-luna --tools memory,backtrack,rank --workers 4
+  python scripts/run_eval.py --agent tool --model openai/gpt-6-luna --tools all,plan --workers 4
+  python scripts/run_eval.py --agent human --player jan --splits hard --games 5,13,18   # human baseline
 """
 
 import argparse
@@ -17,7 +19,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from wikiagent.agents import AGENTS, build_agent  # noqa: E402
 from wikiagent.data import ROOT, load_graph, parse_games  # noqa: E402
 from wikiagent.metrics import summarize  # noqa: E402
-from wikiagent.runner import run_many  # noqa: E402
+from wikiagent.runner import config_conflict, run_many  # noqa: E402
 
 
 def main():
@@ -28,8 +30,9 @@ def main():
                    help="default: inferred from model name ('vendor/model' -> openrouter)")
     p.add_argument("--reasoning-effort", help="OpenRouter reasoning effort (default: $WIKIAGENT_REASONING_EFFORT "
                    "or low; 'none' to omit)")
-    p.add_argument("--tools", default="all", help="tool agent components: all, none, or a comma list of "
-                   "memory,backtrack,rank,read,lookahead")
+    p.add_argument("--tools", default="all", help="tool agent components: all (= memory,backtrack,rank,read,"
+                   "lookahead), none, or a comma list; add the planning component with all,plan")
+    p.add_argument("--player", help="human agent: player name, used in the run name")
     p.add_argument("--embedder", default="sbert", help="sbert | openai | hash")
     p.add_argument("--splits", default="medium,hard")
     p.add_argument("--games", default="dev30", help="dev30 (fixed subset), all, 0-9, or 1,5,7")
@@ -47,7 +50,12 @@ def main():
 
     agent = build_agent(args.agent, model=args.model, provider=args.provider, tools=args.tools,
                         embedder=args.embedder, temperature=args.temperature,
-                        max_tokens=args.max_tokens, reasoning_effort=args.reasoning_effort, seed=args.seed)
+                        max_tokens=args.max_tokens, reasoning_effort=args.reasoning_effort, seed=args.seed,
+                        player=args.player)
+    human = args.agent == "human"
+    if human and args.workers != 1:
+        print("Human player: running games one at a time.")
+        args.workers = 1
     cfg = {**agent.config(), "max_steps": args.max_steps, "max_choices": args.max_choices,
            "seed": args.seed, "games": args.games}
 
@@ -57,8 +65,14 @@ def main():
                     f"r{effort}" if effort else "",
                     args.tools.replace(",", "+") if args.agent == "tool" else "",
                     args.embedder if args.agent == "greedy" else "",
+                    (args.player or "anonymous") if human else "",
                     f"s{args.seed}"] if x)
     run_dir = Path(args.out) / name
+    conflict = config_conflict(run_dir, cfg)
+    if conflict and not args.no_resume:
+        diff = "\n".join(f"  {k}: {a!r} -> {b!r}" for k, a, b in ((k, *v) for k, v in conflict.items()))
+        sys.exit(f"{run_dir} was written with different settings:\n{diff}\n"
+                 "Use --run-name for a new folder, or --no-resume to overwrite it.")
     run_dir.mkdir(parents=True, exist_ok=True)
     (run_dir / "config.json").write_text(json.dumps(cfg, indent=2))
 
@@ -66,14 +80,14 @@ def main():
     graph = load_graph()
     games = {s: parse_games(args.games, s) for s in args.splits.split(",")}
     results = run_many(agent, graph, games, run_dir, workers=args.workers, resume=not args.no_resume,
-                       max_steps=args.max_steps, max_choices=args.max_choices, seed=args.seed)
+                       progress=not human, max_steps=args.max_steps, max_choices=args.max_choices, seed=args.seed)
 
     if hasattr(agent, "embedder") and agent.embedder is not None:
         agent.embedder.save_cache()
     for split in games:
         s = summarize([r for r in results if r["split"] == split], cfg.get("model"))
-        print(f"{split}: n={s['n']} success={s['success']:.0%} loop/limit/err="
-              f"{s['fail_loop']}/{s['fail_step_limit']}/{s['fail_error']}")
+        print(f"{split}: n={s['n']} success={s['success']:.0%} loop/dead_end/limit/err="
+              f"{s['fail_loop']}/{s['fail_dead_end']}/{s['fail_step_limit']}/{s['fail_error']}")
     print(f"Logs in {run_dir}. Run scripts/summarize.py for the full table.")
 
 

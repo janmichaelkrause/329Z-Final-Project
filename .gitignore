@@ -1,5 +1,9 @@
 external/
-results/
+# Trajectory logs of the reported runs are committed; scratch output is not.
+results/play/
+results/logs/
+results/summary.csv
+results/*_readbroken/
 .cache/
 .env
 *key*.txt
