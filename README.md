@@ -117,7 +117,13 @@ Play the same game yourself (free, no key needed):
 python scripts/play.py --agent human --split hard --game 5
 ```
 
-Type a link's number and press Enter to click it. Other commands: `b` goes back one page,
+Replay any logged game move by move, with the agent's tool calls, at the original pace (free):
+
+```bash
+python scripts/replay.py results/tool_openai-gpt-6-luna_rlow_all_s0/medium/game_060.jsonl
+```
+
+In human mode, type a link's number and press Enter to click it. Other commands: `b` goes back one page,
 `r 12` reads the intro of link 12, `f moth` lists only links containing "moth", `q` gives up.
 You get 30 moves.
 
