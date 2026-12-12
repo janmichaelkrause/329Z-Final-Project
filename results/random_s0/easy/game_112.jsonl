@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 112, "start": "Uribarri", "target": "M\u00fcnsterdorf", "shortest_path_len": 4, "shortest_path": ["Uribarri", "Bilbao", "Germany", "Neuendorf-Sachsenbande", "M\u00fcnsterdorf"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Uribarri", "to": "Indautxu", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 14, "agent": {"choice": 9}}
+{"type": "step", "step": 2, "kind": "click", "from": "Indautxu", "to": "Ensanche", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 20, "agent": {"choice": 11}}
+{"type": "step", "step": 3, "kind": "click", "from": "Ensanche", "to": "Barcelona", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 7, "agent": {"choice": 0}}
+{"type": "step", "step": 4, "kind": "click", "from": "Barcelona", "to": "Alicante", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 5, "kind": "click", "from": "Alicante", "to": "Cardiff", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 6, "kind": "click", "from": "Cardiff", "to": "Kiel", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 7, "kind": "click", "from": "Kiel", "to": "Schleswig-Holstein", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 8, "kind": "click", "from": "Schleswig-Holstein", "to": "Hamburg", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 9, "kind": "click", "from": "Hamburg", "to": "Croatia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 10, "kind": "click", "from": "Croatia", "to": "Netherlands", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 11, "kind": "click", "from": "Netherlands", "to": "Benelux", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 12, "kind": "click", "from": "Benelux", "to": "Amsterdam", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 34, "agent": {"choice": 0}}
+{"type": "step", "step": 13, "kind": "click", "from": "Amsterdam", "to": "Hamburg", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 14, "kind": "click", "from": "Hamburg", "to": "China", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 15, "kind": "click", "from": "China", "to": "Erosion", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 16, "kind": "click", "from": "Erosion", "to": "Sediment", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 17, "kind": "click", "from": "Sediment", "to": "Regolith", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 18, "kind": "click", "from": "Regolith", "to": "Lexico", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 38, "agent": {"choice": 30}}
+{"type": "step", "step": 19, "kind": "click", "from": "Lexico", "to": "Urdu", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 5, "agent": {"choice": 2}}
+{"type": "step", "step": 20, "kind": "click", "from": "Urdu", "to": "Ahmedabad", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 21, "kind": "click", "from": "Ahmedabad", "to": "Karachi", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 22, "kind": "click", "from": "Karachi", "to": "Guangzhou", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 23, "kind": "click", "from": "Guangzhou", "to": "Jews", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 24, "kind": "click", "from": "Jews", "to": "Marrano", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 25, "kind": "click", "from": "Marrano", "to": "Malta", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 26, "kind": "click", "from": "Malta", "to": "Inch", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 27, "kind": "click", "from": "Inch", "to": "Foot-candle", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 45, "agent": {"choice": 33}}
+{"type": "step", "step": 28, "kind": "click", "from": "Foot-candle", "to": "Horsepower-hour", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 45, "agent": {"choice": 42}}
+{"type": "step", "step": 29, "kind": "click", "from": "Horsepower-hour", "to": "Hogshead", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 29, "agent": {"choice": 5}}
+{"type": "step", "step": 30, "kind": "click", "from": "Hogshead", "to": "Bushel", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 37, "agent": {"choice": 24}}
+{"type": "result", "split": "easy", "game_id": 112, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 2.0, "best_dist_step": 6, "progress_moves": 4, "wall_time": 0.0, "path": ["Uribarri", "Indautxu", "Ensanche", "Barcelona", "Alicante", "Cardiff", "Kiel", "Schleswig-Holstein", "Hamburg", "Croatia", "Netherlands", "Benelux", "Amsterdam", "Hamburg", "China", "Erosion", "Sediment", "Regolith", "Lexico", "Urdu", "Ahmedabad", "Karachi", "Guangzhou", "Jews", "Marrano", "Malta", "Inch", "Foot-candle", "Horsepower-hour", "Hogshead", "Bushel"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

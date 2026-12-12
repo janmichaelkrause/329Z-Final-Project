@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 159, "start": "Black+Decker", "target": "Piveteausaurus", "shortest_path_len": 4, "shortest_path": ["Black+Decker", "Baltimore", "Indianapolis", "Tyrannosaurus", "Piveteausaurus"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Black+Decker", "to": "Rivet", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 41, "agent": {"choice": 8}}
+{"type": "step", "step": 2, "kind": "click", "from": "Rivet", "to": "Spear", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 32, "agent": {"choice": 11}}
+{"type": "step", "step": 3, "kind": "click", "from": "Spear", "to": "Germany", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 4, "kind": "click", "from": "Germany", "to": "Huns", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 5, "kind": "click", "from": "Huns", "to": "Alathar", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 6, "kind": "click", "from": "Alathar", "to": "Basich", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 7, "kind": "click", "from": "Basich", "to": "Chalazar", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 8, "kind": "click", "from": "Chalazar", "to": "Tyranx", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 9, "kind": "click", "from": "Tyranx", "to": "Tarrach", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 10, "kind": "click", "from": "Tarrach", "to": "Uldach", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 11, "kind": "click", "from": "Uldach", "to": "Turgun", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 12, "kind": "click", "from": "Turgun", "to": "Ellac", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 13, "kind": "click", "from": "Ellac", "to": "Simmas", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 14, "kind": "click", "from": "Simmas", "to": "Sigizan", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 15, "kind": "click", "from": "Sigizan", "to": "Basich", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 16, "kind": "click", "from": "Basich", "to": "Thraustila", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 17, "kind": "click", "from": "Thraustila", "to": "Rugila", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 18, "kind": "click", "from": "Rugila", "to": "Xionites", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 19, "kind": "click", "from": "Xionites", "to": "Kursich", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 20, "kind": "click", "from": "Kursich", "to": "Alathar", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 21, "kind": "click", "from": "Alathar", "to": "Tuldila", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 22, "kind": "click", "from": "Tuldila", "to": "Hephthalites", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 23, "kind": "click", "from": "Hephthalites", "to": "Dokhtar-i-Noshirwan", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 24, "kind": "click", "from": "Dokhtar-i-Noshirwan", "to": "Firozkoh", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 25, "kind": "click", "from": "Firozkoh", "to": "Ghaznavids", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 15, "agent": {"choice": 9}}
+{"type": "step", "step": 26, "kind": "click", "from": "Ghaznavids", "to": "Harsha", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 27, "kind": "click", "from": "Harsha", "to": "Thanesar", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 36, "agent": {"choice": 21}}
+{"type": "step", "step": 28, "kind": "click", "from": "Thanesar", "to": "Haryana", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 31, "agent": {"choice": 2}}
+{"type": "step", "step": 29, "kind": "click", "from": "Haryana", "to": "Kaurava", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 30, "kind": "click", "from": "Kaurava", "to": "Gandhari", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "result", "split": "easy", "game_id": 159, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 3, "progress_moves": 3, "wall_time": 0.0, "path": ["Black+Decker", "Rivet", "Spear", "Germany", "Huns", "Alathar", "Basich", "Chalazar", "Tyranx", "Tarrach", "Uldach", "Turgun", "Ellac", "Simmas", "Sigizan", "Basich", "Thraustila", "Rugila", "Xionites", "Kursich", "Alathar", "Tuldila", "Hephthalites", "Dokhtar-i-Noshirwan", "Firozkoh", "Ghaznavids", "Harsha", "Thanesar", "Haryana", "Kaurava", "Gandhari"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

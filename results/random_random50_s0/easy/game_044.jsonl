@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 44, "start": "Bargana", "target": "Metropolis", "shortest_path_len": 3, "shortest_path": ["Bargana", "Almaty", "Egypt", "Metropolis"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Bargana", "to": "Tebez", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 2, "kind": "click", "from": "Tebez", "to": "Telikol", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 3, "kind": "click", "from": "Telikol", "to": "Zhaksytuz", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 4, "kind": "click", "from": "Zhaksytuz", "to": "Shaglyteniz", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 5, "kind": "click", "from": "Shaglyteniz", "to": "Shoshkakol", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 6, "kind": "click", "from": "Shoshkakol", "to": "Katynkol", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 7, "kind": "click", "from": "Katynkol", "to": "Itishpes", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 8, "kind": "click", "from": "Itishpes", "to": "Aydabol", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 9, "kind": "click", "from": "Aydabol", "to": "Baitakkol", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 10, "kind": "click", "from": "Baitakkol", "to": "Aralsor", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 11, "kind": "click", "from": "Aralsor", "to": "Zhaksykylysh", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 12, "kind": "click", "from": "Zhaksykylysh", "to": "Koybagar", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 13, "kind": "click", "from": "Koybagar", "to": "Kotyrkol", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 14, "kind": "click", "from": "Kotyrkol", "to": "Ulken-Karoy", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 15, "kind": "click", "from": "Ulken-Karoy", "to": "Sarykopa", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 16, "kind": "click", "from": "Sarykopa", "to": "Sormoildy", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 17, "kind": "click", "from": "Sormoildy", "to": "Karakoin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 18, "kind": "click", "from": "Karakoin", "to": "Shybyndy", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 19, "kind": "click", "from": "Shybyndy", "to": "Tebez", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 20, "kind": "click", "from": "Tebez", "to": "Itemgen", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 21, "kind": "click", "from": "Itemgen", "to": "Kalatuz", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 22, "kind": "click", "from": "Kalatuz", "to": "Sabyndykol", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 23, "kind": "click", "from": "Sabyndykol", "to": "Maysor", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 24, "kind": "click", "from": "Maysor", "to": "Koksengirsor", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 25, "kind": "click", "from": "Koksengirsor", "to": "Zholdybay", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 26, "kind": "click", "from": "Zholdybay", "to": "Akzhar", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 27, "kind": "click", "from": "Akzhar", "to": "Ulken-Karoy", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 28, "kind": "click", "from": "Ulken-Karoy", "to": "Karakoin", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 29, "kind": "click", "from": "Karakoin", "to": "Zhaksykylysh", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 30, "kind": "click", "from": "Zhaksykylysh", "to": "Katynkol", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 39}}
+{"type": "result", "split": "easy", "game_id": 44, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 5, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 0, "progress_moves": 0, "wall_time": 0.0, "path": ["Bargana", "Tebez", "Telikol", "Zhaksytuz", "Shaglyteniz", "Shoshkakol", "Katynkol", "Itishpes", "Aydabol", "Baitakkol", "Aralsor", "Zhaksykylysh", "Koybagar", "Kotyrkol", "Ulken-Karoy", "Sarykopa", "Sormoildy", "Karakoin", "Shybyndy", "Tebez", "Itemgen", "Kalatuz", "Sabyndykol", "Maysor", "Koksengirsor", "Zholdybay", "Akzhar", "Ulken-Karoy", "Karakoin", "Zhaksykylysh", "Katynkol"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

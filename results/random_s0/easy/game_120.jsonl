@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 120, "start": "Wutsok", "target": "Discomedusae", "shortest_path_len": 4, "shortest_path": ["Wutsok", "Buddhism", "Orphism", "Medusa", "Discomedusae"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Wutsok", "to": "Ahkawhtawng", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 2, "kind": "click", "from": "Ahkawhtawng", "to": "Mahkung-adam", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 3, "kind": "click", "from": "Mahkung-adam", "to": "Chawngdam", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 4, "kind": "click", "from": "Chawngdam", "to": "Jampaw", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 5, "kind": "click", "from": "Jampaw", "to": "Hkawnkaw", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 6, "kind": "click", "from": "Hkawnkaw", "to": "Chawngrang", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 7, "kind": "click", "from": "Chawngrang", "to": "Alawang", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 8, "kind": "click", "from": "Alawang", "to": "Hsawlaw", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 9, "kind": "click", "from": "Hsawlaw", "to": "Myanmar", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 10, "kind": "click", "from": "Myanmar", "to": "Norway", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 11, "kind": "click", "from": "Norway", "to": "Germany", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 12, "kind": "click", "from": "Germany", "to": "Magdeburg", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 13, "kind": "click", "from": "Magdeburg", "to": "Ajaccio", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 14, "kind": "click", "from": "Ajaccio", "to": "Magdeburg", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 15, "kind": "click", "from": "Magdeburg", "to": "Edinburgh", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 16, "kind": "click", "from": "Edinburgh", "to": "Macau", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 17, "kind": "click", "from": "Macau", "to": "Nanjing", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 18, "kind": "click", "from": "Nanjing", "to": "Germany", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 19, "kind": "click", "from": "Germany", "to": "Malta", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 20, "kind": "click", "from": "Malta", "to": "Norway", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 21, "kind": "click", "from": "Norway", "to": "Seafood", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 22, "kind": "click", "from": "Seafood", "to": "Mariculture", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 23, "kind": "click", "from": "Mariculture", "to": "Jewellery", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 24, "kind": "click", "from": "Jewellery", "to": "Glass", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 25, "kind": "click", "from": "Glass", "to": "Comet", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 26, "kind": "click", "from": "Comet", "to": "Zodiac", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 27, "kind": "click", "from": "Zodiac", "to": "Lion", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 28, "kind": "click", "from": "Lion", "to": "Cat", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 29, "kind": "click", "from": "Cat", "to": "Felidae", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 30, "kind": "click", "from": "Felidae", "to": "Carboniferous", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "result", "split": "easy", "game_id": 120, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 3, "backtracks": 0, "max_visits": 2, "final_dist": 2.0, "best_dist": 2.0, "best_dist_step": 21, "progress_moves": 5, "wall_time": 0.0, "path": ["Wutsok", "Ahkawhtawng", "Mahkung-adam", "Chawngdam", "Jampaw", "Hkawnkaw", "Chawngrang", "Alawang", "Hsawlaw", "Myanmar", "Norway", "Germany", "Magdeburg", "Ajaccio", "Magdeburg", "Edinburgh", "Macau", "Nanjing", "Germany", "Malta", "Norway", "Seafood", "Mariculture", "Jewellery", "Glass", "Comet", "Zodiac", "Lion", "Cat", "Felidae", "Carboniferous"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

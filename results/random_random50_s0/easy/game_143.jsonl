@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 143, "start": "Dejlovce", "target": "Chthonophyle", "shortest_path_len": 4, "shortest_path": ["Dejlovce", "Kumanovo", "Bulgaria", "Dionysus", "Chthonophyle"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Dejlovce", "to": "Drenok", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 23, "agent": {"choice": 18}}
+{"type": "step", "step": 2, "kind": "click", "from": "Drenok", "to": "Struga", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 43, "agent": {"choice": 0}}
+{"type": "step", "step": 3, "kind": "click", "from": "Struga", "to": "Romania", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 4, "kind": "click", "from": "Romania", "to": "Island", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 5, "kind": "click", "from": "Island", "to": "Tide", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 6, "kind": "click", "from": "Tide", "to": "Jason-3", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 7, "kind": "click", "from": "Jason-3", "to": "Gaofen", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 8, "kind": "click", "from": "Gaofen", "to": "Infrared", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 9, "kind": "click", "from": "Infrared", "to": "Wavelength", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 10, "kind": "click", "from": "Wavelength", "to": "Amplitude", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 37, "agent": {"choice": 25}}
+{"type": "step", "step": 11, "kind": "click", "from": "Amplitude", "to": "Voltmeter", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 20, "agent": {"choice": 8}}
+{"type": "step", "step": 12, "kind": "click", "from": "Voltmeter", "to": "Oscilloscope", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 16, "agent": {"choice": 13}}
+{"type": "step", "step": 13, "kind": "click", "from": "Oscilloscope", "to": "Waveform", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 38, "agent": {"choice": 20}}
+{"type": "step", "step": 14, "kind": "click", "from": "Waveform", "to": "Tonality", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 25, "agent": {"choice": 17}}
+{"type": "step", "step": 15, "kind": "click", "from": "Tonality", "to": "Sawari", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 25, "agent": {"choice": 23}}
+{"type": "step", "step": 16, "kind": "click", "from": "Sawari", "to": "Shamisen", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 10, "agent": {"choice": 6}}
+{"type": "step", "step": 17, "kind": "click", "from": "Shamisen", "to": "Tanbur", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 18, "kind": "click", "from": "Tanbur", "to": "Theorbo", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 19, "kind": "click", "from": "Theorbo", "to": "Gigue", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 20, "kind": "click", "from": "Gigue", "to": "Gavotte", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 19, "agent": {"choice": 8}}
+{"type": "step", "step": 21, "kind": "click", "from": "Gavotte", "to": "Courante", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 32, "agent": {"choice": 20}}
+{"type": "step", "step": 22, "kind": "click", "from": "Courante", "to": "Hornpipe", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 20, "agent": {"choice": 8}}
+{"type": "step", "step": 23, "kind": "click", "from": "Hornpipe", "to": "Crwth", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 49, "agent": {"choice": 16}}
+{"type": "step", "step": 24, "kind": "click", "from": "Crwth", "to": "Eisteddfod", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 33, "agent": {"choice": 18}}
+{"type": "step", "step": 25, "kind": "click", "from": "Eisteddfod", "to": "Cawl", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 26, "kind": "click", "from": "Cawl", "to": "Michton", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 19, "agent": {"choice": 16}}
+{"type": "step", "step": 27, "kind": "click", "from": "Michton", "to": "Chocolate", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 28, "kind": "click", "from": "Chocolate", "to": "Cadbury", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 29, "kind": "click", "from": "Cadbury", "to": "Subsidiary", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 30, "kind": "click", "from": "Subsidiary", "to": "Dearborn", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 20, "agent": {"choice": 16}}
+{"type": "result", "split": "easy", "game_id": 143, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 5.0, "best_dist": 3.0, "best_dist_step": 2, "progress_moves": 5, "wall_time": 0.0, "path": ["Dejlovce", "Drenok", "Struga", "Romania", "Island", "Tide", "Jason-3", "Gaofen", "Infrared", "Wavelength", "Amplitude", "Voltmeter", "Oscilloscope", "Waveform", "Tonality", "Sawari", "Shamisen", "Tanbur", "Theorbo", "Gigue", "Gavotte", "Courante", "Hornpipe", "Crwth", "Eisteddfod", "Cawl", "Michton", "Chocolate", "Cadbury", "Subsidiary", "Dearborn"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 52, "start": "Bolotsky", "target": "RaiPlay", "shortest_path_len": 3, "shortest_path": ["Bolotsky", "Russia", "PBS", "RaiPlay"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Bolotsky", "to": "Village", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 3, "agent": {"choice": 1}}
+{"type": "step", "step": 2, "kind": "click", "from": "Village", "to": "Comune", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 3, "kind": "click", "from": "Comune", "to": "Obec", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 4, "kind": "click", "from": "Obec", "to": "Starostwo", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 49, "agent": {"choice": 25}}
+{"type": "step", "step": 5, "kind": "click", "from": "Starostwo", "to": "Jurydyka", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 40, "agent": {"choice": 24}}
+{"type": "step", "step": 6, "kind": "click", "from": "Jurydyka", "to": "Pogost", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 41, "agent": {"choice": 27}}
+{"type": "step", "step": 7, "kind": "click", "from": "Pogost", "to": "Uchastok", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 41, "agent": {"choice": 40}}
+{"type": "step", "step": 8, "kind": "click", "from": "Uchastok", "to": "Darugha", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 36, "agent": {"choice": 24}}
+{"type": "step", "step": 9, "kind": "click", "from": "Darugha", "to": "Noyan", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 10, "kind": "click", "from": "Noyan", "to": "Surname", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 13, "agent": {"choice": 0}}
+{"type": "step", "step": 11, "kind": "click", "from": "Surname", "to": "Patronymic", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 12, "kind": "click", "from": "Patronymic", "to": "Imperial", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 13, "kind": "click", "from": "Imperial", "to": "Moustache", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 10, "agent": {"choice": 5}}
+{"type": "step", "step": 14, "kind": "click", "from": "Moustache", "to": "Devilock", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 15, "kind": "click", "from": "Devilock", "to": "Beard", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 47, "agent": {"choice": 8}}
+{"type": "step", "step": 16, "kind": "click", "from": "Beard", "to": "Poseidon", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 17, "kind": "click", "from": "Poseidon", "to": "Aethiopia", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 18, "kind": "click", "from": "Aethiopia", "to": "India", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 19, "kind": "click", "from": "India", "to": "Bermuda", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 20, "kind": "click", "from": "Bermuda", "to": "Fiji", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 21, "kind": "click", "from": "Fiji", "to": "Belize", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 22, "kind": "click", "from": "Belize", "to": "Trinidad", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 23, "kind": "click", "from": "Trinidad", "to": "Chaguanas", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 28, "agent": {"choice": 16}}
+{"type": "step", "step": 24, "kind": "click", "from": "Chaguanas", "to": "Shopping", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 24, "agent": {"choice": 4}}
+{"type": "step", "step": 25, "kind": "click", "from": "Shopping", "to": "Holiday", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 46, "agent": {"choice": 2}}
+{"type": "step", "step": 26, "kind": "click", "from": "Holiday", "to": "Anniversary", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 27, "kind": "click", "from": "Anniversary", "to": "Sestertius", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 17, "agent": {"choice": 11}}
+{"type": "step", "step": 28, "kind": "click", "from": "Sestertius", "to": "Bronze", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 29, "kind": "click", "from": "Bronze", "to": "Pisanello", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 30, "kind": "click", "from": "Pisanello", "to": "Louvre", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 23, "agent": {"choice": 2}}
+{"type": "result", "split": "easy", "game_id": 52, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 13, "progress_moves": 5, "wall_time": 0.0, "path": ["Bolotsky", "Village", "Comune", "Obec", "Starostwo", "Jurydyka", "Pogost", "Uchastok", "Darugha", "Noyan", "Surname", "Patronymic", "Imperial", "Moustache", "Devilock", "Beard", "Poseidon", "Aethiopia", "India", "Bermuda", "Fiji", "Belize", "Trinidad", "Chaguanas", "Shopping", "Holiday", "Anniversary", "Sestertius", "Bronze", "Pisanello", "Louvre"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 67, "start": "Rep", "target": "Susady-Ebalak", "shortest_path_len": 6, "shortest_path": ["Rep", "Reputation", "Coca-Cola", "Montreal", "Mariupol", "Zirka", "Susady-Ebalak"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Rep", "to": "Reputation", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 2, "kind": "click", "from": "Reputation", "to": "Headache", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 47, "agent": {"choice": 17}}
+{"type": "step", "step": 3, "kind": "click", "from": "Headache", "to": "Serotonin", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 4, "kind": "click", "from": "Serotonin", "to": "Vertebrate", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 5, "kind": "click", "from": "Vertebrate", "to": "Cambrian", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 6, "kind": "click", "from": "Cambrian", "to": "Photosynthesis", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 7, "kind": "click", "from": "Photosynthesis", "to": "Camouflage", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 8, "kind": "click", "from": "Camouflage", "to": "Hormone", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 9, "kind": "click", "from": "Hormone", "to": "Digestion", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 10, "kind": "click", "from": "Digestion", "to": "Cecum", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 11, "kind": "click", "from": "Cecum", "to": "Latin", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 36, "agent": {"choice": 5}}
+{"type": "step", "step": 12, "kind": "click", "from": "Latin", "to": "Punctuation", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 13, "kind": "click", "from": "Punctuation", "to": "Glyph", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 14, "kind": "click", "from": "Glyph", "to": "Phototypesetting", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 15, "kind": "click", "from": "Phototypesetting", "to": "Font", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 16, "kind": "click", "from": "Font", "to": "Hyphen", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 17, "kind": "click", "from": "Hyphen", "to": "Diameter", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 18, "kind": "click", "from": "Diameter", "to": "Aryabhata", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 19, "kind": "click", "from": "Aryabhata", "to": "Sutra", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 20, "kind": "click", "from": "Sutra", "to": "Sangha", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 21, "kind": "click", "from": "Sangha", "to": "Swastika", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 22, "kind": "click", "from": "Swastika", "to": "Caucasus", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 23, "kind": "click", "from": "Caucasus", "to": "Earth", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 24, "kind": "click", "from": "Earth", "to": "World", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 25, "kind": "click", "from": "World", "to": "Iran", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 26, "kind": "click", "from": "Iran", "to": "Senegal", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 27, "kind": "click", "from": "Senegal", "to": "Senegal", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 28, "kind": "click", "from": "Senegal", "to": "Serbia", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 29, "kind": "click", "from": "Serbia", "to": "Benin", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 30, "kind": "click", "from": "Benin", "to": "Ontario", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "result", "split": "medium", "game_id": 67, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 4.0, "best_dist_step": 22, "progress_moves": 3, "wall_time": 0.0, "path": ["Rep", "Reputation", "Headache", "Serotonin", "Vertebrate", "Cambrian", "Photosynthesis", "Camouflage", "Hormone", "Digestion", "Cecum", "Latin", "Punctuation", "Glyph", "Phototypesetting", "Font", "Hyphen", "Diameter", "Aryabhata", "Sutra", "Sangha", "Swastika", "Caucasus", "Earth", "World", "Iran", "Senegal", "Senegal", "Serbia", "Benin", "Ontario"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

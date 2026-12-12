@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 52, "start": "Mqabba", "target": "Adelotopus", "shortest_path_len": 6, "shortest_path": ["Mqabba", "Gozo", "Stratigraphy", "Permian", "Adephaga", "Pseudomorphinae", "Adelotopus"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Mqabba", "to": "Munxar", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 2, "kind": "click", "from": "Munxar", "to": "Sliema", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 3, "kind": "click", "from": "Sliema", "to": "Kirkop", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 4, "kind": "click", "from": "Kirkop", "to": "Sannat", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 5, "kind": "click", "from": "Sannat", "to": "Pembroke", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 6, "kind": "click", "from": "Pembroke", "to": "W\u0101naka", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 3, "agent": {"choice": 2}}
+{"type": "step", "step": 7, "kind": "click", "from": "W\u0101naka", "to": "T\u016bhawaiki", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 43, "agent": {"choice": 33}}
+{"type": "step", "step": 8, "kind": "click", "from": "T\u016bhawaiki", "to": "Leadership", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 8, "agent": {"choice": 2}}
+{"type": "step", "step": 9, "kind": "click", "from": "Leadership", "to": "Psycholinguistics", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 10, "kind": "click", "from": "Psycholinguistics", "to": "Grammaticalization", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 11, "kind": "click", "from": "Grammaticalization", "to": "Phonology", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 25, "agent": {"choice": 9}}
+{"type": "step", "step": 12, "kind": "click", "from": "Phonology", "to": "Wiley-Blackwell", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 41, "agent": {"choice": 36}}
+{"type": "step", "step": 13, "kind": "click", "from": "Wiley-Blackwell", "to": "Elsevier", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 6, "agent": {"choice": 4}}
+{"type": "step", "step": 14, "kind": "click", "from": "Elsevier", "to": "Viewdata", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 15, "kind": "click", "from": "Viewdata", "to": "NAPLPS", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 22, "agent": {"choice": 7}}
+{"type": "step", "step": 16, "kind": "click", "from": "NAPLPS", "to": "WFLD", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 33, "agent": {"choice": 20}}
+{"type": "step", "step": 17, "kind": "click", "from": "WFLD", "to": "KZJO", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 18, "kind": "click", "from": "KZJO", "to": "KELO-TV", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 19, "kind": "click", "from": "KELO-TV", "to": "WRDM-CD", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 20, "kind": "click", "from": "WRDM-CD", "to": "WTNC-LD", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 21, "kind": "click", "from": "WTNC-LD", "to": "KTFO-CD", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 22, "kind": "click", "from": "KTFO-CD", "to": "KNSO", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 23, "kind": "click", "from": "KNSO", "to": "KTDO", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 24, "kind": "click", "from": "KTDO", "to": "PolyGram", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 25, "kind": "click", "from": "PolyGram", "to": "Astralwerks", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 26, "kind": "click", "from": "Astralwerks", "to": "Dreamus", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 19, "agent": {"choice": 6}}
+{"type": "step", "step": 27, "kind": "click", "from": "Dreamus", "to": "IRiver", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 27, "agent": {"choice": 7}}
+{"type": "step", "step": 28, "kind": "click", "from": "IRiver", "to": "Napster", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 28, "agent": {"choice": 4}}
+{"type": "step", "step": 29, "kind": "click", "from": "Napster", "to": "UnitedMasters", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 30, "kind": "click", "from": "UnitedMasters", "to": "7digital", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "result", "split": "medium", "game_id": 52, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 6.0, "best_dist": 5.0, "best_dist_step": 6, "progress_moves": 3, "wall_time": 0.0, "path": ["Mqabba", "Munxar", "Sliema", "Kirkop", "Sannat", "Pembroke", "W\u0101naka", "T\u016bhawaiki", "Leadership", "Psycholinguistics", "Grammaticalization", "Phonology", "Wiley-Blackwell", "Elsevier", "Viewdata", "NAPLPS", "WFLD", "KZJO", "KELO-TV", "WRDM-CD", "WTNC-LD", "KTFO-CD", "KNSO", "KTDO", "PolyGram", "Astralwerks", "Dreamus", "IRiver", "Napster", "UnitedMasters", "7digital"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

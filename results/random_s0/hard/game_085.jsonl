@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 85, "start": "BBCode", "target": "Pishurka", "shortest_path_len": 8, "shortest_path": ["BBCode", "BBC", "Disney+", "Serbia", "Moesia", "Tsibritsa", "Dushilnitsa", "Medkovets", "Pishurka"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "BBCode", "to": "Emoticon", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 6, "agent": {"choice": 0}}
+{"type": "step", "step": 2, "kind": "click", "from": "Emoticon", "to": "MTV", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 3, "kind": "click", "from": "MTV", "to": "Aerosmith", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 4, "kind": "click", "from": "Aerosmith", "to": "Arnhem", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 5, "kind": "click", "from": "Arnhem", "to": "Seoul", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 6, "kind": "click", "from": "Seoul", "to": "Singapore", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 7, "kind": "click", "from": "Singapore", "to": "Kabul", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 8, "kind": "click", "from": "Kabul", "to": "Tajikistan", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 9, "kind": "click", "from": "Tajikistan", "to": "Kazakhstan", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 10, "kind": "click", "from": "Kazakhstan", "to": "Belgium", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 11, "kind": "click", "from": "Belgium", "to": "Latin", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 12, "kind": "click", "from": "Latin", "to": "Croatia", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 13, "kind": "click", "from": "Croatia", "to": "Kosovo", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 14, "kind": "click", "from": "Kosovo", "to": "Finland", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 15, "kind": "click", "from": "Finland", "to": "Albania", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 16, "kind": "click", "from": "Albania", "to": "Evangelicalism", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 17, "kind": "click", "from": "Evangelicalism", "to": "Bogomilism", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 18, "kind": "click", "from": "Bogomilism", "to": "Greece", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 19, "kind": "click", "from": "Greece", "to": "Aristophanes", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 20, "kind": "click", "from": "Aristophanes", "to": "Xenophon", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 21, "kind": "click", "from": "Xenophon", "to": "Byzantium", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 22, "kind": "click", "from": "Byzantium", "to": "Mopsuestia", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 23, "kind": "click", "from": "Mopsuestia", "to": "Zeleia", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 24, "kind": "click", "from": "Zeleia", "to": "Lampsacus", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 25, "kind": "click", "from": "Lampsacus", "to": "Anazarbus", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 26, "kind": "click", "from": "Anazarbus", "to": "Troy", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 27, "kind": "click", "from": "Troy", "to": "Hoplite", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 28, "kind": "click", "from": "Hoplite", "to": "Leucippus", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 29, "kind": "click", "from": "Leucippus", "to": "Anaxagoras", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 30, "kind": "click", "from": "Anaxagoras", "to": "Democritus", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "result", "split": "hard", "game_id": 85, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 6.0, "best_dist": 5.0, "best_dist_step": 13, "progress_moves": 4, "wall_time": 0.01, "path": ["BBCode", "Emoticon", "MTV", "Aerosmith", "Arnhem", "Seoul", "Singapore", "Kabul", "Tajikistan", "Kazakhstan", "Belgium", "Latin", "Croatia", "Kosovo", "Finland", "Albania", "Evangelicalism", "Bogomilism", "Greece", "Aristophanes", "Xenophon", "Byzantium", "Mopsuestia", "Zeleia", "Lampsacus", "Anazarbus", "Troy", "Hoplite", "Leucippus", "Anaxagoras", "Democritus"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

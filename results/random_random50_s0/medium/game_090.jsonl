@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 90, "start": "Tangail", "target": "Teli\u015fli", "shortest_path_len": 6, "shortest_path": ["Tangail", "Kaliakair", "Mayor", "Novosibirsk", "Kuybyshev", "\u00d6lc\u0259l\u0259r", "Teli\u015fli"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Tangail", "to": "Tangail-2", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 21, "agent": {"choice": 20}}
+{"type": "step", "step": 2, "kind": "click", "from": "Tangail-2", "to": "Naogaon-5", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 3, "kind": "click", "from": "Naogaon-5", "to": "Sylhet-2", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 4, "kind": "click", "from": "Sylhet-2", "to": "Tuirial", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 5, "kind": "click", "from": "Tuirial", "to": "Sonai", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 11, "agent": {"choice": 9}}
+{"type": "step", "step": 6, "kind": "click", "from": "Sonai", "to": "Howraghat", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 7, "kind": "click", "from": "Howraghat", "to": "India", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 4, "agent": {"choice": 1}}
+{"type": "step", "step": 8, "kind": "click", "from": "India", "to": "Atoll", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 9, "kind": "click", "from": "Atoll", "to": "Teti\u02bbaroa", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 10, "kind": "click", "from": "Teti\u02bbaroa", "to": "Mo\u02bborea", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 20, "agent": {"choice": 7}}
+{"type": "step", "step": 11, "kind": "click", "from": "Mo\u02bborea", "to": "Tabua", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 12, "kind": "click", "from": "Tabua", "to": "Hula", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 13, "kind": "click", "from": "Hula", "to": "T\u0113fui", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 14, "kind": "click", "from": "T\u0113fui", "to": "Magimagi", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 15, "kind": "click", "from": "Magimagi", "to": "Cibi", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 16, "kind": "click", "from": "Cibi", "to": "Micronesians", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 17, "kind": "click", "from": "Micronesians", "to": "Penteconter", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 18, "kind": "click", "from": "Penteconter", "to": "Ketch", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 19, "kind": "click", "from": "Ketch", "to": "Brig", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 20, "kind": "click", "from": "Brig", "to": "Benawa", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 21, "kind": "click", "from": "Benawa", "to": "Tongiaki", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 22, "kind": "click", "from": "Tongiaki", "to": "Hawaii", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 23, "kind": "click", "from": "Hawaii", "to": "Florida", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 24, "kind": "click", "from": "Florida", "to": "Tongva", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 25, "kind": "click", "from": "Tongva", "to": "Quapa", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 26, "kind": "click", "from": "Quapa", "to": "Patayan", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 27, "kind": "click", "from": "Patayan", "to": "Oasisamerica", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 37, "agent": {"choice": 28}}
+{"type": "step", "step": 28, "kind": "click", "from": "Oasisamerica", "to": "Kiva", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 29, "kind": "click", "from": "Kiva", "to": "Cave", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 30, "kind": "click", "from": "Cave", "to": "Trogloxene", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "result", "split": "medium", "game_id": 90, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 6.0, "best_dist": 5.0, "best_dist_step": 7, "progress_moves": 3, "wall_time": 0.0, "path": ["Tangail", "Tangail-2", "Naogaon-5", "Sylhet-2", "Tuirial", "Sonai", "Howraghat", "India", "Atoll", "Teti\u02bbaroa", "Mo\u02bborea", "Tabua", "Hula", "T\u0113fui", "Magimagi", "Cibi", "Micronesians", "Penteconter", "Ketch", "Brig", "Benawa", "Tongiaki", "Hawaii", "Florida", "Tongva", "Quapa", "Patayan", "Oasisamerica", "Kiva", "Cave", "Trogloxene"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

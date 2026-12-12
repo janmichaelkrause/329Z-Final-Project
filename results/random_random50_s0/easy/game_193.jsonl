@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 193, "start": "Detribalization", "target": "Voudenay", "shortest_path_len": 4, "shortest_path": ["Detribalization", "Koryo-saram", "Volgograd", "Dijon", "Voudenay"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Detribalization", "to": "Community", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 2, "kind": "click", "from": "Community", "to": "Communitarianism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 3, "kind": "click", "from": "Communitarianism", "to": "Tribalism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 4, "kind": "click", "from": "Tribalism", "to": "Ethnology", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 5, "kind": "click", "from": "Ethnology", "to": "Primatology", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 6, "kind": "click", "from": "Primatology", "to": "Coevolution", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 7, "kind": "click", "from": "Coevolution", "to": "Anagenesis", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 8, "kind": "click", "from": "Anagenesis", "to": "Dinosaur", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 9, "kind": "click", "from": "Dinosaur", "to": "Venetoraptor", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 10, "kind": "click", "from": "Venetoraptor", "to": "Cretaceous", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 11, "kind": "click", "from": "Cretaceous", "to": "Calcite", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 12, "kind": "click", "from": "Calcite", "to": "Diamond", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 13, "kind": "click", "from": "Diamond", "to": "Botswana", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 14, "kind": "click", "from": "Botswana", "to": "Libya", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 15, "kind": "click", "from": "Libya", "to": "Cameroon", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 16, "kind": "click", "from": "Cameroon", "to": "Banana", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 17, "kind": "click", "from": "Banana", "to": "Chhath", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 18, "kind": "click", "from": "Chhath", "to": "Thekua", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 19, "kind": "click", "from": "Thekua", "to": "Rigveda", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 16, "agent": {"choice": 14}}
+{"type": "step", "step": 20, "kind": "click", "from": "Rigveda", "to": "Hindi", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 21, "kind": "click", "from": "Hindi", "to": "Haryana", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 22, "kind": "click", "from": "Haryana", "to": "Tomato", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 23, "kind": "click", "from": "Tomato", "to": "Calorie", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 24, "kind": "click", "from": "Calorie", "to": "Dieting", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 22, "agent": {"choice": 4}}
+{"type": "step", "step": 25, "kind": "click", "from": "Dieting", "to": "Hypertension", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 26, "kind": "click", "from": "Hypertension", "to": "Vasoconstriction", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 27, "kind": "click", "from": "Vasoconstriction", "to": "Male", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 28, "kind": "click", "from": "Male", "to": "Animal", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 29, "kind": "click", "from": "Animal", "to": "Weather", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 30, "kind": "click", "from": "Weather", "to": "Flood", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "result", "split": "easy", "game_id": 193, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 7, "progress_moves": 4, "wall_time": 0.0, "path": ["Detribalization", "Community", "Communitarianism", "Tribalism", "Ethnology", "Primatology", "Coevolution", "Anagenesis", "Dinosaur", "Venetoraptor", "Cretaceous", "Calcite", "Diamond", "Botswana", "Libya", "Cameroon", "Banana", "Chhath", "Thekua", "Rigveda", "Hindi", "Haryana", "Tomato", "Calorie", "Dieting", "Hypertension", "Vasoconstriction", "Male", "Animal", "Weather", "Flood"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

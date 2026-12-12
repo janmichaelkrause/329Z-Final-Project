@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 75, "start": "Verkhnelebyazhye", "target": "Templebeat", "shortest_path_len": 8, "shortest_path": ["Verkhnelebyazhye", "Kurchenko", "Surname", "Eponym", "R.E.M.", "Pigface", "Cubanate", "Dynamica", "Templebeat"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Verkhnelebyazhye", "to": "Lineynoye", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 33, "agent": {"choice": 18}}
+{"type": "step", "step": 2, "kind": "click", "from": "Lineynoye", "to": "Bishtyubinka", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 33, "agent": {"choice": 10}}
+{"type": "step", "step": 3, "kind": "click", "from": "Bishtyubinka", "to": "Mezhozyorny", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 33, "agent": {"choice": 8}}
+{"type": "step", "step": 4, "kind": "click", "from": "Mezhozyorny", "to": "Lokomotivny", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 38, "agent": {"choice": 24}}
+{"type": "step", "step": 5, "kind": "click", "from": "Lokomotivny", "to": "Ozyorsk", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 37, "agent": {"choice": 9}}
+{"type": "step", "step": 6, "kind": "click", "from": "Ozyorsk", "to": "Russia", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 7, "kind": "click", "from": "Russia", "to": "Austria-Hungary", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 8, "kind": "click", "from": "Austria-Hungary", "to": "Infantry", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 9, "kind": "click", "from": "Infantry", "to": "Cavalry", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 10, "kind": "click", "from": "Cavalry", "to": "Infantry", "dist_before": 7.0, "dist_after": 7.0, "revisit": true, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 11, "kind": "click", "from": "Infantry", "to": "Chariot", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 12, "kind": "click", "from": "Chariot", "to": "Boudica", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 13, "kind": "click", "from": "Boudica", "to": "Asexuality", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 45, "agent": {"choice": 31}}
+{"type": "step", "step": 14, "kind": "click", "from": "Asexuality", "to": "Incest", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 15, "kind": "click", "from": "Incest", "to": "Freyr", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 16, "kind": "click", "from": "Freyr", "to": "H\u00f6\u00f0r", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 17, "kind": "click", "from": "H\u00f6\u00f0r", "to": "Ullr", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 18, "kind": "click", "from": "Ullr", "to": "J\u00f6tunheimr", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 19, "kind": "click", "from": "J\u00f6tunheimr", "to": "Forseti", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 20, "kind": "click", "from": "Forseti", "to": "Alcuin", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 21, "kind": "click", "from": "Alcuin", "to": "Foundationalism", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 22, "kind": "click", "from": "Foundationalism", "to": "Metaphysics", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 23, "kind": "click", "from": "Metaphysics", "to": "Mohism", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 24, "kind": "click", "from": "Mohism", "to": "Meritocracy", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 25, "kind": "click", "from": "Meritocracy", "to": "Empire", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 26, "kind": "click", "from": "Empire", "to": "Asia", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 27, "kind": "click", "from": "Asia", "to": "Damascus", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 28, "kind": "click", "from": "Damascus", "to": "Hittites", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 29, "kind": "click", "from": "Hittites", "to": "Josephus", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 30, "kind": "click", "from": "Josephus", "to": "Crete", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "result", "split": "hard", "game_id": 75, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 7.0, "best_dist": 6.0, "best_dist_step": 13, "progress_moves": 2, "wall_time": 0.0, "path": ["Verkhnelebyazhye", "Lineynoye", "Bishtyubinka", "Mezhozyorny", "Lokomotivny", "Ozyorsk", "Russia", "Austria-Hungary", "Infantry", "Cavalry", "Infantry", "Chariot", "Boudica", "Asexuality", "Incest", "Freyr", "H\u00f6\u00f0r", "Ullr", "J\u00f6tunheimr", "Forseti", "Alcuin", "Foundationalism", "Metaphysics", "Mohism", "Meritocracy", "Empire", "Asia", "Damascus", "Hittites", "Josephus", "Crete"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

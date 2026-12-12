@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 81, "start": "Villamantilla", "target": "Saint-L\u00f4", "shortest_path_len": 3, "shortest_path": ["Villamantilla", "Madrid", "Marseille", "Saint-L\u00f4"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Villamantilla", "to": "Ajalvir", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 2, "kind": "click", "from": "Ajalvir", "to": "Torrelodones", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 3, "kind": "click", "from": "Torrelodones", "to": "Galapagar", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 4, "kind": "click", "from": "Galapagar", "to": "Coslada", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 5, "kind": "click", "from": "Coslada", "to": "Majadahonda", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 6, "kind": "click", "from": "Majadahonda", "to": "Casarrubuelos", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 7, "kind": "click", "from": "Casarrubuelos", "to": "Batres", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 8, "kind": "click", "from": "Batres", "to": "Torrelodones", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 9, "kind": "click", "from": "Torrelodones", "to": "Fuenlabrada", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 10, "kind": "click", "from": "Fuenlabrada", "to": "Badajoz", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 11, "kind": "click", "from": "Badajoz", "to": "Teruel", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 12, "kind": "click", "from": "Teruel", "to": "Manorialism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 13, "kind": "click", "from": "Manorialism", "to": "Guild", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 14, "kind": "click", "from": "Guild", "to": "Patriotism", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 15, "kind": "click", "from": "Patriotism", "to": "Conservatism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 16, "kind": "click", "from": "Conservatism", "to": "Classics", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 17, "kind": "click", "from": "Classics", "to": "Lugdunum", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 18, "kind": "click", "from": "Lugdunum", "to": "Terence", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 19, "kind": "click", "from": "Terence", "to": "Moli\u00e8re", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 20, "kind": "click", "from": "Moli\u00e8re", "to": "HarperCollins", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 29, "agent": {"choice": 16}}
+{"type": "step", "step": 21, "kind": "click", "from": "HarperCollins", "to": "Hadley!", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 39, "agent": {"choice": 32}}
+{"type": "step", "step": 22, "kind": "click", "from": "Hadley!", "to": "Australia", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 3, "agent": {"choice": 0}}
+{"type": "step", "step": 23, "kind": "click", "from": "Australia", "to": "Ecuador", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 24, "kind": "click", "from": "Ecuador", "to": "Colombia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 25, "kind": "click", "from": "Colombia", "to": "Ethnologue", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 26, "kind": "click", "from": "Ethnologue", "to": "Kaipuleohone", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 18, "agent": {"choice": 15}}
+{"type": "step", "step": 27, "kind": "click", "from": "Kaipuleohone", "to": "Ethnography", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 28, "kind": "click", "from": "Ethnography", "to": "Advertising", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 29, "kind": "click", "from": "Advertising", "to": "Magazine", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 30, "kind": "click", "from": "Magazine", "to": "Acadiensis", "dist_before": 2.0, "dist_after": 4.0, "revisit": false, "n_links": 17, "agent": {"choice": 15}}
+{"type": "result", "split": "easy", "game_id": 81, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 2.0, "best_dist_step": 13, "progress_moves": 5, "wall_time": 0.0, "path": ["Villamantilla", "Ajalvir", "Torrelodones", "Galapagar", "Coslada", "Majadahonda", "Casarrubuelos", "Batres", "Torrelodones", "Fuenlabrada", "Badajoz", "Teruel", "Manorialism", "Guild", "Patriotism", "Conservatism", "Classics", "Lugdunum", "Terence", "Moli\u00e8re", "HarperCollins", "Hadley!", "Australia", "Ecuador", "Colombia", "Ethnologue", "Kaipuleohone", "Ethnography", "Advertising", "Magazine", "Acadiensis"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 78, "start": "Edetani", "target": "Catastia", "shortest_path_len": 6, "shortest_path": ["Edetani", "Madeira", "Butterfly", "Pyraloidea", "Phycitinae", "Phycitini", "Catastia"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Edetani", "to": "Volcae", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 2, "kind": "click", "from": "Volcae", "to": "Bosporus", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 3, "kind": "click", "from": "Bosporus", "to": "Auxiliaries", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 4, "kind": "click", "from": "Auxiliaries", "to": "Baden-W\u00fcrttemberg", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 47, "agent": {"choice": 20}}
+{"type": "step", "step": 5, "kind": "click", "from": "Baden-W\u00fcrttemberg", "to": "Schleswig-Holstein", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 6, "kind": "click", "from": "Schleswig-Holstein", "to": "Hamburg", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 7, "kind": "click", "from": "Hamburg", "to": "Prague", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 8, "kind": "click", "from": "Prague", "to": "Hanover", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 9, "kind": "click", "from": "Hanover", "to": "Ljubljana", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 10, "kind": "click", "from": "Ljubljana", "to": "Lausanne", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 11, "kind": "click", "from": "Lausanne", "to": "Reykjav\u00edk", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 12, "kind": "click", "from": "Reykjav\u00edk", "to": "Dublin", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 13, "kind": "click", "from": "Dublin", "to": "Hamburg", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 14, "kind": "click", "from": "Hamburg", "to": "Lausanne", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 15, "kind": "click", "from": "Lausanne", "to": "Ankara", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 16, "kind": "click", "from": "Ankara", "to": "Prague", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 17, "kind": "click", "from": "Prague", "to": "Tirana", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 18, "kind": "click", "from": "Tirana", "to": "Skopje", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 19, "kind": "click", "from": "Skopje", "to": "Seville", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 20, "kind": "click", "from": "Seville", "to": "Berlin", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 21, "kind": "click", "from": "Berlin", "to": "Stockholm", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 22, "kind": "click", "from": "Stockholm", "to": "Baku", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 23, "kind": "click", "from": "Baku", "to": "Cyprus", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 24, "kind": "click", "from": "Cyprus", "to": "Geroskipou", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 25, "kind": "click", "from": "Geroskipou", "to": "Timi", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 26, "kind": "click", "from": "Timi", "to": "Mesogi", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 27, "kind": "click", "from": "Mesogi", "to": "Chloraka", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 28, "kind": "click", "from": "Chloraka", "to": "Tsada", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 29, "kind": "click", "from": "Tsada", "to": "Stavrokonnou", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 30, "kind": "click", "from": "Stavrokonnou", "to": "Miliou", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "result", "split": "medium", "game_id": 78, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 3, "backtracks": 0, "max_visits": 2, "final_dist": 5.0, "best_dist": 5.0, "best_dist_step": 6, "progress_moves": 1, "wall_time": 0.0, "path": ["Edetani", "Volcae", "Bosporus", "Auxiliaries", "Baden-W\u00fcrttemberg", "Schleswig-Holstein", "Hamburg", "Prague", "Hanover", "Ljubljana", "Lausanne", "Reykjav\u00edk", "Dublin", "Hamburg", "Lausanne", "Ankara", "Prague", "Tirana", "Skopje", "Seville", "Berlin", "Stockholm", "Baku", "Cyprus", "Geroskipou", "Timi", "Mesogi", "Chloraka", "Tsada", "Stavrokonnou", "Miliou"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

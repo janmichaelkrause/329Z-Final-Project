@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 112, "start": "Uribarri", "target": "M\u00fcnsterdorf", "shortest_path_len": 4, "shortest_path": ["Uribarri", "Bilbao", "Germany", "Neuendorf-Sachsenbande", "M\u00fcnsterdorf"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Uribarri", "to": "Basurto-Zorroza", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 14, "agent": {"choice": 13}}
+{"type": "step", "step": 2, "kind": "click", "from": "Basurto-Zorroza", "to": "Balmaseda", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 15, "agent": {"choice": 3}}
+{"type": "step", "step": 3, "kind": "click", "from": "Balmaseda", "to": "Igorre", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 4, "kind": "click", "from": "Igorre", "to": "Forua", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 5, "kind": "click", "from": "Forua", "to": "Lanestosa", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 6, "kind": "click", "from": "Lanestosa", "to": "Zierbena", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 7, "kind": "click", "from": "Zierbena", "to": "Balmaseda", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 8, "kind": "click", "from": "Balmaseda", "to": "Arrigorriaga", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 9, "kind": "click", "from": "Arrigorriaga", "to": "Galdames", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 10, "kind": "click", "from": "Galdames", "to": "Zaratamo", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 11, "kind": "click", "from": "Zaratamo", "to": "Zeberio", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 12, "kind": "click", "from": "Zeberio", "to": "Zierbena", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 13, "kind": "click", "from": "Zierbena", "to": "Murueta", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 14, "kind": "click", "from": "Murueta", "to": "Ibarrangelu", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 15, "kind": "click", "from": "Ibarrangelu", "to": "Guernica", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 16, "kind": "click", "from": "Guernica", "to": "Zaratamo", "dist_before": 3.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 17, "kind": "click", "from": "Zaratamo", "to": "Sopuerta", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 18, "kind": "click", "from": "Sopuerta", "to": "Ere\u00f1o", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 19, "kind": "click", "from": "Ere\u00f1o", "to": "Leioa", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 20, "kind": "click", "from": "Leioa", "to": "Igorre", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 21, "kind": "click", "from": "Igorre", "to": "Arrankudiaga", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 22, "kind": "click", "from": "Arrankudiaga", "to": "Durango", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 23, "kind": "click", "from": "Durango", "to": "Arbutus", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 24, "kind": "click", "from": "Arbutus", "to": "Al-Andalus", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 39, "agent": {"choice": 17}}
+{"type": "step", "step": 25, "kind": "click", "from": "Al-Andalus", "to": "Arabization", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 26, "kind": "click", "from": "Arabization", "to": "Lazma", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 27, "kind": "click", "from": "Lazma", "to": "Instrumental", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 28, "kind": "click", "from": "Instrumental", "to": "Metallica", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 24, "agent": {"choice": 3}}
+{"type": "step", "step": 29, "kind": "click", "from": "Metallica", "to": "Loudwire", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 30, "kind": "click", "from": "Loudwire", "to": "KMXK", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "result", "split": "easy", "game_id": 112, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 4, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 15, "progress_moves": 2, "wall_time": 0.0, "path": ["Uribarri", "Basurto-Zorroza", "Balmaseda", "Igorre", "Forua", "Lanestosa", "Zierbena", "Balmaseda", "Arrigorriaga", "Galdames", "Zaratamo", "Zeberio", "Zierbena", "Murueta", "Ibarrangelu", "Guernica", "Zaratamo", "Sopuerta", "Ere\u00f1o", "Leioa", "Igorre", "Arrankudiaga", "Durango", "Arbutus", "Al-Andalus", "Arabization", "Lazma", "Instrumental", "Metallica", "Loudwire", "KMXK"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

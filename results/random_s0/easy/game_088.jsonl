@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 88, "start": "Iloperidone", "target": "Atchara", "shortest_path_len": 3, "shortest_path": ["Iloperidone", "Procaterol", "Syrup", "Atchara"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Iloperidone", "to": "Serotonin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 2, "kind": "click", "from": "Serotonin", "to": "Cocaine", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 3, "kind": "click", "from": "Cocaine", "to": "Sommelier", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 4, "kind": "click", "from": "Sommelier", "to": "Merlot", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 5, "kind": "click", "from": "Merlot", "to": "Moravia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 6, "kind": "click", "from": "Moravia", "to": "Czechs", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 7, "kind": "click", "from": "Czechs", "to": "Russians", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 8, "kind": "click", "from": "Russians", "to": "Romanticism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 9, "kind": "click", "from": "Romanticism", "to": "Baroque", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 10, "kind": "click", "from": "Baroque", "to": "Gospel", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 11, "kind": "click", "from": "Gospel", "to": "Satan", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 12, "kind": "click", "from": "Satan", "to": "Crucifix", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 13, "kind": "click", "from": "Crucifix", "to": "Nehushtan", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 14, "kind": "click", "from": "Nehushtan", "to": "Talmud", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 15, "kind": "click", "from": "Talmud", "to": "Kabbalah", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 16, "kind": "click", "from": "Kabbalah", "to": "Ezekiel", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 17, "kind": "click", "from": "Ezekiel", "to": "Pope", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 18, "kind": "click", "from": "Pope", "to": "Alexandria", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 19, "kind": "click", "from": "Alexandria", "to": "Mosque", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 20, "kind": "click", "from": "Mosque", "to": "Najis", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 21, "kind": "click", "from": "Najis", "to": "Adhan", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 22, "kind": "click", "from": "Adhan", "to": "Sermon", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 23, "kind": "click", "from": "Sermon", "to": "Liturgy", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 24, "kind": "click", "from": "Liturgy", "to": "Menstruation", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 44, "agent": {"choice": 14}}
+{"type": "step", "step": 25, "kind": "click", "from": "Menstruation", "to": "Viviparity", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 26, "kind": "click", "from": "Viviparity", "to": "Breast", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 27, "kind": "click", "from": "Breast", "to": "Mammal", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 28, "kind": "click", "from": "Mammal", "to": "Heart", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 29, "kind": "click", "from": "Heart", "to": "Artery", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 30, "kind": "click", "from": "Artery", "to": "Urethra", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "result", "split": "easy", "game_id": 88, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 3, "progress_moves": 3, "wall_time": 0.0, "path": ["Iloperidone", "Serotonin", "Cocaine", "Sommelier", "Merlot", "Moravia", "Czechs", "Russians", "Romanticism", "Baroque", "Gospel", "Satan", "Crucifix", "Nehushtan", "Talmud", "Kabbalah", "Ezekiel", "Pope", "Alexandria", "Mosque", "Najis", "Adhan", "Sermon", "Liturgy", "Menstruation", "Viviparity", "Breast", "Mammal", "Heart", "Artery", "Urethra"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

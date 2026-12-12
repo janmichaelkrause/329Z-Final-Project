@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 114, "start": "Vielsalm", "target": "Sje\u010devac", "shortest_path_len": 4, "shortest_path": ["Vielsalm", "Arlon", "Carnival", "Samobor", "Sje\u010devac"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Vielsalm", "to": "Paliseul", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 2, "kind": "click", "from": "Paliseul", "to": "Our", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 43, "agent": {"choice": 37}}
+{"type": "step", "step": 3, "kind": "click", "from": "Our", "to": "We", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 3, "agent": {"choice": 1}}
+{"type": "step", "step": 4, "kind": "click", "from": "We", "to": "They", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 15, "agent": {"choice": 7}}
+{"type": "step", "step": 5, "kind": "click", "from": "They", "to": "Plural", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 14, "agent": {"choice": 3}}
+{"type": "step", "step": 6, "kind": "click", "from": "Plural", "to": "Clusivity", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 26, "agent": {"choice": 19}}
+{"type": "step", "step": 7, "kind": "click", "from": "Clusivity", "to": "Conversation", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 8, "kind": "click", "from": "Conversation", "to": "Aizuchi", "dist_before": 4.0, "dist_after": 6.0, "revisit": false, "n_links": 29, "agent": {"choice": 19}}
+{"type": "step", "step": 9, "kind": "click", "from": "Aizuchi", "to": "Interjection", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 1, "agent": {"choice": 0}}
+{"type": "step", "step": 10, "kind": "click", "from": "Interjection", "to": "Preverb", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 36, "agent": {"choice": 20}}
+{"type": "step", "step": 11, "kind": "click", "from": "Preverb", "to": "Gerund", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 27, "agent": {"choice": 7}}
+{"type": "step", "step": 12, "kind": "click", "from": "Gerund", "to": "Adjective", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 40, "agent": {"choice": 9}}
+{"type": "step", "step": 13, "kind": "click", "from": "Adjective", "to": "Animacy", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 43, "agent": {"choice": 16}}
+{"type": "step", "step": 14, "kind": "click", "from": "Animacy", "to": "Complementizer", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 46, "agent": {"choice": 35}}
+{"type": "step", "step": 15, "kind": "click", "from": "Complementizer", "to": "Adjective", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 30, "agent": {"choice": 5}}
+{"type": "step", "step": 16, "kind": "click", "from": "Adjective", "to": "Nominalization", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 43, "agent": {"choice": 34}}
+{"type": "step", "step": 17, "kind": "click", "from": "Nominalization", "to": "Linguistics", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 10, "agent": {"choice": 9}}
+{"type": "step", "step": 18, "kind": "click", "from": "Linguistics", "to": "Phallogocentrism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 19, "kind": "click", "from": "Phallogocentrism", "to": "Phallocentrism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 13, "agent": {"choice": 7}}
+{"type": "step", "step": 20, "kind": "click", "from": "Phallocentrism", "to": "Male", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 7, "agent": {"choice": 3}}
+{"type": "step", "step": 21, "kind": "click", "from": "Male", "to": "Oogenesis", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 22, "kind": "click", "from": "Oogenesis", "to": "Lactation", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 23, "kind": "click", "from": "Lactation", "to": "Oviduct", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 24, "kind": "click", "from": "Oviduct", "to": "Oogamy", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 44, "agent": {"choice": 38}}
+{"type": "step", "step": 25, "kind": "click", "from": "Oogamy", "to": "Streptophyta", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 36, "agent": {"choice": 22}}
+{"type": "step", "step": 26, "kind": "click", "from": "Streptophyta", "to": "Foraminifera", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 27, "kind": "click", "from": "Foraminifera", "to": "Cambrian", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 28, "kind": "click", "from": "Cambrian", "to": "Quaternary", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 29, "kind": "click", "from": "Quaternary", "to": "France", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 30, "kind": "click", "from": "France", "to": "Serbia", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "result", "split": "easy", "game_id": 114, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 30, "progress_moves": 7, "wall_time": 0.0, "path": ["Vielsalm", "Paliseul", "Our", "We", "They", "Plural", "Clusivity", "Conversation", "Aizuchi", "Interjection", "Preverb", "Gerund", "Adjective", "Animacy", "Complementizer", "Adjective", "Nominalization", "Linguistics", "Phallogocentrism", "Phallocentrism", "Male", "Oogenesis", "Lactation", "Oviduct", "Oogamy", "Streptophyta", "Foraminifera", "Cambrian", "Quaternary", "France", "Serbia"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 146, "start": "Elkstone", "target": "Tecpat\u00e1n", "shortest_path_len": 4, "shortest_path": ["Elkstone", "England", "Palace", "Palenque", "Tecpat\u00e1n"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Elkstone", "to": "Cheltenham", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 7, "agent": {"choice": 4}}
+{"type": "step", "step": 2, "kind": "click", "from": "Cheltenham", "to": "Germany", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 3, "kind": "click", "from": "Germany", "to": "Japan", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 4, "kind": "click", "from": "Japan", "to": "Neolithic", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 5, "kind": "click", "from": "Neolithic", "to": "Cave", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 6, "kind": "click", "from": "Cave", "to": "Halite", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 7, "kind": "click", "from": "Halite", "to": "Romania", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 8, "kind": "click", "from": "Romania", "to": "Slovenia", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 9, "kind": "click", "from": "Slovenia", "to": "Casino", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 10, "kind": "click", "from": "Casino", "to": "Paradise", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 11, "kind": "click", "from": "Paradise", "to": "F\u00f3lkvangr", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 12, "kind": "click", "from": "F\u00f3lkvangr", "to": "Tumulus", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 13, "kind": "click", "from": "Tumulus", "to": "Albania", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 14, "kind": "click", "from": "Albania", "to": "Fresco", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 15, "kind": "click", "from": "Fresco", "to": "Printmaking", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 16, "kind": "click", "from": "Printmaking", "to": "Paper", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 17, "kind": "click", "from": "Paper", "to": "Gargoyle", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 18, "kind": "click", "from": "Gargoyle", "to": "Hippopotamus", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 39, "agent": {"choice": 15}}
+{"type": "step", "step": 19, "kind": "click", "from": "Hippopotamus", "to": "Devonian", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 20, "kind": "click", "from": "Devonian", "to": "Phanerozoic", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 21, "kind": "click", "from": "Phanerozoic", "to": "Biodiversity", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 22, "kind": "click", "from": "Biodiversity", "to": "Guatemala", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 23, "kind": "click", "from": "Guatemala", "to": "Panama", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 24, "kind": "click", "from": "Panama", "to": "Bird", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 25, "kind": "click", "from": "Bird", "to": "Witchcraft", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 26, "kind": "click", "from": "Witchcraft", "to": "M\u0101kutu", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 27, "kind": "click", "from": "M\u0101kutu", "to": "Curse", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 28, "kind": "click", "from": "Curse", "to": "3", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 29, "kind": "click", "from": "3", "to": "Pi", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 30, "kind": "click", "from": "Pi", "to": "Ellipse", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "result", "split": "easy", "game_id": 146, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 22, "progress_moves": 6, "wall_time": 0.0, "path": ["Elkstone", "Cheltenham", "Germany", "Japan", "Neolithic", "Cave", "Halite", "Romania", "Slovenia", "Casino", "Paradise", "F\u00f3lkvangr", "Tumulus", "Albania", "Fresco", "Printmaking", "Paper", "Gargoyle", "Hippopotamus", "Devonian", "Phanerozoic", "Biodiversity", "Guatemala", "Panama", "Bird", "Witchcraft", "M\u0101kutu", "Curse", "3", "Pi", "Ellipse"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

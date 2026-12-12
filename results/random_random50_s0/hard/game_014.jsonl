@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 14, "start": "EIAJ-1", "target": "Piniphila", "shortest_path_len": 7, "shortest_path": ["EIAJ-1", "Blu-ray", "Australia", "Wine", "Aconitum", "Aterpia", "Olethreutini", "Piniphila"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "EIAJ-1", "to": "MovieCD", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 44, "agent": {"choice": 39}}
+{"type": "step", "step": 2, "kind": "click", "from": "MovieCD", "to": "Cher", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 3, "kind": "click", "from": "Cher", "to": "Barbie", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 4, "kind": "click", "from": "Barbie", "to": "Direct-to-video", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 5, "kind": "click", "from": "Direct-to-video", "to": "Pornography", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 18, "agent": {"choice": 8}}
+{"type": "step", "step": 6, "kind": "click", "from": "Pornography", "to": "Brahman", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 7, "kind": "click", "from": "Brahman", "to": "Sv\u0101dhy\u0101ya", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 8, "kind": "click", "from": "Sv\u0101dhy\u0101ya", "to": "Sritattvanidhi", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 9, "kind": "click", "from": "Sritattvanidhi", "to": "Karnataka", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 10, "kind": "click", "from": "Karnataka", "to": "Alfisol", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 11, "kind": "click", "from": "Alfisol", "to": "Podocarpus", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 12, "kind": "click", "from": "Podocarpus", "to": "Sclerophyll", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 13, "kind": "click", "from": "Sclerophyll", "to": "Semi-deciduous", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 14, "kind": "click", "from": "Semi-deciduous", "to": "Deciduous", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 29, "agent": {"choice": 10}}
+{"type": "step", "step": 15, "kind": "click", "from": "Deciduous", "to": "Antler", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 16, "kind": "click", "from": "Antler", "to": "Elk", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 40, "agent": {"choice": 35}}
+{"type": "step", "step": 17, "kind": "click", "from": "Elk", "to": "Moschidae", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 18, "kind": "click", "from": "Moschidae", "to": "Peccary", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 19, "kind": "click", "from": "Peccary", "to": "Lechwe", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 20, "kind": "click", "from": "Lechwe", "to": "Bharal", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 21, "kind": "click", "from": "Bharal", "to": "Springbok", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 22, "kind": "click", "from": "Springbok", "to": "Boselaphini", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 23, "kind": "click", "from": "Boselaphini", "to": "Bovini", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 24, "kind": "click", "from": "Bovini", "to": "Tragulus", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 25, "kind": "click", "from": "Tragulus", "to": "Reedbuck", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 26, "kind": "click", "from": "Reedbuck", "to": "Gabon", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 13, "agent": {"choice": 1}}
+{"type": "step", "step": 27, "kind": "click", "from": "Gabon", "to": "Djibouti", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 28, "kind": "click", "from": "Djibouti", "to": "Guyana", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 29, "kind": "click", "from": "Guyana", "to": "Belize", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 30, "kind": "click", "from": "Belize", "to": "Devaluation", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "result", "split": "hard", "game_id": 14, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 7.0, "best_dist": 5.0, "best_dist_step": 11, "progress_moves": 4, "wall_time": 0.0, "path": ["EIAJ-1", "MovieCD", "Cher", "Barbie", "Direct-to-video", "Pornography", "Brahman", "Sv\u0101dhy\u0101ya", "Sritattvanidhi", "Karnataka", "Alfisol", "Podocarpus", "Sclerophyll", "Semi-deciduous", "Deciduous", "Antler", "Elk", "Moschidae", "Peccary", "Lechwe", "Bharal", "Springbok", "Boselaphini", "Bovini", "Tragulus", "Reedbuck", "Gabon", "Djibouti", "Guyana", "Belize", "Devaluation"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

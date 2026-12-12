@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 171, "start": "Chil\u00f3n", "target": "Tophane", "shortest_path_len": 4, "shortest_path": ["Chil\u00f3n", "Town", "Burgas", "Galata", "Tophane"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Chil\u00f3n", "to": "Ocosingo", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 2, "kind": "click", "from": "Ocosingo", "to": "Huixtla", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 3, "kind": "click", "from": "Huixtla", "to": "Catazaj\u00e1", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 4, "kind": "click", "from": "Catazaj\u00e1", "to": "Town", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 5, "kind": "click", "from": "Town", "to": "Latvia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 6, "kind": "click", "from": "Latvia", "to": "Greece", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 7, "kind": "click", "from": "Greece", "to": "Centaur", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 8, "kind": "click", "from": "Centaur", "to": "Achilles", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 9, "kind": "click", "from": "Achilles", "to": "Hesiod", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 10, "kind": "click", "from": "Hesiod", "to": "Achilles", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 11, "kind": "click", "from": "Achilles", "to": "Hector", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 12, "kind": "click", "from": "Hector", "to": "Athena", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 13, "kind": "click", "from": "Athena", "to": "Aristophanes", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 14, "kind": "click", "from": "Aristophanes", "to": "Ephesus", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 15, "kind": "click", "from": "Ephesus", "to": "Konya", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 16, "kind": "click", "from": "Konya", "to": "Seydi\u015fehir", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 17, "kind": "click", "from": "Seydi\u015fehir", "to": "Ilg\u0131n", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 46, "agent": {"choice": 28}}
+{"type": "step", "step": 18, "kind": "click", "from": "Ilg\u0131n", "to": "Halkap\u0131nar", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 35, "agent": {"choice": 34}}
+{"type": "step", "step": 19, "kind": "click", "from": "Halkap\u0131nar", "to": "\u0130zmir", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 20, "kind": "click", "from": "\u0130zmir", "to": "Teos", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 21, "kind": "click", "from": "Teos", "to": "Priene", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 22, "kind": "click", "from": "Priene", "to": "Blachernae", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 23, "kind": "click", "from": "Blachernae", "to": "Byzantium", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 24, "kind": "click", "from": "Byzantium", "to": "Hattusa", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 25, "kind": "click", "from": "Hattusa", "to": "Tyana", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 26, "kind": "click", "from": "Tyana", "to": "Aphrodisias", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 27, "kind": "click", "from": "Aphrodisias", "to": "Mopsuestia", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 28, "kind": "click", "from": "Mopsuestia", "to": "\u00c7atalh\u00f6y\u00fck", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 29, "kind": "click", "from": "\u00c7atalh\u00f6y\u00fck", "to": "Halicarnassus", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 30, "kind": "click", "from": "Halicarnassus", "to": "Myra", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "result", "split": "easy", "game_id": 171, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 2.0, "best_dist": 2.0, "best_dist_step": 14, "progress_moves": 3, "wall_time": 0.01, "path": ["Chil\u00f3n", "Ocosingo", "Huixtla", "Catazaj\u00e1", "Town", "Latvia", "Greece", "Centaur", "Achilles", "Hesiod", "Achilles", "Hector", "Athena", "Aristophanes", "Ephesus", "Konya", "Seydi\u015fehir", "Ilg\u0131n", "Halkap\u0131nar", "\u0130zmir", "Teos", "Priene", "Blachernae", "Byzantium", "Hattusa", "Tyana", "Aphrodisias", "Mopsuestia", "\u00c7atalh\u00f6y\u00fck", "Halicarnassus", "Myra"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

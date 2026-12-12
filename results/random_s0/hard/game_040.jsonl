@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 40, "start": "Psunj", "target": "12-12-1950", "shortest_path_len": 7, "shortest_path": ["Psunj", "Papuk", "Landscape", "Tirunelveli", "Mukkudal", "Aranmanai", "Swaminathan", "12-12-1950"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Psunj", "to": "Mountain", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 7, "agent": {"choice": 1}}
+{"type": "step", "step": 2, "kind": "click", "from": "Mountain", "to": "Canyon", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 3, "kind": "click", "from": "Canyon", "to": "Geomorphology", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 4, "kind": "click", "from": "Geomorphology", "to": "Volcano", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 5, "kind": "click", "from": "Volcano", "to": "Waterfall", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 6, "kind": "click", "from": "Waterfall", "to": "Glacier", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 7, "kind": "click", "from": "Glacier", "to": "Peasant", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 8, "kind": "click", "from": "Peasant", "to": "Kshatriya", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 9, "kind": "click", "from": "Kshatriya", "to": "Brahmin", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 10, "kind": "click", "from": "Brahmin", "to": "Iyer", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 11, "kind": "click", "from": "Iyer", "to": "Sutra", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 12, "kind": "click", "from": "Sutra", "to": "Ayurveda", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 13, "kind": "click", "from": "Ayurveda", "to": "Kathak", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 14, "kind": "click", "from": "Kathak", "to": "Kathakali", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 15, "kind": "click", "from": "Kathakali", "to": "Bhajan", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 16, "kind": "click", "from": "Bhajan", "to": "Vaishya", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 17, "kind": "click", "from": "Vaishya", "to": "J\u0101ti", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 18, "kind": "click", "from": "J\u0101ti", "to": "Kalaripayattu", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 19, "kind": "click", "from": "Kalaripayattu", "to": "Sutra", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 20, "kind": "click", "from": "Sutra", "to": "Yajnavalkya", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 21, "kind": "click", "from": "Yajnavalkya", "to": "Dharma", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 22, "kind": "click", "from": "Dharma", "to": "Tantra", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 23, "kind": "click", "from": "Tantra", "to": "Raga", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 24, "kind": "click", "from": "Raga", "to": "Anandabhairavi", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 25, "kind": "click", "from": "Anandabhairavi", "to": "Haricharan", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 26, "kind": "click", "from": "Haricharan", "to": "Saindhavi", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 27, "kind": "click", "from": "Saindhavi", "to": "Paramasivan", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 28, "kind": "click", "from": "Paramasivan", "to": "Mayilsamy", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 31, "agent": {"choice": 15}}
+{"type": "step", "step": 29, "kind": "click", "from": "Mayilsamy", "to": "Vaseegara", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 30, "kind": "click", "from": "Vaseegara", "to": "Villivakkam", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 14, "agent": {"choice": 7}}
+{"type": "result", "split": "hard", "game_id": 40, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 5.0, "best_dist": 3.0, "best_dist_step": 25, "progress_moves": 7, "wall_time": 0.0, "path": ["Psunj", "Mountain", "Canyon", "Geomorphology", "Volcano", "Waterfall", "Glacier", "Peasant", "Kshatriya", "Brahmin", "Iyer", "Sutra", "Ayurveda", "Kathak", "Kathakali", "Bhajan", "Vaishya", "J\u0101ti", "Kalaripayattu", "Sutra", "Yajnavalkya", "Dharma", "Tantra", "Raga", "Anandabhairavi", "Haricharan", "Saindhavi", "Paramasivan", "Mayilsamy", "Vaseegara", "Villivakkam"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

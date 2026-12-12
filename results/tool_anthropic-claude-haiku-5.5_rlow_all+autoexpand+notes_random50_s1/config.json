@@ -1,0 +1,24 @@
+{
+  "agent": "tool",
+  "model": "anthropic/claude-haiku-5.5",
+  "provider": "openrouter",
+  "reasoning_effort": "low",
+  "tools": [
+    "autoexpand",
+    "backtrack",
+    "find",
+    "landmarks",
+    "lookahead",
+    "memory",
+    "notes",
+    "rank",
+    "read"
+  ],
+  "embedder": "sbert-all-MiniLM-L6-v2",
+  "max_tool_calls_per_move": 6,
+  "max_steps": 30,
+  "max_choices": 50,
+  "seed": 1,
+  "games": "all",
+  "choice_rule": "random"
+}

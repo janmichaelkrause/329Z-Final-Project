@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 98, "start": "Tmeticus", "target": "Mesasippus", "shortest_path_len": 6, "shortest_path": ["Tmeticus", "Animal", "Graminivore", "Acrididae", "Gomphocerinae", "Gomphocerini", "Mesasippus"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Tmeticus", "to": "Wikispecies", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 17, "agent": {"choice": 7}}
+{"type": "step", "step": 2, "kind": "click", "from": "Wikispecies", "to": "Fax", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 16, "agent": {"choice": 0}}
+{"type": "step", "step": 3, "kind": "click", "from": "Fax", "to": "Handset", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 4, "kind": "click", "from": "Handset", "to": "Telephone", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 5, "agent": {"choice": 0}}
+{"type": "step", "step": 5, "kind": "click", "from": "Telephone", "to": "Milan", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 6, "kind": "click", "from": "Milan", "to": "Pakistan", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 7, "kind": "click", "from": "Pakistan", "to": "Hawk", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 8, "kind": "click", "from": "Hawk", "to": "Buzzard", "dist_before": 5.0, "dist_after": 7.0, "revisit": false, "n_links": 45, "agent": {"choice": 22}}
+{"type": "step", "step": 9, "kind": "click", "from": "Buzzard", "to": "Vernacular", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 10, "kind": "click", "from": "Vernacular", "to": "Allegory", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 11, "kind": "click", "from": "Allegory", "to": "Cliffhanger", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 12, "kind": "click", "from": "Cliffhanger", "to": "Narratology", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 13, "kind": "click", "from": "Narratology", "to": "Metaphor", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 14, "kind": "click", "from": "Metaphor", "to": "Simile", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 15, "kind": "click", "from": "Simile", "to": "Aposiopesis", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 16, "kind": "click", "from": "Aposiopesis", "to": "Pleonasm", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 17, "kind": "click", "from": "Pleonasm", "to": "Antonomasia", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 18, "kind": "click", "from": "Antonomasia", "to": "Aposiopesis", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 19, "kind": "click", "from": "Aposiopesis", "to": "Asyndeton", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 20, "kind": "click", "from": "Asyndeton", "to": "Epizeuxis", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 21, "kind": "click", "from": "Epizeuxis", "to": "Ecphonesis", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 22, "kind": "click", "from": "Ecphonesis", "to": "Epistrophe", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 23, "kind": "click", "from": "Epistrophe", "to": "Epanadiplosis", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 24, "kind": "click", "from": "Epanadiplosis", "to": "Innuendo", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 25, "kind": "click", "from": "Innuendo", "to": "Apophasis", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 26, "kind": "click", "from": "Apophasis", "to": "Polysyndeton", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 27, "kind": "click", "from": "Polysyndeton", "to": "Allusion", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 28, "kind": "click", "from": "Allusion", "to": "Allegory", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 29, "kind": "click", "from": "Allegory", "to": "Fable", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 30, "kind": "click", "from": "Fable", "to": "Ghost", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "result", "split": "medium", "game_id": 98, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 6.0, "best_dist": 5.0, "best_dist_step": 7, "progress_moves": 4, "wall_time": 0.0, "path": ["Tmeticus", "Wikispecies", "Fax", "Handset", "Telephone", "Milan", "Pakistan", "Hawk", "Buzzard", "Vernacular", "Allegory", "Cliffhanger", "Narratology", "Metaphor", "Simile", "Aposiopesis", "Pleonasm", "Antonomasia", "Aposiopesis", "Asyndeton", "Epizeuxis", "Ecphonesis", "Epistrophe", "Epanadiplosis", "Innuendo", "Apophasis", "Polysyndeton", "Allusion", "Allegory", "Fable", "Ghost"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

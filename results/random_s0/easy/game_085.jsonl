@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 85, "start": "Wowser", "target": "Pentaphylacaceae", "shortest_path_len": 3, "shortest_path": ["Wowser", "Pericles", "Ericaceae", "Pentaphylacaceae"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Wowser", "to": "Pericles", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 2, "kind": "click", "from": "Pericles", "to": "Ecuador", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 3, "kind": "click", "from": "Ecuador", "to": "Uruguay", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 4, "kind": "click", "from": "Uruguay", "to": "Canberra", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 5, "kind": "click", "from": "Canberra", "to": "Fiji", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 6, "kind": "click", "from": "Fiji", "to": "Ecuador", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 7, "kind": "click", "from": "Ecuador", "to": "Guayaquil", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 8, "kind": "click", "from": "Guayaquil", "to": "Demonym", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 47, "agent": {"choice": 20}}
+{"type": "step", "step": 9, "kind": "click", "from": "Demonym", "to": "Bangladesh", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 10, "kind": "click", "from": "Bangladesh", "to": "Evergreen", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 11, "kind": "click", "from": "Evergreen", "to": "Citrus", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 46, "agent": {"choice": 12}}
+{"type": "step", "step": 12, "kind": "click", "from": "Citrus", "to": "Leaf", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 13, "kind": "click", "from": "Leaf", "to": "Poaceae", "dist_before": 2.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 14, "kind": "click", "from": "Poaceae", "to": "Boraginaceae", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 15, "kind": "click", "from": "Boraginaceae", "to": "Cornaceae", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 16, "kind": "click", "from": "Cornaceae", "to": "Cucurbitaceae", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 17, "kind": "click", "from": "Cucurbitaceae", "to": "Bromeliaceae", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 18, "kind": "click", "from": "Bromeliaceae", "to": "Oleaceae", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 19, "kind": "click", "from": "Oleaceae", "to": "Anacardiaceae", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 20, "kind": "click", "from": "Anacardiaceae", "to": "Araliaceae", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 21, "kind": "click", "from": "Araliaceae", "to": "Caprifoliaceae", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 22, "kind": "click", "from": "Caprifoliaceae", "to": "Ericales", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 23, "kind": "click", "from": "Ericales", "to": "Vahlia", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 24, "kind": "click", "from": "Vahlia", "to": "Boraginaceae", "dist_before": 1.0, "dist_after": 1.0, "revisit": true, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 25, "kind": "click", "from": "Boraginaceae", "to": "Platanaceae", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 26, "kind": "click", "from": "Platanaceae", "to": "Caryophyllaceae", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 27, "kind": "click", "from": "Caryophyllaceae", "to": "Actinidiaceae", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 28, "kind": "click", "from": "Actinidiaceae", "to": "Loranthaceae", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 29, "kind": "click", "from": "Loranthaceae", "to": "Rosaceae", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 30, "kind": "click", "from": "Rosaceae", "to": "Boraginaceae", "dist_before": 1.0, "dist_after": 1.0, "revisit": true, "n_links": 50, "agent": {"choice": 43}}
+{"type": "result", "split": "easy", "game_id": 85, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 3, "backtracks": 0, "max_visits": 3, "final_dist": 1.0, "best_dist": 1.0, "best_dist_step": 13, "progress_moves": 3, "wall_time": 0.0, "path": ["Wowser", "Pericles", "Ecuador", "Uruguay", "Canberra", "Fiji", "Ecuador", "Guayaquil", "Demonym", "Bangladesh", "Evergreen", "Citrus", "Leaf", "Poaceae", "Boraginaceae", "Cornaceae", "Cucurbitaceae", "Bromeliaceae", "Oleaceae", "Anacardiaceae", "Araliaceae", "Caprifoliaceae", "Ericales", "Vahlia", "Boraginaceae", "Platanaceae", "Caryophyllaceae", "Actinidiaceae", "Loranthaceae", "Rosaceae", "Boraginaceae"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 18, "start": "Rag\u00f6sen", "target": "S\u00f8rgattet", "shortest_path_len": 7, "shortest_path": ["Rag\u00f6sen", "UTC+02:00", "Svalbard", "Magdalenefjorden", "Reuschhalv\u00f8ya", "Bj\u00f8rnfjorden", "Smeerenburgfjorden", "S\u00f8rgattet"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Rag\u00f6sen", "to": "Straguth", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 2, "kind": "click", "from": "Straguth", "to": "UTC+02:00", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 6, "agent": {"choice": 4}}
+{"type": "step", "step": 3, "kind": "click", "from": "UTC+02:00", "to": "Tirana", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 4, "kind": "click", "from": "Tirana", "to": "Oak", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 5, "kind": "click", "from": "Oak", "to": "Ovolo", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 6, "kind": "click", "from": "Ovolo", "to": "Cavetto", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 7, "agent": {"choice": 3}}
+{"type": "step", "step": 7, "kind": "click", "from": "Cavetto", "to": "Architecture", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 15, "agent": {"choice": 12}}
+{"type": "step", "step": 8, "kind": "click", "from": "Architecture", "to": "House", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 9, "kind": "click", "from": "House", "to": "Fireplace", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 10, "kind": "click", "from": "Fireplace", "to": "Formaldehyde", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 11, "kind": "click", "from": "Formaldehyde", "to": "ChEMBL", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 12, "kind": "click", "from": "ChEMBL", "to": "Rfam", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 17, "agent": {"choice": 7}}
+{"type": "step", "step": 13, "kind": "click", "from": "Rfam", "to": "WormBase", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 12, "agent": {"choice": 11}}
+{"type": "step", "step": 14, "kind": "click", "from": "WormBase", "to": "HMMER", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 33, "agent": {"choice": 19}}
+{"type": "step", "step": 15, "kind": "click", "from": "HMMER", "to": "Bioinformatics", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 25, "agent": {"choice": 0}}
+{"type": "step", "step": 16, "kind": "click", "from": "Bioinformatics", "to": "Species", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 17, "kind": "click", "from": "Species", "to": "Pseudoextinction", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 18, "kind": "click", "from": "Pseudoextinction", "to": "Coevolution", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 19, "kind": "click", "from": "Coevolution", "to": "Empathy", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 20, "kind": "click", "from": "Empathy", "to": "Virtue", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 21, "kind": "click", "from": "Virtue", "to": "Pity", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 22, "kind": "click", "from": "Pity", "to": "Saudade", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 23, "kind": "click", "from": "Saudade", "to": "Enthusiasm", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 24, "kind": "click", "from": "Enthusiasm", "to": "Insult", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 25, "kind": "click", "from": "Insult", "to": "Sentimentality", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 26, "kind": "click", "from": "Sentimentality", "to": "Gratification", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 27, "kind": "click", "from": "Gratification", "to": "Anhedonia", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 28, "kind": "click", "from": "Anhedonia", "to": "Hypersomnia", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 29, "kind": "click", "from": "Hypersomnia", "to": "Somnology", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 30, "kind": "click", "from": "Somnology", "to": "Futon", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 45, "agent": {"choice": 15}}
+{"type": "result", "split": "hard", "game_id": 18, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 8.0, "best_dist": 6.0, "best_dist_step": 2, "progress_moves": 5, "wall_time": 0.0, "path": ["Rag\u00f6sen", "Straguth", "UTC+02:00", "Tirana", "Oak", "Ovolo", "Cavetto", "Architecture", "House", "Fireplace", "Formaldehyde", "ChEMBL", "Rfam", "WormBase", "HMMER", "Bioinformatics", "Species", "Pseudoextinction", "Coevolution", "Empathy", "Virtue", "Pity", "Saudade", "Enthusiasm", "Insult", "Sentimentality", "Gratification", "Anhedonia", "Hypersomnia", "Somnology", "Futon"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

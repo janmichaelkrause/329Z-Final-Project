@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 72, "start": "Sammaste", "target": "Neolimonia", "shortest_path_len": 6, "shortest_path": ["Sammaste", "Estonia", "Sun", "Helios", "Limoniidae", "Limoniinae", "Neolimonia"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Sammaste", "to": "Lasari", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 2, "kind": "click", "from": "Lasari", "to": "Univere", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 3, "kind": "click", "from": "Univere", "to": "M\u00f5isak\u00fcla", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 4, "kind": "click", "from": "M\u00f5isak\u00fcla", "to": "Raja", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 5, "kind": "click", "from": "Raja", "to": "Sanskrit", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 6, "kind": "click", "from": "Sanskrit", "to": "Homer", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 7, "kind": "click", "from": "Homer", "to": "Leto", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 8, "kind": "click", "from": "Leto", "to": "Helios", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 9, "kind": "click", "from": "Helios", "to": "Daedalus", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 10, "kind": "click", "from": "Daedalus", "to": "Minotaur", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 11, "kind": "click", "from": "Minotaur", "to": "Hypnos", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 12, "kind": "click", "from": "Hypnos", "to": "Hades", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 13, "kind": "click", "from": "Hades", "to": "Ambrosia", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 14, "kind": "click", "from": "Ambrosia", "to": "Heracles", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 15, "kind": "click", "from": "Heracles", "to": "Hector", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 16, "kind": "click", "from": "Hector", "to": "Aphrodite", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 17, "kind": "click", "from": "Aphrodite", "to": "Hermes", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 18, "kind": "click", "from": "Hermes", "to": "Pasipha\u00eb", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 19, "kind": "click", "from": "Pasipha\u00eb", "to": "Apollo", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 20, "kind": "click", "from": "Apollo", "to": "Prometheus", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 21, "kind": "click", "from": "Prometheus", "to": "Athena", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 22, "kind": "click", "from": "Athena", "to": "Polyphemus", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 23, "kind": "click", "from": "Polyphemus", "to": "Aeolus", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 24, "kind": "click", "from": "Aeolus", "to": "Anchises", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 25, "kind": "click", "from": "Anchises", "to": "Eos", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 26, "kind": "click", "from": "Eos", "to": "Hera", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 27, "kind": "click", "from": "Hera", "to": "Odysseus", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 28, "kind": "click", "from": "Odysseus", "to": "Homer", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 29, "kind": "click", "from": "Homer", "to": "Calchas", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 30, "kind": "click", "from": "Calchas", "to": "Poseidon", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "result", "split": "medium", "game_id": 72, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 8, "progress_moves": 3, "wall_time": 0.01, "path": ["Sammaste", "Lasari", "Univere", "M\u00f5isak\u00fcla", "Raja", "Sanskrit", "Homer", "Leto", "Helios", "Daedalus", "Minotaur", "Hypnos", "Hades", "Ambrosia", "Heracles", "Hector", "Aphrodite", "Hermes", "Pasipha\u00eb", "Apollo", "Prometheus", "Athena", "Polyphemus", "Aeolus", "Anchises", "Eos", "Hera", "Odysseus", "Homer", "Calchas", "Poseidon"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

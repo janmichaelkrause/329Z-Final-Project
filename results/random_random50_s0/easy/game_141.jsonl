@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 141, "start": "Plawenia", "target": "Crystallichthys", "shortest_path_len": 4, "shortest_path": ["Plawenia", "Animal", "Fish", "Snailfish", "Crystallichthys"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Plawenia", "to": "Genus", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 8, "agent": {"choice": 0}}
+{"type": "step", "step": 2, "kind": "click", "from": "Genus", "to": "Cognate", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 3, "kind": "click", "from": "Cognate", "to": "Arabic", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 11, "agent": {"choice": 0}}
+{"type": "step", "step": 4, "kind": "click", "from": "Arabic", "to": "Al-Ajurrumiyya", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 5, "kind": "click", "from": "Al-Ajurrumiyya", "to": "Tajwid", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 45, "agent": {"choice": 38}}
+{"type": "step", "step": 6, "kind": "click", "from": "Tajwid", "to": "Qalun", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 7, "kind": "click", "from": "Qalun", "to": "Khallad", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 17, "agent": {"choice": 10}}
+{"type": "step", "step": 8, "kind": "click", "from": "Khallad", "to": "Muqatta\u02bfat", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 17, "agent": {"choice": 5}}
+{"type": "step", "step": 9, "kind": "click", "from": "Muqatta\u02bfat", "to": "Tanzil", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 10, "kind": "click", "from": "Tanzil", "to": "Karamat", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 11, "kind": "click", "from": "Karamat", "to": "Wali", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 12, "kind": "click", "from": "Wali", "to": "Isaaq", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 13, "kind": "click", "from": "Isaaq", "to": "Dhulbahante", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 14, "kind": "click", "from": "Dhulbahante", "to": "Sanaag", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 15, "kind": "click", "from": "Sanaag", "to": "Midhisho", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 38, "agent": {"choice": 34}}
+{"type": "step", "step": 16, "kind": "click", "from": "Midhisho", "to": "Sanaag", "dist_before": 5.0, "dist_after": 4.0, "revisit": true, "n_links": 5, "agent": {"choice": 1}}
+{"type": "step", "step": 17, "kind": "click", "from": "Sanaag", "to": "Maduna", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 38, "agent": {"choice": 29}}
+{"type": "step", "step": 18, "kind": "click", "from": "Maduna", "to": "Abasa", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 4, "agent": {"choice": 3}}
+{"type": "step", "step": 19, "kind": "click", "from": "Abasa", "to": "Al-Ahqaf", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 20, "kind": "click", "from": "Al-Ahqaf", "to": "Al-Nas", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 21, "kind": "click", "from": "Al-Nas", "to": "Al-Infitar", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 22, "kind": "click", "from": "Al-Infitar", "to": "Abasa", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 23, "kind": "click", "from": "Abasa", "to": "Al-Furqan", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 24, "kind": "click", "from": "Al-Furqan", "to": "Ta-Ha", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 25, "kind": "click", "from": "Ta-Ha", "to": "Al-Masad", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 26, "kind": "click", "from": "Al-Masad", "to": "Abasa", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 27, "kind": "click", "from": "Abasa", "to": "Al-Burooj", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 28, "kind": "click", "from": "Al-Burooj", "to": "Az-Zukhruf", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 29, "kind": "click", "from": "Az-Zukhruf", "to": "Ad-Dukhan", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 30, "kind": "click", "from": "Ad-Dukhan", "to": "As-Sajdah", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "result", "split": "easy", "game_id": 141, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 3, "backtracks": 0, "max_visits": 3, "final_dist": 4.0, "best_dist": 4.0, "best_dist_step": 0, "progress_moves": 5, "wall_time": 0.0, "path": ["Plawenia", "Genus", "Cognate", "Arabic", "Al-Ajurrumiyya", "Tajwid", "Qalun", "Khallad", "Muqatta\u02bfat", "Tanzil", "Karamat", "Wali", "Isaaq", "Dhulbahante", "Sanaag", "Midhisho", "Sanaag", "Maduna", "Abasa", "Al-Ahqaf", "Al-Nas", "Al-Infitar", "Abasa", "Al-Furqan", "Ta-Ha", "Al-Masad", "Abasa", "Al-Burooj", "Az-Zukhruf", "Ad-Dukhan", "As-Sajdah"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

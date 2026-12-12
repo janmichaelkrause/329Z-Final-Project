@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 26, "start": "Harrestedg\u00e5rd", "target": "Almvik", "shortest_path_len": 3, "shortest_path": ["Harrestedg\u00e5rd", "N\u00e6stved", "Malm\u00f6", "Almvik"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Harrestedg\u00e5rd", "to": "Gjeddesdal", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 8, "agent": {"choice": 7}}
+{"type": "step", "step": 2, "kind": "click", "from": "Gjeddesdal", "to": "Dronningg\u00e5rd", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 37, "agent": {"choice": 18}}
+{"type": "step", "step": 3, "kind": "click", "from": "Dronningg\u00e5rd", "to": "Holte", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 4, "kind": "click", "from": "Holte", "to": "Hobro", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 5, "kind": "click", "from": "Hobro", "to": "Maribo", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 6, "kind": "click", "from": "Maribo", "to": "Rudbjerg", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 7, "kind": "click", "from": "Rudbjerg", "to": "Maribo", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 20, "agent": {"choice": 5}}
+{"type": "step", "step": 8, "kind": "click", "from": "Maribo", "to": "Ravnsborg", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 9, "kind": "click", "from": "Ravnsborg", "to": "Flads\u00e5", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 23, "agent": {"choice": 2}}
+{"type": "step", "step": 10, "kind": "click", "from": "Flads\u00e5", "to": "Langeb\u00e6k", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 21, "agent": {"choice": 3}}
+{"type": "step", "step": 11, "kind": "click", "from": "Langeb\u00e6k", "to": "Lundby", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 31, "agent": {"choice": 17}}
+{"type": "step", "step": 12, "kind": "click", "from": "Lundby", "to": "Lundby", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 3, "agent": {"choice": 2}}
+{"type": "step", "step": 13, "kind": "click", "from": "Lundby", "to": "\u00d6rebro", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 3, "agent": {"choice": 1}}
+{"type": "step", "step": 14, "kind": "click", "from": "\u00d6rebro", "to": "J\u00f6nk\u00f6ping", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 15, "kind": "click", "from": "J\u00f6nk\u00f6ping", "to": "Copenhagen", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 16, "kind": "click", "from": "Copenhagen", "to": "Lund", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 17, "kind": "click", "from": "Lund", "to": "Halmstad", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 18, "kind": "click", "from": "Halmstad", "to": "Lappeenranta", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 19, "kind": "click", "from": "Lappeenranta", "to": "Aarhus", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 20, "kind": "click", "from": "Aarhus", "to": "Kolding", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 21, "kind": "click", "from": "Kolding", "to": "Copenhagen", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 22, "kind": "click", "from": "Copenhagen", "to": "L\u00fcbeck", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 23, "kind": "click", "from": "L\u00fcbeck", "to": "York", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 24, "kind": "click", "from": "York", "to": "Hamburg", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 25, "kind": "click", "from": "Hamburg", "to": "York", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 26, "kind": "click", "from": "York", "to": "Berlin", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 27, "kind": "click", "from": "Berlin", "to": "Riga", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 28, "kind": "click", "from": "Riga", "to": "Berlin", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 29, "kind": "click", "from": "Berlin", "to": "Goslar", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 30, "kind": "click", "from": "Goslar", "to": "M\u00fcnster", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "result", "split": "easy", "game_id": 26, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 5, "backtracks": 0, "max_visits": 2, "final_dist": 2.0, "best_dist": 2.0, "best_dist_step": 13, "progress_moves": 1, "wall_time": 0.0, "path": ["Harrestedg\u00e5rd", "Gjeddesdal", "Dronningg\u00e5rd", "Holte", "Hobro", "Maribo", "Rudbjerg", "Maribo", "Ravnsborg", "Flads\u00e5", "Langeb\u00e6k", "Lundby", "Lundby", "\u00d6rebro", "J\u00f6nk\u00f6ping", "Copenhagen", "Lund", "Halmstad", "Lappeenranta", "Aarhus", "Kolding", "Copenhagen", "L\u00fcbeck", "York", "Hamburg", "York", "Berlin", "Riga", "Berlin", "Goslar", "M\u00fcnster"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

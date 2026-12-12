@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 35, "start": "Pistol", "target": "Piezogenista", "shortest_path_len": 7, "shortest_path": ["Pistol", "Jagdschloss", "Finland", "Onciderini", "Lamiinae", "Cerambycinae", "Piezocerini", "Piezogenista"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Pistol", "to": "Ballistics", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 2, "kind": "click", "from": "Ballistics", "to": "Weapon", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 3, "kind": "click", "from": "Weapon", "to": "Agriculture", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 4, "kind": "click", "from": "Agriculture", "to": "Hydroponics", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 5, "kind": "click", "from": "Hydroponics", "to": "Titanium", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 6, "kind": "click", "from": "Titanium", "to": "Agriculture", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 7, "kind": "click", "from": "Agriculture", "to": "Innovation", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 8, "kind": "click", "from": "Innovation", "to": "Weaving", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 9, "kind": "click", "from": "Weaving", "to": "Lace", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 10, "kind": "click", "from": "Lace", "to": "\u00c9migr\u00e9", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 11, "kind": "click", "from": "\u00c9migr\u00e9", "to": "Shanghai", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 20, "agent": {"choice": 4}}
+{"type": "step", "step": 12, "kind": "click", "from": "Shanghai", "to": "Namibia", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 13, "kind": "click", "from": "Namibia", "to": "UNESCO", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 14, "kind": "click", "from": "UNESCO", "to": "Diyarbak\u0131r", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 15, "kind": "click", "from": "Diyarbak\u0131r", "to": "Turkey", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 16, "kind": "click", "from": "Turkey", "to": "Czechoslovakia", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 17, "kind": "click", "from": "Czechoslovakia", "to": "Malta", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 18, "kind": "click", "from": "Malta", "to": "Latvia", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 19, "kind": "click", "from": "Latvia", "to": "Monaco", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 20, "kind": "click", "from": "Monaco", "to": "Jurassic", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 21, "kind": "click", "from": "Jurassic", "to": "Troy", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 22, "kind": "click", "from": "Troy", "to": "Writing", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 23, "kind": "click", "from": "Writing", "to": "Relief", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 24, "kind": "click", "from": "Relief", "to": "Art", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 25, "kind": "click", "from": "Art", "to": "UNESCO", "dist_before": 7.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 26, "kind": "click", "from": "UNESCO", "to": "Poland", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 27, "kind": "click", "from": "Poland", "to": "Germany", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 28, "kind": "click", "from": "Germany", "to": "Russia", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 29, "kind": "click", "from": "Russia", "to": "Norway", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 30, "kind": "click", "from": "Norway", "to": "Conscription", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "result", "split": "hard", "game_id": 35, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 6.0, "best_dist": 6.0, "best_dist_step": 3, "progress_moves": 2, "wall_time": 0.0, "path": ["Pistol", "Ballistics", "Weapon", "Agriculture", "Hydroponics", "Titanium", "Agriculture", "Innovation", "Weaving", "Lace", "\u00c9migr\u00e9", "Shanghai", "Namibia", "UNESCO", "Diyarbak\u0131r", "Turkey", "Czechoslovakia", "Malta", "Latvia", "Monaco", "Jurassic", "Troy", "Writing", "Relief", "Art", "UNESCO", "Poland", "Germany", "Russia", "Norway", "Conscription"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

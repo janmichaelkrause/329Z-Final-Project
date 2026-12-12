@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 54, "start": "Veslfjellet", "target": "Mechanochemistry", "shortest_path_len": 3, "shortest_path": ["Veslfjellet", "Norway", "Geochemistry", "Mechanochemistry"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Veslfjellet", "to": "Kollh\u00f8in", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 15, "agent": {"choice": 12}}
+{"type": "step", "step": 2, "kind": "click", "from": "Kollh\u00f8in", "to": "Veslfjellet", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 14, "agent": {"choice": 11}}
+{"type": "step", "step": 3, "kind": "click", "from": "Veslfjellet", "to": "Norway", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 15, "agent": {"choice": 0}}
+{"type": "step", "step": 4, "kind": "click", "from": "Norway", "to": "Biathlon", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 5, "kind": "click", "from": "Biathlon", "to": "Eurosport", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 6, "kind": "click", "from": "Eurosport", "to": "Benelux", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 40, "agent": {"choice": 2}}
+{"type": "step", "step": 7, "kind": "click", "from": "Benelux", "to": "Henri", "dist_before": 3.0, "dist_after": 5.0, "revisit": false, "n_links": 34, "agent": {"choice": 24}}
+{"type": "step", "step": 8, "kind": "click", "from": "Henri", "to": "Henri", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 9, "kind": "click", "from": "Henri", "to": "Henrik", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 10, "kind": "click", "from": "Henrik", "to": "Henrici", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 14, "agent": {"choice": 12}}
+{"type": "step", "step": 11, "kind": "click", "from": "Henrici", "to": "Henricia", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 5, "agent": {"choice": 4}}
+{"type": "step", "step": 12, "kind": "click", "from": "Henricia", "to": "Echinoderm", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 13, "agent": {"choice": 1}}
+{"type": "step", "step": 13, "kind": "click", "from": "Echinoderm", "to": "Gastropoda", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 14, "kind": "click", "from": "Gastropoda", "to": "Boletus", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 15, "kind": "click", "from": "Boletus", "to": "Biodiversity", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 21, "agent": {"choice": 5}}
+{"type": "step", "step": 16, "kind": "click", "from": "Biodiversity", "to": "Fermentation", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 17, "kind": "click", "from": "Fermentation", "to": "Glycogenesis", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 18, "kind": "click", "from": "Glycogenesis", "to": "Phosphagen", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 19, "kind": "click", "from": "Phosphagen", "to": "Creatine", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 12, "agent": {"choice": 5}}
+{"type": "step", "step": 20, "kind": "click", "from": "Creatine", "to": "Arrhythmia", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 21, "kind": "click", "from": "Arrhythmia", "to": "Catheter", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 22, "kind": "click", "from": "Catheter", "to": "Join", "dist_before": 3.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 23, "kind": "click", "from": "Join", "to": "Join-pattern", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 24, "kind": "click", "from": "Join-pattern", "to": "CI/CD", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 16, "agent": {"choice": 14}}
+{"type": "step", "step": 25, "kind": "click", "from": "CI/CD", "to": "Debugger", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 9, "agent": {"choice": 2}}
+{"type": "step", "step": 26, "kind": "click", "from": "Debugger", "to": "DevOps", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 19, "agent": {"choice": 14}}
+{"type": "step", "step": 27, "kind": "click", "from": "DevOps", "to": "Git", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 15, "agent": {"choice": 8}}
+{"type": "step", "step": 28, "kind": "click", "from": "Git", "to": "SQL", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 43, "agent": {"choice": 9}}
+{"type": "step", "step": 29, "kind": "click", "from": "SQL", "to": "GlobalFoundries", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 30, "kind": "click", "from": "GlobalFoundries", "to": "Sempron", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "result", "split": "easy", "game_id": 54, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 3, "progress_moves": 8, "wall_time": 0.0, "path": ["Veslfjellet", "Kollh\u00f8in", "Veslfjellet", "Norway", "Biathlon", "Eurosport", "Benelux", "Henri", "Henri", "Henrik", "Henrici", "Henricia", "Echinoderm", "Gastropoda", "Boletus", "Biodiversity", "Fermentation", "Glycogenesis", "Phosphagen", "Creatine", "Arrhythmia", "Catheter", "Join", "Join-pattern", "CI/CD", "Debugger", "DevOps", "Git", "SQL", "GlobalFoundries", "Sempron"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

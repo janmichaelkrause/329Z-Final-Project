@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 58, "start": "Nesoddtangen", "target": "Zybu\u0142towo", "shortest_path_len": 6, "shortest_path": ["Nesoddtangen", "Molde", "Demonym", "Masuria", "Olsztynek", "St\u0119bark", "Zybu\u0142towo"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Nesoddtangen", "to": "Oslofjord", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 27, "agent": {"choice": 13}}
+{"type": "step", "step": 2, "kind": "click", "from": "Oslofjord", "to": "Frogn", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 17, "agent": {"choice": 7}}
+{"type": "step", "step": 3, "kind": "click", "from": "Frogn", "to": "Son", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 4, "kind": "click", "from": "Son", "to": "Alliance", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 5, "kind": "click", "from": "Alliance", "to": "Japan", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 6, "kind": "click", "from": "Japan", "to": "Demonym", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 7, "kind": "click", "from": "Demonym", "to": "Aberdeen", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 8, "kind": "click", "from": "Aberdeen", "to": "Coventry", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 9, "kind": "click", "from": "Coventry", "to": "London", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 10, "kind": "click", "from": "London", "to": "Hertfordshire", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 11, "kind": "click", "from": "Hertfordshire", "to": "Stevenage", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 12, "kind": "click", "from": "Stevenage", "to": "Markyate", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 13, "kind": "click", "from": "Markyate", "to": "Buntingford", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 14, "kind": "click", "from": "Buntingford", "to": "Hexton", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 15, "kind": "click", "from": "Hexton", "to": "Therfield", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 16, "kind": "click", "from": "Therfield", "to": "Codicote", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 17, "kind": "click", "from": "Codicote", "to": "Flamstead", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 18, "kind": "click", "from": "Flamstead", "to": "Watton-at-Stone", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 19, "kind": "click", "from": "Watton-at-Stone", "to": "Westmill", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 20, "kind": "click", "from": "Westmill", "to": "Aldenham", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 21, "kind": "click", "from": "Aldenham", "to": "Harpenden", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 22, "kind": "click", "from": "Harpenden", "to": "Ickleford", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 23, "kind": "click", "from": "Ickleford", "to": "Albury", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 24, "kind": "click", "from": "Albury", "to": "Uranquinty", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 25, "kind": "click", "from": "Uranquinty", "to": "Gerogery", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 26, "kind": "click", "from": "Gerogery", "to": "Mathoura", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 27, "kind": "click", "from": "Mathoura", "to": "Yanco", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 28, "kind": "click", "from": "Yanco", "to": "Wamoon", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 29, "kind": "click", "from": "Wamoon", "to": "Booligal", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 30, "kind": "click", "from": "Booligal", "to": "Culcairn", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "result", "split": "medium", "game_id": 58, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 5.0, "best_dist": 4.0, "best_dist_step": 6, "progress_moves": 3, "wall_time": 0.0, "path": ["Nesoddtangen", "Oslofjord", "Frogn", "Son", "Alliance", "Japan", "Demonym", "Aberdeen", "Coventry", "London", "Hertfordshire", "Stevenage", "Markyate", "Buntingford", "Hexton", "Therfield", "Codicote", "Flamstead", "Watton-at-Stone", "Westmill", "Aldenham", "Harpenden", "Ickleford", "Albury", "Uranquinty", "Gerogery", "Mathoura", "Yanco", "Wamoon", "Booligal", "Culcairn"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

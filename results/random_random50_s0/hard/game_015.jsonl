@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 15, "start": "Cagayan", "target": "Drzyma\u0142owo", "shortest_path_len": 7, "shortest_path": ["Cagayan", "Demonym", "Pomerania", "Charzykowy", "Granowo", "Gran\u00f3wko", "Ruchocice", "Drzyma\u0142owo"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Cagayan", "to": "Cabarroguis", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 2, "kind": "click", "from": "Cabarroguis", "to": "Cabagan", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 3, "kind": "click", "from": "Cabagan", "to": "Cauayan", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 36, "agent": {"choice": 27}}
+{"type": "step", "step": 4, "kind": "click", "from": "Cauayan", "to": "Kawayan", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 5, "agent": {"choice": 2}}
+{"type": "step", "step": 5, "kind": "click", "from": "Kawayan", "to": "Household", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 14, "agent": {"choice": 6}}
+{"type": "step", "step": 6, "kind": "click", "from": "Household", "to": "Sanitation", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 7, "kind": "click", "from": "Sanitation", "to": "Disgust", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 8, "kind": "click", "from": "Disgust", "to": "Rat", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 9, "kind": "click", "from": "Rat", "to": "France", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 10, "kind": "click", "from": "France", "to": "Strasbourg", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 11, "kind": "click", "from": "Strasbourg", "to": "Donnenheim", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 12, "kind": "click", "from": "Donnenheim", "to": "Rosheim", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 13, "kind": "click", "from": "Rosheim", "to": "Fr\u0153schwiller", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 14, "kind": "click", "from": "Fr\u0153schwiller", "to": "Duntzenheim", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 15, "kind": "click", "from": "Duntzenheim", "to": "Neuve-\u00c9glise", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 16, "kind": "click", "from": "Neuve-\u00c9glise", "to": "Bassemberg", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 17, "kind": "click", "from": "Bassemberg", "to": "Lingolsheim", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 18, "kind": "click", "from": "Lingolsheim", "to": "Rohrwiller", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 19, "kind": "click", "from": "Rohrwiller", "to": "Griesheim-sur-Souffel", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 20, "kind": "click", "from": "Griesheim-sur-Souffel", "to": "Niederhausbergen", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 21, "kind": "click", "from": "Niederhausbergen", "to": "Melsheim", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 22, "kind": "click", "from": "Melsheim", "to": "Oberhaslach", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 23, "kind": "click", "from": "Oberhaslach", "to": "Belmont", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 24, "kind": "click", "from": "Belmont", "to": "Belmont", "dist_before": 8.0, "dist_after": 8.0, "revisit": true, "n_links": 8, "agent": {"choice": 2}}
+{"type": "step", "step": 25, "kind": "click", "from": "Belmont", "to": "Belmontas", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 8, "agent": {"choice": 7}}
+{"type": "step", "step": 26, "kind": "click", "from": "Belmontas", "to": "Lithuania", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 3, "agent": {"choice": 0}}
+{"type": "step", "step": 27, "kind": "click", "from": "Lithuania", "to": "Norway", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 28, "kind": "click", "from": "Norway", "to": "Portugal", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 29, "kind": "click", "from": "Portugal", "to": "Veto", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 30, "kind": "click", "from": "Veto", "to": "India", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "result", "split": "hard", "game_id": 15, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 7.0, "best_dist": 7.0, "best_dist_step": 0, "progress_moves": 5, "wall_time": 0.0, "path": ["Cagayan", "Cabarroguis", "Cabagan", "Cauayan", "Kawayan", "Household", "Sanitation", "Disgust", "Rat", "France", "Strasbourg", "Donnenheim", "Rosheim", "Fr\u0153schwiller", "Duntzenheim", "Neuve-\u00c9glise", "Bassemberg", "Lingolsheim", "Rohrwiller", "Griesheim-sur-Souffel", "Niederhausbergen", "Melsheim", "Oberhaslach", "Belmont", "Belmont", "Belmontas", "Lithuania", "Norway", "Portugal", "Veto", "India"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

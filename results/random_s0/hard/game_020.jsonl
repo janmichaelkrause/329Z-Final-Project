@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 20, "start": "Erythrothrips", "target": "Topka", "shortest_path_len": 7, "shortest_path": ["Erythrothrips", "INaturalist", "Vietnam", "Mongolia", "Kyakhta", "Novoselenginsk", "Bilyutay", "Topka"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Erythrothrips", "to": "INaturalist", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 9, "agent": {"choice": 8}}
+{"type": "step", "step": 2, "kind": "click", "from": "INaturalist", "to": "Crowdsourcing", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 36, "agent": {"choice": 19}}
+{"type": "step", "step": 3, "kind": "click", "from": "Crowdsourcing", "to": "OpenStreetMap", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 4, "kind": "click", "from": "OpenStreetMap", "to": "Vandalism", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 5, "kind": "click", "from": "Vandalism", "to": "Perjury", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 6, "kind": "click", "from": "Perjury", "to": "Forgery", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 7, "kind": "click", "from": "Forgery", "to": "Payola", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 8, "kind": "click", "from": "Payola", "to": "Torture", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 9, "kind": "click", "from": "Torture", "to": "Aristotle", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 46, "agent": {"choice": 0}}
+{"type": "step", "step": 10, "kind": "click", "from": "Aristotle", "to": "Dharma", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 11, "kind": "click", "from": "Dharma", "to": "Theravada", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 12, "kind": "click", "from": "Theravada", "to": "Bodhidharma", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 13, "kind": "click", "from": "Bodhidharma", "to": "Hiragana", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 14, "kind": "click", "from": "Hiragana", "to": "Yerkish", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 15, "kind": "click", "from": "Yerkish", "to": "Syllabary", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 16, "kind": "click", "from": "Syllabary", "to": "Runes", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 17, "kind": "click", "from": "Runes", "to": "Kana", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 18, "kind": "click", "from": "Kana", "to": "Sinocentrism", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 19, "kind": "click", "from": "Sinocentrism", "to": "Myanmar", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 20, "kind": "click", "from": "Myanmar", "to": "Yemen", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 21, "kind": "click", "from": "Yemen", "to": "Macau", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 22, "kind": "click", "from": "Macau", "to": "Pakistan", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 23, "kind": "click", "from": "Pakistan", "to": "Malaysia", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 24, "kind": "click", "from": "Malaysia", "to": "Indonesia", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 25, "kind": "click", "from": "Indonesia", "to": "Jakarta", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 26, "kind": "click", "from": "Jakarta", "to": "Kathmandu", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 27, "kind": "click", "from": "Kathmandu", "to": "Dili", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 28, "kind": "click", "from": "Dili", "to": "Afghanistan", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 29, "kind": "click", "from": "Afghanistan", "to": "Embroidery", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 30, "kind": "click", "from": "Embroidery", "to": "Gold", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "result", "split": "hard", "game_id": 20, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 6.0, "best_dist": 5.0, "best_dist_step": 11, "progress_moves": 4, "wall_time": 0.0, "path": ["Erythrothrips", "INaturalist", "Crowdsourcing", "OpenStreetMap", "Vandalism", "Perjury", "Forgery", "Payola", "Torture", "Aristotle", "Dharma", "Theravada", "Bodhidharma", "Hiragana", "Yerkish", "Syllabary", "Runes", "Kana", "Sinocentrism", "Myanmar", "Yemen", "Macau", "Pakistan", "Malaysia", "Indonesia", "Jakarta", "Kathmandu", "Dili", "Afghanistan", "Embroidery", "Gold"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 82, "start": "Pseudosasa", "target": "BlossomWatch", "shortest_path_len": 3, "shortest_path": ["Pseudosasa", "Plant", "Hanami", "BlossomWatch"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Pseudosasa", "to": "Siebold", "dist_before": 3.0, "dist_after": 5.0, "revisit": false, "n_links": 30, "agent": {"choice": 5}}
+{"type": "step", "step": 2, "kind": "click", "from": "Siebold", "to": "Seabold", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 8, "agent": {"choice": 7}}
+{"type": "step", "step": 3, "kind": "click", "from": "Seabold", "to": "Seibold", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 6, "agent": {"choice": 4}}
+{"type": "step", "step": 4, "kind": "click", "from": "Seibold", "to": "Surname", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 7, "agent": {"choice": 2}}
+{"type": "step", "step": 5, "kind": "click", "from": "Surname", "to": "Genealogy", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 6, "kind": "click", "from": "Genealogy", "to": "Sinocentrism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 7, "kind": "click", "from": "Sinocentrism", "to": "China", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 8, "kind": "click", "from": "China", "to": "Moose", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 9, "kind": "click", "from": "Moose", "to": "Ordovician", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 10, "kind": "click", "from": "Ordovician", "to": "Proterozoic", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 11, "kind": "click", "from": "Proterozoic", "to": "Chloroplast", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 12, "kind": "click", "from": "Chloroplast", "to": "Gametophyte", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 13, "kind": "click", "from": "Gametophyte", "to": "Stoma", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 14, "kind": "click", "from": "Stoma", "to": "Genotype", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 15, "kind": "click", "from": "Genotype", "to": "Pomology", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 16, "kind": "click", "from": "Pomology", "to": "Free-flowering", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 17, "kind": "click", "from": "Free-flowering", "to": "Pelargonium", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 18, "kind": "click", "from": "Pelargonium", "to": "Namibia", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 19, "kind": "click", "from": "Namibia", "to": "Liberia", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 20, "kind": "click", "from": "Liberia", "to": "Cameroon", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 21, "kind": "click", "from": "Cameroon", "to": "Jersey", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 22, "kind": "click", "from": "Jersey", "to": "Cream", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 23, "kind": "click", "from": "Cream", "to": "Milk", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 24, "kind": "click", "from": "Milk", "to": "Drink", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 25, "kind": "click", "from": "Drink", "to": "Grape", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 26, "kind": "click", "from": "Grape", "to": "Oenology", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 27, "kind": "click", "from": "Oenology", "to": "Rootstock", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 28, "kind": "click", "from": "Rootstock", "to": "Terroir", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 43, "agent": {"choice": 28}}
+{"type": "step", "step": 29, "kind": "click", "from": "Terroir", "to": "Corkscrew", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 30, "kind": "click", "from": "Corkscrew", "to": "Helix", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "result", "split": "easy", "game_id": 82, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 4.0, "best_dist": 2.0, "best_dist_step": 15, "progress_moves": 5, "wall_time": 0.0, "path": ["Pseudosasa", "Siebold", "Seabold", "Seibold", "Surname", "Genealogy", "Sinocentrism", "China", "Moose", "Ordovician", "Proterozoic", "Chloroplast", "Gametophyte", "Stoma", "Genotype", "Pomology", "Free-flowering", "Pelargonium", "Namibia", "Liberia", "Cameroon", "Jersey", "Cream", "Milk", "Drink", "Grape", "Oenology", "Rootstock", "Terroir", "Corkscrew", "Helix"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

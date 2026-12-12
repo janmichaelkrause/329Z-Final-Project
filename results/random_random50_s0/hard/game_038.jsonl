@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 38, "start": "Nuciruptor", "target": "Matveikha-Ramenskaya", "shortest_path_len": 7, "shortest_path": ["Nuciruptor", "Baboon", "Inbreeding", "Snokhachestvo", "Konevka", "Yakuninskaya", "Afoninskaya", "Matveikha-Ramenskaya"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Nuciruptor", "to": "Bownomomys", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 2, "kind": "click", "from": "Bownomomys", "to": "Papionini", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 3, "kind": "click", "from": "Papionini", "to": "Ape", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 4, "kind": "click", "from": "Ape", "to": "Oligopithecidae", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 5, "kind": "click", "from": "Oligopithecidae", "to": "Precambrian", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 6, "kind": "click", "from": "Precambrian", "to": "Quaternary", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 7, "kind": "click", "from": "Quaternary", "to": "Edaphology", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 8, "kind": "click", "from": "Edaphology", "to": "Loess", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 9, "kind": "click", "from": "Loess", "to": "Peat", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 10, "kind": "click", "from": "Peat", "to": "Landslide", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 11, "kind": "click", "from": "Landslide", "to": "Silt", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 12, "kind": "click", "from": "Silt", "to": "Kastanozem", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 13, "kind": "click", "from": "Kastanozem", "to": "Psamment", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 14, "kind": "click", "from": "Psamment", "to": "Phaeozem", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 15, "kind": "click", "from": "Phaeozem", "to": "Gypcrust", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 16, "kind": "click", "from": "Gypcrust", "to": "Sand", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 17, "kind": "click", "from": "Sand", "to": "Utah", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 18, "kind": "click", "from": "Utah", "to": "Kumeyaay", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 19, "kind": "click", "from": "Kumeyaay", "to": "Nisenan", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 20, "kind": "click", "from": "Nisenan", "to": "Ahwahnechee", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 21, "kind": "click", "from": "Ahwahnechee", "to": "Wappo", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 22, "kind": "click", "from": "Wappo", "to": "Yurok", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 45, "agent": {"choice": 37}}
+{"type": "step", "step": 23, "kind": "click", "from": "Yurok", "to": "Halchidhoma", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 24, "kind": "click", "from": "Halchidhoma", "to": "Tolowa", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 25, "kind": "click", "from": "Tolowa", "to": "Polity", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 26, "kind": "click", "from": "Polity", "to": "Country", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 37, "agent": {"choice": 0}}
+{"type": "step", "step": 27, "kind": "click", "from": "Country", "to": "Transnistria", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 28, "kind": "click", "from": "Transnistria", "to": "Chi\u0219in\u0103u", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 29, "kind": "click", "from": "Chi\u0219in\u0103u", "to": "Schaffhausen", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 30, "kind": "click", "from": "Schaffhausen", "to": "Oslo", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "result", "split": "hard", "game_id": 38, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 6.0, "best_dist": 6.0, "best_dist_step": 28, "progress_moves": 5, "wall_time": 0.0, "path": ["Nuciruptor", "Bownomomys", "Papionini", "Ape", "Oligopithecidae", "Precambrian", "Quaternary", "Edaphology", "Loess", "Peat", "Landslide", "Silt", "Kastanozem", "Psamment", "Phaeozem", "Gypcrust", "Sand", "Utah", "Kumeyaay", "Nisenan", "Ahwahnechee", "Wappo", "Yurok", "Halchidhoma", "Tolowa", "Polity", "Country", "Transnistria", "Chi\u0219in\u0103u", "Schaffhausen", "Oslo"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 60, "start": "KIDR", "target": "Ambondromahabo", "shortest_path_len": 6, "shortest_path": ["KIDR", "Arizona", "Vitis", "Jurassic", "Razanandrongobe", "Ambondromamy", "Ambondromahabo"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "KIDR", "to": "KUPD", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 2, "kind": "click", "from": "KUPD", "to": "KSUN", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 3, "kind": "click", "from": "KSUN", "to": "KZCE", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 4, "kind": "click", "from": "KZCE", "to": "KZON", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 5, "kind": "click", "from": "KZON", "to": "KTMG", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 6, "kind": "click", "from": "KTMG", "to": "Oldies", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 39, "agent": {"choice": 4}}
+{"type": "step", "step": 7, "kind": "click", "from": "Oldies", "to": "WCBS-FM", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 8, "kind": "click", "from": "WCBS-FM", "to": "WCDW", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 9, "kind": "click", "from": "WCDW", "to": "WCIZ-FM", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 10, "kind": "click", "from": "WCIZ-FM", "to": "WLYK", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 44, "agent": {"choice": 39}}
+{"type": "step", "step": 11, "kind": "click", "from": "WLYK", "to": "WLGR", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 12, "kind": "click", "from": "WLGR", "to": "WWSC", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 49, "agent": {"choice": 40}}
+{"type": "step", "step": 13, "kind": "click", "from": "WWSC", "to": "WQBK-FM", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 46, "agent": {"choice": 20}}
+{"type": "step", "step": 14, "kind": "click", "from": "WQBK-FM", "to": "KXLT-FM", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 15, "kind": "click", "from": "KXLT-FM", "to": "KMWX", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 16, "kind": "click", "from": "KMWX", "to": "KACQ", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 17, "kind": "click", "from": "KACQ", "to": "KXDJ", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 18, "kind": "click", "from": "KXDJ", "to": "KTXM", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 19, "kind": "click", "from": "KTXM", "to": "KCKM", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 20, "kind": "click", "from": "KCKM", "to": "KWFS-FM", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 21, "kind": "click", "from": "KWFS-FM", "to": "KVRP-FM", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 22, "kind": "click", "from": "KVRP-FM", "to": "KMXO", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 31, "agent": {"choice": 23}}
+{"type": "step", "step": 23, "kind": "click", "from": "KMXO", "to": "KWJB", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 24, "kind": "click", "from": "KWJB", "to": "KTMR", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 34, "agent": {"choice": 25}}
+{"type": "step", "step": 25, "kind": "click", "from": "KTMR", "to": "KZDC", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 26, "kind": "click", "from": "KZDC", "to": "KTKR", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 27, "kind": "click", "from": "KTKR", "to": "WIOQ", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 28, "kind": "click", "from": "WIOQ", "to": "KFIV", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 29, "kind": "click", "from": "KFIV", "to": "WYNK-FM", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 30, "kind": "click", "from": "WYNK-FM", "to": "K244FE", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "result", "split": "medium", "game_id": 60, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 6.0, "best_dist": 5.0, "best_dist_step": 13, "progress_moves": 3, "wall_time": 0.0, "path": ["KIDR", "KUPD", "KSUN", "KZCE", "KZON", "KTMG", "Oldies", "WCBS-FM", "WCDW", "WCIZ-FM", "WLYK", "WLGR", "WWSC", "WQBK-FM", "KXLT-FM", "KMWX", "KACQ", "KXDJ", "KTXM", "KCKM", "KWFS-FM", "KVRP-FM", "KMXO", "KWJB", "KTMR", "KZDC", "KTKR", "WIOQ", "KFIV", "WYNK-FM", "K244FE"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

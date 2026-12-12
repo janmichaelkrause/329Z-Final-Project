@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 160, "start": "Ballista", "target": "Pudisoo", "shortest_path_len": 4, "shortest_path": ["Ballista", "Castra", "Ordensburg", "Kiiu", "Pudisoo"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Ballista", "to": "Castra", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 2, "kind": "click", "from": "Castra", "to": "Gatehouse", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 3, "kind": "click", "from": "Gatehouse", "to": "Caponier", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 4, "kind": "click", "from": "Caponier", "to": "Covertway", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 5, "kind": "click", "from": "Covertway", "to": "Couvreface", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 6, "kind": "click", "from": "Couvreface", "to": "Place-of-arms", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 7, "kind": "click", "from": "Place-of-arms", "to": "Gabion", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 8, "kind": "click", "from": "Gabion", "to": "Drawbridge", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 9, "kind": "click", "from": "Drawbridge", "to": "Cointet-element", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 10, "kind": "click", "from": "Cointet-element", "to": "Redan", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 11, "kind": "click", "from": "Redan", "to": "Outwork", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 12, "kind": "click", "from": "Outwork", "to": "Crownwork", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 13, "kind": "click", "from": "Crownwork", "to": "Ricetto", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 14, "kind": "click", "from": "Ricetto", "to": "Counter-castle", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 15, "kind": "click", "from": "Counter-castle", "to": "Trench", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 16, "kind": "click", "from": "Trench", "to": "Hydrometer", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 17, "kind": "click", "from": "Hydrometer", "to": "Kerosene", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 18, "kind": "click", "from": "Kerosene", "to": "Biogasoline", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 19, "kind": "click", "from": "Biogasoline", "to": "Deoxygenation", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 44, "agent": {"choice": 35}}
+{"type": "step", "step": 20, "kind": "click", "from": "Deoxygenation", "to": "Degassing", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 14, "agent": {"choice": 9}}
+{"type": "step", "step": 21, "kind": "click", "from": "Degassing", "to": "Solubility", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 23, "agent": {"choice": 10}}
+{"type": "step", "step": 22, "kind": "click", "from": "Solubility", "to": "Benzene", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 23, "kind": "click", "from": "Benzene", "to": "Cinazepam", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 24, "kind": "click", "from": "Cinazepam", "to": "Thiamylal", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 25, "kind": "click", "from": "Thiamylal", "to": "Phenibut", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 26, "kind": "click", "from": "Phenibut", "to": "Allopregnanolone", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 27, "kind": "click", "from": "Allopregnanolone", "to": "Normethandrone", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 28, "kind": "click", "from": "Normethandrone", "to": "19-Norprogesterone", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 29, "kind": "click", "from": "19-Norprogesterone", "to": "Nimodipine", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 30, "kind": "click", "from": "Nimodipine", "to": "Glipizide", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "result", "split": "easy", "game_id": 160, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 6.0, "best_dist": 3.0, "best_dist_step": 1, "progress_moves": 3, "wall_time": 0.0, "path": ["Ballista", "Castra", "Gatehouse", "Caponier", "Covertway", "Couvreface", "Place-of-arms", "Gabion", "Drawbridge", "Cointet-element", "Redan", "Outwork", "Crownwork", "Ricetto", "Counter-castle", "Trench", "Hydrometer", "Kerosene", "Biogasoline", "Deoxygenation", "Degassing", "Solubility", "Benzene", "Cinazepam", "Thiamylal", "Phenibut", "Allopregnanolone", "Normethandrone", "19-Norprogesterone", "Nimodipine", "Glipizide"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

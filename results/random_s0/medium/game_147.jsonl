@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 147, "start": "Burgsvik", "target": "Isopeptidase", "shortest_path_len": 6, "shortest_path": ["Burgsvik", "Hablingbo", "Gold", "Cadmium", "Proteasome", "MG132", "Isopeptidase"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Burgsvik", "to": "Visby", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 2, "kind": "click", "from": "Visby", "to": "Berlin", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 3, "kind": "click", "from": "Berlin", "to": "Edinburgh", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 4, "kind": "click", "from": "Edinburgh", "to": "Hanover", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 5, "kind": "click", "from": "Hanover", "to": "Lisbon", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 6, "kind": "click", "from": "Lisbon", "to": "Copenhagen", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 7, "kind": "click", "from": "Copenhagen", "to": "Florence", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 8, "kind": "click", "from": "Florence", "to": "Ukraine", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 9, "kind": "click", "from": "Ukraine", "to": "Czechoslovakia", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 10, "kind": "click", "from": "Czechoslovakia", "to": "Russia", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 11, "kind": "click", "from": "Russia", "to": "Neanderthal", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 12, "kind": "click", "from": "Neanderthal", "to": "Cremation", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 13, "kind": "click", "from": "Cremation", "to": "Decomposition", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 14, "kind": "click", "from": "Decomposition", "to": "Resurrection", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 15, "kind": "click", "from": "Resurrection", "to": "Karyorrhexis", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 16, "kind": "click", "from": "Karyorrhexis", "to": "Calpain", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 17, "kind": "click", "from": "Calpain", "to": "Axon", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 18, "kind": "click", "from": "Axon", "to": "Kinesin", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 19, "kind": "click", "from": "Kinesin", "to": "Internexin", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 20, "kind": "click", "from": "Internexin", "to": "Vimentin", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 21, "kind": "click", "from": "Vimentin", "to": "Macrophage", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 22, "kind": "click", "from": "Macrophage", "to": "Melanin", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 23, "kind": "click", "from": "Melanin", "to": "Cysteine", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 24, "kind": "click", "from": "Cysteine", "to": "Ubiquitin", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 25, "kind": "click", "from": "Ubiquitin", "to": "Myristoylation", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 26, "kind": "click", "from": "Myristoylation", "to": "Carboxylation", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 27, "kind": "click", "from": "Carboxylation", "to": "Arginine", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 28, "kind": "click", "from": "Arginine", "to": "Citrullination", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 29, "kind": "click", "from": "Citrullination", "to": "Citrulline", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 30, "kind": "click", "from": "Citrulline", "to": "Filaggrin", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "result", "split": "medium", "game_id": 147, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 24, "progress_moves": 5, "wall_time": 0.0, "path": ["Burgsvik", "Visby", "Berlin", "Edinburgh", "Hanover", "Lisbon", "Copenhagen", "Florence", "Ukraine", "Czechoslovakia", "Russia", "Neanderthal", "Cremation", "Decomposition", "Resurrection", "Karyorrhexis", "Calpain", "Axon", "Kinesin", "Internexin", "Vimentin", "Macrophage", "Melanin", "Cysteine", "Ubiquitin", "Myristoylation", "Carboxylation", "Arginine", "Citrullination", "Citrulline", "Filaggrin"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

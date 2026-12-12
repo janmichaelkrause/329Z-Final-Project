@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 92, "start": "Magnassini-Nindri", "target": "Baseball", "shortest_path_len": 3, "shortest_path": ["Magnassini-Nindri", "Comoros", "Hiroshima", "Baseball"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Magnassini-Nindri", "to": "Mdjoyezi", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 2, "kind": "click", "from": "Mdjoyezi", "to": "Koni-Djodjo", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 3, "kind": "click", "from": "Koni-Djodjo", "to": "Antsah\u00e9", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 4, "kind": "click", "from": "Antsah\u00e9", "to": "Mb\u00e9ni", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 5, "kind": "click", "from": "Mb\u00e9ni", "to": "Dzoidjou", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 6, "kind": "click", "from": "Dzoidjou", "to": "Noumadzaha", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 7, "kind": "click", "from": "Noumadzaha", "to": "Demb\u00e9ni", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 8, "kind": "click", "from": "Demb\u00e9ni", "to": "Koimbani", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 9, "kind": "click", "from": "Koimbani", "to": "Daji", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 10, "kind": "click", "from": "Daji", "to": "Leizhenzi", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 12, "agent": {"choice": 10}}
+{"type": "step", "step": 11, "kind": "click", "from": "Leizhenzi", "to": "Daji", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 8, "agent": {"choice": 4}}
+{"type": "step", "step": 12, "kind": "click", "from": "Daji", "to": "Tamamo-no-Mae", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 12, "agent": {"choice": 6}}
+{"type": "step", "step": 13, "kind": "click", "from": "Tamamo-no-Mae", "to": "Amaterasu", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 14, "kind": "click", "from": "Amaterasu", "to": "Oni", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 15, "kind": "click", "from": "Oni", "to": "Preta", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 16, "kind": "click", "from": "Preta", "to": "Mindfulness", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 17, "kind": "click", "from": "Mindfulness", "to": "Sot\u0101panna", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 18, "kind": "click", "from": "Sot\u0101panna", "to": "Sutra", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 19, "kind": "click", "from": "Sutra", "to": "Abhinavagupta", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 20, "kind": "click", "from": "Abhinavagupta", "to": "Samaveda", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 21, "kind": "click", "from": "Samaveda", "to": "Yajurveda", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 22, "kind": "click", "from": "Yajurveda", "to": "Ugadi", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 23, "kind": "click", "from": "Ugadi", "to": "Pusn\u00e2", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 24, "kind": "click", "from": "Pusn\u00e2", "to": "Thingyan", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 1, "agent": {"choice": 0}}
+{"type": "step", "step": 25, "kind": "click", "from": "Thingyan", "to": "Calendar", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 26, "kind": "click", "from": "Calendar", "to": "Perdurantism", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 27, "kind": "click", "from": "Perdurantism", "to": "Geology", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 47, "agent": {"choice": 3}}
+{"type": "step", "step": 28, "kind": "click", "from": "Geology", "to": "Europe", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 29, "kind": "click", "from": "Europe", "to": "Aridoamerica", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 30, "kind": "click", "from": "Aridoamerica", "to": "Piasa", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "result", "split": "easy", "game_id": 92, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 13, "progress_moves": 3, "wall_time": 0.0, "path": ["Magnassini-Nindri", "Mdjoyezi", "Koni-Djodjo", "Antsah\u00e9", "Mb\u00e9ni", "Dzoidjou", "Noumadzaha", "Demb\u00e9ni", "Koimbani", "Daji", "Leizhenzi", "Daji", "Tamamo-no-Mae", "Amaterasu", "Oni", "Preta", "Mindfulness", "Sot\u0101panna", "Sutra", "Abhinavagupta", "Samaveda", "Yajurveda", "Ugadi", "Pusn\u00e2", "Thingyan", "Calendar", "Perdurantism", "Geology", "Europe", "Aridoamerica", "Piasa"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 26, "start": "Coptaspis", "target": "TIA-MC-1", "shortest_path_len": 7, "shortest_path": ["Coptaspis", "INaturalist", "ITunes", "Taligent", "OS2000", "KOMDIV-32", "KR580VM80A", "TIA-MC-1"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Coptaspis", "to": "Conocephalinae", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 13, "agent": {"choice": 11}}
+{"type": "step", "step": 2, "kind": "click", "from": "Conocephalinae", "to": "Wikidata", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 33, "agent": {"choice": 15}}
+{"type": "step", "step": 3, "kind": "click", "from": "Wikidata", "to": "Wikipedia", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 30, "agent": {"choice": 14}}
+{"type": "step", "step": 4, "kind": "click", "from": "Wikipedia", "to": "Software", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 5, "kind": "click", "from": "Software", "to": "GamersGate", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 6, "kind": "click", "from": "GamersGate", "to": "GameTap", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 7, "kind": "click", "from": "GameTap", "to": "MacUpdate", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 8, "kind": "click", "from": "MacUpdate", "to": "F-Droid", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 35, "agent": {"choice": 23}}
+{"type": "step", "step": 9, "kind": "click", "from": "F-Droid", "to": "AdAway", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 10, "kind": "click", "from": "AdAway", "to": "Programmer", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 3, "agent": {"choice": 1}}
+{"type": "step", "step": 11, "kind": "click", "from": "Programmer", "to": "Profession", "dist_before": 5.0, "dist_after": 7.0, "revisit": false, "n_links": 12, "agent": {"choice": 4}}
+{"type": "step", "step": 12, "kind": "click", "from": "Profession", "to": "Pharmacy", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 29, "agent": {"choice": 18}}
+{"type": "step", "step": 13, "kind": "click", "from": "Pharmacy", "to": "Neuroinformatics", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 14, "kind": "click", "from": "Neuroinformatics", "to": "Informatics", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 15, "kind": "click", "from": "Informatics", "to": "Neuroinformatics", "dist_before": 6.0, "dist_after": 5.0, "revisit": true, "n_links": 28, "agent": {"choice": 20}}
+{"type": "step", "step": 16, "kind": "click", "from": "Neuroinformatics", "to": "Data", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 17, "kind": "click", "from": "Data", "to": "Census", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 18, "kind": "click", "from": "Census", "to": "Herodotus", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 19, "kind": "click", "from": "Herodotus", "to": "Anapa", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 20, "kind": "click", "from": "Anapa", "to": "Krasnodar", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 45, "agent": {"choice": 11}}
+{"type": "step", "step": 21, "kind": "click", "from": "Krasnodar", "to": "Burgas", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 22, "kind": "click", "from": "Burgas", "to": "Dimchevo", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 23, "kind": "click", "from": "Dimchevo", "to": "Zidarovo", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 16, "agent": {"choice": 13}}
+{"type": "step", "step": 24, "kind": "click", "from": "Zidarovo", "to": "Sozopol", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 9, "agent": {"choice": 1}}
+{"type": "step", "step": 25, "kind": "click", "from": "Sozopol", "to": "Lukovit", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 26, "kind": "click", "from": "Lukovit", "to": "Septemvri", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 27, "kind": "click", "from": "Septemvri", "to": "Ahtopol", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 28, "kind": "click", "from": "Ahtopol", "to": "Gabrovo", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 29, "kind": "click", "from": "Gabrovo", "to": "Nesebar", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 30, "kind": "click", "from": "Nesebar", "to": "Dryanovo", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "result", "split": "hard", "game_id": 26, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 7.0, "best_dist": 5.0, "best_dist_step": 4, "progress_moves": 7, "wall_time": 0.0, "path": ["Coptaspis", "Conocephalinae", "Wikidata", "Wikipedia", "Software", "GamersGate", "GameTap", "MacUpdate", "F-Droid", "AdAway", "Programmer", "Profession", "Pharmacy", "Neuroinformatics", "Informatics", "Neuroinformatics", "Data", "Census", "Herodotus", "Anapa", "Krasnodar", "Burgas", "Dimchevo", "Zidarovo", "Sozopol", "Lukovit", "Septemvri", "Ahtopol", "Gabrovo", "Nesebar", "Dryanovo"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

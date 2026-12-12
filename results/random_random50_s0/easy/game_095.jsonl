@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 95, "start": "Samango", "target": "Salah", "shortest_path_len": 3, "shortest_path": ["Samango", "Odienn\u00e9", "Mosque", "Salah"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Samango", "to": "Madinani", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 14, "agent": {"choice": 8}}
+{"type": "step", "step": 2, "kind": "click", "from": "Madinani", "to": "Seydougou", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 15, "agent": {"choice": 12}}
+{"type": "step", "step": 3, "kind": "click", "from": "Seydougou", "to": "Madinani", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 14, "agent": {"choice": 8}}
+{"type": "step", "step": 4, "kind": "click", "from": "Madinani", "to": "Ti\u00e9m\u00e9", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 15, "agent": {"choice": 13}}
+{"type": "step", "step": 5, "kind": "click", "from": "Ti\u00e9m\u00e9", "to": "S\u00e9gu\u00e9lon", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 18, "agent": {"choice": 15}}
+{"type": "step", "step": 6, "kind": "click", "from": "S\u00e9gu\u00e9lon", "to": "Fengolo", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 14, "agent": {"choice": 5}}
+{"type": "step", "step": 7, "kind": "click", "from": "Fengolo", "to": "Dioulati\u00e8dougou", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 14, "agent": {"choice": 4}}
+{"type": "step", "step": 8, "kind": "click", "from": "Dioulati\u00e8dougou", "to": "Gbongaha", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 14, "agent": {"choice": 6}}
+{"type": "step", "step": 9, "kind": "click", "from": "Gbongaha", "to": "Dioulati\u00e8dougou", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 14, "agent": {"choice": 4}}
+{"type": "step", "step": 10, "kind": "click", "from": "Dioulati\u00e8dougou", "to": "Madinani", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 14, "agent": {"choice": 7}}
+{"type": "step", "step": 11, "kind": "click", "from": "Madinani", "to": "Kabadougou", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 15, "agent": {"choice": 14}}
+{"type": "step", "step": 12, "kind": "click", "from": "Kabadougou", "to": "Bounkani", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 35, "agent": {"choice": 33}}
+{"type": "step", "step": 13, "kind": "click", "from": "Bounkani", "to": "Sud-Como\u00e9", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 35, "agent": {"choice": 3}}
+{"type": "step", "step": 14, "kind": "click", "from": "Sud-Como\u00e9", "to": "Aboisso", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 40, "agent": {"choice": 12}}
+{"type": "step", "step": 15, "kind": "click", "from": "Aboisso", "to": "Adaou", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 15, "agent": {"choice": 4}}
+{"type": "step", "step": 16, "kind": "click", "from": "Adaou", "to": "Nouamou", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 16, "agent": {"choice": 14}}
+{"type": "step", "step": 17, "kind": "click", "from": "Nouamou", "to": "Etu\u00e9bou\u00e9", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 15, "agent": {"choice": 11}}
+{"type": "step", "step": 18, "kind": "click", "from": "Etu\u00e9bou\u00e9", "to": "Bongo", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 16, "agent": {"choice": 2}}
+{"type": "step", "step": 19, "kind": "click", "from": "Bongo", "to": "Bongo", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 20, "kind": "click", "from": "Bongo", "to": "Bongo", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 21, "kind": "click", "from": "Bongo", "to": "Bongo", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 22, "kind": "click", "from": "Bongo", "to": "Mbongo", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 23, "kind": "click", "from": "Mbongo", "to": "Cameroon", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 5, "agent": {"choice": 0}}
+{"type": "step", "step": 24, "kind": "click", "from": "Cameroon", "to": "Embroidery", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 25, "kind": "click", "from": "Embroidery", "to": "Pin", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 26, "kind": "click", "from": "Pin", "to": "Paleolithic", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 27, "kind": "click", "from": "Paleolithic", "to": "Mummy", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 28, "kind": "click", "from": "Mummy", "to": "Necronym", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 29, "kind": "click", "from": "Necronym", "to": "Eponym", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 30, "kind": "click", "from": "Eponym", "to": "Pseudepigrapha", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "result", "split": "easy", "game_id": 95, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 6, "backtracks": 0, "max_visits": 4, "final_dist": 2.0, "best_dist": 2.0, "best_dist_step": 23, "progress_moves": 3, "wall_time": 0.0, "path": ["Samango", "Madinani", "Seydougou", "Madinani", "Ti\u00e9m\u00e9", "S\u00e9gu\u00e9lon", "Fengolo", "Dioulati\u00e8dougou", "Gbongaha", "Dioulati\u00e8dougou", "Madinani", "Kabadougou", "Bounkani", "Sud-Como\u00e9", "Aboisso", "Adaou", "Nouamou", "Etu\u00e9bou\u00e9", "Bongo", "Bongo", "Bongo", "Bongo", "Mbongo", "Cameroon", "Embroidery", "Pin", "Paleolithic", "Mummy", "Necronym", "Eponym", "Pseudepigrapha"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

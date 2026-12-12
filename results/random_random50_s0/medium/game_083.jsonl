@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 83, "start": "Dyurbenikha", "target": "Andala", "shortest_path_len": 6, "shortest_path": ["Dyurbenikha", "Village", "Hampstead", "Holloway", "Hollowaya", "Spilosomina", "Andala"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Dyurbenikha", "to": "Osipikha", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 2, "kind": "click", "from": "Osipikha", "to": "Ostrilovo", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 3, "kind": "click", "from": "Ostrilovo", "to": "Shiblovka", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 4, "kind": "click", "from": "Shiblovka", "to": "Skomorokhovo", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 5, "kind": "click", "from": "Skomorokhovo", "to": "Russia", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 6, "kind": "click", "from": "Russia", "to": "Goths", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 7, "kind": "click", "from": "Goths", "to": "Lexico", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 8, "kind": "click", "from": "Lexico", "to": "Dictionary.com", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 5, "agent": {"choice": 3}}
+{"type": "step", "step": 9, "kind": "click", "from": "Dictionary.com", "to": "Coronavirus", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 14, "agent": {"choice": 6}}
+{"type": "step", "step": 10, "kind": "click", "from": "Coronavirus", "to": "RaTG13", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 11, "kind": "click", "from": "RaTG13", "to": "Pneumonia", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 12, "kind": "click", "from": "Pneumonia", "to": "ICD-10", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 13, "kind": "click", "from": "ICD-10", "to": "Hungary", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 17, "agent": {"choice": 4}}
+{"type": "step", "step": 14, "kind": "click", "from": "Hungary", "to": "Routledge", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 15, "kind": "click", "from": "Routledge", "to": "Love", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 23, "agent": {"choice": 2}}
+{"type": "step", "step": 16, "kind": "click", "from": "Love", "to": "Buddhism", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 17, "kind": "click", "from": "Buddhism", "to": "Cybele", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 18, "kind": "click", "from": "Cybele", "to": "Cornucopia", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 19, "kind": "click", "from": "Cornucopia", "to": "Rhadamanthus", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 20, "kind": "click", "from": "Rhadamanthus", "to": "Ode", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 21, "kind": "click", "from": "Ode", "to": "Comedy", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 22, "kind": "click", "from": "Comedy", "to": "History", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 23, "kind": "click", "from": "History", "to": "Haab\u02bc", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 24, "kind": "click", "from": "Haab\u02bc", "to": "Bacab", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 35, "agent": {"choice": 7}}
+{"type": "step", "step": 25, "kind": "click", "from": "Bacab", "to": "Ixchel", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 32, "agent": {"choice": 7}}
+{"type": "step", "step": 26, "kind": "click", "from": "Ixchel", "to": "Shamanism", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 46, "agent": {"choice": 3}}
+{"type": "step", "step": 27, "kind": "click", "from": "Shamanism", "to": "Sei\u00f0r", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 28, "kind": "click", "from": "Sei\u00f0r", "to": "Gla\u00f0sheimr", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 29, "kind": "click", "from": "Gla\u00f0sheimr", "to": "V\u00f6rnir", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 30, "kind": "click", "from": "V\u00f6rnir", "to": "Ergi", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "result", "split": "medium", "game_id": 83, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 6.0, "best_dist": 5.0, "best_dist_step": 5, "progress_moves": 5, "wall_time": 0.0, "path": ["Dyurbenikha", "Osipikha", "Ostrilovo", "Shiblovka", "Skomorokhovo", "Russia", "Goths", "Lexico", "Dictionary.com", "Coronavirus", "RaTG13", "Pneumonia", "ICD-10", "Hungary", "Routledge", "Love", "Buddhism", "Cybele", "Cornucopia", "Rhadamanthus", "Ode", "Comedy", "History", "Haab\u02bc", "Bacab", "Ixchel", "Shamanism", "Sei\u00f0r", "Gla\u00f0sheimr", "V\u00f6rnir", "Ergi"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

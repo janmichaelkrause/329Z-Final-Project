@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 37, "start": "Munsiari", "target": "Kissebaaz", "shortest_path_len": 7, "shortest_path": ["Munsiari", "Tehsil", "Kerala", "Jayaram", "Nargis", "Sanju", "Rohan-Rohan", "Kissebaaz"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Munsiari", "to": "Jhaltola", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 26, "agent": {"choice": 25}}
+{"type": "step", "step": 2, "kind": "click", "from": "Jhaltola", "to": "Pithoragarh", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 19, "agent": {"choice": 7}}
+{"type": "step", "step": 3, "kind": "click", "from": "Pithoragarh", "to": "Demonym", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 4, "kind": "click", "from": "Demonym", "to": "Belarus", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 5, "kind": "click", "from": "Belarus", "to": "Afghanistan", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 6, "kind": "click", "from": "Afghanistan", "to": "Japan", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 7, "kind": "click", "from": "Japan", "to": "Germany", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 8, "kind": "click", "from": "Germany", "to": "Arabic", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 9, "kind": "click", "from": "Arabic", "to": "Libya", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 10, "kind": "click", "from": "Libya", "to": "Constantinople", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 11, "kind": "click", "from": "Constantinople", "to": "Visigoths", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 12, "kind": "click", "from": "Visigoths", "to": "Goths", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 13, "kind": "click", "from": "Goths", "to": "Cimbri", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 14, "kind": "click", "from": "Cimbri", "to": "Hannibal", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 15, "kind": "click", "from": "Hannibal", "to": "Malta", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 16, "kind": "click", "from": "Malta", "to": "Afghanistan", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 17, "kind": "click", "from": "Afghanistan", "to": "Babur", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 18, "kind": "click", "from": "Babur", "to": "Ghazal", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 19, "kind": "click", "from": "Ghazal", "to": "Metaphysics", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 20, "kind": "click", "from": "Metaphysics", "to": "Epiphenomenalism", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 21, "kind": "click", "from": "Epiphenomenalism", "to": "Metaphysics", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 22, "kind": "click", "from": "Metaphysics", "to": "Consciousness", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 23, "kind": "click", "from": "Consciousness", "to": "Love", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 24, "kind": "click", "from": "Love", "to": "Virtue", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 25, "kind": "click", "from": "Virtue", "to": "Mohism", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 26, "kind": "click", "from": "Mohism", "to": "Epistemology", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 27, "kind": "click", "from": "Epistemology", "to": "Deconstruction", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 28, "kind": "click", "from": "Deconstruction", "to": "Nihilism", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 29, "kind": "click", "from": "Nihilism", "to": "Posthumanism", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 30, "kind": "click", "from": "Posthumanism", "to": "Individualism", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "result", "split": "hard", "game_id": 37, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 6.0, "best_dist": 6.0, "best_dist_step": 2, "progress_moves": 1, "wall_time": 0.0, "path": ["Munsiari", "Jhaltola", "Pithoragarh", "Demonym", "Belarus", "Afghanistan", "Japan", "Germany", "Arabic", "Libya", "Constantinople", "Visigoths", "Goths", "Cimbri", "Hannibal", "Malta", "Afghanistan", "Babur", "Ghazal", "Metaphysics", "Epiphenomenalism", "Metaphysics", "Consciousness", "Love", "Virtue", "Mohism", "Epistemology", "Deconstruction", "Nihilism", "Posthumanism", "Individualism"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

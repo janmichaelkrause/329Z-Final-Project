@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 25, "start": "Oryctes", "target": "Dinardilla", "shortest_path_len": 3, "shortest_path": ["Oryctes", "Beetle", "Aleocharinae", "Dinardilla"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Oryctes", "to": "Wikispecies", "dist_before": 3.0, "dist_after": 5.0, "revisit": false, "n_links": 18, "agent": {"choice": 7}}
+{"type": "step", "step": 2, "kind": "click", "from": "Wikispecies", "to": "Wikimania", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 16, "agent": {"choice": 11}}
+{"type": "step", "step": 3, "kind": "click", "from": "Wikimania", "to": "Haaretz", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 4, "kind": "click", "from": "Haaretz", "to": "Encyclopedia.com", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 26, "agent": {"choice": 19}}
+{"type": "step", "step": 5, "kind": "click", "from": "Encyclopedia.com", "to": "Tucows", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 8, "agent": {"choice": 2}}
+{"type": "step", "step": 6, "kind": "click", "from": "Tucows", "to": "Myhomepage", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 7, "kind": "click", "from": "Myhomepage", "to": "QBittorrent", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 8, "kind": "click", "from": "QBittorrent", "to": "FreeBSD", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 9, "kind": "click", "from": "FreeBSD", "to": "AppleTalk", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 10, "kind": "click", "from": "AppleTalk", "to": "Switch", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 41, "agent": {"choice": 7}}
+{"type": "step", "step": 11, "kind": "click", "from": "Switch", "to": "Thermistor", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 12, "kind": "click", "from": "Thermistor", "to": "Compactron", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 13, "kind": "click", "from": "Compactron", "to": "JFET", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 14, "kind": "click", "from": "JFET", "to": "Pinout", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 15, "kind": "click", "from": "Pinout", "to": "Electronics", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 5, "agent": {"choice": 0}}
+{"type": "step", "step": 16, "kind": "click", "from": "Electronics", "to": "Radiation", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 17, "kind": "click", "from": "Radiation", "to": "Universe", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 18, "kind": "click", "from": "Universe", "to": "Ecosystem", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 19, "kind": "click", "from": "Ecosystem", "to": "Nature", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 20, "kind": "click", "from": "Nature", "to": "Genome", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 21, "kind": "click", "from": "Genome", "to": "Mitochondrion", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 22, "kind": "click", "from": "Mitochondrion", "to": "Invertebrate", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 23, "kind": "click", "from": "Invertebrate", "to": "Coral", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 24, "kind": "click", "from": "Coral", "to": "Cnidaria", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 25, "kind": "click", "from": "Cnidaria", "to": "Fungus", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 26, "kind": "click", "from": "Fungus", "to": "Cnidaria", "dist_before": 3.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 27, "kind": "click", "from": "Cnidaria", "to": "Cambrian", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 28, "kind": "click", "from": "Cambrian", "to": "Bird", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 29, "kind": "click", "from": "Bird", "to": "Insect", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 30, "kind": "click", "from": "Insect", "to": "Flea", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "result", "split": "easy", "game_id": 25, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 0, "progress_moves": 4, "wall_time": 0.0, "path": ["Oryctes", "Wikispecies", "Wikimania", "Haaretz", "Encyclopedia.com", "Tucows", "Myhomepage", "QBittorrent", "FreeBSD", "AppleTalk", "Switch", "Thermistor", "Compactron", "JFET", "Pinout", "Electronics", "Radiation", "Universe", "Ecosystem", "Nature", "Genome", "Mitochondrion", "Invertebrate", "Coral", "Cnidaria", "Fungus", "Cnidaria", "Cambrian", "Bird", "Insect", "Flea"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

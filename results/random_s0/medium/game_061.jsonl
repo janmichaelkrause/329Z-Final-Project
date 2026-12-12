@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 61, "start": "Kra\u0161ovice", "target": "Drepanotermes", "shortest_path_len": 6, "shortest_path": ["Kra\u0161ovice", "Tlu\u010dn\u00e1", "Barley", "Aphid", "Termite", "Amitermitinae", "Drepanotermes"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Kra\u0161ovice", "to": "Hlince", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 2, "kind": "click", "from": "Hlince", "to": "Pl\u00e1n\u011b", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 3, "kind": "click", "from": "Pl\u00e1n\u011b", "to": "Myslinka", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 4, "kind": "click", "from": "Myslinka", "to": "Krsy", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 5, "kind": "click", "from": "Krsy", "to": "Prague", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 6, "kind": "click", "from": "Prague", "to": "Ljubljana", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 7, "kind": "click", "from": "Ljubljana", "to": "Paleozoic", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 8, "kind": "click", "from": "Paleozoic", "to": "Silurian", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 9, "kind": "click", "from": "Silurian", "to": "Osteichthyes", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 10, "kind": "click", "from": "Osteichthyes", "to": "Fertilisation", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 11, "kind": "click", "from": "Fertilisation", "to": "Fertilizer", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 12, "kind": "click", "from": "Fertilizer", "to": "Acid", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 13, "kind": "click", "from": "Acid", "to": "Zwitterion", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 14, "kind": "click", "from": "Zwitterion", "to": "Hermaphrodite", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 19, "agent": {"choice": 17}}
+{"type": "step", "step": 15, "kind": "click", "from": "Hermaphrodite", "to": "Turbellaria", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 16, "kind": "click", "from": "Turbellaria", "to": "Bilateria", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 17, "kind": "click", "from": "Bilateria", "to": "Paleogene", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 18, "kind": "click", "from": "Paleogene", "to": "Triassic", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 19, "kind": "click", "from": "Triassic", "to": "Paleocene", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 20, "kind": "click", "from": "Paleocene", "to": "Ordovician", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 21, "kind": "click", "from": "Ordovician", "to": "Arthropod", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 22, "kind": "click", "from": "Arthropod", "to": "Anus", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 23, "kind": "click", "from": "Anus", "to": "Wooper", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 48, "agent": {"choice": 36}}
+{"type": "step", "step": 24, "kind": "click", "from": "Wooper", "to": "Mimikyu", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 25, "kind": "click", "from": "Mimikyu", "to": "Chandelure", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 26, "kind": "click", "from": "Chandelure", "to": "Pikachu", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 27, "kind": "click", "from": "Pikachu", "to": "Eevee", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 28, "kind": "click", "from": "Eevee", "to": "Bulbasaur", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 29, "kind": "click", "from": "Bulbasaur", "to": "Plant", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 30, "kind": "click", "from": "Plant", "to": "Cellulose", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "result", "split": "medium", "game_id": 61, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 19, "progress_moves": 8, "wall_time": 0.0, "path": ["Kra\u0161ovice", "Hlince", "Pl\u00e1n\u011b", "Myslinka", "Krsy", "Prague", "Ljubljana", "Paleozoic", "Silurian", "Osteichthyes", "Fertilisation", "Fertilizer", "Acid", "Zwitterion", "Hermaphrodite", "Turbellaria", "Bilateria", "Paleogene", "Triassic", "Paleocene", "Ordovician", "Arthropod", "Anus", "Wooper", "Mimikyu", "Chandelure", "Pikachu", "Eevee", "Bulbasaur", "Plant", "Cellulose"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 39, "start": "Patharpratima", "target": "Mariculture", "shortest_path_len": 3, "shortest_path": ["Patharpratima", "Canning", "Oyster", "Mariculture"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Patharpratima", "to": "India", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 2, "kind": "click", "from": "India", "to": "Anguilla", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 3, "kind": "click", "from": "Anguilla", "to": "Eocene", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 4, "kind": "click", "from": "Eocene", "to": "Coal", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 5, "kind": "click", "from": "Coal", "to": "Steel", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 6, "kind": "click", "from": "Steel", "to": "Iron", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 7, "kind": "click", "from": "Iron", "to": "Bromine", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 8, "kind": "click", "from": "Bromine", "to": "Arsenic", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 9, "kind": "click", "from": "Arsenic", "to": "Vietnam", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 10, "kind": "click", "from": "Vietnam", "to": "Capitalism", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 11, "kind": "click", "from": "Capitalism", "to": "Ecosystem", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 12, "kind": "click", "from": "Ecosystem", "to": "Agronomy", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 13, "kind": "click", "from": "Agronomy", "to": "Photosynthesis", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 14, "kind": "click", "from": "Photosynthesis", "to": "Dinoflagellate", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 15, "kind": "click", "from": "Dinoflagellate", "to": "Ordovician", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 16, "kind": "click", "from": "Ordovician", "to": "Ediacaran", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 17, "kind": "click", "from": "Ediacaran", "to": "Acritarch", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 18, "kind": "click", "from": "Acritarch", "to": "Ediacaran", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 19, "kind": "click", "from": "Ediacaran", "to": "Quaternary", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 20, "kind": "click", "from": "Quaternary", "to": "Horse", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 21, "kind": "click", "from": "Horse", "to": "Genetics", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 22, "kind": "click", "from": "Genetics", "to": "Carbohydrate", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 23, "kind": "click", "from": "Carbohydrate", "to": "Cellulose", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 24, "kind": "click", "from": "Cellulose", "to": "Kaolinite", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 25, "kind": "click", "from": "Kaolinite", "to": "Atom", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 26, "kind": "click", "from": "Atom", "to": "Electron", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 27, "kind": "click", "from": "Electron", "to": "Hydrogen", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 28, "kind": "click", "from": "Hydrogen", "to": "Biohydrogen", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 29, "kind": "click", "from": "Biohydrogen", "to": "Cyanobacteria", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 40, "agent": {"choice": 15}}
+{"type": "step", "step": 30, "kind": "click", "from": "Cyanobacteria", "to": "Biofilm", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "result", "split": "easy", "game_id": 39, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 2.0, "best_dist": 2.0, "best_dist_step": 6, "progress_moves": 4, "wall_time": 0.0, "path": ["Patharpratima", "India", "Anguilla", "Eocene", "Coal", "Steel", "Iron", "Bromine", "Arsenic", "Vietnam", "Capitalism", "Ecosystem", "Agronomy", "Photosynthesis", "Dinoflagellate", "Ordovician", "Ediacaran", "Acritarch", "Ediacaran", "Quaternary", "Horse", "Genetics", "Carbohydrate", "Cellulose", "Kaolinite", "Atom", "Electron", "Hydrogen", "Biohydrogen", "Cyanobacteria", "Biofilm"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

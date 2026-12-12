@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 17, "start": "Cyclolysis", "target": "Castelfusano", "shortest_path_len": 3, "shortest_path": ["Cyclolysis", "Russia", "Rome", "Castelfusano"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Cyclolysis", "to": "Convection", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 22, "agent": {"choice": 4}}
+{"type": "step", "step": 2, "kind": "click", "from": "Convection", "to": "Conviction", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 3, "kind": "click", "from": "Conviction", "to": "Punishment", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 20, "agent": {"choice": 6}}
+{"type": "step", "step": 4, "kind": "click", "from": "Punishment", "to": "Law", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 5, "kind": "click", "from": "Law", "to": "Archaeology", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 6, "kind": "click", "from": "Archaeology", "to": "Harran", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 7, "kind": "click", "from": "Harran", "to": "Abraham", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 8, "kind": "click", "from": "Abraham", "to": "Abigail", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 9, "kind": "click", "from": "Abigail", "to": "Jonah", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 10, "kind": "click", "from": "Jonah", "to": "Isaac", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 11, "kind": "click", "from": "Isaac", "to": "Isaiah", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 12, "kind": "click", "from": "Isaiah", "to": "Abraham", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 13, "kind": "click", "from": "Abraham", "to": "Moses", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 14, "kind": "click", "from": "Moses", "to": "Pope", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 15, "kind": "click", "from": "Pope", "to": "Bede", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 16, "kind": "click", "from": "Bede", "to": "Exegesis", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 17, "kind": "click", "from": "Exegesis", "to": "Indulgence", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 18, "kind": "click", "from": "Indulgence", "to": "Bishop", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 19, "kind": "click", "from": "Bishop", "to": "Anabaptism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 20, "kind": "click", "from": "Anabaptism", "to": "Monothelitism", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 21, "kind": "click", "from": "Monothelitism", "to": "Apollinarism", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 22, "kind": "click", "from": "Apollinarism", "to": "Trinity", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 23, "kind": "click", "from": "Trinity", "to": "Eucharist", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 24, "kind": "click", "from": "Eucharist", "to": "Patristics", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 25, "kind": "click", "from": "Patristics", "to": "Jerome", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 19, "agent": {"choice": 6}}
+{"type": "step", "step": 26, "kind": "click", "from": "Jerome", "to": "Moses", "dist_before": 3.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 27, "kind": "click", "from": "Moses", "to": "Patriarch", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 28, "kind": "click", "from": "Patriarch", "to": "Methodism", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 29, "kind": "click", "from": "Methodism", "to": "Fiji", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 30, "kind": "click", "from": "Fiji", "to": "Sydney", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "result", "split": "easy", "game_id": 17, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 2.0, "best_dist": 2.0, "best_dist_step": 5, "progress_moves": 7, "wall_time": 0.0, "path": ["Cyclolysis", "Convection", "Conviction", "Punishment", "Law", "Archaeology", "Harran", "Abraham", "Abigail", "Jonah", "Isaac", "Isaiah", "Abraham", "Moses", "Pope", "Bede", "Exegesis", "Indulgence", "Bishop", "Anabaptism", "Monothelitism", "Apollinarism", "Trinity", "Eucharist", "Patristics", "Jerome", "Moses", "Patriarch", "Methodism", "Fiji", "Sydney"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

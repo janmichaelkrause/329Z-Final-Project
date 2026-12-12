@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 77, "start": "Grabian", "target": "Echinophacops", "shortest_path_len": 6, "shortest_path": ["Grabian", "Fier", "Ohio", "Trilobite", "Ductina", "Phacopidae", "Echinophacops"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Grabian", "to": "Kut\u00eb", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 41, "agent": {"choice": 37}}
+{"type": "step", "step": 2, "kind": "click", "from": "Kut\u00eb", "to": "Divjak\u00eb", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 41, "agent": {"choice": 24}}
+{"type": "step", "step": 3, "kind": "click", "from": "Divjak\u00eb", "to": "Golem", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 4, "kind": "click", "from": "Golem", "to": "Anthropomorphism", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 5, "kind": "click", "from": "Anthropomorphism", "to": "Wisdom", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 6, "kind": "click", "from": "Wisdom", "to": "Historicism", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 7, "kind": "click", "from": "Historicism", "to": "Historiography", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 8, "kind": "click", "from": "Historiography", "to": "Mesopotamia", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 9, "kind": "click", "from": "Mesopotamia", "to": "Hammurabi", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 10, "kind": "click", "from": "Hammurabi", "to": "Marble", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 11, "kind": "click", "from": "Marble", "to": "Coal", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 12, "kind": "click", "from": "Coal", "to": "Petroleum", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 13, "kind": "click", "from": "Petroleum", "to": "Pyridine", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 14, "kind": "click", "from": "Pyridine", "to": "Acetylene", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 15, "kind": "click", "from": "Acetylene", "to": "Formaldehyde", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 16, "kind": "click", "from": "Formaldehyde", "to": "Combustion", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 17, "kind": "click", "from": "Combustion", "to": "Polymer", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 18, "kind": "click", "from": "Polymer", "to": "Silk", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 19, "kind": "click", "from": "Silk", "to": "Arachnid", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 20, "kind": "click", "from": "Arachnid", "to": "Bilateria", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 21, "kind": "click", "from": "Bilateria", "to": "Vertebrate", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 22, "kind": "click", "from": "Vertebrate", "to": "Cnidaria", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 23, "kind": "click", "from": "Cnidaria", "to": "Cretaceous", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 24, "kind": "click", "from": "Cretaceous", "to": "Jurassic", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 25, "kind": "click", "from": "Jurassic", "to": "Snake", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 26, "kind": "click", "from": "Snake", "to": "Najash", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 27, "kind": "click", "from": "Najash", "to": "Madtsoia", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 28, "kind": "click", "from": "Madtsoia", "to": "Menarana", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 29, "kind": "click", "from": "Menarana", "to": "Powellophis", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 30, "kind": "click", "from": "Powellophis", "to": "Eupodophis", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "result", "split": "medium", "game_id": 77, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 4.0, "best_dist": 4.0, "best_dist_step": 10, "progress_moves": 3, "wall_time": 0.0, "path": ["Grabian", "Kut\u00eb", "Divjak\u00eb", "Golem", "Anthropomorphism", "Wisdom", "Historicism", "Historiography", "Mesopotamia", "Hammurabi", "Marble", "Coal", "Petroleum", "Pyridine", "Acetylene", "Formaldehyde", "Combustion", "Polymer", "Silk", "Arachnid", "Bilateria", "Vertebrate", "Cnidaria", "Cretaceous", "Jurassic", "Snake", "Najash", "Madtsoia", "Menarana", "Powellophis", "Eupodophis"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

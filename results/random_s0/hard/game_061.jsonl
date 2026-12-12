@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 61, "start": "Conopophila", "target": "Serebryansky", "shortest_path_len": 8, "shortest_path": ["Conopophila", "Winnicavis", "Poland", "Suwa\u0142ki", "Sejny", "Krasnopol", "Krasnopolov", "Yendovsky", "Serebryansky"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Conopophila", "to": "Lichenostomus", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 2, "kind": "click", "from": "Lichenostomus", "to": "Manorina", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 3, "kind": "click", "from": "Manorina", "to": "Sapayoa", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 4, "kind": "click", "from": "Sapayoa", "to": "Aphanotriccus", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 5, "kind": "click", "from": "Aphanotriccus", "to": "Melanocharitidae", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 6, "kind": "click", "from": "Melanocharitidae", "to": "Sunbird", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 24, "agent": {"choice": 9}}
+{"type": "step", "step": 7, "kind": "click", "from": "Sunbird", "to": "Mistletoe", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 8, "kind": "click", "from": "Mistletoe", "to": "Hallaca", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 9, "kind": "click", "from": "Hallaca", "to": "Pampushka", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 10, "kind": "click", "from": "Pampushka", "to": "Cruller", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 11, "kind": "click", "from": "Cruller", "to": "Karpatka", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 12, "kind": "click", "from": "Karpatka", "to": "Napoleonka", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 8, "agent": {"choice": 6}}
+{"type": "step", "step": 13, "kind": "click", "from": "Napoleonka", "to": "Pandoro", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 14, "kind": "click", "from": "Pandoro", "to": "Borscht", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 15, "kind": "click", "from": "Borscht", "to": "Ruthenia", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 16, "kind": "click", "from": "Ruthenia", "to": "Poland", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 34, "agent": {"choice": 7}}
+{"type": "step", "step": 17, "kind": "click", "from": "Poland", "to": "Ukrainians", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 18, "kind": "click", "from": "Ukrainians", "to": "Russians", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 19, "kind": "click", "from": "Russians", "to": "London", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 20, "kind": "click", "from": "London", "to": "Germany", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 21, "kind": "click", "from": "Germany", "to": "Berlin", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 22, "kind": "click", "from": "Berlin", "to": "Belgium", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 23, "kind": "click", "from": "Belgium", "to": "Christmas", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 24, "kind": "click", "from": "Christmas", "to": "Muhammad", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 25, "kind": "click", "from": "Muhammad", "to": "Ethics", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 26, "kind": "click", "from": "Ethics", "to": "Mohism", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 27, "kind": "click", "from": "Mohism", "to": "Relativism", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 28, "kind": "click", "from": "Relativism", "to": "Empiricism", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 29, "kind": "click", "from": "Empiricism", "to": "Christendom", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 30, "kind": "click", "from": "Christendom", "to": "Manuscript", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "result", "split": "hard", "game_id": 61, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 6.0, "best_dist": 6.0, "best_dist_step": 16, "progress_moves": 5, "wall_time": 0.0, "path": ["Conopophila", "Lichenostomus", "Manorina", "Sapayoa", "Aphanotriccus", "Melanocharitidae", "Sunbird", "Mistletoe", "Hallaca", "Pampushka", "Cruller", "Karpatka", "Napoleonka", "Pandoro", "Borscht", "Ruthenia", "Poland", "Ukrainians", "Russians", "London", "Germany", "Berlin", "Belgium", "Christmas", "Muhammad", "Ethics", "Mohism", "Relativism", "Empiricism", "Christendom", "Manuscript"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

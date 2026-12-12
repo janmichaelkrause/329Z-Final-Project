@@ -12,7 +12,8 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parent.parent
 BENCH_DIR = ROOT / "external" / "LLM-WikiRace-Benchmark"
 SUBSET_DIR = ROOT / "data" / "subsets"
-SPLITS = ("easy", "medium", "hard")
+EXTRA_SPLIT_DIR = ROOT / "data" / "splits"  # our own splits (scripts/make_split.py)
+SPLITS = ("easy", "medium", "hard", "extreme", "extreme2")  # the benchmark's three, then ours (order fixes game seeds)
 
 
 def wikigraph_path() -> Path:
@@ -33,7 +34,9 @@ def load_split(split: str) -> list[tuple[int, int]]:
     """Return the (start_page_id, target_page_id) pairs of a benchmark split, indexed by game id."""
     assert split in SPLITS, f"split must be one of {SPLITS}"
     csv = BENCH_DIR / "data" / "splits" / f"{split}.csv"
-    if not csv.exists():  # fall back to wherever the benchmark package was installed from
+    if not csv.exists() and (EXTRA_SPLIT_DIR / f"{split}.csv").exists():
+        csv = EXTRA_SPLIT_DIR / f"{split}.csv"
+    elif not csv.exists():  # fall back to wherever the benchmark package was installed from
         from LLM_wikirace.config import DATA_DIR
 
         csv = Path(DATA_DIR) / "splits" / f"{split}.csv"

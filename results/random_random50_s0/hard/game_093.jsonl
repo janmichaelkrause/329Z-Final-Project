@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 93, "start": "Gajno", "target": "Megalostomis", "shortest_path_len": 8, "shortest_path": ["Gajno", "Choszczno", "Lithuania", "Fish", "Piciformes", "Cryptocephalus", "Cryptocephalinae", "Clytrini", "Megalostomis"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Gajno", "to": "Trzebicz", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 27, "agent": {"choice": 7}}
+{"type": "step", "step": 2, "kind": "click", "from": "Trzebicz", "to": "Trzebie\u017c", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 5, "agent": {"choice": 1}}
+{"type": "step", "step": 3, "kind": "click", "from": "Trzebie\u017c", "to": "Zalesie", "dist_before": 8.0, "dist_after": 9.0, "revisit": false, "n_links": 25, "agent": {"choice": 8}}
+{"type": "step", "step": 4, "kind": "click", "from": "Zalesie", "to": "Zalesie", "dist_before": 9.0, "dist_after": 9.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 5, "kind": "click", "from": "Zalesie", "to": "Zalesye", "dist_before": 9.0, "dist_after": 8.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 6, "kind": "click", "from": "Zalesye", "to": "Russia", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 15, "agent": {"choice": 2}}
+{"type": "step", "step": 7, "kind": "click", "from": "Russia", "to": "UNESCO-CEPES", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 8, "kind": "click", "from": "UNESCO-CEPES", "to": "UNESCO", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 3, "agent": {"choice": 2}}
+{"type": "step", "step": 9, "kind": "click", "from": "UNESCO", "to": "Krak\u00f3w", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 10, "kind": "click", "from": "Krak\u00f3w", "to": "Stargard", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 11, "kind": "click", "from": "Stargard", "to": "Steelyard", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 12, "kind": "click", "from": "Steelyard", "to": "Tartu", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 13, "kind": "click", "from": "Tartu", "to": "Meistriliiga", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 14, "kind": "click", "from": "Meistriliiga", "to": "ETV+", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 21, "agent": {"choice": 20}}
+{"type": "step", "step": 15, "kind": "click", "from": "ETV+", "to": "FilmBox", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 10, "agent": {"choice": 8}}
+{"type": "step", "step": 16, "kind": "click", "from": "FilmBox", "to": "Film1", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 17, "kind": "click", "from": "Film1", "to": "Slam!TV", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 48, "agent": {"choice": 36}}
+{"type": "step", "step": 18, "kind": "click", "from": "Slam!TV", "to": "3sat", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 41, "agent": {"choice": 13}}
+{"type": "step", "step": 19, "kind": "click", "from": "3sat", "to": "Hr-fernsehen", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 20, "kind": "click", "from": "Hr-fernsehen", "to": "ZDFdokukanal", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 21, "kind": "click", "from": "ZDFdokukanal", "to": "RTLup", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 44, "agent": {"choice": 35}}
+{"type": "step", "step": 22, "kind": "click", "from": "RTLup", "to": "Hr-fernsehen", "dist_before": 8.0, "dist_after": 7.0, "revisit": true, "n_links": 41, "agent": {"choice": 23}}
+{"type": "step", "step": 23, "kind": "click", "from": "Hr-fernsehen", "to": "N-Joy", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 24, "kind": "click", "from": "N-Joy", "to": "Webcast", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 38, "agent": {"choice": 6}}
+{"type": "step", "step": 25, "kind": "click", "from": "Webcast", "to": "Phish", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 27, "agent": {"choice": 2}}
+{"type": "step", "step": 26, "kind": "click", "from": "Phish", "to": "Rogers", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 27, "kind": "click", "from": "Rogers", "to": "Rodgers", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 3, "agent": {"choice": 2}}
+{"type": "step", "step": 28, "kind": "click", "from": "Rodgers", "to": "Dryburgh", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 28, "agent": {"choice": 23}}
+{"type": "step", "step": 29, "kind": "click", "from": "Dryburgh", "to": "Monument", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 5, "agent": {"choice": 2}}
+{"type": "step", "step": 30, "kind": "click", "from": "Monument", "to": "Fountain", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "result", "split": "hard", "game_id": 93, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 6.0, "best_dist": 6.0, "best_dist_step": 30, "progress_moves": 8, "wall_time": 0.0, "path": ["Gajno", "Trzebicz", "Trzebie\u017c", "Zalesie", "Zalesie", "Zalesye", "Russia", "UNESCO-CEPES", "UNESCO", "Krak\u00f3w", "Stargard", "Steelyard", "Tartu", "Meistriliiga", "ETV+", "FilmBox", "Film1", "Slam!TV", "3sat", "Hr-fernsehen", "ZDFdokukanal", "RTLup", "Hr-fernsehen", "N-Joy", "Webcast", "Phish", "Rogers", "Rodgers", "Dryburgh", "Monument", "Fountain"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

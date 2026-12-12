@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 7, "start": "Bassilla", "target": "Kor\u010dula", "shortest_path_len": 3, "shortest_path": ["Bassilla", "Aquileia", "Croatia", "Kor\u010dula"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Bassilla", "to": "Aquileia", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 1, "agent": {"choice": 0}}
+{"type": "step", "step": 2, "kind": "click", "from": "Aquileia", "to": "Pienza", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 3, "kind": "click", "from": "Pienza", "to": "Italy", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 4, "kind": "click", "from": "Italy", "to": "Netherlands", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 5, "kind": "click", "from": "Netherlands", "to": "Russia", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 6, "kind": "click", "from": "Russia", "to": "Gabon", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 7, "kind": "click", "from": "Gabon", "to": "Cyprus", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 8, "kind": "click", "from": "Cyprus", "to": "Finland", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 9, "kind": "click", "from": "Finland", "to": "Azerbaijan", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 10, "kind": "click", "from": "Azerbaijan", "to": "Mali", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 11, "kind": "click", "from": "Mali", "to": "Belgium", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 12, "kind": "click", "from": "Belgium", "to": "Latin", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 13, "kind": "click", "from": "Latin", "to": "Jerome", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 14, "kind": "click", "from": "Jerome", "to": "Etiology", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 15, "kind": "click", "from": "Etiology", "to": "-logy", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 34, "agent": {"choice": 22}}
+{"type": "step", "step": 16, "kind": "click", "from": "-logy", "to": "Mammalogy", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 22, "agent": {"choice": 15}}
+{"type": "step", "step": 17, "kind": "click", "from": "Mammalogy", "to": "Ethology", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 18, "kind": "click", "from": "Ethology", "to": "Predation", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 19, "kind": "click", "from": "Predation", "to": "Lion", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 20, "kind": "click", "from": "Lion", "to": "Lyon", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 21, "kind": "click", "from": "Lyon", "to": "Arles", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 22, "kind": "click", "from": "Arles", "to": "Byzantium", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 23, "kind": "click", "from": "Byzantium", "to": "Smyrna", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 24, "kind": "click", "from": "Smyrna", "to": "Colossae", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 25, "kind": "click", "from": "Colossae", "to": "Sestos", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 26, "kind": "click", "from": "Sestos", "to": "Anazarbus", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 27, "kind": "click", "from": "Anazarbus", "to": "Zeleia", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 28, "kind": "click", "from": "Zeleia", "to": "\u00c7atalh\u00f6y\u00fck", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 29, "kind": "click", "from": "\u00c7atalh\u00f6y\u00fck", "to": "Harran", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 30, "kind": "click", "from": "Harran", "to": "Municipality", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "result", "split": "easy", "game_id": 7, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 2.0, "best_dist": 2.0, "best_dist_step": 1, "progress_moves": 2, "wall_time": 0.0, "path": ["Bassilla", "Aquileia", "Pienza", "Italy", "Netherlands", "Russia", "Gabon", "Cyprus", "Finland", "Azerbaijan", "Mali", "Belgium", "Latin", "Jerome", "Etiology", "-logy", "Mammalogy", "Ethology", "Predation", "Lion", "Lyon", "Arles", "Byzantium", "Smyrna", "Colossae", "Sestos", "Anazarbus", "Zeleia", "\u00c7atalh\u00f6y\u00fck", "Harran", "Municipality"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

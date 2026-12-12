@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 94, "start": "Shandiz", "target": "Nagnesna", "shortest_path_len": 6, "shortest_path": ["Shandiz", "Bakhsh", "Village", "Vesyegonsk", "Peno", "Zangogho", "Nagnesna"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Shandiz", "to": "Fariman", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 2, "kind": "click", "from": "Fariman", "to": "Karizmeh", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 3, "kind": "click", "from": "Karizmeh", "to": "Tufal", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 34, "agent": {"choice": 29}}
+{"type": "step", "step": 4, "kind": "click", "from": "Tufal", "to": "Jemran", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 34, "agent": {"choice": 27}}
+{"type": "step", "step": 5, "kind": "click", "from": "Jemran", "to": "Qalandarabad", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 34, "agent": {"choice": 14}}
+{"type": "step", "step": 6, "kind": "click", "from": "Qalandarabad", "to": "Kharv", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 7, "kind": "click", "from": "Kharv", "to": "Ahovan", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 8, "kind": "click", "from": "Ahovan", "to": "Rahimabad", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 9, "kind": "click", "from": "Rahimabad", "to": "Rahimabad", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 10, "kind": "click", "from": "Rahimabad", "to": "Rahimabad", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 11, "kind": "click", "from": "Rahimabad", "to": "Shirvan", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 12, "kind": "click", "from": "Shirvan", "to": "Armenia", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 24, "agent": {"choice": 20}}
+{"type": "step", "step": 13, "kind": "click", "from": "Armenia", "to": "Jordan", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 14, "kind": "click", "from": "Jordan", "to": "Gilead", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 15, "kind": "click", "from": "Gilead", "to": "Aridoamerica", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 16, "kind": "click", "from": "Aridoamerica", "to": "Caribbean", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 17, "kind": "click", "from": "Caribbean", "to": "Callaloo", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 18, "kind": "click", "from": "Callaloo", "to": "NPR", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 18, "agent": {"choice": 15}}
+{"type": "step", "step": 19, "kind": "click", "from": "NPR", "to": "Trademark", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 20, "kind": "click", "from": "Trademark", "to": "Emblem", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 47, "agent": {"choice": 28}}
+{"type": "step", "step": 21, "kind": "click", "from": "Emblem", "to": "Moral", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 38, "agent": {"choice": 20}}
+{"type": "step", "step": 22, "kind": "click", "from": "Moral", "to": "Peripeteia", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 23, "kind": "click", "from": "Peripeteia", "to": "Infidelity", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 24, "kind": "click", "from": "Infidelity", "to": "Engagement", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 25, "kind": "click", "from": "Engagement", "to": "Adultery", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 26, "kind": "click", "from": "Adultery", "to": "Stoning", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 27, "kind": "click", "from": "Stoning", "to": "Crucifixion", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 28, "kind": "click", "from": "Crucifixion", "to": "Irenaeus", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 29, "kind": "click", "from": "Irenaeus", "to": "Bonaventure", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 30, "kind": "click", "from": "Bonaventure", "to": "France", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "result", "split": "medium", "game_id": 94, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 2, "backtracks": 0, "max_visits": 3, "final_dist": 4.0, "best_dist": 4.0, "best_dist_step": 30, "progress_moves": 5, "wall_time": 0.0, "path": ["Shandiz", "Fariman", "Karizmeh", "Tufal", "Jemran", "Qalandarabad", "Kharv", "Ahovan", "Rahimabad", "Rahimabad", "Rahimabad", "Shirvan", "Armenia", "Jordan", "Gilead", "Aridoamerica", "Caribbean", "Callaloo", "NPR", "Trademark", "Emblem", "Moral", "Peripeteia", "Infidelity", "Engagement", "Adultery", "Stoning", "Crucifixion", "Irenaeus", "Bonaventure", "France"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

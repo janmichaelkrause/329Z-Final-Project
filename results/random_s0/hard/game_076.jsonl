@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 76, "start": "Megalocaria", "target": "Rojhuwas", "shortest_path_len": 8, "shortest_path": ["Megalocaria", "INaturalist", "Fungus", "Dumpling", "Khevsureti", "Gudani", "Gudiani", "Jatusana", "Rojhuwas"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Megalocaria", "to": "Eukaryote", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 13, "agent": {"choice": 8}}
+{"type": "step", "step": 2, "kind": "click", "from": "Eukaryote", "to": "Meiosis", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 3, "kind": "click", "from": "Meiosis", "to": "Fungus", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 4, "kind": "click", "from": "Fungus", "to": "Japan", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 5, "kind": "click", "from": "Japan", "to": "Anime", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 6, "kind": "click", "from": "Anime", "to": "NTSC", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 7, "kind": "click", "from": "NTSC", "to": "NBC", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 8, "kind": "click", "from": "NBC", "to": "Delaware", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 9, "kind": "click", "from": "Delaware", "to": "Ohio", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 10, "kind": "click", "from": "Ohio", "to": "Ursulines", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 11, "kind": "click", "from": "Ursulines", "to": "Dallas", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 12, "kind": "click", "from": "Dallas", "to": "Assassination", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 13, "kind": "click", "from": "Assassination", "to": "Euthanasia", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 14, "kind": "click", "from": "Euthanasia", "to": "Portugal", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 15, "kind": "click", "from": "Portugal", "to": "Iceland", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 16, "kind": "click", "from": "Iceland", "to": "Kazakhstan", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 17, "kind": "click", "from": "Kazakhstan", "to": "Hungary", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 18, "kind": "click", "from": "Hungary", "to": "Poland", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 19, "kind": "click", "from": "Poland", "to": "Albania", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 20, "kind": "click", "from": "Albania", "to": "Latvia", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 21, "kind": "click", "from": "Latvia", "to": "Switzerland", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 22, "kind": "click", "from": "Switzerland", "to": "Italy", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 23, "kind": "click", "from": "Italy", "to": "Romania", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 24, "kind": "click", "from": "Romania", "to": "Clothing", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 25, "kind": "click", "from": "Clothing", "to": "Dhoti", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 26, "kind": "click", "from": "Dhoti", "to": "Turban", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 27, "kind": "click", "from": "Turban", "to": "Wali", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 28, "kind": "click", "from": "Wali", "to": "Sonargaon", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 29, "kind": "click", "from": "Sonargaon", "to": "Saptagram", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 30, "kind": "click", "from": "Saptagram", "to": "Shankhanagar", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "result", "split": "hard", "game_id": 76, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 6.0, "best_dist": 6.0, "best_dist_step": 3, "progress_moves": 5, "wall_time": 0.0, "path": ["Megalocaria", "Eukaryote", "Meiosis", "Fungus", "Japan", "Anime", "NTSC", "NBC", "Delaware", "Ohio", "Ursulines", "Dallas", "Assassination", "Euthanasia", "Portugal", "Iceland", "Kazakhstan", "Hungary", "Poland", "Albania", "Latvia", "Switzerland", "Italy", "Romania", "Clothing", "Dhoti", "Turban", "Wali", "Sonargaon", "Saptagram", "Shankhanagar"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

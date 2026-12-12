@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 106, "start": "Tabahatan", "target": "Sumber", "shortest_path_len": 4, "shortest_path": ["Tabahatan", "Burzinqa", "Kebaya", "Cirebon", "Sumber"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Tabahatan", "to": "Miriai", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 2, "kind": "click", "from": "Miriai", "to": "Tibil", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 3, "kind": "click", "from": "Tibil", "to": "Burzinqa", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 4, "kind": "click", "from": "Burzinqa", "to": "Cheongsam", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 5, "kind": "click", "from": "Cheongsam", "to": "Pollera", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 6, "kind": "click", "from": "Pollera", "to": "Batik", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 7, "kind": "click", "from": "Batik", "to": "Kebaya", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 8, "kind": "click", "from": "Kebaya", "to": "Singapore", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 9, "kind": "click", "from": "Singapore", "to": "Lausanne", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 10, "kind": "click", "from": "Lausanne", "to": "Brussels", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 11, "kind": "click", "from": "Brussels", "to": "Prague", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 12, "kind": "click", "from": "Prague", "to": "Riga", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 13, "kind": "click", "from": "Riga", "to": "Lisbon", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 14, "kind": "click", "from": "Lisbon", "to": "Angola", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 15, "kind": "click", "from": "Angola", "to": "Andorra", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 16, "kind": "click", "from": "Andorra", "to": "Azerbaijan", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 17, "kind": "click", "from": "Azerbaijan", "to": "Belgium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 18, "kind": "click", "from": "Belgium", "to": "Chad", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 19, "kind": "click", "from": "Chad", "to": "Cameroon", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 20, "kind": "click", "from": "Cameroon", "to": "Anguilla", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 21, "kind": "click", "from": "Anguilla", "to": "Padang", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 22, "kind": "click", "from": "Padang", "to": "Samarinda", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 23, "kind": "click", "from": "Samarinda", "to": "Balikpapan", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 24, "kind": "click", "from": "Balikpapan", "to": "Japan", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 25, "kind": "click", "from": "Japan", "to": "Ramen", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 26, "kind": "click", "from": "Ramen", "to": "Minestrone", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 27, "kind": "click", "from": "Minestrone", "to": "Italy", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 28, "kind": "click", "from": "Italy", "to": "China", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 29, "kind": "click", "from": "China", "to": "Mahabharata", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 30, "kind": "click", "from": "Mahabharata", "to": "India", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "result", "split": "easy", "game_id": 106, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 6, "progress_moves": 3, "wall_time": 0.0, "path": ["Tabahatan", "Miriai", "Tibil", "Burzinqa", "Cheongsam", "Pollera", "Batik", "Kebaya", "Singapore", "Lausanne", "Brussels", "Prague", "Riga", "Lisbon", "Angola", "Andorra", "Azerbaijan", "Belgium", "Chad", "Cameroon", "Anguilla", "Padang", "Samarinda", "Balikpapan", "Japan", "Ramen", "Minestrone", "Italy", "China", "Mahabharata", "India"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

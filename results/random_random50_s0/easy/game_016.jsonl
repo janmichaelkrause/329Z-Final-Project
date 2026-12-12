@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 16, "start": "Fomento", "target": "Decretist", "shortest_path_len": 3, "shortest_path": ["Fomento", "Barrio", "Official", "Decretist"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Fomento", "to": "Trinidad", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 9, "agent": {"choice": 2}}
+{"type": "step", "step": 2, "kind": "click", "from": "Trinidad", "to": "Martinique", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 28, "agent": {"choice": 3}}
+{"type": "step", "step": 3, "kind": "click", "from": "Martinique", "to": "Puy-de-D\u00f4me", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 4, "kind": "click", "from": "Puy-de-D\u00f4me", "to": "Hautes-Pyr\u00e9n\u00e9es", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 5, "kind": "click", "from": "Hautes-Pyr\u00e9n\u00e9es", "to": "Bigorre", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 6, "kind": "click", "from": "Bigorre", "to": "N\u00e9bouzan", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 26, "agent": {"choice": 18}}
+{"type": "step", "step": 7, "kind": "click", "from": "N\u00e9bouzan", "to": "Quatre-Vall\u00e9es", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 20, "agent": {"choice": 12}}
+{"type": "step", "step": 8, "kind": "click", "from": "Quatre-Vall\u00e9es", "to": "N\u00e9bouzan", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 18, "agent": {"choice": 13}}
+{"type": "step", "step": 9, "kind": "click", "from": "N\u00e9bouzan", "to": "Mauvezin", "dist_before": 3.0, "dist_after": 5.0, "revisit": false, "n_links": 20, "agent": {"choice": 16}}
+{"type": "step", "step": 10, "kind": "click", "from": "Mauvezin", "to": "Mauvezin-sur-Gupie", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 4, "agent": {"choice": 3}}
+{"type": "step", "step": 11, "kind": "click", "from": "Mauvezin-sur-Gupie", "to": "Duras", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 12, "kind": "click", "from": "Duras", "to": "Duras", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 4, "agent": {"choice": 2}}
+{"type": "step", "step": 13, "kind": "click", "from": "Duras", "to": "D\u016fras", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 4, "agent": {"choice": 3}}
+{"type": "step", "step": 14, "kind": "click", "from": "D\u016fras", "to": "Surname", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 1, "agent": {"choice": 0}}
+{"type": "step", "step": 15, "kind": "click", "from": "Surname", "to": "Davies", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 16, "kind": "click", "from": "Davies", "to": "ArrDee", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 11, "agent": {"choice": 10}}
+{"type": "step", "step": 17, "kind": "click", "from": "ArrDee", "to": "Ardee", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 9, "agent": {"choice": 3}}
+{"type": "step", "step": 18, "kind": "click", "from": "Ardee", "to": "Termonfeckin", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 29, "agent": {"choice": 17}}
+{"type": "step", "step": 19, "kind": "click", "from": "Termonfeckin", "to": "Clogherhead", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 27, "agent": {"choice": 19}}
+{"type": "step", "step": 20, "kind": "click", "from": "Clogherhead", "to": "Greenore", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 23, "agent": {"choice": 7}}
+{"type": "step", "step": 21, "kind": "click", "from": "Greenore", "to": "Bristol", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 29, "agent": {"choice": 0}}
+{"type": "step", "step": 22, "kind": "click", "from": "Bristol", "to": "Chittening", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 23, "kind": "click", "from": "Chittening", "to": "Knowle", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 24, "kind": "click", "from": "Knowle", "to": "Knowle", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 25, "kind": "click", "from": "Knowle", "to": "Knowle", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 26, "kind": "click", "from": "Knowle", "to": "Knole", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 27, "kind": "click", "from": "Knole", "to": "Darenth", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 20, "agent": {"choice": 16}}
+{"type": "step", "step": 28, "kind": "click", "from": "Darenth", "to": "Kent", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 13, "agent": {"choice": 2}}
+{"type": "step", "step": 29, "kind": "click", "from": "Kent", "to": "Bexley", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 30, "kind": "click", "from": "Bexley", "to": "Shoreditch", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "result", "split": "easy", "game_id": 16, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 4, "backtracks": 0, "max_visits": 3, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 14, "progress_moves": 7, "wall_time": 0.0, "path": ["Fomento", "Trinidad", "Martinique", "Puy-de-D\u00f4me", "Hautes-Pyr\u00e9n\u00e9es", "Bigorre", "N\u00e9bouzan", "Quatre-Vall\u00e9es", "N\u00e9bouzan", "Mauvezin", "Mauvezin-sur-Gupie", "Duras", "Duras", "D\u016fras", "Surname", "Davies", "ArrDee", "Ardee", "Termonfeckin", "Clogherhead", "Greenore", "Bristol", "Chittening", "Knowle", "Knowle", "Knowle", "Knole", "Darenth", "Kent", "Bexley", "Shoreditch"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

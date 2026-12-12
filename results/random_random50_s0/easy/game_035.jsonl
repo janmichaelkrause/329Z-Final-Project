@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 35, "start": "Seraph", "target": "Antagonist", "shortest_path_len": 3, "shortest_path": ["Seraph", "Zabaniyah", "Asmodeus", "Antagonist"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Seraph", "to": "Kandy", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 2, "kind": "click", "from": "Kandy", "to": "Cholera", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 3, "kind": "click", "from": "Cholera", "to": "Schistosomiasis", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 4, "kind": "click", "from": "Schistosomiasis", "to": "Oncomelania", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 5, "kind": "click", "from": "Oncomelania", "to": "Caenogastropoda", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 19, "agent": {"choice": 7}}
+{"type": "step", "step": 6, "kind": "click", "from": "Caenogastropoda", "to": "Wentletrap", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 36, "agent": {"choice": 25}}
+{"type": "step", "step": 7, "kind": "click", "from": "Wentletrap", "to": "Janthina", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 33, "agent": {"choice": 14}}
+{"type": "step", "step": 8, "kind": "click", "from": "Janthina", "to": "Recluzia", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 17, "agent": {"choice": 14}}
+{"type": "step", "step": 9, "kind": "click", "from": "Recluzia", "to": "Wentletrap", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 10, "agent": {"choice": 3}}
+{"type": "step", "step": 10, "kind": "click", "from": "Wentletrap", "to": "Wikidata", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 33, "agent": {"choice": 21}}
+{"type": "step", "step": 11, "kind": "click", "from": "Wikidata", "to": "Wikimania", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 30, "agent": {"choice": 19}}
+{"type": "step", "step": 12, "kind": "click", "from": "Wikimania", "to": "QRpedia", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 13, "kind": "click", "from": "QRpedia", "to": "Monmouth", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 38, "agent": {"choice": 5}}
+{"type": "step", "step": 14, "kind": "click", "from": "Monmouth", "to": "BBC", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 15, "kind": "click", "from": "BBC", "to": "Deutschlandradio", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 16, "kind": "click", "from": "Deutschlandradio", "to": "Hr3", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 17, "kind": "click", "from": "Hr3", "to": "BR24", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 36, "agent": {"choice": 29}}
+{"type": "step", "step": 18, "kind": "click", "from": "BR24", "to": "Hr1", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 36, "agent": {"choice": 20}}
+{"type": "step", "step": 19, "kind": "click", "from": "Hr1", "to": "Rhine-Neckar", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 43, "agent": {"choice": 16}}
+{"type": "step", "step": 20, "kind": "click", "from": "Rhine-Neckar", "to": "W\u00fcrzburg", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 21, "kind": "click", "from": "W\u00fcrzburg", "to": "Kristallnacht", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 22, "kind": "click", "from": "Kristallnacht", "to": "Atonality", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 23, "kind": "click", "from": "Atonality", "to": "Stochastic", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 20, "agent": {"choice": 6}}
+{"type": "step", "step": 24, "kind": "click", "from": "Stochastic", "to": "Cryptography", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 19, "agent": {"choice": 11}}
+{"type": "step", "step": 25, "kind": "click", "from": "Cryptography", "to": "NUSH", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 26, "kind": "click", "from": "NUSH", "to": "Cryptocurrency", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 27, "kind": "click", "from": "Cryptocurrency", "to": "Safe", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 28, "kind": "click", "from": "Safe", "to": "Koku", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 34, "agent": {"choice": 22}}
+{"type": "step", "step": 29, "kind": "click", "from": "Koku", "to": "Notary", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 30, "kind": "click", "from": "Notary", "to": "Silver", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 43, "agent": {"choice": 12}}
+{"type": "result", "split": "easy", "game_id": 35, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 2, "progress_moves": 6, "wall_time": 0.0, "path": ["Seraph", "Kandy", "Cholera", "Schistosomiasis", "Oncomelania", "Caenogastropoda", "Wentletrap", "Janthina", "Recluzia", "Wentletrap", "Wikidata", "Wikimania", "QRpedia", "Monmouth", "BBC", "Deutschlandradio", "Hr3", "BR24", "Hr1", "Rhine-Neckar", "W\u00fcrzburg", "Kristallnacht", "Atonality", "Stochastic", "Cryptography", "NUSH", "Cryptocurrency", "Safe", "Koku", "Notary", "Silver"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 93, "start": "Ditopellina", "target": "Polychaete", "shortest_path_len": 3, "shortest_path": ["Ditopellina", "Eukaryote", "Parakaryon", "Polychaete"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Ditopellina", "to": "Eukaryote", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 9, "agent": {"choice": 7}}
+{"type": "step", "step": 2, "kind": "click", "from": "Eukaryote", "to": "Kaonashia", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 3, "kind": "click", "from": "Kaonashia", "to": "Cytokinesis", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 4, "kind": "click", "from": "Cytokinesis", "to": "Merriam-Webster", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 5, "kind": "click", "from": "Merriam-Webster", "to": "Geography", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 14, "agent": {"choice": 12}}
+{"type": "step", "step": 6, "kind": "click", "from": "Geography", "to": "Econometrics", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 7, "kind": "click", "from": "Econometrics", "to": "Mercantilism", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 20, "agent": {"choice": 4}}
+{"type": "step", "step": 8, "kind": "click", "from": "Mercantilism", "to": "Capitalism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 9, "kind": "click", "from": "Capitalism", "to": "Objectivism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 10, "kind": "click", "from": "Objectivism", "to": "Pornography", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 11, "kind": "click", "from": "Pornography", "to": "Heterosexuality", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 12, "kind": "click", "from": "Heterosexuality", "to": "M\u0101h\u016b", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 13, "kind": "click", "from": "M\u0101h\u016b", "to": "Gender", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 14, "kind": "click", "from": "Gender", "to": "Correlation", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 15, "kind": "click", "from": "Correlation", "to": "Outlier", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 43, "agent": {"choice": 22}}
+{"type": "step", "step": 16, "kind": "click", "from": "Outlier", "to": "MathWorld", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 13, "agent": {"choice": 10}}
+{"type": "step", "step": 17, "kind": "click", "from": "MathWorld", "to": "Stipulation", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 9, "agent": {"choice": 5}}
+{"type": "step", "step": 18, "kind": "click", "from": "Stipulation", "to": "Law", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 19, "kind": "click", "from": "Law", "to": "Culture", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 20, "kind": "click", "from": "Culture", "to": "Courage", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 21, "kind": "click", "from": "Courage", "to": "Prudence", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 22, "kind": "click", "from": "Prudence", "to": "Vagueness", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 23, "kind": "click", "from": "Vagueness", "to": "Givenness", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 24, "kind": "click", "from": "Givenness", "to": "Pragmatics", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 29, "agent": {"choice": 4}}
+{"type": "step", "step": 25, "kind": "click", "from": "Pragmatics", "to": "Cratylism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 26, "kind": "click", "from": "Cratylism", "to": "Dramatism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 36, "agent": {"choice": 30}}
+{"type": "step", "step": 27, "kind": "click", "from": "Dramatism", "to": "Metalanguage", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 28, "kind": "click", "from": "Metalanguage", "to": "Yacc", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 42, "agent": {"choice": 12}}
+{"type": "step", "step": 29, "kind": "click", "from": "Yacc", "to": "Env", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 30, "kind": "click", "from": "Env", "to": "Unix", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "result", "split": "easy", "game_id": 93, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 4.0, "best_dist": 2.0, "best_dist_step": 1, "progress_moves": 5, "wall_time": 0.0, "path": ["Ditopellina", "Eukaryote", "Kaonashia", "Cytokinesis", "Merriam-Webster", "Geography", "Econometrics", "Mercantilism", "Capitalism", "Objectivism", "Pornography", "Heterosexuality", "M\u0101h\u016b", "Gender", "Correlation", "Outlier", "MathWorld", "Stipulation", "Law", "Culture", "Courage", "Prudence", "Vagueness", "Givenness", "Pragmatics", "Cratylism", "Dramatism", "Metalanguage", "Yacc", "Env", "Unix"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

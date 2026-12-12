@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 68, "start": "KCAF-FM", "target": "Vernier", "shortest_path_len": 3, "shortest_path": ["KCAF-FM", "Watt", "Switzerland", "Vernier"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "KCAF-FM", "to": "KTKR", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 2, "kind": "click", "from": "KTKR", "to": "WXXM", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 3, "kind": "click", "from": "WXXM", "to": "WNDH", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 4, "kind": "click", "from": "WNDH", "to": "WWKZ", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 5, "kind": "click", "from": "WWKZ", "to": "WRBV", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 6, "kind": "click", "from": "WRBV", "to": "WRIT-FM", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 7, "kind": "click", "from": "WRIT-FM", "to": "WUSL", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 8, "kind": "click", "from": "WUSL", "to": "KRBB", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 9, "kind": "click", "from": "KRBB", "to": "KTRA-FM", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 10, "kind": "click", "from": "KTRA-FM", "to": "WBHP", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 11, "kind": "click", "from": "WBHP", "to": "WEUV", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 46, "agent": {"choice": 24}}
+{"type": "step", "step": 12, "kind": "click", "from": "WEUV", "to": "WTLM", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 13, "kind": "click", "from": "WTLM", "to": "WMZQ-FM", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 14, "kind": "click", "from": "WMZQ-FM", "to": "WKST-FM", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 15, "kind": "click", "from": "WKST-FM", "to": "WOLL", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 16, "kind": "click", "from": "WOLL", "to": "WJIP", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 17, "kind": "click", "from": "WJIP", "to": "WGVL", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 18, "kind": "click", "from": "WGVL", "to": "WOBB", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 19, "kind": "click", "from": "WOBB", "to": "WMMB", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 20, "kind": "click", "from": "WMMB", "to": "WBIG-FM", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 21, "kind": "click", "from": "WBIG-FM", "to": "WMXD", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 22, "kind": "click", "from": "WMXD", "to": "WWZD-FM", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 23, "kind": "click", "from": "WWZD-FM", "to": "WDMS", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 24, "kind": "click", "from": "WDMS", "to": "WMJW", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 25, "kind": "click", "from": "WMJW", "to": "Rosedale", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 26, "kind": "click", "from": "Rosedale", "to": "Rosedale", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 3, "agent": {"choice": 1}}
+{"type": "step", "step": 27, "kind": "click", "from": "Rosedale", "to": "Cheshunt", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 3, "agent": {"choice": 2}}
+{"type": "step", "step": 28, "kind": "click", "from": "Cheshunt", "to": "Aldenham", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 29, "kind": "click", "from": "Aldenham", "to": "Hexton", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 30, "kind": "click", "from": "Hexton", "to": "Watton-at-Stone", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "result", "split": "easy", "game_id": 68, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 0, "progress_moves": 2, "wall_time": 0.01, "path": ["KCAF-FM", "KTKR", "WXXM", "WNDH", "WWKZ", "WRBV", "WRIT-FM", "WUSL", "KRBB", "KTRA-FM", "WBHP", "WEUV", "WTLM", "WMZQ-FM", "WKST-FM", "WOLL", "WJIP", "WGVL", "WOBB", "WMMB", "WBIG-FM", "WMXD", "WWZD-FM", "WDMS", "WMJW", "Rosedale", "Rosedale", "Cheshunt", "Aldenham", "Hexton", "Watton-at-Stone"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

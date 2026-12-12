@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 100, "start": "Compassberg", "target": "Mafikizolo", "shortest_path_len": 4, "shortest_path": ["Compassberg", "Graaff-Reinet", "Potchefstroom", "Krugersdorp", "Mafikizolo"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Compassberg", "to": "Summit", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 4, "agent": {"choice": 1}}
+{"type": "step", "step": 2, "kind": "click", "from": "Summit", "to": "Geology", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 22, "agent": {"choice": 2}}
+{"type": "step", "step": 3, "kind": "click", "from": "Geology", "to": "Diagenesis", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 4, "kind": "click", "from": "Diagenesis", "to": "Kerogen", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 5, "kind": "click", "from": "Kerogen", "to": "Cyclopropenone", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 6, "kind": "click", "from": "Cyclopropenone", "to": "Acrolein", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 7, "kind": "click", "from": "Acrolein", "to": "LSD", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 8, "kind": "click", "from": "LSD", "to": "Perathiepin", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 9, "kind": "click", "from": "Perathiepin", "to": "Levobetaxolol", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 10, "kind": "click", "from": "Levobetaxolol", "to": "Dapiprazole", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 11, "kind": "click", "from": "Dapiprazole", "to": "Tadalafil", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 12, "kind": "click", "from": "Tadalafil", "to": "Cabergoline", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 13, "kind": "click", "from": "Cabergoline", "to": "Spiradoline", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 14, "kind": "click", "from": "Spiradoline", "to": "HU-336", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 15, "kind": "click", "from": "HU-336", "to": "5F-ADB", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 16, "kind": "click", "from": "5F-ADB", "to": "SDB-006", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 17, "kind": "click", "from": "SDB-006", "to": "JWH-161", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 18, "kind": "click", "from": "JWH-161", "to": "Oleoylethanolamide", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 19, "kind": "click", "from": "Oleoylethanolamide", "to": "O-2050", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 20, "kind": "click", "from": "O-2050", "to": "PX-2", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 21, "kind": "click", "from": "PX-2", "to": "AM-6545", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 22, "kind": "click", "from": "AM-6545", "to": "Palmitoylethanolamide", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 23, "kind": "click", "from": "Palmitoylethanolamide", "to": "MDA-19", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 24, "kind": "click", "from": "MDA-19", "to": "NM-2201", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 25, "kind": "click", "from": "NM-2201", "to": "ADB-CHMINACA", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 26, "kind": "click", "from": "ADB-CHMINACA", "to": "N-Arachidonylglycine", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 27, "kind": "click", "from": "N-Arachidonylglycine", "to": "LY-2183240", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 28, "kind": "click", "from": "LY-2183240", "to": "JWH-367", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 29, "kind": "click", "from": "JWH-367", "to": "Olorinab", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 30, "kind": "click", "from": "Olorinab", "to": "PSB-SB-487", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "result", "split": "easy", "game_id": 100, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 5.0, "best_dist": 4.0, "best_dist_step": 0, "progress_moves": 5, "wall_time": 0.01, "path": ["Compassberg", "Summit", "Geology", "Diagenesis", "Kerogen", "Cyclopropenone", "Acrolein", "LSD", "Perathiepin", "Levobetaxolol", "Dapiprazole", "Tadalafil", "Cabergoline", "Spiradoline", "HU-336", "5F-ADB", "SDB-006", "JWH-161", "Oleoylethanolamide", "O-2050", "PX-2", "AM-6545", "Palmitoylethanolamide", "MDA-19", "NM-2201", "ADB-CHMINACA", "N-Arachidonylglycine", "LY-2183240", "JWH-367", "Olorinab", "PSB-SB-487"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

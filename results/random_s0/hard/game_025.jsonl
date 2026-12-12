@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 25, "start": "Lygomusotima", "target": "Franjo", "shortest_path_len": 7, "shortest_path": ["Lygomusotima", "INaturalist", "Feces", "Deer", "Raon-aux-Bois", "Frain", "Frane", "Franjo"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Lygomusotima", "to": "Wikidata", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 12, "agent": {"choice": 9}}
+{"type": "step", "step": 2, "kind": "click", "from": "Wikidata", "to": "Wikisource", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 30, "agent": {"choice": 9}}
+{"type": "step", "step": 3, "kind": "click", "from": "Wikisource", "to": "MuPDF", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 4, "kind": "click", "from": "MuPDF", "to": "Booktrack", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 5, "kind": "click", "from": "Booktrack", "to": "SoftBook", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 39, "agent": {"choice": 24}}
+{"type": "step", "step": 6, "kind": "click", "from": "SoftBook", "to": "Smartphone", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 7, "kind": "click", "from": "Smartphone", "to": "Bali", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 8, "kind": "click", "from": "Bali", "to": "Ramayana", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 9, "kind": "click", "from": "Ramayana", "to": "Brazil", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 10, "kind": "click", "from": "Brazil", "to": "Pa\u00e7oca", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 11, "kind": "click", "from": "Pa\u00e7oca", "to": "Kahk", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 47, "agent": {"choice": 46}}
+{"type": "step", "step": 12, "kind": "click", "from": "Kahk", "to": "Mulukhiyah", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 13, "kind": "click", "from": "Mulukhiyah", "to": "Bean", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 14, "kind": "click", "from": "Bean", "to": "Myanmar", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 15, "kind": "click", "from": "Myanmar", "to": "Norway", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 16, "kind": "click", "from": "Norway", "to": "Copenhagen", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 17, "kind": "click", "from": "Copenhagen", "to": "Alicante", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 18, "kind": "click", "from": "Alicante", "to": "Sofia", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 19, "kind": "click", "from": "Sofia", "to": "Prague", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 20, "kind": "click", "from": "Prague", "to": "Belfast", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 21, "kind": "click", "from": "Belfast", "to": "Catalonia", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 22, "kind": "click", "from": "Catalonia", "to": "Castellan", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 23, "kind": "click", "from": "Castellan", "to": "Issoudun", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 24, "kind": "click", "from": "Issoudun", "to": "Badecon-le-Pin", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 25, "kind": "click", "from": "Badecon-le-Pin", "to": "Francillon", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 26, "kind": "click", "from": "Francillon", "to": "Saint-Chartier", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 27, "kind": "click", "from": "Saint-Chartier", "to": "Neuvy-Saint-S\u00e9pulchre", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 28, "kind": "click", "from": "Neuvy-Saint-S\u00e9pulchre", "to": "Villiers", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 29, "kind": "click", "from": "Villiers", "to": "Villiers-en-Bi\u00e8re", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 43, "agent": {"choice": 4}}
+{"type": "step", "step": 30, "kind": "click", "from": "Villiers-en-Bi\u00e8re", "to": "France", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "result", "split": "hard", "game_id": 25, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 5.0, "best_dist": 5.0, "best_dist_step": 9, "progress_moves": 3, "wall_time": 0.0, "path": ["Lygomusotima", "Wikidata", "Wikisource", "MuPDF", "Booktrack", "SoftBook", "Smartphone", "Bali", "Ramayana", "Brazil", "Pa\u00e7oca", "Kahk", "Mulukhiyah", "Bean", "Myanmar", "Norway", "Copenhagen", "Alicante", "Sofia", "Prague", "Belfast", "Catalonia", "Castellan", "Issoudun", "Badecon-le-Pin", "Francillon", "Saint-Chartier", "Neuvy-Saint-S\u00e9pulchre", "Villiers", "Villiers-en-Bi\u00e8re", "France"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

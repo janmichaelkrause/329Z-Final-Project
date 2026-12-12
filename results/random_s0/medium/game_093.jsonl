@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 93, "start": "Shinmachi", "target": "Neoeromene", "shortest_path_len": 6, "shortest_path": ["Shinmachi", "Osaka", "Honshu", "Brahmaeidae", "Pyraloidea", "Crambinae", "Neoeromene"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Shinmachi", "to": "Kabuki", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 18, "agent": {"choice": 1}}
+{"type": "step", "step": 2, "kind": "click", "from": "Kabuki", "to": "Samurai", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 3, "kind": "click", "from": "Samurai", "to": "Citizenship", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 4, "kind": "click", "from": "Citizenship", "to": "Guild", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 5, "kind": "click", "from": "Guild", "to": "Germany", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 6, "kind": "click", "from": "Germany", "to": "Iceland", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 7, "kind": "click", "from": "Iceland", "to": "Basketball", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 8, "kind": "click", "from": "Basketball", "to": "Greece", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 9, "kind": "click", "from": "Greece", "to": "Christianity", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 10, "kind": "click", "from": "Christianity", "to": "Gnosticism", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 11, "kind": "click", "from": "Gnosticism", "to": "Discordianism", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 12, "kind": "click", "from": "Discordianism", "to": "Goddess", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 13, "kind": "click", "from": "Goddess", "to": "Meditation", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 14, "kind": "click", "from": "Meditation", "to": "Karma", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 15, "kind": "click", "from": "Karma", "to": "Tantra", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 16, "kind": "click", "from": "Tantra", "to": "Hanuman", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 17, "kind": "click", "from": "Hanuman", "to": "Radha", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 18, "kind": "click", "from": "Radha", "to": "Aditi", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 19, "kind": "click", "from": "Aditi", "to": "Devaki", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 20, "kind": "click", "from": "Devaki", "to": "Mahabharata", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 21, "kind": "click", "from": "Mahabharata", "to": "Homer", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 22, "kind": "click", "from": "Homer", "to": "Cyprus", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 23, "kind": "click", "from": "Cyprus", "to": "Ghana", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 24, "kind": "click", "from": "Ghana", "to": "Bermuda", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 25, "kind": "click", "from": "Bermuda", "to": "Jamaica", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 26, "kind": "click", "from": "Jamaica", "to": "Liberia", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 27, "kind": "click", "from": "Liberia", "to": "Malta", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 28, "kind": "click", "from": "Malta", "to": "Jamaica", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 29, "kind": "click", "from": "Jamaica", "to": "Colombia", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 30, "kind": "click", "from": "Colombia", "to": "Rice", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "result", "split": "medium", "game_id": 93, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 5.0, "best_dist": 5.0, "best_dist_step": 3, "progress_moves": 1, "wall_time": 0.0, "path": ["Shinmachi", "Kabuki", "Samurai", "Citizenship", "Guild", "Germany", "Iceland", "Basketball", "Greece", "Christianity", "Gnosticism", "Discordianism", "Goddess", "Meditation", "Karma", "Tantra", "Hanuman", "Radha", "Aditi", "Devaki", "Mahabharata", "Homer", "Cyprus", "Ghana", "Bermuda", "Jamaica", "Liberia", "Malta", "Jamaica", "Colombia", "Rice"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

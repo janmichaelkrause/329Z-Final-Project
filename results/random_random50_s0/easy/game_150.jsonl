@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 150, "start": "Maisoncelle-et-Villers", "target": "Ghioroc", "shortest_path_len": 4, "shortest_path": ["Maisoncelle-et-Villers", "UTC+02:00", "Timi\u0219oara", "Curtici", "Ghioroc"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Maisoncelle-et-Villers", "to": "Aire", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 2, "kind": "click", "from": "Aire", "to": "Arve", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 5, "agent": {"choice": 2}}
+{"type": "step", "step": 3, "kind": "click", "from": "Arve", "to": "Saint-Gervais-les-Bains", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 24, "agent": {"choice": 20}}
+{"type": "step", "step": 4, "kind": "click", "from": "Saint-Gervais-les-Bains", "to": "Draillant", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 5, "kind": "click", "from": "Draillant", "to": "Dingy-Saint-Clair", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 6, "kind": "click", "from": "Dingy-Saint-Clair", "to": "Ville-la-Grand", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 7, "kind": "click", "from": "Ville-la-Grand", "to": "Bonnevaux", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 8, "kind": "click", "from": "Bonnevaux", "to": "Bonnevaux-le-Prieur\u00e9", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 9, "kind": "click", "from": "Bonnevaux-le-Prieur\u00e9", "to": "UTC+01:00", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 6, "agent": {"choice": 1}}
+{"type": "step", "step": 10, "kind": "click", "from": "UTC+01:00", "to": "Nord-Ubangi", "dist_before": 3.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 11, "kind": "click", "from": "Nord-Ubangi", "to": "Kwango", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 17, "agent": {"choice": 16}}
+{"type": "step", "step": 12, "kind": "click", "from": "Kwango", "to": "Haut-Lomami", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 17, "agent": {"choice": 8}}
+{"type": "step", "step": 13, "kind": "click", "from": "Haut-Lomami", "to": "Namesake", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 16, "agent": {"choice": 3}}
+{"type": "step", "step": 14, "kind": "click", "from": "Namesake", "to": "Pseudonym", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 46, "agent": {"choice": 3}}
+{"type": "step", "step": 15, "kind": "click", "from": "Pseudonym", "to": "Anagram", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 16, "kind": "click", "from": "Anagram", "to": "Jumble", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 17, "kind": "click", "from": "Jumble", "to": "Homophone", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 31, "agent": {"choice": 2}}
+{"type": "step", "step": 18, "kind": "click", "from": "Homophone", "to": "Melody", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 19, "kind": "click", "from": "Melody", "to": "Balungan", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 33, "agent": {"choice": 29}}
+{"type": "step", "step": 20, "kind": "click", "from": "Balungan", "to": "Keplok", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 43, "agent": {"choice": 31}}
+{"type": "step", "step": 21, "kind": "click", "from": "Keplok", "to": "Suling", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 35, "agent": {"choice": 9}}
+{"type": "step", "step": 22, "kind": "click", "from": "Suling", "to": "Karinding", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 23, "kind": "click", "from": "Karinding", "to": "Kempul", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 24, "kind": "click", "from": "Kempul", "to": "Genggong", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 25, "kind": "click", "from": "Genggong", "to": "Gend\u00e8r", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 26, "kind": "click", "from": "Gend\u00e8r", "to": "Calung", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 27, "kind": "click", "from": "Calung", "to": "Gerong", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 28, "kind": "click", "from": "Gerong", "to": "Kacapi", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 38, "agent": {"choice": 7}}
+{"type": "step", "step": 29, "kind": "click", "from": "Kacapi", "to": "Khim", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 30, "kind": "click", "from": "Khim", "to": "Guqin", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "result", "split": "easy", "game_id": 150, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 9, "progress_moves": 5, "wall_time": 0.0, "path": ["Maisoncelle-et-Villers", "Aire", "Arve", "Saint-Gervais-les-Bains", "Draillant", "Dingy-Saint-Clair", "Ville-la-Grand", "Bonnevaux", "Bonnevaux-le-Prieur\u00e9", "UTC+01:00", "Nord-Ubangi", "Kwango", "Haut-Lomami", "Namesake", "Pseudonym", "Anagram", "Jumble", "Homophone", "Melody", "Balungan", "Keplok", "Suling", "Karinding", "Kempul", "Genggong", "Gend\u00e8r", "Calung", "Gerong", "Kacapi", "Khim", "Guqin"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

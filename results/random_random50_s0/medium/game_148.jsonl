@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 148, "start": "Oosternieland", "target": "Atrephes", "shortest_path_len": 6, "shortest_path": ["Oosternieland", "Village", "Hainan", "Butterfly", "Noctuoidea", "Acronictinae", "Atrephes"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Oosternieland", "to": "Onderwierum", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 45, "agent": {"choice": 43}}
+{"type": "step", "step": 2, "kind": "click", "from": "Onderwierum", "to": "Pieterburen", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 43, "agent": {"choice": 21}}
+{"type": "step", "step": 3, "kind": "click", "from": "Pieterburen", "to": "Onderdendam", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 46, "agent": {"choice": 36}}
+{"type": "step", "step": 4, "kind": "click", "from": "Onderdendam", "to": "Ulrum", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 43, "agent": {"choice": 18}}
+{"type": "step", "step": 5, "kind": "click", "from": "Ulrum", "to": "Bethlehem", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 43, "agent": {"choice": 0}}
+{"type": "step", "step": 6, "kind": "click", "from": "Bethlehem", "to": "Lahamu", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 7, "kind": "click", "from": "Lahamu", "to": "Sukkal", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 8, "kind": "click", "from": "Sukkal", "to": "Shuwala", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 9, "kind": "click", "from": "Shuwala", "to": "Nikkal", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 10, "kind": "click", "from": "Nikkal", "to": "Samnuha", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 11, "kind": "click", "from": "Samnuha", "to": "Kumarbi", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 10, "agent": {"choice": 6}}
+{"type": "step", "step": 12, "kind": "click", "from": "Kumarbi", "to": "Alalu", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 13, "kind": "click", "from": "Alalu", "to": "Pi\u0161ai\u0161ap\u1e2bi", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 14, "kind": "click", "from": "Pi\u0161ai\u0161ap\u1e2bi", "to": "Pinikir", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 15, "kind": "click", "from": "Pinikir", "to": "Untash-Napirisha", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 16, "kind": "click", "from": "Untash-Napirisha", "to": "Melem-ana", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 17, "kind": "click", "from": "Melem-ana", "to": "Piye", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 18, "kind": "click", "from": "Piye", "to": "Sekhemkhet", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 19, "kind": "click", "from": "Sekhemkhet", "to": "Nekauba", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 20, "kind": "click", "from": "Nekauba", "to": "Tutankhamun", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 21, "kind": "click", "from": "Tutankhamun", "to": "Hor-Aha", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 22, "kind": "click", "from": "Hor-Aha", "to": "Ea-mukin-zeri", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 23, "kind": "click", "from": "Ea-mukin-zeri", "to": "Esarhaddon", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 24, "kind": "click", "from": "Esarhaddon", "to": "Sinsharishkun", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 25, "kind": "click", "from": "Sinsharishkun", "to": "Dynasty", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 26, "kind": "click", "from": "Dynasty", "to": "Djibouti", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 27, "kind": "click", "from": "Djibouti", "to": "Australia", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 28, "kind": "click", "from": "Australia", "to": "Cameroon", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 29, "kind": "click", "from": "Cameroon", "to": "Afghanistan", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 30, "kind": "click", "from": "Afghanistan", "to": "Gurjar", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "result", "split": "medium", "game_id": 148, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 5.0, "best_dist": 4.0, "best_dist_step": 28, "progress_moves": 5, "wall_time": 0.0, "path": ["Oosternieland", "Onderwierum", "Pieterburen", "Onderdendam", "Ulrum", "Bethlehem", "Lahamu", "Sukkal", "Shuwala", "Nikkal", "Samnuha", "Kumarbi", "Alalu", "Pi\u0161ai\u0161ap\u1e2bi", "Pinikir", "Untash-Napirisha", "Melem-ana", "Piye", "Sekhemkhet", "Nekauba", "Tutankhamun", "Hor-Aha", "Ea-mukin-zeri", "Esarhaddon", "Sinsharishkun", "Dynasty", "Djibouti", "Australia", "Cameroon", "Afghanistan", "Gurjar"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

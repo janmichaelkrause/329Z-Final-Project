@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 135, "start": "Paluchy", "target": "Inuoumono", "shortest_path_len": 4, "shortest_path": ["Paluchy", "Poland", "Vanuatu", "Yumi", "Inuoumono"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Paluchy", "to": "Sieniawa", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 12, "agent": {"choice": 3}}
+{"type": "step", "step": 2, "kind": "click", "from": "Sieniawa", "to": "Przemy\u015bl", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 15, "agent": {"choice": 3}}
+{"type": "step", "step": 3, "kind": "click", "from": "Przemy\u015bl", "to": "Christianity", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 4, "kind": "click", "from": "Christianity", "to": "Anglicanism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 5, "kind": "click", "from": "Anglicanism", "to": "Confucianism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 6, "kind": "click", "from": "Confucianism", "to": "Meditation", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 7, "kind": "click", "from": "Meditation", "to": "Metaphysics", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 8, "kind": "click", "from": "Metaphysics", "to": "Baseball", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 9, "kind": "click", "from": "Baseball", "to": "Badminton", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 10, "kind": "click", "from": "Badminton", "to": "Dressage", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 11, "kind": "click", "from": "Dressage", "to": "Pato", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 12, "kind": "click", "from": "Pato", "to": "Bandy", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 13, "kind": "click", "from": "Bandy", "to": "Switzerland", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 14, "kind": "click", "from": "Switzerland", "to": "Cyprus", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 15, "kind": "click", "from": "Cyprus", "to": "Morocco", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 16, "kind": "click", "from": "Morocco", "to": "Indonesia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 17, "kind": "click", "from": "Indonesia", "to": "Palau", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 18, "kind": "click", "from": "Palau", "to": "Samoa", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 19, "kind": "click", "from": "Samoa", "to": "Netball", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 20, "kind": "click", "from": "Netball", "to": "Kickboxing", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 21, "kind": "click", "from": "Kickboxing", "to": "Knockout", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 22, "kind": "click", "from": "Knockout", "to": "BoxRec", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 29, "agent": {"choice": 16}}
+{"type": "step", "step": 23, "kind": "click", "from": "BoxRec", "to": "Slipping", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 14, "agent": {"choice": 12}}
+{"type": "step", "step": 24, "kind": "click", "from": "Slipping", "to": "BoxRec", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 10, "agent": {"choice": 4}}
+{"type": "step", "step": 25, "kind": "click", "from": "BoxRec", "to": "Encyclopedia", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 14, "agent": {"choice": 1}}
+{"type": "step", "step": 26, "kind": "click", "from": "Encyclopedia", "to": "Information", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 27, "kind": "click", "from": "Information", "to": "Anthropology", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 28, "kind": "click", "from": "Anthropology", "to": "Oldowan", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 29, "kind": "click", "from": "Oldowan", "to": "Menhir", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 30, "kind": "click", "from": "Menhir", "to": "Arrow", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "result", "split": "easy", "game_id": 135, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 2.0, "best_dist": 2.0, "best_dist_step": 10, "progress_moves": 4, "wall_time": 0.0, "path": ["Paluchy", "Sieniawa", "Przemy\u015bl", "Christianity", "Anglicanism", "Confucianism", "Meditation", "Metaphysics", "Baseball", "Badminton", "Dressage", "Pato", "Bandy", "Switzerland", "Cyprus", "Morocco", "Indonesia", "Palau", "Samoa", "Netball", "Kickboxing", "Knockout", "BoxRec", "Slipping", "BoxRec", "Encyclopedia", "Information", "Anthropology", "Oldowan", "Menhir", "Arrow"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

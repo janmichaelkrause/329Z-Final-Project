@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 66, "start": "Rafi\u2013Mecartin", "target": "Bellefontaine", "shortest_path_len": 3, "shortest_path": ["Rafi\u2013Mecartin", "Jayasurya", "Cincinnati", "Bellefontaine"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Rafi\u2013Mecartin", "to": "Actor", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 20, "agent": {"choice": 13}}
+{"type": "step", "step": 2, "kind": "click", "from": "Actor", "to": "Orchestration", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 3, "kind": "click", "from": "Orchestration", "to": "Octave", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 4, "kind": "click", "from": "Octave", "to": "Unison", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 30, "agent": {"choice": 12}}
+{"type": "step", "step": 5, "kind": "click", "from": "Unison", "to": "Pseudo-octave", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 35, "agent": {"choice": 14}}
+{"type": "step", "step": 6, "kind": "click", "from": "Pseudo-octave", "to": "Semitone", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 28, "agent": {"choice": 12}}
+{"type": "step", "step": 7, "kind": "click", "from": "Semitone", "to": "Mediant", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 36, "agent": {"choice": 15}}
+{"type": "step", "step": 8, "kind": "click", "from": "Mediant", "to": "Terzschritt", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 8, "agent": {"choice": 7}}
+{"type": "step", "step": 9, "kind": "click", "from": "Terzschritt", "to": "Supertonic", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 6, "agent": {"choice": 3}}
+{"type": "step", "step": 10, "kind": "click", "from": "Supertonic", "to": "Subtonic", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 6, "agent": {"choice": 4}}
+{"type": "step", "step": 11, "kind": "click", "from": "Subtonic", "to": "Music", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 9, "agent": {"choice": 1}}
+{"type": "step", "step": 12, "kind": "click", "from": "Music", "to": "Bali", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 13, "kind": "click", "from": "Bali", "to": "Volcano", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 14, "kind": "click", "from": "Volcano", "to": "Caldera", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 15, "kind": "click", "from": "Caldera", "to": "Oligocene", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 16, "kind": "click", "from": "Oligocene", "to": "Silurian", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 17, "kind": "click", "from": "Silurian", "to": "Pliocene", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 18, "kind": "click", "from": "Pliocene", "to": "Oxygen", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 19, "kind": "click", "from": "Oxygen", "to": "Americium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 20, "kind": "click", "from": "Americium", "to": "Electronegativity", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 21, "kind": "click", "from": "Electronegativity", "to": "Lanthanum", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 22, "kind": "click", "from": "Lanthanum", "to": "Antimony", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 23, "kind": "click", "from": "Antimony", "to": "Fermium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 24, "kind": "click", "from": "Fermium", "to": "Gold", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 25, "kind": "click", "from": "Gold", "to": "Anxiolytic", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 26, "kind": "click", "from": "Anxiolytic", "to": "Depressant", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 27, "kind": "click", "from": "Depressant", "to": "Vaccine", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 28, "kind": "click", "from": "Vaccine", "to": "Rubella", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 29, "kind": "click", "from": "Rubella", "to": "London", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 30, "kind": "click", "from": "London", "to": "Brussels", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "result", "split": "easy", "game_id": 66, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 24, "progress_moves": 5, "wall_time": 0.0, "path": ["Rafi\u2013Mecartin", "Actor", "Orchestration", "Octave", "Unison", "Pseudo-octave", "Semitone", "Mediant", "Terzschritt", "Supertonic", "Subtonic", "Music", "Bali", "Volcano", "Caldera", "Oligocene", "Silurian", "Pliocene", "Oxygen", "Americium", "Electronegativity", "Lanthanum", "Antimony", "Fermium", "Gold", "Anxiolytic", "Depressant", "Vaccine", "Rubella", "London", "Brussels"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 83, "start": "Sejida", "target": "Dhusha", "shortest_path_len": 8, "shortest_path": ["Sejida", "Wikidata", "Siri", "Kannada", "Mudgal", "Piklihal", "Tekkalakote", "Jogimara", "Dhusha"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Sejida", "to": "Animal", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 24, "agent": {"choice": 15}}
+{"type": "step", "step": 2, "kind": "click", "from": "Animal", "to": "Prion", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 3, "kind": "click", "from": "Prion", "to": "Nyala", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 4, "kind": "click", "from": "Nyala", "to": "Mouflon", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 5, "kind": "click", "from": "Mouflon", "to": "Wildebeest", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 6, "kind": "click", "from": "Wildebeest", "to": "Ungulate", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 7, "kind": "click", "from": "Ungulate", "to": "Krill", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 8, "kind": "click", "from": "Krill", "to": "Echinoderm", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 9, "kind": "click", "from": "Echinoderm", "to": "Life", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 10, "kind": "click", "from": "Life", "to": "Ethylene", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 11, "kind": "click", "from": "Ethylene", "to": "Buckminsterfullerene", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 12, "kind": "click", "from": "Buckminsterfullerene", "to": "Ethylene", "dist_before": 7.0, "dist_after": 7.0, "revisit": true, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 13, "kind": "click", "from": "Ethylene", "to": "China", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 14, "kind": "click", "from": "China", "to": "Colombia", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 15, "kind": "click", "from": "Colombia", "to": "Haiti", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 16, "kind": "click", "from": "Haiti", "to": "Bulgaria", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 17, "kind": "click", "from": "Bulgaria", "to": "Cyprus", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 18, "kind": "click", "from": "Cyprus", "to": "Brunei", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 19, "kind": "click", "from": "Brunei", "to": "Algeria", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 20, "kind": "click", "from": "Algeria", "to": "Guinea-Bissau", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 21, "kind": "click", "from": "Guinea-Bissau", "to": "Lesotho", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 22, "kind": "click", "from": "Lesotho", "to": "India", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 23, "kind": "click", "from": "India", "to": "Shiva", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 24, "kind": "click", "from": "Shiva", "to": "Mohenjo-daro", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 25, "kind": "click", "from": "Mohenjo-daro", "to": "Jognakhera", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 26, "kind": "click", "from": "Jognakhera", "to": "Pakistan", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 27, "kind": "click", "from": "Pakistan", "to": "Siddi", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 28, "kind": "click", "from": "Siddi", "to": "Yellapur", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 29, "kind": "click", "from": "Yellapur", "to": "Idagunji", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 23, "agent": {"choice": 10}}
+{"type": "step", "step": 30, "kind": "click", "from": "Idagunji", "to": "Bhatkal", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 22, "agent": {"choice": 8}}
+{"type": "result", "split": "hard", "game_id": 83, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 6.0, "best_dist": 6.0, "best_dist_step": 22, "progress_moves": 3, "wall_time": 0.0, "path": ["Sejida", "Animal", "Prion", "Nyala", "Mouflon", "Wildebeest", "Ungulate", "Krill", "Echinoderm", "Life", "Ethylene", "Buckminsterfullerene", "Ethylene", "China", "Colombia", "Haiti", "Bulgaria", "Cyprus", "Brunei", "Algeria", "Guinea-Bissau", "Lesotho", "India", "Shiva", "Mohenjo-daro", "Jognakhera", "Pakistan", "Siddi", "Yellapur", "Idagunji", "Bhatkal"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

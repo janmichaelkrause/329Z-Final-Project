@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 139, "start": "Mononkul", "target": "Deltochilini", "shortest_path_len": 6, "shortest_path": ["Mononkul", "Spotify", "WatchOS", "Colombia", "Beetle", "Scarabaeinae", "Deltochilini"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Mononkul", "to": "ITunes", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 2, "kind": "click", "from": "ITunes", "to": "Pageflakes", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 3, "kind": "click", "from": "Pageflakes", "to": "Screenlets", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 4, "kind": "click", "from": "Screenlets", "to": "HTML", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 16, "agent": {"choice": 1}}
+{"type": "step", "step": 5, "kind": "click", "from": "HTML", "to": "ICab", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 6, "kind": "click", "from": "ICab", "to": "SlimBrowser", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 7, "kind": "click", "from": "SlimBrowser", "to": "Ungoogled-chromium", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 8, "kind": "click", "from": "Ungoogled-chromium", "to": "Ghostzilla", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 9, "kind": "click", "from": "Ghostzilla", "to": "Galeon", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 10, "kind": "click", "from": "Galeon", "to": "TkWWW", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 11, "kind": "click", "from": "TkWWW", "to": "Synchronet", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 12, "kind": "click", "from": "Synchronet", "to": "Boardwatch", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 30, "agent": {"choice": 26}}
+{"type": "step", "step": 13, "kind": "click", "from": "Boardwatch", "to": "FidoNet", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 7, "agent": {"choice": 0}}
+{"type": "step", "step": 14, "kind": "click", "from": "FidoNet", "to": "Telnet", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 15, "kind": "click", "from": "Telnet", "to": "Telenet", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 34, "agent": {"choice": 21}}
+{"type": "step", "step": 16, "kind": "click", "from": "Telenet", "to": "Flickr", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 17, "kind": "click", "from": "Flickr", "to": "HuffPost", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 18, "kind": "click", "from": "HuffPost", "to": "EXmas", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 37, "agent": {"choice": 36}}
+{"type": "step", "step": 19, "kind": "click", "from": "EXmas", "to": "HuffPost", "dist_before": 6.0, "dist_after": 5.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 20, "kind": "click", "from": "HuffPost", "to": "Politico", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 37, "agent": {"choice": 20}}
+{"type": "step", "step": 21, "kind": "click", "from": "Politico", "to": "Haaretz", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 37, "agent": {"choice": 5}}
+{"type": "step", "step": 22, "kind": "click", "from": "Haaretz", "to": "HaBoker", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 26, "agent": {"choice": 21}}
+{"type": "step", "step": 23, "kind": "click", "from": "HaBoker", "to": "Hadashot", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 15, "agent": {"choice": 12}}
+{"type": "step", "step": 24, "kind": "click", "from": "Hadashot", "to": "HaTzofe", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 13, "agent": {"choice": 1}}
+{"type": "step", "step": 25, "kind": "click", "from": "HaTzofe", "to": "Nationalism", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 16, "agent": {"choice": 1}}
+{"type": "step", "step": 26, "kind": "click", "from": "Nationalism", "to": "Feminism", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 27, "kind": "click", "from": "Feminism", "to": "Supremacism", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 28, "kind": "click", "from": "Supremacism", "to": "Ikiza", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 29, "kind": "click", "from": "Ikiza", "to": "Martyazo", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 46, "agent": {"choice": 24}}
+{"type": "step", "step": 30, "kind": "click", "from": "Martyazo", "to": "Burundi", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 14, "agent": {"choice": 10}}
+{"type": "result", "split": "medium", "game_id": 139, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 4.0, "best_dist_step": 30, "progress_moves": 8, "wall_time": 0.0, "path": ["Mononkul", "ITunes", "Pageflakes", "Screenlets", "HTML", "ICab", "SlimBrowser", "Ungoogled-chromium", "Ghostzilla", "Galeon", "TkWWW", "Synchronet", "Boardwatch", "FidoNet", "Telnet", "Telenet", "Flickr", "HuffPost", "EXmas", "HuffPost", "Politico", "Haaretz", "HaBoker", "Hadashot", "HaTzofe", "Nationalism", "Feminism", "Supremacism", "Ikiza", "Martyazo", "Burundi"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

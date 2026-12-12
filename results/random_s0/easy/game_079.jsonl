@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 79, "start": "Crexell", "target": "Moon", "shortest_path_len": 3, "shortest_path": ["Crexell", "Argentina", "Inti", "Moon"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Crexell", "to": "Argentina", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 3, "agent": {"choice": 1}}
+{"type": "step", "step": 2, "kind": "click", "from": "Argentina", "to": "Grape", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 3, "kind": "click", "from": "Grape", "to": "Carbohydrate", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 4, "kind": "click", "from": "Carbohydrate", "to": "Sulfate", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 5, "kind": "click", "from": "Sulfate", "to": "Copper", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 6, "kind": "click", "from": "Copper", "to": "Molybdenum", "dist_before": 2.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 7, "kind": "click", "from": "Molybdenum", "to": "Erbium", "dist_before": 1.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 8, "kind": "click", "from": "Erbium", "to": "Bromine", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 9, "kind": "click", "from": "Bromine", "to": "Chlorine", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 10, "kind": "click", "from": "Chlorine", "to": "Anode", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 11, "kind": "click", "from": "Anode", "to": "Electrolysis", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 21, "agent": {"choice": 11}}
+{"type": "step", "step": 12, "kind": "click", "from": "Electrolysis", "to": "Optics", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 13, "kind": "click", "from": "Optics", "to": "Electromagnetism", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 14, "kind": "click", "from": "Electromagnetism", "to": "Atom", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 15, "kind": "click", "from": "Atom", "to": "Electronvolt", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 16, "kind": "click", "from": "Electronvolt", "to": "Ohm", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 17, "kind": "click", "from": "Ohm", "to": "Admittance", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 41, "agent": {"choice": 34}}
+{"type": "step", "step": 18, "kind": "click", "from": "Admittance", "to": "Inductor", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 3, "agent": {"choice": 0}}
+{"type": "step", "step": 19, "kind": "click", "from": "Inductor", "to": "Ampere", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 20, "kind": "click", "from": "Ampere", "to": "Electronvolt", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 42, "agent": {"choice": 7}}
+{"type": "step", "step": 21, "kind": "click", "from": "Electronvolt", "to": "Energy", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 22, "kind": "click", "from": "Energy", "to": "Frequency", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 23, "kind": "click", "from": "Frequency", "to": "Ultraviolet", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 24, "kind": "click", "from": "Ultraviolet", "to": "Satellite", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 25, "kind": "click", "from": "Satellite", "to": "Germany", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 26, "kind": "click", "from": "Germany", "to": "Hamburg", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 27, "kind": "click", "from": "Hamburg", "to": "Assyria", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 28, "kind": "click", "from": "Assyria", "to": "Herodotus", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 29, "kind": "click", "from": "Herodotus", "to": "Batumi", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 30, "kind": "click", "from": "Batumi", "to": "Cyprus", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "result", "split": "easy", "game_id": 79, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 2.0, "best_dist": 1.0, "best_dist_step": 6, "progress_moves": 3, "wall_time": 0.0, "path": ["Crexell", "Argentina", "Grape", "Carbohydrate", "Sulfate", "Copper", "Molybdenum", "Erbium", "Bromine", "Chlorine", "Anode", "Electrolysis", "Optics", "Electromagnetism", "Atom", "Electronvolt", "Ohm", "Admittance", "Inductor", "Ampere", "Electronvolt", "Energy", "Frequency", "Ultraviolet", "Satellite", "Germany", "Hamburg", "Assyria", "Herodotus", "Batumi", "Cyprus"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

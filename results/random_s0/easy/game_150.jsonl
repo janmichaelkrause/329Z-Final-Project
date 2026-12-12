@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 150, "start": "Maisoncelle-et-Villers", "target": "Ghioroc", "shortest_path_len": 4, "shortest_path": ["Maisoncelle-et-Villers", "UTC+02:00", "Timi\u0219oara", "Curtici", "Ghioroc"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Maisoncelle-et-Villers", "to": "Autrecourt-et-Pourron", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 2, "kind": "click", "from": "Autrecourt-et-Pourron", "to": "France", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 3, "kind": "click", "from": "France", "to": "Kosovo", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 4, "kind": "click", "from": "Kosovo", "to": "Serbia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 5, "kind": "click", "from": "Serbia", "to": "Monaco", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 6, "kind": "click", "from": "Monaco", "to": "Czechoslovakia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 7, "kind": "click", "from": "Czechoslovakia", "to": "Poland", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 8, "kind": "click", "from": "Poland", "to": "Gibraltar", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 9, "kind": "click", "from": "Gibraltar", "to": "Belgrade", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 10, "kind": "click", "from": "Belgrade", "to": "\u017dabalj", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 11, "kind": "click", "from": "\u017dabalj", "to": "Priboj", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 12, "kind": "click", "from": "Priboj", "to": "Belgrade", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 13, "kind": "click", "from": "Belgrade", "to": "Kova\u010dica", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 14, "kind": "click", "from": "Kova\u010dica", "to": "Aran\u0111elovac", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 15, "kind": "click", "from": "Aran\u0111elovac", "to": "Kikinda", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 16, "kind": "click", "from": "Kikinda", "to": "Sombor", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 17, "kind": "click", "from": "Sombor", "to": "Kikinda", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 18, "kind": "click", "from": "Kikinda", "to": "Vra\u010dar", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 19, "kind": "click", "from": "Vra\u010dar", "to": "Grocka", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 20, "kind": "click", "from": "Grocka", "to": "Zvezdara", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 21, "kind": "click", "from": "Zvezdara", "to": "Subotica", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 22, "kind": "click", "from": "Subotica", "to": "\u017dabalj", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 23, "kind": "click", "from": "\u017dabalj", "to": "Apatin", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 24, "kind": "click", "from": "Apatin", "to": "Vojvodina", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 25, "kind": "click", "from": "Vojvodina", "to": "Zvezdara", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 26, "kind": "click", "from": "Zvezdara", "to": "\u0160abac", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 27, "kind": "click", "from": "\u0160abac", "to": "Kragujevac", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 28, "kind": "click", "from": "Kragujevac", "to": "Priboj", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 29, "kind": "click", "from": "Priboj", "to": "Kova\u010dica", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 30, "kind": "click", "from": "Kova\u010dica", "to": "Od\u017eaci", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "result", "split": "easy", "game_id": 150, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 6, "backtracks": 0, "max_visits": 2, "final_dist": 2.0, "best_dist": 2.0, "best_dist_step": 9, "progress_moves": 3, "wall_time": 0.0, "path": ["Maisoncelle-et-Villers", "Autrecourt-et-Pourron", "France", "Kosovo", "Serbia", "Monaco", "Czechoslovakia", "Poland", "Gibraltar", "Belgrade", "\u017dabalj", "Priboj", "Belgrade", "Kova\u010dica", "Aran\u0111elovac", "Kikinda", "Sombor", "Kikinda", "Vra\u010dar", "Grocka", "Zvezdara", "Subotica", "\u017dabalj", "Apatin", "Vojvodina", "Zvezdara", "\u0160abac", "Kragujevac", "Priboj", "Kova\u010dica", "Od\u017eaci"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

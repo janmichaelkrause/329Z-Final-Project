@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 149, "start": "858", "target": "Gloiodon", "shortest_path_len": 6, "shortest_path": ["858", "Mysticism", "Entheogen", "Mushroom", "Russulales", "Bondarzewiaceae", "Gloiodon"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "858", "to": "860s", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 42, "agent": {"choice": 11}}
+{"type": "step", "step": 2, "kind": "click", "from": "860s", "to": "Iran", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 3, "kind": "click", "from": "Iran", "to": "Brazil", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 4, "kind": "click", "from": "Brazil", "to": "Armadillo", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 5, "kind": "click", "from": "Armadillo", "to": "Glyptodont", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 6, "kind": "click", "from": "Glyptodont", "to": "Mammal", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 7, "kind": "click", "from": "Mammal", "to": "Armadillo", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 8, "kind": "click", "from": "Armadillo", "to": "Permian", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 9, "kind": "click", "from": "Permian", "to": "Carboniferous", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 10, "kind": "click", "from": "Carboniferous", "to": "Kentucky", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 11, "kind": "click", "from": "Kentucky", "to": "Blackberry", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 12, "kind": "click", "from": "Blackberry", "to": "Leaf", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 13, "kind": "click", "from": "Leaf", "to": "Apricot", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 14, "kind": "click", "from": "Apricot", "to": "INaturalist", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 15, "kind": "click", "from": "INaturalist", "to": "Animal", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 36, "agent": {"choice": 20}}
+{"type": "step", "step": 16, "kind": "click", "from": "Animal", "to": "Microorganism", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 17, "kind": "click", "from": "Microorganism", "to": "Hypha", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 18, "kind": "click", "from": "Hypha", "to": "Mycotoxicology", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 19, "kind": "click", "from": "Mycotoxicology", "to": "Hypha", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 28, "agent": {"choice": 6}}
+{"type": "step", "step": 20, "kind": "click", "from": "Hypha", "to": "Mitochondrion", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 21, "kind": "click", "from": "Mitochondrion", "to": "Self-replication", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 22, "kind": "click", "from": "Self-replication", "to": "Nanobe", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 23, "kind": "click", "from": "Nanobe", "to": "Mobilome", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 24, "kind": "click", "from": "Mobilome", "to": "Ribozyme", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 25, "kind": "click", "from": "Ribozyme", "to": "Retrovirus", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 26, "kind": "click", "from": "Retrovirus", "to": "Embryo", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 27, "kind": "click", "from": "Embryo", "to": "Phycology", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 28, "kind": "click", "from": "Phycology", "to": "Microevolution", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 29, "kind": "click", "from": "Microevolution", "to": "Paleontology", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 30, "kind": "click", "from": "Paleontology", "to": "Biosphere", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "result", "split": "medium", "game_id": 149, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 5.0, "best_dist": 4.0, "best_dist_step": 16, "progress_moves": 2, "wall_time": 0.0, "path": ["858", "860s", "Iran", "Brazil", "Armadillo", "Glyptodont", "Mammal", "Armadillo", "Permian", "Carboniferous", "Kentucky", "Blackberry", "Leaf", "Apricot", "INaturalist", "Animal", "Microorganism", "Hypha", "Mycotoxicology", "Hypha", "Mitochondrion", "Self-replication", "Nanobe", "Mobilome", "Ribozyme", "Retrovirus", "Embryo", "Phycology", "Microevolution", "Paleontology", "Biosphere"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

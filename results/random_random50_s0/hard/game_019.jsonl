@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 19, "start": "KTGR", "target": "Basigonia", "shortest_path_len": 7, "shortest_path": ["KTGR", "KXEO", "Australia", "Wine", "Aconitum", "Aterpia", "Olethreutini", "Basigonia"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "KTGR", "to": "WMBH", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 2, "kind": "click", "from": "WMBH", "to": "KJML", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 39, "agent": {"choice": 23}}
+{"type": "step", "step": 3, "kind": "click", "from": "KJML", "to": "KZYM", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 40, "agent": {"choice": 12}}
+{"type": "step", "step": 4, "kind": "click", "from": "KZYM", "to": "KZIM", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 5, "kind": "click", "from": "KZIM", "to": "WISH-FM", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 6, "kind": "click", "from": "WISH-FM", "to": "WAKO-FM", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 7, "kind": "click", "from": "WAKO-FM", "to": "WLIT-FM", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 32, "agent": {"choice": 6}}
+{"type": "step", "step": 8, "kind": "click", "from": "WLIT-FM", "to": "WKSC-FM", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 9, "kind": "click", "from": "WKSC-FM", "to": "WODT", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 10, "kind": "click", "from": "WODT", "to": "WXXF", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 11, "kind": "click", "from": "WXXF", "to": "KYKR", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 12, "kind": "click", "from": "KYKR", "to": "KXMR", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 13, "kind": "click", "from": "KXMR", "to": "WRXZ", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 14, "kind": "click", "from": "WRXZ", "to": "WQGA", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 15, "kind": "click", "from": "WQGA", "to": "KQOD", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 16, "kind": "click", "from": "KQOD", "to": "WMMB", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 17, "kind": "click", "from": "WMMB", "to": "KTZN", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 18, "kind": "click", "from": "KTZN", "to": "KGOT", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 19, "kind": "click", "from": "KGOT", "to": "WZMG", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 20, "kind": "click", "from": "WZMG", "to": "KRDU", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 21, "kind": "click", "from": "KRDU", "to": "WZTA", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 22, "kind": "click", "from": "WZTA", "to": "KTOM-FM", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 23, "kind": "click", "from": "KTOM-FM", "to": "WDIA", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 24, "kind": "click", "from": "WDIA", "to": "WXZX", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 25, "kind": "click", "from": "WXZX", "to": "KOHT", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 26, "kind": "click", "from": "KOHT", "to": "KTBT", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 27, "kind": "click", "from": "KTBT", "to": "KHVH", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 28, "kind": "click", "from": "KHVH", "to": "WVOR", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 29, "kind": "click", "from": "WVOR", "to": "KYMT", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 30, "kind": "click", "from": "KYMT", "to": "WKQQ", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "result", "split": "hard", "game_id": 19, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 7.0, "best_dist": 6.0, "best_dist_step": 7, "progress_moves": 5, "wall_time": 0.01, "path": ["KTGR", "WMBH", "KJML", "KZYM", "KZIM", "WISH-FM", "WAKO-FM", "WLIT-FM", "WKSC-FM", "WODT", "WXXF", "KYKR", "KXMR", "WRXZ", "WQGA", "KQOD", "WMMB", "KTZN", "KGOT", "WZMG", "KRDU", "WZTA", "KTOM-FM", "WDIA", "WXZX", "KOHT", "KTBT", "KHVH", "WVOR", "KYMT", "WKQQ"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

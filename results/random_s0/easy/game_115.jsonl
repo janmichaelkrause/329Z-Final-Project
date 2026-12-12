@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 115, "start": "Potamornis", "target": "Convallaria", "shortest_path_len": 4, "shortest_path": ["Potamornis", "Therizinosauridae", "Nymphaeaceae", "Asparagaceae", "Convallaria"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Potamornis", "to": "Ichthyornis", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 2, "kind": "click", "from": "Ichthyornis", "to": "Permian", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 3, "kind": "click", "from": "Permian", "to": "Progymnosperm", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 4, "kind": "click", "from": "Progymnosperm", "to": "Plant", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 5, "kind": "click", "from": "Plant", "to": "Ulvophyceae", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 6, "kind": "click", "from": "Ulvophyceae", "to": "Moss", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 7, "kind": "click", "from": "Moss", "to": "Iceland", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 8, "kind": "click", "from": "Iceland", "to": "Slovenia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 9, "kind": "click", "from": "Slovenia", "to": "Pan-Germanism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 10, "kind": "click", "from": "Pan-Germanism", "to": "Visigoths", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 11, "kind": "click", "from": "Visigoths", "to": "Chatti", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 12, "kind": "click", "from": "Chatti", "to": "Ubii", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 13, "kind": "click", "from": "Ubii", "to": "Bastarnae", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 14, "kind": "click", "from": "Bastarnae", "to": "Sciri", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 15, "kind": "click", "from": "Sciri", "to": "Ostrogoths", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 16, "kind": "click", "from": "Ostrogoths", "to": "Ingaevones", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 17, "kind": "click", "from": "Ingaevones", "to": "Marcomanni", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 18, "kind": "click", "from": "Marcomanni", "to": "Bastarnae", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 19, "kind": "click", "from": "Bastarnae", "to": "Lemovii", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 20, "kind": "click", "from": "Lemovii", "to": "Sitones", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 21, "kind": "click", "from": "Sitones", "to": "Runes", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 22, "kind": "click", "from": "Runes", "to": "Norway", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 23, "kind": "click", "from": "Norway", "to": "Kosovo", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 24, "kind": "click", "from": "Kosovo", "to": "Moldova", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 25, "kind": "click", "from": "Moldova", "to": "Latvia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 26, "kind": "click", "from": "Latvia", "to": "Russia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 27, "kind": "click", "from": "Russia", "to": "Luxembourg", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 28, "kind": "click", "from": "Luxembourg", "to": "Chile", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 29, "kind": "click", "from": "Chile", "to": "Salt", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 30, "kind": "click", "from": "Salt", "to": "Dill", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "result", "split": "easy", "game_id": 115, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 3, "progress_moves": 1, "wall_time": 0.0, "path": ["Potamornis", "Ichthyornis", "Permian", "Progymnosperm", "Plant", "Ulvophyceae", "Moss", "Iceland", "Slovenia", "Pan-Germanism", "Visigoths", "Chatti", "Ubii", "Bastarnae", "Sciri", "Ostrogoths", "Ingaevones", "Marcomanni", "Bastarnae", "Lemovii", "Sitones", "Runes", "Norway", "Kosovo", "Moldova", "Latvia", "Russia", "Luxembourg", "Chile", "Salt", "Dill"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

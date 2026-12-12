@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 111, "start": "Katanvogo", "target": "Intubation", "shortest_path_len": 4, "shortest_path": ["Katanvogo", "Livestock", "Insect", "Trachea", "Intubation"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Katanvogo", "to": "Livestock", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 5, "agent": {"choice": 4}}
+{"type": "step", "step": 2, "kind": "click", "from": "Livestock", "to": "Vegetarianism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 3, "kind": "click", "from": "Vegetarianism", "to": "Anemia", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 4, "kind": "click", "from": "Anemia", "to": "Cytopathology", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 5, "kind": "click", "from": "Cytopathology", "to": "Allergy", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 6, "kind": "click", "from": "Allergy", "to": "Edema", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 7, "kind": "click", "from": "Edema", "to": "Estrogen", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 8, "kind": "click", "from": "Estrogen", "to": "Kidney", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 9, "kind": "click", "from": "Kidney", "to": "Hormone", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 10, "kind": "click", "from": "Hormone", "to": "Calcitonin", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 11, "kind": "click", "from": "Calcitonin", "to": "Neurotransmitter", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 12, "kind": "click", "from": "Neurotransmitter", "to": "GABA", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 13, "kind": "click", "from": "GABA", "to": "Alanine", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 14, "kind": "click", "from": "Alanine", "to": "Thebaine", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 15, "kind": "click", "from": "Thebaine", "to": "Sevoflurane", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 16, "kind": "click", "from": "Sevoflurane", "to": "Nicotine", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 17, "kind": "click", "from": "Nicotine", "to": "Cocaine", "dist_before": 2.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 18, "kind": "click", "from": "Cocaine", "to": "Psychosis", "dist_before": 1.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 19, "kind": "click", "from": "Psychosis", "to": "Stimulant", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 20, "kind": "click", "from": "Stimulant", "to": "Cocaine", "dist_before": 2.0, "dist_after": 1.0, "revisit": true, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 21, "kind": "click", "from": "Cocaine", "to": "Colombia", "dist_before": 1.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 22, "kind": "click", "from": "Colombia", "to": "Frigate", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 23, "kind": "click", "from": "Frigate", "to": "India", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 24, "kind": "click", "from": "India", "to": "Fish", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 25, "kind": "click", "from": "Fish", "to": "Coniine", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 26, "kind": "click", "from": "Coniine", "to": "Paraldehyde", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 27, "kind": "click", "from": "Paraldehyde", "to": "Diazepam", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 28, "kind": "click", "from": "Diazepam", "to": "Baclofen", "dist_before": 2.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 29, "kind": "click", "from": "Baclofen", "to": "Mania", "dist_before": 1.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 30, "kind": "click", "from": "Mania", "to": "Trazodone", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "result", "split": "easy", "game_id": 111, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 2.0, "best_dist": 1.0, "best_dist_step": 17, "progress_moves": 8, "wall_time": 0.01, "path": ["Katanvogo", "Livestock", "Vegetarianism", "Anemia", "Cytopathology", "Allergy", "Edema", "Estrogen", "Kidney", "Hormone", "Calcitonin", "Neurotransmitter", "GABA", "Alanine", "Thebaine", "Sevoflurane", "Nicotine", "Cocaine", "Psychosis", "Stimulant", "Cocaine", "Colombia", "Frigate", "India", "Fish", "Coniine", "Paraldehyde", "Diazepam", "Baclofen", "Mania", "Trazodone"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

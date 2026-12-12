@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 173, "start": "Futakoi", "target": "L\u00e4skisoosi", "shortest_path_len": 4, "shortest_path": ["Futakoi", "Anime", "Finland", "Kymenlaakso", "L\u00e4skisoosi"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Futakoi", "to": "Comedy", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 5, "agent": {"choice": 2}}
+{"type": "step", "step": 2, "kind": "click", "from": "Comedy", "to": "Orchestra", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 3, "kind": "click", "from": "Orchestra", "to": "Choir", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 4, "kind": "click", "from": "Choir", "to": "Liturgy", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 5, "kind": "click", "from": "Liturgy", "to": "Sacrifice", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 44, "agent": {"choice": 18}}
+{"type": "step", "step": 6, "kind": "click", "from": "Sacrifice", "to": "Druze", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 7, "kind": "click", "from": "Druze", "to": "Germany", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 8, "kind": "click", "from": "Germany", "to": "Duisburg", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 9, "kind": "click", "from": "Duisburg", "to": "Gda\u0144sk", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 10, "kind": "click", "from": "Gda\u0144sk", "to": "Kielce", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 11, "kind": "click", "from": "Kielce", "to": "Gestapo", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 12, "kind": "click", "from": "Gestapo", "to": "Volkssturm", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 13, "kind": "click", "from": "Volkssturm", "to": "Wroc\u0142aw", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 14, "kind": "click", "from": "Wroc\u0142aw", "to": "Pozna\u0144", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 15, "kind": "click", "from": "Pozna\u0144", "to": "Serbia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 16, "kind": "click", "from": "Serbia", "to": "Germany", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 17, "kind": "click", "from": "Germany", "to": "Hungary", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 18, "kind": "click", "from": "Hungary", "to": "Iceland", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 19, "kind": "click", "from": "Iceland", "to": "Moldova", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 20, "kind": "click", "from": "Moldova", "to": "Republic", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 21, "kind": "click", "from": "Republic", "to": "Government", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 22, "kind": "click", "from": "Government", "to": "Hierarchy", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 23, "kind": "click", "from": "Hierarchy", "to": "Feudalism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 24, "kind": "click", "from": "Feudalism", "to": "Tallage", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 25, "kind": "click", "from": "Tallage", "to": "Bishop", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 26, "kind": "click", "from": "Bishop", "to": "Abbot", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 27, "kind": "click", "from": "Abbot", "to": "Asceticism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 28, "kind": "click", "from": "Asceticism", "to": "Icon", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 29, "kind": "click", "from": "Icon", "to": "Sanctuary", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 30, "kind": "click", "from": "Sanctuary", "to": "Exile", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 36, "agent": {"choice": 4}}
+{"type": "result", "split": "easy", "game_id": 173, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 4, "progress_moves": 3, "wall_time": 0.0, "path": ["Futakoi", "Comedy", "Orchestra", "Choir", "Liturgy", "Sacrifice", "Druze", "Germany", "Duisburg", "Gda\u0144sk", "Kielce", "Gestapo", "Volkssturm", "Wroc\u0142aw", "Pozna\u0144", "Serbia", "Germany", "Hungary", "Iceland", "Moldova", "Republic", "Government", "Hierarchy", "Feudalism", "Tallage", "Bishop", "Abbot", "Asceticism", "Icon", "Sanctuary", "Exile"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 51, "start": "Caririemys", "target": "Matthevia", "shortest_path_len": 3, "shortest_path": ["Caririemys", "Animal", "Chiton", "Matthevia"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Caririemys", "to": "Hickatee", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 2, "kind": "click", "from": "Hickatee", "to": "Pliocene", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 3, "kind": "click", "from": "Pliocene", "to": "Carboniferous", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 4, "kind": "click", "from": "Carboniferous", "to": "Biomineralization", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 5, "kind": "click", "from": "Biomineralization", "to": "Polysaccharide", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 6, "kind": "click", "from": "Polysaccharide", "to": "Enzyme", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 7, "kind": "click", "from": "Enzyme", "to": "Ruminant", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 8, "kind": "click", "from": "Ruminant", "to": "Polysaccharide", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 9, "kind": "click", "from": "Polysaccharide", "to": "Arthropod", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 10, "kind": "click", "from": "Arthropod", "to": "Bilateria", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 11, "kind": "click", "from": "Bilateria", "to": "Vertebrate", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 12, "kind": "click", "from": "Vertebrate", "to": "Bilateria", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 13, "kind": "click", "from": "Bilateria", "to": "Cnidaria", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 14, "kind": "click", "from": "Cnidaria", "to": "Placozoa", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 15, "kind": "click", "from": "Placozoa", "to": "Limnognathia", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 16, "kind": "click", "from": "Limnognathia", "to": "Bryozoa", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 17, "kind": "click", "from": "Bryozoa", "to": "Dicyemida", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 18, "kind": "click", "from": "Dicyemida", "to": "Vertebrate", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 19, "kind": "click", "from": "Vertebrate", "to": "Acanthocephala", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 20, "kind": "click", "from": "Acanthocephala", "to": "Vertebrate", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 21, "kind": "click", "from": "Vertebrate", "to": "Scalidophora", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 22, "kind": "click", "from": "Scalidophora", "to": "Dicyemida", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 23, "kind": "click", "from": "Dicyemida", "to": "Protostome", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 24, "kind": "click", "from": "Protostome", "to": "Nematomorpha", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 25, "kind": "click", "from": "Nematomorpha", "to": "Limnognathia", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 26, "kind": "click", "from": "Limnognathia", "to": "Placozoa", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 27, "kind": "click", "from": "Placozoa", "to": "Echinoderm", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 28, "kind": "click", "from": "Echinoderm", "to": "Flatworm", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 29, "kind": "click", "from": "Flatworm", "to": "Bryozoa", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 30, "kind": "click", "from": "Bryozoa", "to": "Mesozoa", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "result", "split": "easy", "game_id": 51, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 8, "backtracks": 0, "max_visits": 3, "final_dist": 2.0, "best_dist": 2.0, "best_dist_step": 4, "progress_moves": 2, "wall_time": 0.02, "path": ["Caririemys", "Hickatee", "Pliocene", "Carboniferous", "Biomineralization", "Polysaccharide", "Enzyme", "Ruminant", "Polysaccharide", "Arthropod", "Bilateria", "Vertebrate", "Bilateria", "Cnidaria", "Placozoa", "Limnognathia", "Bryozoa", "Dicyemida", "Vertebrate", "Acanthocephala", "Vertebrate", "Scalidophora", "Dicyemida", "Protostome", "Nematomorpha", "Limnognathia", "Placozoa", "Echinoderm", "Flatworm", "Bryozoa", "Mesozoa"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 41, "start": "Agias", "target": "Lasselsberger", "shortest_path_len": 3, "shortest_path": ["Agias", "Athens", "Veszpr\u00e9m", "Lasselsberger"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Agias", "to": "Troezen", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 13, "agent": {"choice": 8}}
+{"type": "step", "step": 2, "kind": "click", "from": "Troezen", "to": "Kypseli", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 21, "agent": {"choice": 19}}
+{"type": "step", "step": 3, "kind": "click", "from": "Kypseli", "to": "Kypseli", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 4, "kind": "click", "from": "Kypseli", "to": "Kypseli", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 5, "kind": "click", "from": "Kypseli", "to": "Kypseli", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 6, "kind": "click", "from": "Kypseli", "to": "Nestorio", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 7, "kind": "click", "from": "Nestorio", "to": "Athens", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 31, "agent": {"choice": 0}}
+{"type": "step", "step": 8, "kind": "click", "from": "Athens", "to": "Liverpool", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 9, "kind": "click", "from": "Liverpool", "to": "Linz", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 10, "kind": "click", "from": "Linz", "to": "Budapest", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 11, "kind": "click", "from": "Budapest", "to": "Prague", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 12, "kind": "click", "from": "Prague", "to": "Copenhagen", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 13, "kind": "click", "from": "Copenhagen", "to": "Kaunas", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 14, "kind": "click", "from": "Kaunas", "to": "Esch-sur-Alzette", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 15, "kind": "click", "from": "Esch-sur-Alzette", "to": "Riga", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 16, "kind": "click", "from": "Riga", "to": "Liep\u0101ja", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 17, "kind": "click", "from": "Liep\u0101ja", "to": "Reykjav\u00edk", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 18, "kind": "click", "from": "Reykjav\u00edk", "to": "Brussels", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 19, "kind": "click", "from": "Brussels", "to": "Veszpr\u00e9m", "dist_before": 2.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 20, "kind": "click", "from": "Veszpr\u00e9m", "to": "Leeuwarden", "dist_before": 1.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 21, "kind": "click", "from": "Leeuwarden", "to": "Kaunas", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 22, "kind": "click", "from": "Kaunas", "to": "Krak\u00f3w", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 23, "kind": "click", "from": "Krak\u00f3w", "to": "Stockholm", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 24, "kind": "click", "from": "Stockholm", "to": "Dublin", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 25, "kind": "click", "from": "Dublin", "to": "Helsinki", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 26, "kind": "click", "from": "Helsinki", "to": "Plovdiv", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 27, "kind": "click", "from": "Plovdiv", "to": "Linz", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 28, "kind": "click", "from": "Linz", "to": "Prague", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 29, "kind": "click", "from": "Prague", "to": "Regensburg", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 30, "kind": "click", "from": "Regensburg", "to": "Croatia", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "result", "split": "easy", "game_id": 41, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 6, "backtracks": 0, "max_visits": 4, "final_dist": 3.0, "best_dist": 1.0, "best_dist_step": 19, "progress_moves": 3, "wall_time": 0.0, "path": ["Agias", "Troezen", "Kypseli", "Kypseli", "Kypseli", "Kypseli", "Nestorio", "Athens", "Liverpool", "Linz", "Budapest", "Prague", "Copenhagen", "Kaunas", "Esch-sur-Alzette", "Riga", "Liep\u0101ja", "Reykjav\u00edk", "Brussels", "Veszpr\u00e9m", "Leeuwarden", "Kaunas", "Krak\u00f3w", "Stockholm", "Dublin", "Helsinki", "Plovdiv", "Linz", "Prague", "Regensburg", "Croatia"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

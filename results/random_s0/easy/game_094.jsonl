@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 94, "start": "Tagak\u00fcla", "target": "Clay", "shortest_path_len": 3, "shortest_path": ["Tagak\u00fcla", "S\u00e4mi-Tagak\u00fcla", "Estonia", "Clay"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Tagak\u00fcla", "to": "Tagak\u00fcla", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 2, "kind": "click", "from": "Tagak\u00fcla", "to": "S\u00e4mi-Tagak\u00fcla", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 3, "kind": "click", "from": "S\u00e4mi-Tagak\u00fcla", "to": "Arkna", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 42, "agent": {"choice": 5}}
+{"type": "step", "step": 4, "kind": "click", "from": "Arkna", "to": "Laitse", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 5, "kind": "click", "from": "Laitse", "to": "Viimsi", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 6, "kind": "click", "from": "Viimsi", "to": "Pirita", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 7, "kind": "click", "from": "Pirita", "to": "Tallinn", "dist_before": 2.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 8, "kind": "click", "from": "Tallinn", "to": "Cardiff", "dist_before": 1.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 9, "kind": "click", "from": "Cardiff", "to": "Liverpool", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 10, "kind": "click", "from": "Liverpool", "to": "Aarhus", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 11, "kind": "click", "from": "Aarhus", "to": "Norway", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 12, "kind": "click", "from": "Norway", "to": "Copenhagen", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 13, "kind": "click", "from": "Copenhagen", "to": "Dublin", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 14, "kind": "click", "from": "Dublin", "to": "Athens", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 15, "kind": "click", "from": "Athens", "to": "Brindisi", "dist_before": 2.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 16, "kind": "click", "from": "Brindisi", "to": "Paganism", "dist_before": 1.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 17, "kind": "click", "from": "Paganism", "to": "Romanticism", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 18, "kind": "click", "from": "Romanticism", "to": "Nationalism", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 19, "kind": "click", "from": "Nationalism", "to": "Sovereignty", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 20, "kind": "click", "from": "Sovereignty", "to": "Peace", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 21, "kind": "click", "from": "Peace", "to": "Plato", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 22, "kind": "click", "from": "Plato", "to": "Crete", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 23, "kind": "click", "from": "Crete", "to": "Daedalus", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 24, "kind": "click", "from": "Daedalus", "to": "Odysseus", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 25, "kind": "click", "from": "Odysseus", "to": "Hermes", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 26, "kind": "click", "from": "Hermes", "to": "Hypnos", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 27, "kind": "click", "from": "Hypnos", "to": "Centaur", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 28, "kind": "click", "from": "Centaur", "to": "Greece", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 29, "kind": "click", "from": "Greece", "to": "Balkans", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 30, "kind": "click", "from": "Balkans", "to": "Azerbaijan", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "result", "split": "easy", "game_id": 94, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 2.0, "best_dist": 1.0, "best_dist_step": 7, "progress_moves": 3, "wall_time": 0.01, "path": ["Tagak\u00fcla", "Tagak\u00fcla", "S\u00e4mi-Tagak\u00fcla", "Arkna", "Laitse", "Viimsi", "Pirita", "Tallinn", "Cardiff", "Liverpool", "Aarhus", "Norway", "Copenhagen", "Dublin", "Athens", "Brindisi", "Paganism", "Romanticism", "Nationalism", "Sovereignty", "Peace", "Plato", "Crete", "Daedalus", "Odysseus", "Hermes", "Hypnos", "Centaur", "Greece", "Balkans", "Azerbaijan"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

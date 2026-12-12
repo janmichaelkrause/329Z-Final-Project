@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 18, "start": "ER-Telecom", "target": "Astragalomancy", "shortest_path_len": 3, "shortest_path": ["ER-Telecom", "TIMvision", "Gaia", "Astragalomancy"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "ER-Telecom", "to": "Saorsat", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 2, "kind": "click", "from": "Saorsat", "to": "Saorview", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 18, "agent": {"choice": 16}}
+{"type": "step", "step": 3, "kind": "click", "from": "Saorview", "to": "U&Dave", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 4, "kind": "click", "from": "U&Dave", "to": "U&Yesterday", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 5, "kind": "click", "from": "U&Yesterday", "to": "Ofcom", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 6, "kind": "click", "from": "Ofcom", "to": "Culture", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 7, "kind": "click", "from": "Culture", "to": "Nowruz", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 8, "kind": "click", "from": "Nowruz", "to": "Balkans", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 9, "kind": "click", "from": "Balkans", "to": "Slovenia", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 10, "kind": "click", "from": "Slovenia", "to": "Alderney", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 11, "kind": "click", "from": "Alderney", "to": "Jetty", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 12, "kind": "click", "from": "Jetty", "to": "Malamocco", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 31, "agent": {"choice": 28}}
+{"type": "step", "step": 13, "kind": "click", "from": "Malamocco", "to": "Chioggia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 7, "agent": {"choice": 4}}
+{"type": "step", "step": 14, "kind": "click", "from": "Chioggia", "to": "Pumpkin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 15, "kind": "click", "from": "Pumpkin", "to": "Melon", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 16, "kind": "click", "from": "Melon", "to": "Argos", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 33, "agent": {"choice": 24}}
+{"type": "step", "step": 17, "kind": "click", "from": "Argos", "to": "Argos", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 18, "kind": "click", "from": "Argos", "to": "Argos", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 19, "kind": "click", "from": "Argos", "to": "Argos", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 20, "kind": "click", "from": "Argos", "to": "Argos", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 21, "kind": "click", "from": "Argos", "to": "Argos-Mykines", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 22, "kind": "click", "from": "Argos-Mykines", "to": "Achladokampos", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 23, "kind": "click", "from": "Achladokampos", "to": "Monastiraki", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 15, "agent": {"choice": 9}}
+{"type": "step", "step": 24, "kind": "click", "from": "Monastiraki", "to": "Zappeion", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 46, "agent": {"choice": 16}}
+{"type": "step", "step": 25, "kind": "click", "from": "Zappeion", "to": "Vouliagmeni", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 17, "agent": {"choice": 10}}
+{"type": "step", "step": 26, "kind": "click", "from": "Vouliagmeni", "to": "Anchor", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 22, "agent": {"choice": 2}}
+{"type": "step", "step": 27, "kind": "click", "from": "Anchor", "to": "Outrigger", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 28, "kind": "click", "from": "Outrigger", "to": "Indonesia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 29, "kind": "click", "from": "Indonesia", "to": "Qatar", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 30, "kind": "click", "from": "Qatar", "to": "Djibouti", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "result", "split": "easy", "game_id": 18, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 4, "backtracks": 0, "max_visits": 5, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 7, "progress_moves": 3, "wall_time": 0.0, "path": ["ER-Telecom", "Saorsat", "Saorview", "U&Dave", "U&Yesterday", "Ofcom", "Culture", "Nowruz", "Balkans", "Slovenia", "Alderney", "Jetty", "Malamocco", "Chioggia", "Pumpkin", "Melon", "Argos", "Argos", "Argos", "Argos", "Argos", "Argos-Mykines", "Achladokampos", "Monastiraki", "Zappeion", "Vouliagmeni", "Anchor", "Outrigger", "Indonesia", "Qatar", "Djibouti"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

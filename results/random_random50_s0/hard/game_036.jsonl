@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 36, "start": "Ripiphoridae", "target": "Wakyaato", "shortest_path_len": 7, "shortest_path": ["Ripiphoridae", "Aspidytidae", "China", "Changsha", "Entebbe", "Matugga", "Kapeeka", "Wakyaato"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Ripiphoridae", "to": "Ripiphorus", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 2, "kind": "click", "from": "Ripiphorus", "to": "Animal", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 16, "agent": {"choice": 6}}
+{"type": "step", "step": 3, "kind": "click", "from": "Animal", "to": "Bryozoa", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 4, "kind": "click", "from": "Bryozoa", "to": "ParaHoxozoa", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 5, "kind": "click", "from": "ParaHoxozoa", "to": "Jurassic", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 6, "kind": "click", "from": "Jurassic", "to": "Iridotriton", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 7, "kind": "click", "from": "Iridotriton", "to": "Caudata", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 9, "agent": {"choice": 4}}
+{"type": "step", "step": 8, "kind": "click", "from": "Caudata", "to": "Silurian", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 9, "kind": "click", "from": "Silurian", "to": "Hederellid", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 10, "kind": "click", "from": "Hederellid", "to": "Hederopsis", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 20, "agent": {"choice": 14}}
+{"type": "step", "step": 11, "kind": "click", "from": "Hederopsis", "to": "Jurassic", "dist_before": 7.0, "dist_after": 6.0, "revisit": true, "n_links": 20, "agent": {"choice": 5}}
+{"type": "step", "step": 12, "kind": "click", "from": "Jurassic", "to": "Gondwana", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 13, "kind": "click", "from": "Gondwana", "to": "Americas", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 14, "kind": "click", "from": "Americas", "to": "Fourteener", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 15, "kind": "click", "from": "Fourteener", "to": "Wisconsin", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 16, "kind": "click", "from": "Wisconsin", "to": "Isthmus", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 17, "kind": "click", "from": "Isthmus", "to": "Island", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 18, "kind": "click", "from": "Island", "to": "Sand", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 19, "kind": "click", "from": "Sand", "to": "Durisol", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 20, "kind": "click", "from": "Durisol", "to": "Grazing", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 21, "kind": "click", "from": "Grazing", "to": "Nest", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 22, "kind": "click", "from": "Nest", "to": "Gorilla", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 23, "kind": "click", "from": "Gorilla", "to": "DNA", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 24, "kind": "click", "from": "DNA", "to": "Purine", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 25, "kind": "click", "from": "Purine", "to": "Theobromine", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 26, "kind": "click", "from": "Theobromine", "to": "Etazolate", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 27, "kind": "click", "from": "Etazolate", "to": "Obovatol", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 28, "kind": "click", "from": "Obovatol", "to": "Cartazolate", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 29, "kind": "click", "from": "Cartazolate", "to": "Elinogrel", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 30, "kind": "click", "from": "Elinogrel", "to": "Caffeine", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "result", "split": "hard", "game_id": 36, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 6.0, "best_dist": 6.0, "best_dist_step": 2, "progress_moves": 6, "wall_time": 0.0, "path": ["Ripiphoridae", "Ripiphorus", "Animal", "Bryozoa", "ParaHoxozoa", "Jurassic", "Iridotriton", "Caudata", "Silurian", "Hederellid", "Hederopsis", "Jurassic", "Gondwana", "Americas", "Fourteener", "Wisconsin", "Isthmus", "Island", "Sand", "Durisol", "Grazing", "Nest", "Gorilla", "DNA", "Purine", "Theobromine", "Etazolate", "Obovatol", "Cartazolate", "Elinogrel", "Caffeine"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

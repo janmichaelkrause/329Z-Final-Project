@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 43, "start": "Akdalaite", "target": "Renneria", "shortest_path_len": 7, "shortest_path": ["Akdalaite", "Oxygen", "Arthropod", "Permian", "Adephaga", "Lebiinae", "Odacanthini", "Renneria"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Akdalaite", "to": "Kazakhstan", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 6, "agent": {"choice": 2}}
+{"type": "step", "step": 2, "kind": "click", "from": "Kazakhstan", "to": "Huns", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 3, "kind": "click", "from": "Huns", "to": "Cloisonn\u00e9", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 4, "kind": "click", "from": "Cloisonn\u00e9", "to": "Visigoths", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 5, "kind": "click", "from": "Visigoths", "to": "Mainz", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 6, "kind": "click", "from": "Mainz", "to": "Hamburg", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 7, "kind": "click", "from": "Hamburg", "to": "Jena", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 8, "kind": "click", "from": "Jena", "to": "Frankfurt", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 9, "kind": "click", "from": "Frankfurt", "to": "Germany", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 10, "kind": "click", "from": "Germany", "to": "Algeria", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 11, "kind": "click", "from": "Algeria", "to": "Greece", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 12, "kind": "click", "from": "Greece", "to": "Dill", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 13, "kind": "click", "from": "Dill", "to": "Rosemary", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 14, "kind": "click", "from": "Rosemary", "to": "Hamlet", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 15, "kind": "click", "from": "Hamlet", "to": "Confucianism", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 16, "kind": "click", "from": "Confucianism", "to": "Christianity", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 17, "kind": "click", "from": "Christianity", "to": "Judaism", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 18, "kind": "click", "from": "Judaism", "to": "Animism", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 19, "kind": "click", "from": "Animism", "to": "Creationism", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 20, "kind": "click", "from": "Creationism", "to": "Avicenna", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 21, "kind": "click", "from": "Avicenna", "to": "Maimonides", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 22, "kind": "click", "from": "Maimonides", "to": "Creationism", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 23, "kind": "click", "from": "Creationism", "to": "Brazil", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 24, "kind": "click", "from": "Brazil", "to": "Anteater", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 25, "kind": "click", "from": "Anteater", "to": "Jurassic", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 26, "kind": "click", "from": "Jurassic", "to": "Carboniferous", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 27, "kind": "click", "from": "Carboniferous", "to": "Hadean", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 28, "kind": "click", "from": "Hadean", "to": "Neogene", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 29, "kind": "click", "from": "Neogene", "to": "Stratigraphy", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 30, "kind": "click", "from": "Stratigraphy", "to": "Seismology", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "result", "split": "hard", "game_id": 43, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 6.0, "best_dist": 5.0, "best_dist_step": 7, "progress_moves": 4, "wall_time": 0.0, "path": ["Akdalaite", "Kazakhstan", "Huns", "Cloisonn\u00e9", "Visigoths", "Mainz", "Hamburg", "Jena", "Frankfurt", "Germany", "Algeria", "Greece", "Dill", "Rosemary", "Hamlet", "Confucianism", "Christianity", "Judaism", "Animism", "Creationism", "Avicenna", "Maimonides", "Creationism", "Brazil", "Anteater", "Jurassic", "Carboniferous", "Hadean", "Neogene", "Stratigraphy", "Seismology"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

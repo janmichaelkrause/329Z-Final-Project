@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 33, "start": "Pteranodon", "target": "Bloomsday", "shortest_path_len": 3, "shortest_path": ["Pteranodon", "Family", "Ireland", "Bloomsday"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Pteranodon", "to": "Cretornis", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 2, "kind": "click", "from": "Cretornis", "to": "Raeticodactylidae", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 3, "kind": "click", "from": "Raeticodactylidae", "to": "Quetzalcoatlus", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 4, "kind": "click", "from": "Quetzalcoatlus", "to": "Pterodaustro", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 5, "kind": "click", "from": "Pterodaustro", "to": "Aralazhdarcho", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 6, "kind": "click", "from": "Aralazhdarcho", "to": "Cretaceous", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 7, "kind": "click", "from": "Cretaceous", "to": "Miocene", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 8, "kind": "click", "from": "Miocene", "to": "Biome", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 9, "kind": "click", "from": "Biome", "to": "Geology", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 10, "kind": "click", "from": "Geology", "to": "Cataclasite", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 11, "kind": "click", "from": "Cataclasite", "to": "Monzonite", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 12, "kind": "click", "from": "Monzonite", "to": "Gritstone", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 13, "kind": "click", "from": "Gritstone", "to": "Marl", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 14, "kind": "click", "from": "Marl", "to": "Slate", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 15, "kind": "click", "from": "Slate", "to": "Granulite", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 16, "kind": "click", "from": "Granulite", "to": "Websterite", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 17, "kind": "click", "from": "Websterite", "to": "Marble", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 18, "kind": "click", "from": "Marble", "to": "Blairmorite", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 19, "kind": "click", "from": "Blairmorite", "to": "Tectonite", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 20, "kind": "click", "from": "Tectonite", "to": "Tuff", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 21, "kind": "click", "from": "Tuff", "to": "Comendite", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 22, "kind": "click", "from": "Comendite", "to": "Shoshonite", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 23, "kind": "click", "from": "Shoshonite", "to": "Tufa", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 24, "kind": "click", "from": "Tufa", "to": "Unakite", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 25, "kind": "click", "from": "Unakite", "to": "Granite", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 16, "agent": {"choice": 2}}
+{"type": "step", "step": 26, "kind": "click", "from": "Granite", "to": "Adakite", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 27, "kind": "click", "from": "Adakite", "to": "Limestone", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 28, "kind": "click", "from": "Limestone", "to": "Lignite", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 29, "kind": "click", "from": "Lignite", "to": "Hornblendite", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 30, "kind": "click", "from": "Hornblendite", "to": "Tonalite", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "result", "split": "easy", "game_id": 33, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 0, "progress_moves": 3, "wall_time": 0.0, "path": ["Pteranodon", "Cretornis", "Raeticodactylidae", "Quetzalcoatlus", "Pterodaustro", "Aralazhdarcho", "Cretaceous", "Miocene", "Biome", "Geology", "Cataclasite", "Monzonite", "Gritstone", "Marl", "Slate", "Granulite", "Websterite", "Marble", "Blairmorite", "Tectonite", "Tuff", "Comendite", "Shoshonite", "Tufa", "Unakite", "Granite", "Adakite", "Limestone", "Lignite", "Hornblendite", "Tonalite"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

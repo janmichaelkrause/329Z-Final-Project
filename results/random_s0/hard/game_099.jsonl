@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 99, "start": "Nesanoplium", "target": "Tarqetey", "shortest_path_len": 8, "shortest_path": ["Nesanoplium", "Insect", "Bat", "Batman", "Deathstroke", "Khandaq", "Owrtasu", "Ortakand", "Tarqetey"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Nesanoplium", "to": "Arthropod", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 8, "agent": {"choice": 4}}
+{"type": "step", "step": 2, "kind": "click", "from": "Arthropod", "to": "Life", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 3, "kind": "click", "from": "Life", "to": "Energy", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 4, "kind": "click", "from": "Energy", "to": "Waste-to-energy", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 5, "kind": "click", "from": "Waste-to-energy", "to": "Precycling", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 6, "kind": "click", "from": "Precycling", "to": "Landfill", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 20, "agent": {"choice": 4}}
+{"type": "step", "step": 7, "kind": "click", "from": "Landfill", "to": "Nitrification", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 8, "kind": "click", "from": "Nitrification", "to": "Nitrospira", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 9, "kind": "click", "from": "Nitrospira", "to": "Aquificota", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 10, "kind": "click", "from": "Aquificota", "to": "Cnidaria", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 11, "kind": "click", "from": "Cnidaria", "to": "Exoskeleton", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 12, "kind": "click", "from": "Exoskeleton", "to": "Protein", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 13, "kind": "click", "from": "Protein", "to": "Nickel", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 14, "kind": "click", "from": "Nickel", "to": "Arsenic", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 15, "kind": "click", "from": "Arsenic", "to": "Argentina", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 16, "kind": "click", "from": "Argentina", "to": "Pope", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 17, "kind": "click", "from": "Pope", "to": "Barbarian", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 18, "kind": "click", "from": "Barbarian", "to": "Hannibal", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 19, "kind": "click", "from": "Hannibal", "to": "Carthage", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 20, "kind": "click", "from": "Carthage", "to": "Rome", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 21, "kind": "click", "from": "Rome", "to": "Euphrates", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 22, "kind": "click", "from": "Euphrates", "to": "Mandaeans", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 23, "kind": "click", "from": "Mandaeans", "to": "Netherlands", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 24, "kind": "click", "from": "Netherlands", "to": "Philips", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 25, "kind": "click", "from": "Philips", "to": "Adelaide", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 26, "kind": "click", "from": "Adelaide", "to": "Demonym", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 27, "kind": "click", "from": "Demonym", "to": "Alaska", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 28, "kind": "click", "from": "Alaska", "to": "Houston", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 29, "kind": "click", "from": "Houston", "to": "Wellington", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 30, "kind": "click", "from": "Wellington", "to": "Beijing", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "result", "split": "hard", "game_id": 99, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 7.0, "best_dist": 7.0, "best_dist_step": 2, "progress_moves": 4, "wall_time": 0.0, "path": ["Nesanoplium", "Arthropod", "Life", "Energy", "Waste-to-energy", "Precycling", "Landfill", "Nitrification", "Nitrospira", "Aquificota", "Cnidaria", "Exoskeleton", "Protein", "Nickel", "Arsenic", "Argentina", "Pope", "Barbarian", "Hannibal", "Carthage", "Rome", "Euphrates", "Mandaeans", "Netherlands", "Philips", "Adelaide", "Demonym", "Alaska", "Houston", "Wellington", "Beijing"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

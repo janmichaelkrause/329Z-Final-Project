@@ -50,6 +50,16 @@ def failure_category(r: dict) -> str | None:
     return "step_limit"
 
 
+def mcnemar_p(only_a: int, only_b: int) -> float:
+    """Exact two-sided McNemar test: binomial test of the discordant pairs against 50/50."""
+    n = only_a + only_b
+    if n == 0:
+        return 1.0
+    from scipy.stats import binomtest
+
+    return float(binomtest(only_a, n, 0.5).pvalue)
+
+
 def game_key(r: dict) -> tuple[str, int]:
     return (r["split"], r["game_id"])
 
@@ -121,9 +131,12 @@ def label(cfg: dict) -> str:
             s += f"[{','.join(cfg.get('tools', [])) or 'none'}]"
         return s
     if agent == "greedy":
-        return f"greedy:{cfg.get('embedder')}"
+        pol = cfg.get("policy", "sim")
+        return f"greedy:{cfg.get('embedder')}" + (f"[{pol}{cfg.get('tau', '')}]" if pol != "sim" else "")
     if agent == "human":
         return f"human:{cfg.get('player')}"
+    if cfg.get("choice_rule"):
+        return f"{agent}[{cfg['choice_rule']}]"
     return agent
 
 
@@ -172,8 +185,8 @@ def table(run_dirs: list[Path]) -> tuple[str, list[dict]]:
 def pairwise(run_dirs: list[Path]) -> tuple[str, list[dict]]:
     """Every pair of runs, per split, on the games both played.
 
-    Reports who solved what (the "only A" / "only B" counts are the discordant pairs a McNemar
-    test uses) and the median path ratio of each run on the games both solved.
+    Reports who solved what, an exact McNemar test on the discordant pairs ("only A" vs "only B"),
+    and the median path ratio of each run on the games both solved.
     """
     loaded = [load_run(d) for d in run_dirs]
     runs = [(name, {game_key(r): r for r in results})
@@ -191,6 +204,7 @@ def pairwise(run_dirs: list[Path]) -> tuple[str, list[dict]]:
                 "a": la, "b": lb, "split": split, "n": len(keys),
                 "both": len(both), "only_a": len(wa - wb), "only_b": len(wb - wa),
                 "neither": len(keys) - len(wa | wb),
+                "p_mcnemar": mcnemar_p(len(wa - wb), len(wb - wa)),
                 "ratio_a": median(path_ratio(ra[k]) for k in both) if both else None,
                 "ratio_b": median(path_ratio(rb[k]) for k in both) if both else None,
             })
@@ -198,9 +212,10 @@ def pairwise(run_dirs: list[Path]) -> tuple[str, list[dict]]:
     def f(v):
         return "n/a" if v is None else f"{v:.2f}"
 
-    head = ["A", "B", "split", "n", "both solved", "only A", "only B", "neither", "ratio A", "ratio B"]
+    head = ["A", "B", "split", "n", "both solved", "only A", "only B", "neither", "McNemar p", "ratio A", "ratio B"]
     lines = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
     for r in rows:
         lines.append("| " + " | ".join([r["a"], r["b"], r["split"], str(r["n"]), str(r["both"]), str(r["only_a"]),
-                                        str(r["only_b"]), str(r["neither"]), f(r["ratio_a"]), f(r["ratio_b"])]) + " |")
+                                        str(r["only_b"]), str(r["neither"]), f"{r['p_mcnemar']:.3f}",
+                                        f(r["ratio_a"]), f(r["ratio_b"])]) + " |")
     return "\n".join(lines), rows

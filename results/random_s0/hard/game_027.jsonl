@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 27, "start": "Re\u017eevi\u0107e", "target": "Pantorhytes", "shortest_path_len": 7, "shortest_path": ["Re\u017eevi\u0107e", "Predole", "Sap", "Pollen", "Curculionidae", "Entiminae", "Pachyrhynchini", "Pantorhytes"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Re\u017eevi\u0107e", "to": "Baljen", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 2, "kind": "click", "from": "Baljen", "to": "Lukare", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 3, "kind": "click", "from": "Lukare", "to": "Banjevac", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 4, "kind": "click", "from": "Banjevac", "to": "Voljevci", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 5, "kind": "click", "from": "Voljevci", "to": "Tekeri\u0161", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 6, "kind": "click", "from": "Tekeri\u0161", "to": "Slep\u010devi\u0107", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 7, "kind": "click", "from": "Slep\u010devi\u0107", "to": "Bogosavac", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 8, "kind": "click", "from": "Bogosavac", "to": "Batalage", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 9, "kind": "click", "from": "Batalage", "to": "Debrc", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 10, "kind": "click", "from": "Debrc", "to": "Slep\u010devi\u0107", "dist_before": 7.0, "dist_after": 7.0, "revisit": true, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 11, "kind": "click", "from": "Slep\u010devi\u0107", "to": "Vladimirci", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 12, "kind": "click", "from": "Vladimirci", "to": "Jagodina", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 13, "kind": "click", "from": "Jagodina", "to": "Belgrade", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 14, "kind": "click", "from": "Belgrade", "to": "Brussels", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 15, "kind": "click", "from": "Brussels", "to": "Florence", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 16, "kind": "click", "from": "Florence", "to": "Hungary", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 17, "kind": "click", "from": "Hungary", "to": "Greece", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 18, "kind": "click", "from": "Greece", "to": "Finland", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 19, "kind": "click", "from": "Finland", "to": "Pine", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 20, "kind": "click", "from": "Pine", "to": "Root", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 21, "kind": "click", "from": "Root", "to": "Germination", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 22, "kind": "click", "from": "Germination", "to": "Botany", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 23, "kind": "click", "from": "Botany", "to": "Plastid", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 24, "kind": "click", "from": "Plastid", "to": "Trichome", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 25, "kind": "click", "from": "Trichome", "to": "Vine", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 26, "kind": "click", "from": "Vine", "to": "Dendrology", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 27, "kind": "click", "from": "Dendrology", "to": "Algae", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 28, "kind": "click", "from": "Algae", "to": "Wood", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 29, "kind": "click", "from": "Wood", "to": "Chestnut", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 30, "kind": "click", "from": "Chestnut", "to": "Cedrus", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "result", "split": "hard", "game_id": 27, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 5.0, "best_dist": 5.0, "best_dist_step": 19, "progress_moves": 2, "wall_time": 0.0, "path": ["Re\u017eevi\u0107e", "Baljen", "Lukare", "Banjevac", "Voljevci", "Tekeri\u0161", "Slep\u010devi\u0107", "Bogosavac", "Batalage", "Debrc", "Slep\u010devi\u0107", "Vladimirci", "Jagodina", "Belgrade", "Brussels", "Florence", "Hungary", "Greece", "Finland", "Pine", "Root", "Germination", "Botany", "Plastid", "Trichome", "Vine", "Dendrology", "Algae", "Wood", "Chestnut", "Cedrus"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

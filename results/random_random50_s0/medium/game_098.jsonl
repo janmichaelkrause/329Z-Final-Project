@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 98, "start": "Tmeticus", "target": "Mesasippus", "shortest_path_len": 6, "shortest_path": ["Tmeticus", "Animal", "Graminivore", "Acrididae", "Gomphocerinae", "Gomphocerini", "Mesasippus"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Tmeticus", "to": "Arthropod", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 17, "agent": {"choice": 9}}
+{"type": "step", "step": 2, "kind": "click", "from": "Arthropod", "to": "Euglenozoa", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 3, "kind": "click", "from": "Euglenozoa", "to": "Eutreptia", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 4, "kind": "click", "from": "Eutreptia", "to": "Jakoba", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 5, "kind": "click", "from": "Jakoba", "to": "Eutreptia", "dist_before": 6.0, "dist_after": 7.0, "revisit": true, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 6, "kind": "click", "from": "Eutreptia", "to": "Cryptobia", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 7, "kind": "click", "from": "Cryptobia", "to": "Calkinsia", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 8, "kind": "click", "from": "Calkinsia", "to": "Percolomonas", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 9, "kind": "click", "from": "Percolomonas", "to": "Anisonema", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 10, "kind": "click", "from": "Anisonema", "to": "Anisonemidae", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 11, "kind": "click", "from": "Anisonemidae", "to": "Tsukubamonas", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 12, "kind": "click", "from": "Tsukubamonas", "to": "Euglenophyceae", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 13, "kind": "click", "from": "Euglenophyceae", "to": "Paramylon", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 14, "kind": "click", "from": "Paramylon", "to": "Chlorophyll", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 9, "agent": {"choice": 2}}
+{"type": "step", "step": 15, "kind": "click", "from": "Chlorophyll", "to": "Flower", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 16, "kind": "click", "from": "Flower", "to": "Horticulture", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 17, "kind": "click", "from": "Horticulture", "to": "Rhizoid", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 18, "kind": "click", "from": "Rhizoid", "to": "Forestry", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 19, "kind": "click", "from": "Forestry", "to": "Kiln", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 20, "kind": "click", "from": "Kiln", "to": "Electronics", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 47, "agent": {"choice": 6}}
+{"type": "step", "step": 21, "kind": "click", "from": "Electronics", "to": "Stirrup", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 22, "kind": "click", "from": "Stirrup", "to": "Regensburg", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 23, "kind": "click", "from": "Regensburg", "to": "Seltz", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 24, "kind": "click", "from": "Seltz", "to": "Mollkirch", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 25, "kind": "click", "from": "Mollkirch", "to": "Asswiller", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 26, "kind": "click", "from": "Asswiller", "to": "Reutenbourg", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 27, "kind": "click", "from": "Reutenbourg", "to": "Soufflenheim", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 28, "kind": "click", "from": "Soufflenheim", "to": "Huttenheim", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 29, "kind": "click", "from": "Huttenheim", "to": "Morschwiller", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 30, "kind": "click", "from": "Morschwiller", "to": "Bassemberg", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "result", "split": "medium", "game_id": 98, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 7.0, "best_dist": 6.0, "best_dist_step": 0, "progress_moves": 5, "wall_time": 0.0, "path": ["Tmeticus", "Arthropod", "Euglenozoa", "Eutreptia", "Jakoba", "Eutreptia", "Cryptobia", "Calkinsia", "Percolomonas", "Anisonema", "Anisonemidae", "Tsukubamonas", "Euglenophyceae", "Paramylon", "Chlorophyll", "Flower", "Horticulture", "Rhizoid", "Forestry", "Kiln", "Electronics", "Stirrup", "Regensburg", "Seltz", "Mollkirch", "Asswiller", "Reutenbourg", "Soufflenheim", "Huttenheim", "Morschwiller", "Bassemberg"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

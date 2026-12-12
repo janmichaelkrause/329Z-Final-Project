@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 56, "start": "Vellan", "target": "Hypozercon", "shortest_path_len": 6, "shortest_path": ["Vellan", "Azimabad", "Muslims", "Spider", "Mesostigmata", "Zerconidae", "Hypozercon"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Vellan", "to": "Heshik", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 2, "kind": "click", "from": "Heshik", "to": "Angiar", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 3, "kind": "click", "from": "Angiar", "to": "Moradabad", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 4, "kind": "click", "from": "Moradabad", "to": "Christianity", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 5, "kind": "click", "from": "Christianity", "to": "Cyprus", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 6, "kind": "click", "from": "Cyprus", "to": "Bulgaria", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 7, "kind": "click", "from": "Bulgaria", "to": "Cyprus", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 8, "kind": "click", "from": "Cyprus", "to": "Iceland", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 9, "kind": "click", "from": "Iceland", "to": "Montenegro", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 10, "kind": "click", "from": "Montenegro", "to": "Poland", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 11, "kind": "click", "from": "Poland", "to": "Cameroon", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 12, "kind": "click", "from": "Cameroon", "to": "Cyprus", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 13, "kind": "click", "from": "Cyprus", "to": "Botswana", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 14, "kind": "click", "from": "Botswana", "to": "Gabon", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 15, "kind": "click", "from": "Gabon", "to": "Belgium", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 16, "kind": "click", "from": "Belgium", "to": "Germany", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 17, "kind": "click", "from": "Germany", "to": "Deutschlandlied", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 18, "kind": "click", "from": "Deutschlandlied", "to": "Wilhelmus", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 19, "kind": "click", "from": "Wilhelmus", "to": "Stadtholder", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 20, "kind": "click", "from": "Stadtholder", "to": "Burgomaster", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 25, "agent": {"choice": 15}}
+{"type": "step", "step": 21, "kind": "click", "from": "Burgomaster", "to": "City-state", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 16, "agent": {"choice": 12}}
+{"type": "step", "step": 22, "kind": "click", "from": "City-state", "to": "Brunei", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 23, "kind": "click", "from": "Brunei", "to": "Jersey", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 24, "kind": "click", "from": "Jersey", "to": "Malawi", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 25, "kind": "click", "from": "Malawi", "to": "Anglicanism", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 26, "kind": "click", "from": "Anglicanism", "to": "Baptists", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 27, "kind": "click", "from": "Baptists", "to": "Oceania", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 28, "kind": "click", "from": "Oceania", "to": "Antarctica", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 29, "kind": "click", "from": "Antarctica", "to": "Carboniferous", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 30, "kind": "click", "from": "Carboniferous", "to": "Cambrian", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "result", "split": "medium", "game_id": 56, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 2, "backtracks": 0, "max_visits": 3, "final_dist": 5.0, "best_dist": 4.0, "best_dist_step": 28, "progress_moves": 3, "wall_time": 0.0, "path": ["Vellan", "Heshik", "Angiar", "Moradabad", "Christianity", "Cyprus", "Bulgaria", "Cyprus", "Iceland", "Montenegro", "Poland", "Cameroon", "Cyprus", "Botswana", "Gabon", "Belgium", "Germany", "Deutschlandlied", "Wilhelmus", "Stadtholder", "Burgomaster", "City-state", "Brunei", "Jersey", "Malawi", "Anglicanism", "Baptists", "Oceania", "Antarctica", "Carboniferous", "Cambrian"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

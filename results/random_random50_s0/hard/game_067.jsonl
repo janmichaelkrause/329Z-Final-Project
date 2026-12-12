@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 67, "start": "Microeuraphia", "target": "Qandula", "shortest_path_len": 8, "shortest_path": ["Microeuraphia", "Eukaryote", "Gabon", "Libya", "Marmarica", "Timimi", "Qayqab", "Faydiya", "Qandula"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Microeuraphia", "to": "Wikispecies", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 11, "agent": {"choice": 1}}
+{"type": "step", "step": 2, "kind": "click", "from": "Wikispecies", "to": "Wikimania", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 16, "agent": {"choice": 11}}
+{"type": "step", "step": 3, "kind": "click", "from": "Wikimania", "to": "DBpedia", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 4, "kind": "click", "from": "DBpedia", "to": "Wikidata", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 5, "kind": "click", "from": "Wikidata", "to": "ELife", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 30, "agent": {"choice": 23}}
+{"type": "step", "step": 6, "kind": "click", "from": "ELife", "to": "Preprint", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 22, "agent": {"choice": 6}}
+{"type": "step", "step": 7, "kind": "click", "from": "Preprint", "to": "Pamphlet", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 40, "agent": {"choice": 5}}
+{"type": "step", "step": 8, "kind": "click", "from": "Pamphlet", "to": "Passbook", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 9, "kind": "click", "from": "Passbook", "to": "Carton", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 23, "agent": {"choice": 18}}
+{"type": "step", "step": 10, "kind": "click", "from": "Carton", "to": "Polyethylene", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 11, "kind": "click", "from": "Polyethylene", "to": "Hair", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 12, "kind": "click", "from": "Hair", "to": "Ponytail", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 13, "kind": "click", "from": "Ponytail", "to": "Cornrows", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 14, "kind": "click", "from": "Cornrows", "to": "Comb", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 15, "kind": "click", "from": "Comb", "to": "Ivory", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 16, "kind": "click", "from": "Ivory", "to": "Abalone", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 17, "kind": "click", "from": "Abalone", "to": "Niobium", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 18, "kind": "click", "from": "Niobium", "to": "Neutron", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 19, "kind": "click", "from": "Neutron", "to": "Magnetar", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 20, "kind": "click", "from": "Magnetar", "to": "Phys.org", "dist_before": 8.0, "dist_after": 9.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 21, "kind": "click", "from": "Phys.org", "to": "Churnalism", "dist_before": 9.0, "dist_after": 8.0, "revisit": false, "n_links": 1, "agent": {"choice": 0}}
+{"type": "step", "step": 22, "kind": "click", "from": "Churnalism", "to": "Defamation", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 20, "agent": {"choice": 3}}
+{"type": "step", "step": 23, "kind": "click", "from": "Defamation", "to": "Hudud", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 24, "kind": "click", "from": "Hudud", "to": "Najis", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 25, "kind": "click", "from": "Najis", "to": "Salah", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 26, "kind": "click", "from": "Salah", "to": "Ahmadiyya", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 27, "kind": "click", "from": "Ahmadiyya", "to": "Hinduism", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 28, "kind": "click", "from": "Hinduism", "to": "Urreligion", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 29, "kind": "click", "from": "Urreligion", "to": "Puranas", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 7, "agent": {"choice": 5}}
+{"type": "step", "step": 30, "kind": "click", "from": "Puranas", "to": "Sv\u0101dhy\u0101ya", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "result", "split": "hard", "game_id": 67, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 8.0, "best_dist": 6.0, "best_dist_step": 23, "progress_moves": 6, "wall_time": 0.0, "path": ["Microeuraphia", "Wikispecies", "Wikimania", "DBpedia", "Wikidata", "ELife", "Preprint", "Pamphlet", "Passbook", "Carton", "Polyethylene", "Hair", "Ponytail", "Cornrows", "Comb", "Ivory", "Abalone", "Niobium", "Neutron", "Magnetar", "Phys.org", "Churnalism", "Defamation", "Hudud", "Najis", "Salah", "Ahmadiyya", "Hinduism", "Urreligion", "Puranas", "Sv\u0101dhy\u0101ya"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

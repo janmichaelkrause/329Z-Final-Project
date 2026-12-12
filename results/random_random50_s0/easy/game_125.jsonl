@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 125, "start": "Monteliscai", "target": "Stowe", "shortest_path_len": 4, "shortest_path": ["Monteliscai", "Monterongriffoli", "Demonym", "Vermont", "Stowe"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Monteliscai", "to": "Barontoli", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 2, "kind": "click", "from": "Barontoli", "to": "Quartaia", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 3, "kind": "click", "from": "Quartaia", "to": "Monteaperti", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 4, "kind": "click", "from": "Monteaperti", "to": "Volpaia", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 5, "kind": "click", "from": "Volpaia", "to": "Vignano", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 6, "kind": "click", "from": "Vignano", "to": "Monteaperti", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 7, "kind": "click", "from": "Monteaperti", "to": "Tegoia", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 8, "kind": "click", "from": "Tegoia", "to": "Quinciano", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 9, "kind": "click", "from": "Quinciano", "to": "Montarioso", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 10, "kind": "click", "from": "Montarioso", "to": "Frassini", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 11, "kind": "click", "from": "Frassini", "to": "Mensano", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 12, "kind": "click", "from": "Mensano", "to": "Orgia", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 13, "kind": "click", "from": "Orgia", "to": "Onomacritus", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 21, "agent": {"choice": 15}}
+{"type": "step", "step": 14, "kind": "click", "from": "Onomacritus", "to": "Zagreus", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 15, "agent": {"choice": 7}}
+{"type": "step", "step": 15, "kind": "click", "from": "Zagreus", "to": "Lapiths", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 16, "kind": "click", "from": "Lapiths", "to": "Eurytion", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 17, "kind": "click", "from": "Eurytion", "to": "Echion", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 18, "kind": "click", "from": "Echion", "to": "Pseudo-Scymnus", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 19, "kind": "click", "from": "Pseudo-Scymnus", "to": "Bithynia", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 10, "agent": {"choice": 6}}
+{"type": "step", "step": 20, "kind": "click", "from": "Bithynia", "to": "Gallaecia", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 21, "kind": "click", "from": "Gallaecia", "to": "Rugiland", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 22, "kind": "click", "from": "Rugiland", "to": "Latin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 34, "agent": {"choice": 6}}
+{"type": "step", "step": 23, "kind": "click", "from": "Latin", "to": "Christians", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 24, "kind": "click", "from": "Christians", "to": "Europe", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 25, "kind": "click", "from": "Europe", "to": "Kazakhstan", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 26, "kind": "click", "from": "Kazakhstan", "to": "England", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 27, "kind": "click", "from": "England", "to": "\u00c6thelstan", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 28, "kind": "click", "from": "\u00c6thelstan", "to": "Wessex", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 29, "kind": "click", "from": "Wessex", "to": "Spaldingas", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 30, "kind": "click", "from": "Spaldingas", "to": "Gaini", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "result", "split": "easy", "game_id": 125, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 27, "progress_moves": 6, "wall_time": 0.0, "path": ["Monteliscai", "Barontoli", "Quartaia", "Monteaperti", "Volpaia", "Vignano", "Monteaperti", "Tegoia", "Quinciano", "Montarioso", "Frassini", "Mensano", "Orgia", "Onomacritus", "Zagreus", "Lapiths", "Eurytion", "Echion", "Pseudo-Scymnus", "Bithynia", "Gallaecia", "Rugiland", "Latin", "Christians", "Europe", "Kazakhstan", "England", "\u00c6thelstan", "Wessex", "Spaldingas", "Gaini"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

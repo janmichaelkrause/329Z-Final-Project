@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 54, "start": "Materl\u00e2ndia", "target": "Afrosyleter", "shortest_path_len": 8, "shortest_path": ["Materl\u00e2ndia", "Piau", "Leporinus", "Triassic", "Birgeria", "Cosmolepis", "Oxygnathus", "Scaritinae", "Afrosyleter"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Materl\u00e2ndia", "to": "Ninheira", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 2, "kind": "click", "from": "Ninheira", "to": "Bahia", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 4, "agent": {"choice": 0}}
+{"type": "step", "step": 3, "kind": "click", "from": "Bahia", "to": "Aramari", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 4, "kind": "click", "from": "Aramari", "to": "Tabuaeran", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 5, "agent": {"choice": 2}}
+{"type": "step", "step": 5, "kind": "click", "from": "Tabuaeran", "to": "Aranuka", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 39, "agent": {"choice": 20}}
+{"type": "step", "step": 6, "kind": "click", "from": "Aranuka", "to": "Maiana", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 24, "agent": {"choice": 15}}
+{"type": "step", "step": 7, "kind": "click", "from": "Maiana", "to": "Kiribati", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 26, "agent": {"choice": 2}}
+{"type": "step", "step": 8, "kind": "click", "from": "Kiribati", "to": "Rwanda", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 9, "kind": "click", "from": "Rwanda", "to": "Haiti", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 10, "kind": "click", "from": "Haiti", "to": "Ennery", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 11, "kind": "click", "from": "Ennery", "to": "Chailly-l\u00e8s-Ennery", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 12, "kind": "click", "from": "Chailly-l\u00e8s-Ennery", "to": "Belles-For\u00eats", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 13, "kind": "click", "from": "Belles-For\u00eats", "to": "Lorquin", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 14, "kind": "click", "from": "Lorquin", "to": "Soucht", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 15, "kind": "click", "from": "Soucht", "to": "Bettborn", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 16, "kind": "click", "from": "Bettborn", "to": "Luxembourg", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 3, "agent": {"choice": 0}}
+{"type": "step", "step": 17, "kind": "click", "from": "Luxembourg", "to": "Dudelange", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 18, "kind": "click", "from": "Dudelange", "to": "Lenningen", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 19, "kind": "click", "from": "Lenningen", "to": "Regionalbahn", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 45, "agent": {"choice": 14}}
+{"type": "step", "step": 20, "kind": "click", "from": "Regionalbahn", "to": "BahnCard", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 19, "agent": {"choice": 9}}
+{"type": "step", "step": 21, "kind": "click", "from": "BahnCard", "to": "Arriva", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 20, "agent": {"choice": 3}}
+{"type": "step", "step": 22, "kind": "click", "from": "Arriva", "to": "Ourense", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 23, "kind": "click", "from": "Ourense", "to": "Monterrei", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 24, "kind": "click", "from": "Monterrei", "to": "Trasmiras", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 49, "agent": {"choice": 26}}
+{"type": "step", "step": 25, "kind": "click", "from": "Trasmiras", "to": "Cenlle", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 48, "agent": {"choice": 17}}
+{"type": "step", "step": 26, "kind": "click", "from": "Cenlle", "to": "Celanova", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 48, "agent": {"choice": 4}}
+{"type": "step", "step": 27, "kind": "click", "from": "Celanova", "to": "Pi\u00f1or", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 28, "kind": "click", "from": "Pi\u00f1or", "to": "O\u00edmbra", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 48, "agent": {"choice": 44}}
+{"type": "step", "step": 29, "kind": "click", "from": "O\u00edmbra", "to": "Portugal", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 30, "kind": "click", "from": "Portugal", "to": "Aeneid", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "result", "split": "hard", "game_id": 54, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 7.0, "best_dist": 7.0, "best_dist_step": 2, "progress_moves": 8, "wall_time": 0.0, "path": ["Materl\u00e2ndia", "Ninheira", "Bahia", "Aramari", "Tabuaeran", "Aranuka", "Maiana", "Kiribati", "Rwanda", "Haiti", "Ennery", "Chailly-l\u00e8s-Ennery", "Belles-For\u00eats", "Lorquin", "Soucht", "Bettborn", "Luxembourg", "Dudelange", "Lenningen", "Regionalbahn", "BahnCard", "Arriva", "Ourense", "Monterrei", "Trasmiras", "Cenlle", "Celanova", "Pi\u00f1or", "O\u00edmbra", "Portugal", "Aeneid"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

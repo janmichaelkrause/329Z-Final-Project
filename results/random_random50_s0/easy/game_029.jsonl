@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 29, "start": "Marulan", "target": "ITX-Saemaeul", "shortest_path_len": 3, "shortest_path": ["Marulan", "Sydney", "Seoul", "ITX-Saemaeul"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Marulan", "to": "Towrang", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 46, "agent": {"choice": 16}}
+{"type": "step", "step": 2, "kind": "click", "from": "Towrang", "to": "Laggan", "dist_before": 3.0, "dist_after": 5.0, "revisit": false, "n_links": 42, "agent": {"choice": 19}}
+{"type": "step", "step": 3, "kind": "click", "from": "Laggan", "to": "Porthall", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 3, "agent": {"choice": 2}}
+{"type": "step", "step": 4, "kind": "click", "from": "Porthall", "to": "Malin", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 5, "kind": "click", "from": "Malin", "to": "Mempricius", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 4, "agent": {"choice": 0}}
+{"type": "step", "step": 6, "kind": "click", "from": "Mempricius", "to": "Nennius", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 7, "kind": "click", "from": "Nennius", "to": "Gildas", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 11, "agent": {"choice": 3}}
+{"type": "step", "step": 8, "kind": "click", "from": "Gildas", "to": "Scotland", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 34, "agent": {"choice": 10}}
+{"type": "step", "step": 9, "kind": "click", "from": "Scotland", "to": "Tartan", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 10, "kind": "click", "from": "Tartan", "to": "Allusion", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 11, "kind": "click", "from": "Allusion", "to": "Onomatopoeia", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 12, "kind": "click", "from": "Onomatopoeia", "to": "Morepork", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 30, "agent": {"choice": 9}}
+{"type": "step", "step": 13, "kind": "click", "from": "Morepork", "to": "INaturalist", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 37, "agent": {"choice": 33}}
+{"type": "step", "step": 14, "kind": "click", "from": "INaturalist", "to": "Extinction", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 36, "agent": {"choice": 8}}
+{"type": "step", "step": 15, "kind": "click", "from": "Extinction", "to": "Resurrection", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 16, "kind": "click", "from": "Resurrection", "to": "Skeletonization", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 17, "kind": "click", "from": "Skeletonization", "to": "Prosection", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 18, "kind": "click", "from": "Prosection", "to": "Physiology", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 10, "agent": {"choice": 3}}
+{"type": "step", "step": 19, "kind": "click", "from": "Physiology", "to": "Biomolecule", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 20, "kind": "click", "from": "Biomolecule", "to": "Ecosystem", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 21, "kind": "click", "from": "Ecosystem", "to": "Methane", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 22, "kind": "click", "from": "Methane", "to": "Ozone", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 23, "kind": "click", "from": "Ozone", "to": "Trioxidane", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 24, "kind": "click", "from": "Trioxidane", "to": "Diborane(4)", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 25, "kind": "click", "from": "Diborane(4)", "to": "ChEBI", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 26, "kind": "click", "from": "ChEBI", "to": "DrugBank", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 10, "agent": {"choice": 4}}
+{"type": "step", "step": 27, "kind": "click", "from": "DrugBank", "to": "Pharmacology", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 13, "agent": {"choice": 4}}
+{"type": "step", "step": 28, "kind": "click", "from": "Pharmacology", "to": "Morphine", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 29, "kind": "click", "from": "Morphine", "to": "Hypertension", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 30, "kind": "click", "from": "Hypertension", "to": "Kidney", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "result", "split": "easy", "game_id": 29, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 0, "progress_moves": 6, "wall_time": 0.0, "path": ["Marulan", "Towrang", "Laggan", "Porthall", "Malin", "Mempricius", "Nennius", "Gildas", "Scotland", "Tartan", "Allusion", "Onomatopoeia", "Morepork", "INaturalist", "Extinction", "Resurrection", "Skeletonization", "Prosection", "Physiology", "Biomolecule", "Ecosystem", "Methane", "Ozone", "Trioxidane", "Diborane(4)", "ChEBI", "DrugBank", "Pharmacology", "Morphine", "Hypertension", "Kidney"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

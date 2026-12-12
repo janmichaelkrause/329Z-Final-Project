@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 144, "start": "Arnac-sur-Dourdou", "target": "Haliangium", "shortest_path_len": 6, "shortest_path": ["Arnac-sur-Dourdou", "Th\u00e9rondels", "Reservoir", "Bacteria", "Myxococcota", "Kofleriaceae", "Haliangium"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Arnac-sur-Dourdou", "to": "Aguessac", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 2, "kind": "click", "from": "Aguessac", "to": "V\u00e9zins-de-L\u00e9v\u00e9zou", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 3, "kind": "click", "from": "V\u00e9zins-de-L\u00e9v\u00e9zou", "to": "Fayet", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 4, "kind": "click", "from": "Fayet", "to": "Fayet", "dist_before": 7.0, "dist_after": 7.0, "revisit": true, "n_links": 3, "agent": {"choice": 0}}
+{"type": "step", "step": 5, "kind": "click", "from": "Fayet", "to": "Fayet-le-Ch\u00e2teau", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 3, "agent": {"choice": 1}}
+{"type": "step", "step": 6, "kind": "click", "from": "Fayet-le-Ch\u00e2teau", "to": "Mazoires", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 7, "kind": "click", "from": "Mazoires", "to": "Boudes", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 8, "kind": "click", "from": "Boudes", "to": "Singles", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 9, "kind": "click", "from": "Singles", "to": "Singles", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 3, "agent": {"choice": 1}}
+{"type": "step", "step": 10, "kind": "click", "from": "Singles", "to": "S1ngles", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 3, "agent": {"choice": 2}}
+{"type": "step", "step": 11, "kind": "click", "from": "S1ngles", "to": "Naxos", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 12, "kind": "click", "from": "Naxos", "to": "Filoti", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 13, "kind": "click", "from": "Filoti", "to": "Istanbul", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 28, "agent": {"choice": 17}}
+{"type": "step", "step": 14, "kind": "click", "from": "Istanbul", "to": "Florence", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 15, "kind": "click", "from": "Florence", "to": "Molise", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 16, "kind": "click", "from": "Molise", "to": "Colletorto", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 17, "kind": "click", "from": "Colletorto", "to": "Demonym", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 18, "kind": "click", "from": "Demonym", "to": "Liverpool", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 19, "kind": "click", "from": "Liverpool", "to": "Midlands", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 20, "kind": "click", "from": "Midlands", "to": "Ska", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 21, "kind": "click", "from": "Ska", "to": "Skalariak", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 43, "agent": {"choice": 31}}
+{"type": "step", "step": 22, "kind": "click", "from": "Skalariak", "to": "Ska", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 10, "agent": {"choice": 5}}
+{"type": "step", "step": 23, "kind": "click", "from": "Ska", "to": "Extempo", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 43, "agent": {"choice": 30}}
+{"type": "step", "step": 24, "kind": "click", "from": "Extempo", "to": "Canboulay", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 24, "agent": {"choice": 16}}
+{"type": "step", "step": 25, "kind": "click", "from": "Canboulay", "to": "Extempo", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 11, "agent": {"choice": 8}}
+{"type": "step", "step": 26, "kind": "click", "from": "Extempo", "to": "Kirtan", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 24, "agent": {"choice": 7}}
+{"type": "step", "step": 27, "kind": "click", "from": "Kirtan", "to": "Upanishads", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 28, "kind": "click", "from": "Upanishads", "to": "Garbhadhana", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 29, "kind": "click", "from": "Garbhadhana", "to": "Talamana", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 30, "kind": "click", "from": "Talamana", "to": "Kirtan", "dist_before": 6.0, "dist_after": 5.0, "revisit": true, "n_links": 50, "agent": {"choice": 15}}
+{"type": "result", "split": "medium", "game_id": 144, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 5, "backtracks": 0, "max_visits": 2, "final_dist": 5.0, "best_dist": 5.0, "best_dist_step": 12, "progress_moves": 5, "wall_time": 0.0, "path": ["Arnac-sur-Dourdou", "Aguessac", "V\u00e9zins-de-L\u00e9v\u00e9zou", "Fayet", "Fayet", "Fayet-le-Ch\u00e2teau", "Mazoires", "Boudes", "Singles", "Singles", "S1ngles", "Naxos", "Filoti", "Istanbul", "Florence", "Molise", "Colletorto", "Demonym", "Liverpool", "Midlands", "Ska", "Skalariak", "Ska", "Extempo", "Canboulay", "Extempo", "Kirtan", "Upanishads", "Garbhadhana", "Talamana", "Kirtan"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

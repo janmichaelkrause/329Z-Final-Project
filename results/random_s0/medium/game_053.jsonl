@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 53, "start": "\u015e\u0259f\u0259qli", "target": "R\u0101kei-hikuroa", "shortest_path_len": 6, "shortest_path": ["\u015e\u0259f\u0259qli", "Azerbaijan", "Demonym", "Waikato", "T\u016brangawaewae", "T\u016brongo", "R\u0101kei-hikuroa"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "\u015e\u0259f\u0259qli", "to": "Osnak\u0259ran", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 2, "kind": "click", "from": "Osnak\u0259ran", "to": "Abdinli", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 3, "kind": "click", "from": "Abdinli", "to": "Zevin", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 4, "kind": "click", "from": "Zevin", "to": "Urak\u0259ran", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 5, "kind": "click", "from": "Urak\u0259ran", "to": "Z\u0259ng\u0259l\u0259", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 6, "kind": "click", "from": "Z\u0259ng\u0259l\u0259", "to": "Avun", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 7, "kind": "click", "from": "Avun", "to": "Azerbaijan", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 8, "kind": "click", "from": "Azerbaijan", "to": "Jersey", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 9, "kind": "click", "from": "Jersey", "to": "Croatia", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 10, "kind": "click", "from": "Croatia", "to": "Hungary", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 11, "kind": "click", "from": "Hungary", "to": "Gabon", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 12, "kind": "click", "from": "Gabon", "to": "Ceuta", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 13, "kind": "click", "from": "Ceuta", "to": "Acre", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 14, "kind": "click", "from": "Acre", "to": "Guam", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 15, "kind": "click", "from": "Guam", "to": "Acapulco", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 16, "kind": "click", "from": "Acapulco", "to": "Peru", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 17, "kind": "click", "from": "Peru", "to": "Panama", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 18, "kind": "click", "from": "Panama", "to": "David", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 19, "kind": "click", "from": "David", "to": "Homer", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 20, "kind": "click", "from": "Homer", "to": "Ares", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 21, "kind": "click", "from": "Ares", "to": "Aegeus", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 22, "kind": "click", "from": "Aegeus", "to": "Metion", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 23, "kind": "click", "from": "Metion", "to": "Pandorus", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 20, "agent": {"choice": 10}}
+{"type": "step", "step": 24, "kind": "click", "from": "Pandorus", "to": "Metion", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 23, "agent": {"choice": 10}}
+{"type": "step", "step": 25, "kind": "click", "from": "Metion", "to": "Aegeus", "dist_before": 6.0, "dist_after": 5.0, "revisit": true, "n_links": 20, "agent": {"choice": 1}}
+{"type": "step", "step": 26, "kind": "click", "from": "Aegeus", "to": "Medea", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 27, "kind": "click", "from": "Medea", "to": "Argonautica", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 28, "kind": "click", "from": "Argonautica", "to": "Trireme", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 29, "kind": "click", "from": "Trireme", "to": "Thalassocracy", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 30, "kind": "click", "from": "Thalassocracy", "to": "Shipbuilding", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "result", "split": "medium", "game_id": 53, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 4.0, "best_dist_step": 27, "progress_moves": 3, "wall_time": 0.0, "path": ["\u015e\u0259f\u0259qli", "Osnak\u0259ran", "Abdinli", "Zevin", "Urak\u0259ran", "Z\u0259ng\u0259l\u0259", "Avun", "Azerbaijan", "Jersey", "Croatia", "Hungary", "Gabon", "Ceuta", "Acre", "Guam", "Acapulco", "Peru", "Panama", "David", "Homer", "Ares", "Aegeus", "Metion", "Pandorus", "Metion", "Aegeus", "Medea", "Argonautica", "Trireme", "Thalassocracy", "Shipbuilding"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

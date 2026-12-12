@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 7, "start": "Bassilla", "target": "Kor\u010dula", "shortest_path_len": 3, "shortest_path": ["Bassilla", "Aquileia", "Croatia", "Kor\u010dula"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Bassilla", "to": "Aquileia", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 1, "agent": {"choice": 0}}
+{"type": "step", "step": 2, "kind": "click", "from": "Aquileia", "to": "Consul", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 3, "kind": "click", "from": "Consul", "to": "Hypatos", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 21, "agent": {"choice": 16}}
+{"type": "step", "step": 4, "kind": "click", "from": "Hypatos", "to": "Dux", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 48, "agent": {"choice": 16}}
+{"type": "step", "step": 5, "kind": "click", "from": "Dux", "to": "Polyaenus", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 6, "kind": "click", "from": "Polyaenus", "to": "Stobaeus", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 14, "agent": {"choice": 9}}
+{"type": "step", "step": 7, "kind": "click", "from": "Stobaeus", "to": "Stoicism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 15, "agent": {"choice": 14}}
+{"type": "step", "step": 8, "kind": "click", "from": "Stoicism", "to": "Syllogism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 9, "kind": "click", "from": "Syllogism", "to": "Proposition", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 10, "kind": "click", "from": "Proposition", "to": "Semiotics", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 11, "kind": "click", "from": "Semiotics", "to": "Rhythm", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 12, "kind": "click", "from": "Rhythm", "to": "Cross-beat", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 13, "kind": "click", "from": "Cross-beat", "to": "Prolation", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 35, "agent": {"choice": 26}}
+{"type": "step", "step": 14, "kind": "click", "from": "Prolation", "to": "Cross-beat", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 15, "agent": {"choice": 14}}
+{"type": "step", "step": 15, "kind": "click", "from": "Cross-beat", "to": "Homorhythm", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 35, "agent": {"choice": 32}}
+{"type": "step", "step": 16, "kind": "click", "from": "Homorhythm", "to": "Monophony", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 21, "agent": {"choice": 9}}
+{"type": "step", "step": 17, "kind": "click", "from": "Monophony", "to": "Heterophony", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 35, "agent": {"choice": 22}}
+{"type": "step", "step": 18, "kind": "click", "from": "Heterophony", "to": "Tempo", "dist_before": 2.0, "dist_after": 4.0, "revisit": false, "n_links": 24, "agent": {"choice": 12}}
+{"type": "step", "step": 19, "kind": "click", "from": "Tempo", "to": "Tremolo", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 20, "kind": "click", "from": "Tremolo", "to": "Marcato", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 21, "kind": "click", "from": "Marcato", "to": "Legato", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 26, "agent": {"choice": 4}}
+{"type": "step", "step": 22, "kind": "click", "from": "Legato", "to": "Bassoon", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 23, "kind": "click", "from": "Bassoon", "to": "Trombone", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 24, "kind": "click", "from": "Trombone", "to": "Plunger", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 25, "kind": "click", "from": "Plunger", "to": "Ballcock", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 26, "kind": "click", "from": "Ballcock", "to": "Valve", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 27, "kind": "click", "from": "Valve", "to": "Plumber", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 28, "kind": "click", "from": "Plumber", "to": "Architect", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 29, "kind": "click", "from": "Architect", "to": "Zoning", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 36, "agent": {"choice": 2}}
+{"type": "step", "step": 30, "kind": "click", "from": "Zoning", "to": "Bricklayer", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "result", "split": "easy", "game_id": 7, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 1, "progress_moves": 6, "wall_time": 0.0, "path": ["Bassilla", "Aquileia", "Consul", "Hypatos", "Dux", "Polyaenus", "Stobaeus", "Stoicism", "Syllogism", "Proposition", "Semiotics", "Rhythm", "Cross-beat", "Prolation", "Cross-beat", "Homorhythm", "Monophony", "Heterophony", "Tempo", "Tremolo", "Marcato", "Legato", "Bassoon", "Trombone", "Plunger", "Ballcock", "Valve", "Plumber", "Architect", "Zoning", "Bricklayer"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

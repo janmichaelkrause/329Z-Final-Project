@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 74, "start": "Enj\u014d-ji", "target": "L\u00f3pezite", "shortest_path_len": 8, "shortest_path": ["Enj\u014d-ji", "Deity", "Nigeria", "Tantalite", "Todorokite", "Inesite", "Ruizite", "Carlosruizite", "L\u00f3pezite"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Enj\u014d-ji", "to": "Nara", "dist_before": 8.0, "dist_after": 9.0, "revisit": false, "n_links": 12, "agent": {"choice": 1}}
+{"type": "step", "step": 2, "kind": "click", "from": "Nara", "to": "Nara", "dist_before": 9.0, "dist_after": 9.0, "revisit": true, "n_links": 3, "agent": {"choice": 0}}
+{"type": "step", "step": 3, "kind": "click", "from": "Nara", "to": "Nara-Narayana", "dist_before": 9.0, "dist_after": 8.0, "revisit": false, "n_links": 3, "agent": {"choice": 1}}
+{"type": "step", "step": 4, "kind": "click", "from": "Nara-Narayana", "to": "Kurukshetra", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 5, "kind": "click", "from": "Kurukshetra", "to": "Purochana", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 6, "kind": "click", "from": "Purochana", "to": "Dhrishtaketu", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 7, "kind": "click", "from": "Dhrishtaketu", "to": "Madri", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 8, "kind": "click", "from": "Madri", "to": "Uttar\u0101", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 9, "kind": "click", "from": "Uttar\u0101", "to": "Karna", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 10, "kind": "click", "from": "Karna", "to": "Karnal", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 11, "kind": "click", "from": "Karnal", "to": "Balu", "dist_before": 7.0, "dist_after": 9.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 12, "kind": "click", "from": "Balu", "to": "Balu", "dist_before": 9.0, "dist_after": 9.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 13, "kind": "click", "from": "Balu", "to": "Baloo", "dist_before": 9.0, "dist_after": 8.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 14, "kind": "click", "from": "Baloo", "to": "Japan", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 15, "agent": {"choice": 1}}
+{"type": "step", "step": 15, "kind": "click", "from": "Japan", "to": "Kimigayo", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 16, "kind": "click", "from": "Kimigayo", "to": "Onsen", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 17, "kind": "click", "from": "Onsen", "to": "Iron", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 49, "agent": {"choice": 4}}
+{"type": "step", "step": 18, "kind": "click", "from": "Iron", "to": "Chert", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 19, "kind": "click", "from": "Chert", "to": "Diorite", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 20, "kind": "click", "from": "Diorite", "to": "Llanite", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 21, "kind": "click", "from": "Llanite", "to": "Bipyramid", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 22, "kind": "click", "from": "Bipyramid", "to": "Scutoid", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 32, "agent": {"choice": 30}}
+{"type": "step", "step": 23, "kind": "click", "from": "Scutoid", "to": "Dihedron", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 23, "agent": {"choice": 19}}
+{"type": "step", "step": 24, "kind": "click", "from": "Dihedron", "to": "Frustum", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 44, "agent": {"choice": 14}}
+{"type": "step", "step": 25, "kind": "click", "from": "Frustum", "to": "Illinois", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 28, "agent": {"choice": 5}}
+{"type": "step", "step": 26, "kind": "click", "from": "Illinois", "to": "Oklahoma", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 27, "kind": "click", "from": "Oklahoma", "to": "Acaxee", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 28, "kind": "click", "from": "Acaxee", "to": "Sinaloa", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 8, "agent": {"choice": 4}}
+{"type": "step", "step": 29, "kind": "click", "from": "Sinaloa", "to": "C\u00e1hita", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 30, "kind": "click", "from": "C\u00e1hita", "to": "Yaqui", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 6, "agent": {"choice": 3}}
+{"type": "result", "split": "hard", "game_id": 74, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 7.0, "best_dist": 6.0, "best_dist_step": 17, "progress_moves": 10, "wall_time": 0.02, "path": ["Enj\u014d-ji", "Nara", "Nara", "Nara-Narayana", "Kurukshetra", "Purochana", "Dhrishtaketu", "Madri", "Uttar\u0101", "Karna", "Karnal", "Balu", "Balu", "Baloo", "Japan", "Kimigayo", "Onsen", "Iron", "Chert", "Diorite", "Llanite", "Bipyramid", "Scutoid", "Dihedron", "Frustum", "Illinois", "Oklahoma", "Acaxee", "Sinaloa", "C\u00e1hita", "Yaqui"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

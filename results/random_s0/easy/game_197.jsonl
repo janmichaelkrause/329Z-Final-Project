@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 197, "start": "KTRX", "target": "Kampen", "shortest_path_len": 4, "shortest_path": ["KTRX", "Watt", "Hectare", "Netherlands", "Kampen"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "KTRX", "to": "Webcast", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 5, "agent": {"choice": 1}}
+{"type": "step", "step": 2, "kind": "click", "from": "Webcast", "to": "BitTorrent", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 27, "agent": {"choice": 11}}
+{"type": "step", "step": 3, "kind": "click", "from": "BitTorrent", "to": "RSS", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 4, "kind": "click", "from": "RSS", "to": "Kazehakase", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 5, "kind": "click", "from": "Kazehakase", "to": "Minimo", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 6, "kind": "click", "from": "Minimo", "to": "HTTPS", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 7, "kind": "click", "from": "HTTPS", "to": "Eavesdropping", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 8, "kind": "click", "from": "Eavesdropping", "to": "Botnet", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 49, "agent": {"choice": 28}}
+{"type": "step", "step": 9, "kind": "click", "from": "Botnet", "to": "Phishing", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 10, "kind": "click", "from": "Phishing", "to": "Phish", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 11, "kind": "click", "from": "Phish", "to": "Juggalo", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 12, "kind": "click", "from": "Juggalo", "to": "Bookworm", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 13, "kind": "click", "from": "Bookworm", "to": "Fansite", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 14, "kind": "click", "from": "Fansite", "to": "Fandom", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 47, "agent": {"choice": 1}}
+{"type": "step", "step": 15, "kind": "click", "from": "Fandom", "to": "Etree", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 16, "kind": "click", "from": "Etree", "to": "FLAC", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 17, "kind": "click", "from": "FLAC", "to": "Gzip", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 18, "kind": "click", "from": "Gzip", "to": "Daala", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 19, "kind": "click", "from": "Daala", "to": "Firefox", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 20, "kind": "click", "from": "Firefox", "to": "XUL", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 21, "kind": "click", "from": "XUL", "to": "Codebase", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 22, "kind": "click", "from": "Codebase", "to": "Twitter", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 5, "agent": {"choice": 3}}
+{"type": "step", "step": 23, "kind": "click", "from": "Twitter", "to": "Businessperson", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 24, "kind": "click", "from": "Businessperson", "to": "Entrepreneurship", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 25, "kind": "click", "from": "Entrepreneurship", "to": "Piracy", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 26, "kind": "click", "from": "Piracy", "to": "Seville", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 27, "kind": "click", "from": "Seville", "to": "Ankara", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 28, "kind": "click", "from": "Ankara", "to": "Brussels", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 29, "kind": "click", "from": "Brussels", "to": "Dinosaur", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 30, "kind": "click", "from": "Dinosaur", "to": "Bone", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "result", "split": "easy", "game_id": 197, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 26, "progress_moves": 2, "wall_time": 0.0, "path": ["KTRX", "Webcast", "BitTorrent", "RSS", "Kazehakase", "Minimo", "HTTPS", "Eavesdropping", "Botnet", "Phishing", "Phish", "Juggalo", "Bookworm", "Fansite", "Fandom", "Etree", "FLAC", "Gzip", "Daala", "Firefox", "XUL", "Codebase", "Twitter", "Businessperson", "Entrepreneurship", "Piracy", "Seville", "Ankara", "Brussels", "Dinosaur", "Bone"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

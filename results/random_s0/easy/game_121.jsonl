@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 121, "start": "Moliets-et-Maa", "target": "Arthrostylidium", "shortest_path_len": 4, "shortest_path": ["Moliets-et-Maa", "Nouvelle-Aquitaine", "Martinique", "Bamboo", "Arthrostylidium"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Moliets-et-Maa", "to": "Aurice", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 2, "kind": "click", "from": "Aurice", "to": "Parentis-en-Born", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 3, "kind": "click", "from": "Parentis-en-Born", "to": "UTC+01:00", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 4, "kind": "click", "from": "UTC+01:00", "to": "Bordeaux", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 5, "kind": "click", "from": "Bordeaux", "to": "Slovenia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 6, "kind": "click", "from": "Slovenia", "to": "Ghana", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 7, "kind": "click", "from": "Ghana", "to": "Comoros", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 8, "kind": "click", "from": "Comoros", "to": "Brazil", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 9, "kind": "click", "from": "Brazil", "to": "Baptists", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 10, "kind": "click", "from": "Baptists", "to": "Anabaptism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 11, "kind": "click", "from": "Anabaptism", "to": "Rationalism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 12, "kind": "click", "from": "Rationalism", "to": "Capitalism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 13, "kind": "click", "from": "Capitalism", "to": "Monopoly", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 14, "kind": "click", "from": "Monopoly", "to": "Citizenship", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 15, "kind": "click", "from": "Citizenship", "to": "Priest", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 16, "kind": "click", "from": "Priest", "to": "Epistle", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 17, "kind": "click", "from": "Epistle", "to": "Choir", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 18, "kind": "click", "from": "Choir", "to": "Rapping", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 19, "kind": "click", "from": "Rapping", "to": "Kentucky", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 20, "kind": "click", "from": "Kentucky", "to": "Oklahoma", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 21, "kind": "click", "from": "Oklahoma", "to": "Charleston", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 22, "kind": "click", "from": "Charleston", "to": "Baltimore", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 3, "agent": {"choice": 2}}
+{"type": "step", "step": 23, "kind": "click", "from": "Baltimore", "to": "Judaism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 24, "kind": "click", "from": "Judaism", "to": "Polygamy", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 25, "kind": "click", "from": "Polygamy", "to": "Turkmenistan", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 26, "kind": "click", "from": "Turkmenistan", "to": "Benin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 27, "kind": "click", "from": "Benin", "to": "Bangladesh", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 28, "kind": "click", "from": "Bangladesh", "to": "Afghanistan", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 29, "kind": "click", "from": "Afghanistan", "to": "Marble", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 30, "kind": "click", "from": "Marble", "to": "Greece", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "result", "split": "easy", "game_id": 121, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 19, "progress_moves": 3, "wall_time": 0.0, "path": ["Moliets-et-Maa", "Aurice", "Parentis-en-Born", "UTC+01:00", "Bordeaux", "Slovenia", "Ghana", "Comoros", "Brazil", "Baptists", "Anabaptism", "Rationalism", "Capitalism", "Monopoly", "Citizenship", "Priest", "Epistle", "Choir", "Rapping", "Kentucky", "Oklahoma", "Charleston", "Baltimore", "Judaism", "Polygamy", "Turkmenistan", "Benin", "Bangladesh", "Afghanistan", "Marble", "Greece"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

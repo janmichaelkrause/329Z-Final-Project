@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 16, "start": "Fomento", "target": "Decretist", "shortest_path_len": 3, "shortest_path": ["Fomento", "Barrio", "Official", "Decretist"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Fomento", "to": "Barrio", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 9, "agent": {"choice": 3}}
+{"type": "step", "step": 2, "kind": "click", "from": "Barrio", "to": "Cuba", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 42, "agent": {"choice": 27}}
+{"type": "step", "step": 3, "kind": "click", "from": "Cuba", "to": "Mountaineering", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 4, "kind": "click", "from": "Mountaineering", "to": "Picnic", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 5, "kind": "click", "from": "Picnic", "to": "Naturism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 6, "kind": "click", "from": "Naturism", "to": "Exhibitionism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 7, "kind": "click", "from": "Exhibitionism", "to": "Libido", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 8, "kind": "click", "from": "Libido", "to": "Marriage", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 9, "kind": "click", "from": "Marriage", "to": "Judaism", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 10, "kind": "click", "from": "Judaism", "to": "Paganism", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 11, "kind": "click", "from": "Paganism", "to": "Agnosticism", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 12, "kind": "click", "from": "Agnosticism", "to": "Avicenna", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 13, "kind": "click", "from": "Avicenna", "to": "Fiqh", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 14, "kind": "click", "from": "Fiqh", "to": "Sunnah", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 15, "kind": "click", "from": "Sunnah", "to": "Jihad", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 16, "kind": "click", "from": "Jihad", "to": "Mahram", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 17, "kind": "click", "from": "Mahram", "to": "Imamate", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 18, "kind": "click", "from": "Imamate", "to": "Caucasus", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 6, "agent": {"choice": 3}}
+{"type": "step", "step": 19, "kind": "click", "from": "Caucasus", "to": "Paris", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 20, "kind": "click", "from": "Paris", "to": "Italy", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 21, "kind": "click", "from": "Italy", "to": "Andorra", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 22, "kind": "click", "from": "Andorra", "to": "Mauritius", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 23, "kind": "click", "from": "Mauritius", "to": "Botswana", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 24, "kind": "click", "from": "Botswana", "to": "Ghana", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 25, "kind": "click", "from": "Ghana", "to": "Botswana", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 26, "kind": "click", "from": "Botswana", "to": "Libya", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 27, "kind": "click", "from": "Libya", "to": "Kenya", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 28, "kind": "click", "from": "Kenya", "to": "Judiciary", "dist_before": 2.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 29, "kind": "click", "from": "Judiciary", "to": "Jurisprudence", "dist_before": 1.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 30, "kind": "click", "from": "Jurisprudence", "to": "Promulgation", "dist_before": 2.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "result", "split": "easy", "game_id": 16, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 1.0, "best_dist": 1.0, "best_dist_step": 28, "progress_moves": 7, "wall_time": 0.0, "path": ["Fomento", "Barrio", "Cuba", "Mountaineering", "Picnic", "Naturism", "Exhibitionism", "Libido", "Marriage", "Judaism", "Paganism", "Agnosticism", "Avicenna", "Fiqh", "Sunnah", "Jihad", "Mahram", "Imamate", "Caucasus", "Paris", "Italy", "Andorra", "Mauritius", "Botswana", "Ghana", "Botswana", "Libya", "Kenya", "Judiciary", "Jurisprudence", "Promulgation"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

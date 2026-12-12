@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 82, "start": "Rutwica", "target": "Lights...Camera...Suicidal", "shortest_path_len": 8, "shortest_path": ["Rutwica", "Wa\u0142cz", "Germany", "Kraftwerk", "Skrillex", "JonFX", "Alone", "Lights...Camera...Revolution!", "Lights...Camera...Suicidal"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Rutwica", "to": "Prusin\u00f3wko", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 27, "agent": {"choice": 21}}
+{"type": "step", "step": 2, "kind": "click", "from": "Prusin\u00f3wko", "to": "\u015awi\u0119tos\u0142aw", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 27, "agent": {"choice": 12}}
+{"type": "step", "step": 3, "kind": "click", "from": "\u015awi\u0119tos\u0142aw", "to": "Poland", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 3, "agent": {"choice": 0}}
+{"type": "step", "step": 4, "kind": "click", "from": "Poland", "to": "Romania", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 5, "kind": "click", "from": "Romania", "to": "Republic", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 6, "kind": "click", "from": "Republic", "to": "Gerontocracy", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 7, "kind": "click", "from": "Gerontocracy", "to": "Monarchism", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 8, "kind": "click", "from": "Monarchism", "to": "Niue", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 9, "kind": "click", "from": "Niue", "to": "Hula", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 10, "kind": "click", "from": "Hula", "to": "Balangay", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 11, "kind": "click", "from": "Balangay", "to": "Windsurfing", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 12, "kind": "click", "from": "Windsurfing", "to": "Dinghy", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 13, "kind": "click", "from": "Dinghy", "to": "Windjammer", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 14, "kind": "click", "from": "Windjammer", "to": "Drua", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 15, "kind": "click", "from": "Drua", "to": "Padewakang", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 16, "kind": "click", "from": "Padewakang", "to": "Binabina", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 17, "kind": "click", "from": "Binabina", "to": "Falua", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 18, "kind": "click", "from": "Falua", "to": "Paduwang", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 19, "kind": "click", "from": "Paduwang", "to": "Multihull", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 20, "kind": "click", "from": "Multihull", "to": "Coracle", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 21, "kind": "click", "from": "Coracle", "to": "Tibet", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 22, "kind": "click", "from": "Tibet", "to": "Changtse", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 23, "kind": "click", "from": "Changtse", "to": "Summit", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 8, "agent": {"choice": 6}}
+{"type": "step", "step": 24, "kind": "click", "from": "Summit", "to": "Nepal", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 22, "agent": {"choice": 14}}
+{"type": "step", "step": 25, "kind": "click", "from": "Nepal", "to": "Magars", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 26, "kind": "click", "from": "Magars", "to": "Animism", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 27, "kind": "click", "from": "Animism", "to": "Epiphyte", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 28, "kind": "click", "from": "Epiphyte", "to": "Epibiont", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 30, "agent": {"choice": 22}}
+{"type": "step", "step": 29, "kind": "click", "from": "Epibiont", "to": "Devonian", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 22, "agent": {"choice": 1}}
+{"type": "step", "step": 30, "kind": "click", "from": "Devonian", "to": "Klonk", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "result", "split": "hard", "game_id": 82, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 8.0, "best_dist": 7.0, "best_dist_step": 3, "progress_moves": 5, "wall_time": 0.0, "path": ["Rutwica", "Prusin\u00f3wko", "\u015awi\u0119tos\u0142aw", "Poland", "Romania", "Republic", "Gerontocracy", "Monarchism", "Niue", "Hula", "Balangay", "Windsurfing", "Dinghy", "Windjammer", "Drua", "Padewakang", "Binabina", "Falua", "Paduwang", "Multihull", "Coracle", "Tibet", "Changtse", "Summit", "Nepal", "Magars", "Animism", "Epiphyte", "Epibiont", "Devonian", "Klonk"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

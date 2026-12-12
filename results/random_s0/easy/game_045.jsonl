@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 45, "start": "Yavor", "target": "Ruthenia", "shortest_path_len": 3, "shortest_path": ["Yavor", "Bulgaria", "Ukraine", "Ruthenia"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Yavor", "to": "Gaydari", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 2, "kind": "click", "from": "Gaydari", "to": "Marutsekovtsi", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 3, "kind": "click", "from": "Marutsekovtsi", "to": "Nozherite", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 4, "kind": "click", "from": "Nozherite", "to": "Mogilite", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 5, "kind": "click", "from": "Mogilite", "to": "Bardeni", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 6, "kind": "click", "from": "Bardeni", "to": "Drandarite", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 7, "kind": "click", "from": "Drandarite", "to": "Irinetsi", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 8, "kind": "click", "from": "Irinetsi", "to": "Glutnitsite", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 9, "kind": "click", "from": "Glutnitsite", "to": "Krustenyatsite", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 10, "kind": "click", "from": "Krustenyatsite", "to": "Plachkovtsi", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 11, "kind": "click", "from": "Plachkovtsi", "to": "Sofia", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 12, "kind": "click", "from": "Sofia", "to": "Paris", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 13, "kind": "click", "from": "Paris", "to": "Athens", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 14, "kind": "click", "from": "Athens", "to": "Larissa", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 15, "kind": "click", "from": "Larissa", "to": "Larissa", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 16, "kind": "click", "from": "Larissa", "to": "Rybnik", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 17, "kind": "click", "from": "Rybnik", "to": "Koszalin", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 18, "kind": "click", "from": "Koszalin", "to": "Kalisz", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 19, "kind": "click", "from": "Kalisz", "to": "Heerhugowaard", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 20, "kind": "click", "from": "Heerhugowaard", "to": "Langedijk", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 37, "agent": {"choice": 19}}
+{"type": "step", "step": 21, "kind": "click", "from": "Langedijk", "to": "Netherlands", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 11, "agent": {"choice": 0}}
+{"type": "step", "step": 22, "kind": "click", "from": "Netherlands", "to": "Azerbaijan", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 23, "kind": "click", "from": "Azerbaijan", "to": "Gabon", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 24, "kind": "click", "from": "Gabon", "to": "Morocco", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 25, "kind": "click", "from": "Morocco", "to": "Cameroon", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 26, "kind": "click", "from": "Cameroon", "to": "Mozambique", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 27, "kind": "click", "from": "Mozambique", "to": "Azerbaijan", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 28, "kind": "click", "from": "Azerbaijan", "to": "Molybdenum", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 29, "kind": "click", "from": "Molybdenum", "to": "Barium", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 30, "kind": "click", "from": "Barium", "to": "Fermium", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "result", "split": "easy", "game_id": 45, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 2.0, "best_dist": 2.0, "best_dist_step": 11, "progress_moves": 2, "wall_time": 0.0, "path": ["Yavor", "Gaydari", "Marutsekovtsi", "Nozherite", "Mogilite", "Bardeni", "Drandarite", "Irinetsi", "Glutnitsite", "Krustenyatsite", "Plachkovtsi", "Sofia", "Paris", "Athens", "Larissa", "Larissa", "Rybnik", "Koszalin", "Kalisz", "Heerhugowaard", "Langedijk", "Netherlands", "Azerbaijan", "Gabon", "Morocco", "Cameroon", "Mozambique", "Azerbaijan", "Molybdenum", "Barium", "Fermium"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

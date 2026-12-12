@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 36, "start": "Galbi-jjim", "target": "Vortiporius", "shortest_path_len": 3, "shortest_path": ["Galbi-jjim", "Hangul", "Ogham", "Vortiporius"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Galbi-jjim", "to": "Jjigae", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 2, "kind": "click", "from": "Jjigae", "to": "Korea", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 3, "kind": "click", "from": "Korea", "to": "Uisang", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 4, "kind": "click", "from": "Uisang", "to": "D\u014dgen", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 5, "kind": "click", "from": "D\u014dgen", "to": "Nirvana", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 6, "kind": "click", "from": "Nirvana", "to": "Upanishads", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 7, "kind": "click", "from": "Upanishads", "to": "Rudras", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 8, "kind": "click", "from": "Rudras", "to": "Diti", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 9, "kind": "click", "from": "Diti", "to": "Hiranyaksha", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 10, "kind": "click", "from": "Hiranyaksha", "to": "Upanishads", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 11, "kind": "click", "from": "Upanishads", "to": "Jainism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 12, "kind": "click", "from": "Jainism", "to": "Belgium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 13, "kind": "click", "from": "Belgium", "to": "Ghent", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 14, "kind": "click", "from": "Ghent", "to": "Ostend", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 15, "kind": "click", "from": "Ostend", "to": "Koekelare", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 16, "kind": "click", "from": "Koekelare", "to": "Spiere-Helkijn", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 17, "kind": "click", "from": "Spiere-Helkijn", "to": "Pittem", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 18, "kind": "click", "from": "Pittem", "to": "Deerlijk", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 19, "kind": "click", "from": "Deerlijk", "to": "Ichtegem", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 20, "kind": "click", "from": "Ichtegem", "to": "Koekelare", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 21, "kind": "click", "from": "Koekelare", "to": "Beernem", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 22, "kind": "click", "from": "Beernem", "to": "Gistel", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 23, "kind": "click", "from": "Gistel", "to": "Pittem", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 24, "kind": "click", "from": "Pittem", "to": "Wevelgem", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 25, "kind": "click", "from": "Wevelgem", "to": "Zuienkerke", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 26, "kind": "click", "from": "Zuienkerke", "to": "Diksmuide", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 27, "kind": "click", "from": "Diksmuide", "to": "Harelbeke", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 28, "kind": "click", "from": "Harelbeke", "to": "Beernem", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 29, "kind": "click", "from": "Beernem", "to": "Ostend", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 30, "kind": "click", "from": "Ostend", "to": "Ryde", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "result", "split": "easy", "game_id": 36, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 5, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 0, "progress_moves": 1, "wall_time": 0.0, "path": ["Galbi-jjim", "Jjigae", "Korea", "Uisang", "D\u014dgen", "Nirvana", "Upanishads", "Rudras", "Diti", "Hiranyaksha", "Upanishads", "Jainism", "Belgium", "Ghent", "Ostend", "Koekelare", "Spiere-Helkijn", "Pittem", "Deerlijk", "Ichtegem", "Koekelare", "Beernem", "Gistel", "Pittem", "Wevelgem", "Zuienkerke", "Diksmuide", "Harelbeke", "Beernem", "Ostend", "Ryde"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

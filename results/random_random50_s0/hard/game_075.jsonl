@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 75, "start": "Verkhnelebyazhye", "target": "Templebeat", "shortest_path_len": 8, "shortest_path": ["Verkhnelebyazhye", "Kurchenko", "Surname", "Eponym", "R.E.M.", "Pigface", "Cubanate", "Dynamica", "Templebeat"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Verkhnelebyazhye", "to": "Tinaki", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 33, "agent": {"choice": 27}}
+{"type": "step", "step": 2, "kind": "click", "from": "Tinaki", "to": "Turkmenka", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 33, "agent": {"choice": 31}}
+{"type": "step", "step": 3, "kind": "click", "from": "Turkmenka", "to": "Nikolayevka", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 33, "agent": {"choice": 5}}
+{"type": "step", "step": 4, "kind": "click", "from": "Nikolayevka", "to": "Amrakits", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 4, "agent": {"choice": 1}}
+{"type": "step", "step": 5, "kind": "click", "from": "Amrakits", "to": "Medovka", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 6, "kind": "click", "from": "Medovka", "to": "Haghpat", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 7, "kind": "click", "from": "Haghpat", "to": "Karinj", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 8, "kind": "click", "from": "Karinj", "to": "Saralanj", "dist_before": 8.0, "dist_after": 9.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 9, "kind": "click", "from": "Saralanj", "to": "Cil\u0259n", "dist_before": 9.0, "dist_after": 8.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 10, "kind": "click", "from": "Cil\u0259n", "to": "Karakend", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 48, "agent": {"choice": 45}}
+{"type": "step", "step": 11, "kind": "click", "from": "Karakend", "to": "Haghorti", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 12, "kind": "click", "from": "Haghorti", "to": "Zo\u011falbulaq", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 13, "kind": "click", "from": "Zo\u011falbulaq", "to": "Machkalashen", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 14, "kind": "click", "from": "Machkalashen", "to": "\u015eahyeri", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 15, "kind": "click", "from": "\u015eahyeri", "to": "M\u0259likcanl\u0131", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 48, "agent": {"choice": 20}}
+{"type": "step", "step": 16, "kind": "click", "from": "M\u0259likcanl\u0131", "to": "Salak\u0259tin", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 48, "agent": {"choice": 35}}
+{"type": "step", "step": 17, "kind": "click", "from": "Salak\u0259tin", "to": "Hadrut", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 42, "agent": {"choice": 15}}
+{"type": "step", "step": 18, "kind": "click", "from": "Hadrut", "to": "Edilli", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 19, "kind": "click", "from": "Edilli", "to": "A\u011fbulaq", "dist_before": 8.0, "dist_after": 9.0, "revisit": false, "n_links": 49, "agent": {"choice": 10}}
+{"type": "step", "step": 20, "kind": "click", "from": "A\u011fbulaq", "to": "A\u011fbulaq", "dist_before": 9.0, "dist_after": 9.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 21, "kind": "click", "from": "A\u011fbulaq", "to": "Aghberk", "dist_before": 9.0, "dist_after": 8.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 22, "kind": "click", "from": "Aghberk", "to": "Antaramej", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 23, "kind": "click", "from": "Antaramej", "to": "Artsvashen", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 24, "kind": "click", "from": "Artsvashen", "to": "Vahan", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 25, "kind": "click", "from": "Vahan", "to": "Vahan", "dist_before": 8.0, "dist_after": 8.0, "revisit": true, "n_links": 3, "agent": {"choice": 2}}
+{"type": "step", "step": 26, "kind": "click", "from": "Vahan", "to": "Volkswagen", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 3, "agent": {"choice": 0}}
+{"type": "step", "step": 27, "kind": "click", "from": "Volkswagen", "to": "Volk", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 28, "kind": "click", "from": "Volk", "to": "China", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 33, "agent": {"choice": 1}}
+{"type": "step", "step": 29, "kind": "click", "from": "China", "to": "Damaidi", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 30, "kind": "click", "from": "Damaidi", "to": "Anyang", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 14, "agent": {"choice": 7}}
+{"type": "result", "split": "hard", "game_id": 75, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 7.0, "best_dist": 7.0, "best_dist_step": 6, "progress_moves": 7, "wall_time": 0.0, "path": ["Verkhnelebyazhye", "Tinaki", "Turkmenka", "Nikolayevka", "Amrakits", "Medovka", "Haghpat", "Karinj", "Saralanj", "Cil\u0259n", "Karakend", "Haghorti", "Zo\u011falbulaq", "Machkalashen", "\u015eahyeri", "M\u0259likcanl\u0131", "Salak\u0259tin", "Hadrut", "Edilli", "A\u011fbulaq", "A\u011fbulaq", "Aghberk", "Antaramej", "Artsvashen", "Vahan", "Vahan", "Volkswagen", "Volk", "China", "Damaidi", "Anyang"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

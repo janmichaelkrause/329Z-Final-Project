@@ -1,0 +1,1702 @@
+[
+ {
+  "split": "easy",
+  "game_id": 4,
+  "target": "Revolution",
+  "named": 50,
+  "exist": 9,
+  "true": 7,
+  "backlinks": 236,
+  "closest": 1.0,
+  "pages": [
+   "Revolutionary",
+   "Rebellion",
+   "Sociology",
+   "History",
+   "Marxism",
+   "Protest",
+   "Democracy",
+   "Socialism",
+   "Anarchism"
+  ],
+  "cost": 0.002774
+ },
+ {
+  "split": "easy",
+  "game_id": 14,
+  "target": "Ennugi",
+  "named": 24,
+  "exist": 11,
+  "true": 0,
+  "backlinks": 10,
+  "closest": 2.0,
+  "pages": [
+   "Enlil",
+   "Anunnaki",
+   "Igigi",
+   "Ninurta",
+   "Ninlil",
+   "Enki",
+   "Nergal",
+   "Ereshkigal",
+   "Atra-Hasis",
+   "Abzu",
+   "Nippur"
+  ],
+  "cost": 0.002076
+ },
+ {
+  "split": "easy",
+  "game_id": 17,
+  "target": "Castelfusano",
+  "named": 15,
+  "exist": 2,
+  "true": 1,
+  "backlinks": 1,
+  "closest": 1.0,
+  "pages": [
+   "Rome",
+   "Lazio"
+  ],
+  "cost": 0.002058
+ },
+ {
+  "split": "easy",
+  "game_id": 24,
+  "target": "Dictyostelium",
+  "named": 40,
+  "exist": 12,
+  "true": 1,
+  "backlinks": 19,
+  "closest": 1.0,
+  "pages": [
+   "Amoebozoa",
+   "Mycetozoa",
+   "Eumycetozoa",
+   "Amoeba",
+   "Chemotaxis",
+   "Spore",
+   "Macrocyst",
+   "Phagocytosis",
+   "Polysphondylium",
+   "Acytostelium",
+   "Protist",
+   "Eukaryote"
+  ],
+  "cost": 0.00353
+ },
+ {
+  "split": "easy",
+  "game_id": 31,
+  "target": "Quasicrystal",
+  "named": 50,
+  "exist": 10,
+  "true": 5,
+  "backlinks": 42,
+  "closest": 1.0,
+  "pages": [
+   "Crystallography",
+   "Crystal",
+   "Diffraction",
+   "Quasiperiodicity",
+   "Metallurgy",
+   "Phason",
+   "Superspace",
+   "Mineralogy",
+   "Khatyrkite",
+   "Icosahedrite"
+  ],
+  "cost": 0.003108
+ },
+ {
+  "split": "easy",
+  "game_id": 33,
+  "target": "Bloomsday",
+  "named": 50,
+  "exist": 7,
+  "true": 3,
+  "backlinks": 14,
+  "closest": 1.0,
+  "pages": [
+   "Dublin",
+   "Dubliners",
+   "Homer",
+   "Odysseus",
+   "Penelope",
+   "Telemachus",
+   "Sandymount"
+  ],
+  "cost": 0.003216
+ },
+ {
+  "split": "easy",
+  "game_id": 48,
+  "target": "Sequani",
+  "named": 48,
+  "exist": 19,
+  "true": 15,
+  "backlinks": 207,
+  "closest": 1.0,
+  "pages": [
+   "Gauls",
+   "Gaul",
+   "Ariovistus",
+   "Helvetii",
+   "Aedui",
+   "Arverni",
+   "Lingones",
+   "Leuci",
+   "Rauraci",
+   "Mandubii",
+   "Franche-Comt\u00e9",
+   "Doubs",
+   "Haute-Sa\u00f4ne",
+   "Besan\u00e7on",
+   "Sa\u00f4ne",
+   "Suebi",
+   "Orgetorix",
+   "Dumnorix",
+   "Divico"
+  ],
+  "cost": 0.003024
+ },
+ {
+  "split": "easy",
+  "game_id": 51,
+  "target": "Matthevia",
+  "named": 12,
+  "exist": 6,
+  "true": 2,
+  "backlinks": 5,
+  "closest": 1.0,
+  "pages": [
+   "Chiton",
+   "Mattheviidae",
+   "Paleoloricata",
+   "Cambrian",
+   "Monoplacophora",
+   "FOSSIL"
+  ],
+  "cost": 0.002836
+ },
+ {
+  "split": "easy",
+  "game_id": 52,
+  "target": "RaiPlay",
+  "named": 38,
+  "exist": 4,
+  "true": 1,
+  "backlinks": 134,
+  "closest": 1.0,
+  "pages": [
+   "RAI",
+   "TG1",
+   "TG2",
+   "TG3"
+  ],
+  "cost": 0.002736
+ },
+ {
+  "split": "easy",
+  "game_id": 53,
+  "target": "Falasarna",
+  "named": 19,
+  "exist": 3,
+  "true": 0,
+  "backlinks": 1,
+  "closest": 2.0,
+  "pages": [
+   "Kissamos",
+   "Crete",
+   "Gramvousa"
+  ],
+  "cost": 0.001936
+ },
+ {
+  "split": "easy",
+  "game_id": 56,
+  "target": "Anticonvulsant",
+  "named": 50,
+  "exist": 33,
+  "true": 30,
+  "backlinks": 652,
+  "closest": 1.0,
+  "pages": [
+   "Epilepsy",
+   "Seizure",
+   "Pharmacology",
+   "Neurology",
+   "Psychiatry",
+   "Neuralgia",
+   "Migraine",
+   "Drug",
+   "Medication",
+   "Carbamazepine",
+   "Valproate",
+   "Lamotrigine",
+   "Levetiracetam",
+   "Phenytoin",
+   "Phenobarbital",
+   "Gabapentin",
+   "Pregabalin",
+   "Topiramate",
+   "Clonazepam",
+   "Diazepam",
+   "Lorazepam",
+   "Ethosuximide",
+   "Oxcarbazepine",
+   "Lacosamide",
+   "Zonisamide",
+   "Vigabatrin",
+   "Tiagabine",
+   "Primidone",
+   "Felbamate",
+   "Perampanel",
+   "Brivaracetam",
+   "Rufinamide",
+   "Clobazam"
+  ],
+  "cost": 0.00301
+ },
+ {
+  "split": "easy",
+  "game_id": 67,
+  "target": "Anseranatidae",
+  "named": 24,
+  "exist": 6,
+  "true": 5,
+  "backlinks": 143,
+  "closest": 1.0,
+  "pages": [
+   "Anseriformes",
+   "Bird",
+   "Anatidae",
+   "Neognathae",
+   "Presbyornithidae",
+   "Dromornithidae"
+  ],
+  "cost": 0.001858
+ },
+ {
+  "split": "easy",
+  "game_id": 70,
+  "target": "Serranidae",
+  "named": 42,
+  "exist": 16,
+  "true": 15,
+  "backlinks": 63,
+  "closest": 1.0,
+  "pages": [
+   "Perciformes",
+   "Percoidei",
+   "Grouper",
+   "Actinopterygii",
+   "Serraninae",
+   "Epinephelus",
+   "Serranus",
+   "Pseudanthias",
+   "Cephalopholis",
+   "Mycteroperca",
+   "Paralabrax",
+   "Centropristis",
+   "Diplectrum",
+   "Hypoplectrus",
+   "Liopropoma",
+   "Plectranthias"
+  ],
+  "cost": 0.004066
+ },
+ {
+  "split": "easy",
+  "game_id": 79,
+  "target": "Moon",
+  "named": 50,
+  "exist": 7,
+  "true": 6,
+  "backlinks": 686,
+  "closest": 1.0,
+  "pages": [
+   "Earth",
+   "Tide",
+   "Planet",
+   "Sun",
+   "ECLiPSe",
+   "Astronomy",
+   "Selenography"
+  ],
+  "cost": 0.002652
+ },
+ {
+  "split": "easy",
+  "game_id": 85,
+  "target": "Pentaphylacaceae",
+  "named": 34,
+  "exist": 23,
+  "true": 19,
+  "backlinks": 405,
+  "closest": 1.0,
+  "pages": [
+   "Ericales",
+   "Pentaphylax",
+   "Ternstroemia",
+   "Cleyera",
+   "Eurya",
+   "Adinandra",
+   "Freziera",
+   "Theaceae",
+   "Sladeniaceae",
+   "Symplocaceae",
+   "Styracaceae",
+   "Sapotaceae",
+   "Ericaceae",
+   "Eudicots",
+   "Asterids",
+   "Visnea",
+   "Anneslea",
+   "Archboldiodendron",
+   "Balthasaria",
+   "Euryodendron",
+   "Ficalhoa",
+   "Ploiarium",
+   "Symplococarpon"
+  ],
+  "cost": 0.002638
+ },
+ {
+  "split": "easy",
+  "game_id": 100,
+  "target": "Mafikizolo",
+  "named": 22,
+  "exist": 2,
+  "true": 1,
+  "backlinks": 13,
+  "closest": 1.0,
+  "pages": [
+   "Kwaito",
+   "Khona"
+  ],
+  "cost": 0.00279
+ },
+ {
+  "split": "easy",
+  "game_id": 103,
+  "target": "WSBY-FM",
+  "named": 21,
+  "exist": 8,
+  "true": 6,
+  "backlinks": 779,
+  "closest": 1.0,
+  "pages": [
+   "IHeartMedia",
+   "WQHQ",
+   "WKZP",
+   "WWFG",
+   "WJDY",
+   "WUSX",
+   "Delaware",
+   "Maryland"
+  ],
+  "cost": 0.003618
+ },
+ {
+  "split": "easy",
+  "game_id": 114,
+  "target": "Sje\u010devac",
+  "named": 7,
+  "exist": 1,
+  "true": 0,
+  "backlinks": 1,
+  "closest": 3.0,
+  "pages": [
+   "Doboj"
+  ],
+  "cost": 0.002368
+ },
+ {
+  "split": "easy",
+  "game_id": 119,
+  "target": "Groeberiidae",
+  "named": 22,
+  "exist": 10,
+  "true": 2,
+  "backlinks": 139,
+  "closest": 1.0,
+  "pages": [
+   "Polydolopimorphia",
+   "Paucituberculata",
+   "Marsupial",
+   "Metatheria",
+   "Mammal",
+   "Gondwanatheria",
+   "Allotheria",
+   "Eocene",
+   "Oligocene",
+   "Argentina"
+  ],
+  "cost": 0.002738
+ },
+ {
+  "split": "easy",
+  "game_id": 121,
+  "target": "Arthrostylidium",
+  "named": 25,
+  "exist": 17,
+  "true": 4,
+  "backlinks": 6,
+  "closest": 1.0,
+  "pages": [
+   "Bamboo",
+   "Bambuseae",
+   "Arthrostylidiinae",
+   "Poaceae",
+   "Guadua",
+   "Chusquea",
+   "Rhipidocladum",
+   "Aulonemia",
+   "Merostachys",
+   "Elytrostachys",
+   "Actinocladum",
+   "Alvimia",
+   "Apoclada",
+   "Colanthelia",
+   "Glaziophyton",
+   "Lithachne",
+   "Myriocladus"
+  ],
+  "cost": 0.00209
+ },
+ {
+  "split": "easy",
+  "game_id": 123,
+  "target": "Novokuznetsk",
+  "named": 47,
+  "exist": 5,
+  "true": 4,
+  "backlinks": 40,
+  "closest": 1.0,
+  "pages": [
+   "Siberia",
+   "Russia",
+   "Kuznetsk",
+   "Kemerovo",
+   "Evraz"
+  ],
+  "cost": 0.00382
+ },
+ {
+  "split": "easy",
+  "game_id": 128,
+  "target": "Alfredtown",
+  "named": 16,
+  "exist": 2,
+  "true": 2,
+  "backlinks": 84,
+  "closest": 1.0,
+  "pages": [
+   "Riverina",
+   "Tarcutta"
+  ],
+  "cost": 0.002256
+ },
+ {
+  "split": "easy",
+  "game_id": 130,
+  "target": "Tenant-right",
+  "named": 20,
+  "exist": 3,
+  "true": 0,
+  "backlinks": 2,
+  "closest": 3.0,
+  "pages": [
+   "Copyhold",
+   "Eviction",
+   "Crofting"
+  ],
+  "cost": 0.002874
+ },
+ {
+  "split": "easy",
+  "game_id": 134,
+  "target": "AppleLink",
+  "named": 22,
+  "exist": 4,
+  "true": 1,
+  "backlinks": 11,
+  "closest": 1.0,
+  "pages": [
+   "EWorld",
+   "AppleTalk",
+   "CompuServe",
+   "ClariS"
+  ],
+  "cost": 0.001734
+ },
+ {
+  "split": "easy",
+  "game_id": 157,
+  "target": "Lobo",
+  "named": 30,
+  "exist": 6,
+  "true": 2,
+  "backlinks": 108,
+  "closest": 1.0,
+  "pages": [
+   "Superman",
+   "Batangas",
+   "Calabarzon",
+   "Canis",
+   "Canidae",
+   "Carnivora"
+  ],
+  "cost": 0.003424
+ },
+ {
+  "split": "easy",
+  "game_id": 158,
+  "target": "Lautzenbr\u00fccken",
+  "named": 17,
+  "exist": 10,
+  "true": 6,
+  "backlinks": 145,
+  "closest": 1.0,
+  "pages": [
+   "Westerwaldkreis",
+   "Rhineland-Palatinate",
+   "Westerwald",
+   "Nisterberg",
+   "Neunkhausen",
+   "Norken",
+   "Kirburg",
+   "Alpenrod",
+   "Hachenburg",
+   "Siegen-Wittgenstein"
+  ],
+  "cost": 0.00222
+ },
+ {
+  "split": "easy",
+  "game_id": 179,
+  "target": "Neleus",
+  "named": 30,
+  "exist": 18,
+  "true": 10,
+  "backlinks": 44,
+  "closest": 1.0,
+  "pages": [
+   "Pelias",
+   "Tyro",
+   "Poseidon",
+   "Pylos",
+   "Aeson",
+   "Jason",
+   "Cretheus",
+   "Aethlius",
+   "Salmoneus",
+   "Amythaon",
+   "Melampus",
+   "Heracles",
+   "Iphicles",
+   "Periclymenus",
+   "Iliad",
+   "Odyssey",
+   "Miletus",
+   "Codrus"
+  ],
+  "cost": 0.002516
+ },
+ {
+  "split": "easy",
+  "game_id": 184,
+  "target": "Saint-Marcel-de-F\u00e9lines",
+  "named": 16,
+  "exist": 10,
+  "true": 8,
+  "backlinks": 236,
+  "closest": 1.0,
+  "pages": [
+   "Auvergne-Rh\u00f4ne-Alpes",
+   "Forez",
+   "N\u00e9ronde",
+   "Balbigny",
+   "Saint-Just-la-Pendue",
+   "Sainte-Colombe-sur-Gand",
+   "Violay",
+   "Pouilly-l\u00e8s-Feurs",
+   "Miz\u00e9rieux",
+   "Saint-Georges-de-Baroille"
+  ],
+  "cost": 0.002964
+ },
+ {
+  "split": "easy",
+  "game_id": 195,
+  "target": "Wildeshausen",
+  "named": 25,
+  "exist": 13,
+  "true": 8,
+  "backlinks": 21,
+  "closest": 1.0,
+  "pages": [
+   "Hunte",
+   "D\u00f6tlingen",
+   "Gro\u00dfenkneten",
+   "Harpstedt",
+   "Ganderkesee",
+   "Colnrade",
+   "Prinzh\u00f6fte",
+   "Visbek",
+   "Goldenstedt",
+   "Delmenhorst",
+   "Bremen",
+   "Weser-Ems",
+   "Germany"
+  ],
+  "cost": 0.003456
+ },
+ {
+  "split": "easy",
+  "game_id": 199,
+  "target": "Ch\u00e8ze",
+  "named": 16,
+  "exist": 10,
+  "true": 8,
+  "backlinks": 372,
+  "closest": 1.0,
+  "pages": [
+   "Hautes-Pyr\u00e9n\u00e9es",
+   "Luz-Saint-Sauveur",
+   "Gavarnie-G\u00e8dre",
+   "Sazos",
+   "Saligos",
+   "Viscos",
+   "Grust",
+   "Esqui\u00e8ze-S\u00e8re",
+   "Sassis",
+   "Pyrenees"
+  ],
+  "cost": 0.002036
+ },
+ {
+  "split": "medium",
+  "game_id": 4,
+  "target": "Otothyris",
+  "named": 16,
+  "exist": 7,
+  "true": 3,
+  "backlinks": 5,
+  "closest": 1.0,
+  "pages": [
+   "Loricariidae",
+   "Otothyrinae",
+   "Otocinclus",
+   "Hisonotus",
+   "Pseudotothyris",
+   "Hypoptopomatinae",
+   "Catfish"
+  ],
+  "cost": 0.002038
+ },
+ {
+  "split": "medium",
+  "game_id": 6,
+  "target": "Kretschmann",
+  "named": 20,
+  "exist": 0,
+  "true": 0,
+  "backlinks": 22,
+  "closest": null,
+  "pages": [],
+  "cost": 0.003678
+ },
+ {
+  "split": "medium",
+  "game_id": 12,
+  "target": "Eileanchelys",
+  "named": 23,
+  "exist": 11,
+  "true": 5,
+  "backlinks": 94,
+  "closest": 1.0,
+  "pages": [
+   "Turtle",
+   "Jurassic",
+   "Testudinata",
+   "Cryptodira",
+   "Eurysternidae",
+   "Kayentachelys",
+   "Condorchelys",
+   "Bashuchelys",
+   "Dinochelys",
+   "Plesiochelys",
+   "Staffin"
+  ],
+  "cost": 0.001858
+ },
+ {
+  "split": "medium",
+  "game_id": 13,
+  "target": "Matamau",
+  "named": 13,
+  "exist": 3,
+  "true": 1,
+  "backlinks": 2,
+  "closest": 1.0,
+  "pages": [
+   "Dannevirke",
+   "Ormondville",
+   "Norsewood"
+  ],
+  "cost": 0.002014
+ },
+ {
+  "split": "medium",
+  "game_id": 14,
+  "target": "M\u00f6rnsheim",
+  "named": 17,
+  "exist": 10,
+  "true": 3,
+  "backlinks": 31,
+  "closest": 1.0,
+  "pages": [
+   "Bavaria",
+   "Altm\u00fchl",
+   "Solnhofen",
+   "Dollnstein",
+   "Pappenheim",
+   "Treuchtlingen",
+   "Eichst\u00e4tt",
+   "Archaeopteryx",
+   "Jurassic",
+   "Franconia"
+  ],
+  "cost": 0.001628
+ },
+ {
+  "split": "medium",
+  "game_id": 18,
+  "target": "Onerahi",
+  "named": 16,
+  "exist": 2,
+  "true": 2,
+  "backlinks": 32,
+  "closest": 1.0,
+  "pages": [
+   "Whang\u0101rei",
+   "Raumanga"
+  ],
+  "cost": 0.002756
+ },
+ {
+  "split": "medium",
+  "game_id": 20,
+  "target": "Fusifilum",
+  "named": 18,
+  "exist": 10,
+  "true": 1,
+  "backlinks": 2,
+  "closest": 1.0,
+  "pages": [
+   "Asparagaceae",
+   "Scilloideae",
+   "Drimia",
+   "Asparagales",
+   "Monocotyledon",
+   "Bulb",
+   "Ledebouria",
+   "Albuca",
+   "Ornithogalum",
+   "Lachenalia"
+  ],
+  "cost": 0.00264
+ },
+ {
+  "split": "medium",
+  "game_id": 21,
+  "target": "Felgo",
+  "named": 12,
+  "exist": 3,
+  "true": 0,
+  "backlinks": 51,
+  "closest": 3.0,
+  "pages": [
+   "QML",
+   "IOS",
+   "C++"
+  ],
+  "cost": 0.001434
+ },
+ {
+  "split": "medium",
+  "game_id": 30,
+  "target": "Maslenja\u010da",
+  "named": 20,
+  "exist": 8,
+  "true": 2,
+  "backlinks": 6,
+  "closest": 1.0,
+  "pages": [
+   "\u0110ulovac",
+   "Daruvar",
+   "Slavonia",
+   "Croatia",
+   "Batinjani",
+   "Koreni\u010dani",
+   "Kravljak",
+   "Poto\u010dani"
+  ],
+  "cost": 0.003198
+ },
+ {
+  "split": "medium",
+  "game_id": 32,
+  "target": "MAPI",
+  "named": 32,
+  "exist": 1,
+  "true": 1,
+  "backlinks": 29,
+  "closest": 1.0,
+  "pages": [
+   "Email"
+  ],
+  "cost": 0.003124
+ },
+ {
+  "split": "medium",
+  "game_id": 58,
+  "target": "Zybu\u0142towo",
+  "named": 10,
+  "exist": 2,
+  "true": 1,
+  "backlinks": 15,
+  "closest": 1.0,
+  "pages": [
+   "Ostr\u00f3da",
+   "St\u0119bark"
+  ],
+  "cost": 0.002332
+ },
+ {
+  "split": "medium",
+  "game_id": 60,
+  "target": "Ambondromahabo",
+  "named": 13,
+  "exist": 3,
+  "true": 0,
+  "backlinks": 1,
+  "closest": 3.0,
+  "pages": [
+   "Madagascar",
+   "Fandriana",
+   "Vatovavy"
+  ],
+  "cost": 0.00279
+ },
+ {
+  "split": "medium",
+  "game_id": 61,
+  "target": "Drepanotermes",
+  "named": 16,
+  "exist": 6,
+  "true": 1,
+  "backlinks": 1,
+  "closest": 1.0,
+  "pages": [
+   "Termitidae",
+   "Termite",
+   "Amitermitinae",
+   "Termitinae",
+   "Blattodea",
+   "Amitermes"
+  ],
+  "cost": 0.002682
+ },
+ {
+  "split": "medium",
+  "game_id": 62,
+  "target": "Angelcorpse",
+  "named": 28,
+  "exist": 1,
+  "true": 0,
+  "backlinks": 1,
+  "closest": 5.0,
+  "pages": [
+   "Krisiun"
+  ],
+  "cost": 0.002866
+ },
+ {
+  "split": "medium",
+  "game_id": 66,
+  "target": "Monacanthomyia",
+  "named": 20,
+  "exist": 10,
+  "true": 0,
+  "backlinks": 1,
+  "closest": 2.0,
+  "pages": [
+   "Fly",
+   "Stratiomyidae",
+   "Asilidae",
+   "Bombyliidae",
+   "Tachinidae",
+   "Dolichopodidae",
+   "Brachycera",
+   "Insect",
+   "Arthropod",
+   "Animal"
+  ],
+  "cost": 0.00458
+ },
+ {
+  "split": "medium",
+  "game_id": 73,
+  "target": "BTRON",
+  "named": 19,
+  "exist": 1,
+  "true": 0,
+  "backlinks": 1,
+  "closest": 5.0,
+  "pages": [
+   "Itron"
+  ],
+  "cost": 0.002056
+ },
+ {
+  "split": "medium",
+  "game_id": 74,
+  "target": "Cuninghame",
+  "named": 30,
+  "exist": 6,
+  "true": 1,
+  "backlinks": 2,
+  "closest": 1.0,
+  "pages": [
+   "Cunningham",
+   "Cunninghame",
+   "Ayrshire",
+   "Cunninghamhead",
+   "Kilmaurs",
+   "Stevenston"
+  ],
+  "cost": 0.004188
+ },
+ {
+  "split": "medium",
+  "game_id": 84,
+  "target": "Dreamlords",
+  "named": 11,
+  "exist": 0,
+  "true": 0,
+  "backlinks": 5,
+  "closest": null,
+  "pages": [],
+  "cost": 0.002024
+ },
+ {
+  "split": "medium",
+  "game_id": 85,
+  "target": "Almagarinos",
+  "named": 12,
+  "exist": 2,
+  "true": 1,
+  "backlinks": 1,
+  "closest": 1.0,
+  "pages": [
+   "Ig\u00fce\u00f1a",
+   "Spain"
+  ],
+  "cost": 0.002108
+ },
+ {
+  "split": "medium",
+  "game_id": 86,
+  "target": "Acrobrycon",
+  "named": 18,
+  "exist": 2,
+  "true": 0,
+  "backlinks": 1,
+  "closest": 2.0,
+  "pages": [
+   "Characidae",
+   "Characiformes"
+  ],
+  "cost": 0.002078
+ },
+ {
+  "split": "medium",
+  "game_id": 101,
+  "target": "B\u00e9cou\u00e9fin",
+  "named": 15,
+  "exist": 2,
+  "true": 2,
+  "backlinks": 17,
+  "closest": 1.0,
+  "pages": [
+   "Akoup\u00e9",
+   "Adzop\u00e9"
+  ],
+  "cost": 0.002398
+ },
+ {
+  "split": "medium",
+  "game_id": 102,
+  "target": "Econazole/triamcinolone",
+  "named": 29,
+  "exist": 10,
+  "true": 1,
+  "backlinks": 1,
+  "closest": 1.0,
+  "pages": [
+   "Econazole",
+   "Triamcinolone",
+   "Corticosteroid",
+   "Dermatophytosis",
+   "Candidiasis",
+   "Intertrigo",
+   "Imidazole",
+   "Miconazole",
+   "Ketoconazole",
+   "Hydrocortisone"
+  ],
+  "cost": 0.002714
+ },
+ {
+  "split": "medium",
+  "game_id": 108,
+  "target": "Pigany",
+  "named": 8,
+  "exist": 3,
+  "true": 1,
+  "backlinks": 6,
+  "closest": 1.0,
+  "pages": [
+   "Sieniawa",
+   "Przeworsk",
+   "Poland"
+  ],
+  "cost": 0.002144
+ },
+ {
+  "split": "medium",
+  "game_id": 110,
+  "target": "Bezvoditsa",
+  "named": 7,
+  "exist": 3,
+  "true": 1,
+  "backlinks": 8,
+  "closest": 1.0,
+  "pages": [
+   "Balchik",
+   "Dobruja",
+   "Bulgaria"
+  ],
+  "cost": 0.001906
+ },
+ {
+  "split": "medium",
+  "game_id": 113,
+  "target": "WLZK",
+  "named": 12,
+  "exist": 1,
+  "true": 0,
+  "backlinks": 47,
+  "closest": 4.0,
+  "pages": [
+   "Tennessee"
+  ],
+  "cost": 0.002466
+ },
+ {
+  "split": "medium",
+  "game_id": 128,
+  "target": "Stenonemobius",
+  "named": 15,
+  "exist": 11,
+  "true": 1,
+  "backlinks": 1,
+  "closest": 1.0,
+  "pages": [
+   "Trigonidiidae",
+   "Nemobiinae",
+   "Grylloidea",
+   "Orthoptera",
+   "Insect",
+   "Gryllidae",
+   "Pteronemobius",
+   "Nemobius",
+   "Dianemobius",
+   "Polionemobius",
+   "Velarifictorus"
+  ],
+  "cost": 0.002192
+ },
+ {
+  "split": "medium",
+  "game_id": 131,
+  "target": "Koagma",
+  "named": 13,
+  "exist": 0,
+  "true": 0,
+  "backlinks": 163,
+  "closest": null,
+  "pages": [],
+  "cost": 0.003394
+ },
+ {
+  "split": "medium",
+  "game_id": 132,
+  "target": "Golli",
+  "named": 11,
+  "exist": 1,
+  "true": 0,
+  "backlinks": 17,
+  "closest": 3.0,
+  "pages": [
+   "Iran"
+  ],
+  "cost": 0.004874
+ },
+ {
+  "split": "medium",
+  "game_id": 143,
+  "target": "Kurilo",
+  "named": 12,
+  "exist": 1,
+  "true": 0,
+  "backlinks": 8,
+  "closest": 3.0,
+  "pages": [
+   "Sofia"
+  ],
+  "cost": 0.002344
+ },
+ {
+  "split": "medium",
+  "game_id": 149,
+  "target": "Gloiodon",
+  "named": 16,
+  "exist": 11,
+  "true": 0,
+  "backlinks": 1,
+  "closest": 2.0,
+  "pages": [
+   "Auriscalpiaceae",
+   "Russulales",
+   "Fungus",
+   "Basidiomycota",
+   "Agaricomycetes",
+   "Auriscalpium",
+   "Lentinellus",
+   "Clavicorona",
+   "Dentipratulum",
+   "Hericium",
+   "Hydnum"
+  ],
+  "cost": 0.002368
+ },
+ {
+  "split": "hard",
+  "game_id": 5,
+  "target": "Eugonobapta",
+  "named": 10,
+  "exist": 4,
+  "true": 0,
+  "backlinks": 1,
+  "closest": 2.0,
+  "pages": [
+   "Ennominae",
+   "Moth",
+   "Lepidoptera",
+   "Caberini"
+  ],
+  "cost": 0.002562
+ },
+ {
+  "split": "hard",
+  "game_id": 13,
+  "target": "Cuervo",
+  "named": 14,
+  "exist": 2,
+  "true": 0,
+  "backlinks": 8,
+  "closest": 7.0,
+  "pages": [
+   "Raven",
+   "Crow"
+  ],
+  "cost": 0.002534
+ },
+ {
+  "split": "hard",
+  "game_id": 18,
+  "target": "S\u00f8rgattet",
+  "named": 11,
+  "exist": 5,
+  "true": 0,
+  "backlinks": 1,
+  "closest": 5.0,
+  "pages": [
+   "Svalbard",
+   "Spitsbergen",
+   "Nordaustlandet",
+   "Edge\u00f8ya",
+   "Barents\u00f8ya"
+  ],
+  "cost": 0.002958
+ },
+ {
+  "split": "hard",
+  "game_id": 21,
+  "target": "Kyzyl-Yelga",
+  "named": 20,
+  "exist": 3,
+  "true": 0,
+  "backlinks": 48,
+  "closest": 4.0,
+  "pages": [
+   "Bashkortostan",
+   "Russia",
+   "Tatarstan"
+  ],
+  "cost": 0.003402
+ },
+ {
+  "split": "hard",
+  "game_id": 29,
+  "target": "Limnotrochus",
+  "named": 21,
+  "exist": 12,
+  "true": 1,
+  "backlinks": 1,
+  "closest": 1.0,
+  "pages": [
+   "Paludomidae",
+   "Gastropoda",
+   "Cerithioidea",
+   "Thiaridae",
+   "Lavigeria",
+   "Paramelania",
+   "Spekia",
+   "Syrnolopsis",
+   "Tanganyicia",
+   "Bathanalia",
+   "Bridouxia",
+   "Anceya"
+  ],
+  "cost": 0.003498
+ },
+ {
+  "split": "hard",
+  "game_id": 31,
+  "target": "Esthlogena",
+  "named": 13,
+  "exist": 7,
+  "true": 0,
+  "backlinks": 1,
+  "closest": 2.0,
+  "pages": [
+   "Lamiinae",
+   "Desmiphorini",
+   "Acanthocinini",
+   "Beetle",
+   "Insect",
+   "Arthropod",
+   "Animal"
+  ],
+  "cost": 0.002588
+ },
+ {
+  "split": "hard",
+  "game_id": 36,
+  "target": "Wakyaato",
+  "named": 18,
+  "exist": 8,
+  "true": 0,
+  "backlinks": 6,
+  "closest": 5.0,
+  "pages": [
+   "Somalia",
+   "Somaliland",
+   "Puntland",
+   "Nugaal",
+   "Mudug",
+   "Sanaag",
+   "Awdal",
+   "Galguduud"
+  ],
+  "cost": 0.002838
+ },
+ {
+  "split": "hard",
+  "game_id": 40,
+  "target": "12-12-1950",
+  "named": 16,
+  "exist": 1,
+  "true": 0,
+  "backlinks": 1,
+  "closest": 5.0,
+  "pages": [
+   "1950"
+  ],
+  "cost": 0.006732
+ },
+ {
+  "split": "hard",
+  "game_id": 41,
+  "target": "Bius",
+  "named": 10,
+  "exist": 2,
+  "true": 0,
+  "backlinks": 1,
+  "closest": 4.0,
+  "pages": [
+   "Diaperinae",
+   "Beetle"
+  ],
+  "cost": 0.002774
+ },
+ {
+  "split": "hard",
+  "game_id": 42,
+  "target": "Clo\u0219ca",
+  "named": 17,
+  "exist": 3,
+  "true": 0,
+  "backlinks": 2,
+  "closest": 2.0,
+  "pages": [
+   "Cri\u0219an",
+   "Transylvania",
+   "C\u00e2mpeni"
+  ],
+  "cost": 0.001768
+ },
+ {
+  "split": "hard",
+  "game_id": 43,
+  "target": "Renneria",
+  "named": 20,
+  "exist": 9,
+  "true": 0,
+  "backlinks": 1,
+  "closest": 5.0,
+  "pages": [
+   "Genus",
+   "Asteraceae",
+   "Plant",
+   "MoSS",
+   "Liverwort",
+   "Lejeuneaceae",
+   "Fungus",
+   "Spider",
+   "Moth"
+  ],
+  "cost": 0.005126
+ },
+ {
+  "split": "hard",
+  "game_id": 52,
+  "target": "Chojeczno-Cesarze",
+  "named": 10,
+  "exist": 3,
+  "true": 1,
+  "backlinks": 10,
+  "closest": 1.0,
+  "pages": [
+   "Chojeczno-Sybilaki",
+   "W\u0119gr\u00f3w",
+   "Poland"
+  ],
+  "cost": 0.002964
+ },
+ {
+  "split": "hard",
+  "game_id": 53,
+  "target": "P-rallel",
+  "named": 18,
+  "exist": 1,
+  "true": 0,
+  "backlinks": 1,
+  "closest": 6.0,
+  "pages": [
+   "PinkPantheress"
+  ],
+  "cost": 0.002818
+ },
+ {
+  "split": "hard",
+  "game_id": 55,
+  "target": "Trichobaptria",
+  "named": 12,
+  "exist": 3,
+  "true": 0,
+  "backlinks": 1,
+  "closest": 2.0,
+  "pages": [
+   "Larentiinae",
+   "Lepidoptera",
+   "Moth"
+  ],
+  "cost": 0.00251
+ },
+ {
+  "split": "hard",
+  "game_id": 59,
+  "target": "Bruhn",
+  "named": 9,
+  "exist": 0,
+  "true": 0,
+  "backlinks": 2,
+  "closest": null,
+  "pages": [],
+  "cost": 0.003414
+ },
+ {
+  "split": "hard",
+  "game_id": 60,
+  "target": "METALmorphosis",
+  "named": 15,
+  "exist": 2,
+  "true": 0,
+  "backlinks": 1,
+  "closest": 7.0,
+  "pages": [
+   "Sculpture",
+   "Mirror"
+  ],
+  "cost": 0.00249
+ },
+ {
+  "split": "hard",
+  "game_id": 67,
+  "target": "Qandula",
+  "named": 10,
+  "exist": 3,
+  "true": 0,
+  "backlinks": 6,
+  "closest": 6.0,
+  "pages": [
+   "Qandala",
+   "Puntland",
+   "Somalia"
+  ],
+  "cost": 0.004976
+ },
+ {
+  "split": "hard",
+  "game_id": 69,
+  "target": "Gestriklandkammen",
+  "named": 16,
+  "exist": 1,
+  "true": 0,
+  "backlinks": 1,
+  "closest": 7.0,
+  "pages": [
+   "G\u00e4strikland"
+  ],
+  "cost": 0.003472
+ },
+ {
+  "split": "hard",
+  "game_id": 74,
+  "target": "L\u00f3pezite",
+  "named": 18,
+  "exist": 8,
+  "true": 0,
+  "backlinks": 1,
+  "closest": 6.0,
+  "pages": [
+   "Chromium",
+   "Potassium",
+   "Mineral",
+   "Evaporite",
+   "Crocoite",
+   "Tarapacaite",
+   "Nitratine",
+   "Niter"
+  ],
+  "cost": 0.001766
+ },
+ {
+  "split": "hard",
+  "game_id": 76,
+  "target": "Rojhuwas",
+  "named": 12,
+  "exist": 5,
+  "true": 1,
+  "backlinks": 1,
+  "closest": 1.0,
+  "pages": [
+   "Haryana",
+   "Rewari",
+   "Jatusana",
+   "Kosli",
+   "Ahirwal"
+  ],
+  "cost": 0.00182
+ },
+ {
+  "split": "hard",
+  "game_id": 78,
+  "target": "Kapogea",
+  "named": 12,
+  "exist": 2,
+  "true": 0,
+  "backlinks": 1,
+  "closest": 5.0,
+  "pages": [
+   "Araneoidea",
+   "Spider"
+  ],
+  "cost": 0.002346
+ },
+ {
+  "split": "hard",
+  "game_id": 79,
+  "target": "Yinoceras",
+  "named": 12,
+  "exist": 5,
+  "true": 0,
+  "backlinks": 1,
+  "closest": 6.0,
+  "pages": [
+   "Actinocerida",
+   "Cephalopod",
+   "Ordovician",
+   "FOSSIL",
+   "Mollusca"
+  ],
+  "cost": 0.002268
+ },
+ {
+  "split": "hard",
+  "game_id": 80,
+  "target": "Syconessa",
+  "named": 10,
+  "exist": 7,
+  "true": 1,
+  "backlinks": 1,
+  "closest": 1.0,
+  "pages": [
+   "Sycettidae",
+   "Leucosolenida",
+   "Calcaronea",
+   "Sponge",
+   "Sycon",
+   "Grantiidae",
+   "Heteropiidae"
+  ],
+  "cost": 0.002886
+ },
+ {
+  "split": "hard",
+  "game_id": 82,
+  "target": "Lights...Camera...Suicidal",
+  "named": 18,
+  "exist": 1,
+  "true": 1,
+  "backlinks": 2,
+  "closest": 1.0,
+  "pages": [
+   "Lights...Camera...Revolution!"
+  ],
+  "cost": 0.002754
+ },
+ {
+  "split": "hard",
+  "game_id": 84,
+  "target": "Pontodytes",
+  "named": 10,
+  "exist": 4,
+  "true": 0,
+  "backlinks": 1,
+  "closest": 5.0,
+  "pages": [
+   "Dytiscidae",
+   "Hydroporinae",
+   "Bidessini",
+   "Beetle"
+  ],
+  "cost": 0.002116
+ },
+ {
+  "split": "hard",
+  "game_id": 85,
+  "target": "Pishurka",
+  "named": 10,
+  "exist": 2,
+  "true": 0,
+  "backlinks": 2,
+  "closest": 6.0,
+  "pages": [
+   "Mordovia",
+   "Russia"
+  ],
+  "cost": 0.002826
+ },
+ {
+  "split": "hard",
+  "game_id": 86,
+  "target": "Cha\u0142acie",
+  "named": 9,
+  "exist": 3,
+  "true": 0,
+  "backlinks": 14,
+  "closest": 7.0,
+  "pages": [
+   "Sejny",
+   "Pu\u0144sk",
+   "Poland"
+  ],
+  "cost": 0.002606
+ },
+ {
+  "split": "hard",
+  "game_id": 89,
+  "target": "LW12",
+  "named": 7,
+  "exist": 0,
+  "true": 0,
+  "backlinks": 7,
+  "closest": null,
+  "pages": [],
+  "cost": 0.004474
+ },
+ {
+  "split": "hard",
+  "game_id": 90,
+  "target": "Turrancilla",
+  "named": 15,
+  "exist": 6,
+  "true": 1,
+  "backlinks": 1,
+  "closest": 1.0,
+  "pages": [
+   "Ancillariidae",
+   "Neogastropoda",
+   "Gastropoda",
+   "Mollusca",
+   "Amalda",
+   "Olivella"
+  ],
+  "cost": 0.002818
+ },
+ {
+  "split": "hard",
+  "game_id": 93,
+  "target": "Megalostomis",
+  "named": 12,
+  "exist": 5,
+  "true": 1,
+  "backlinks": 1,
+  "closest": 1.0,
+  "pages": [
+   "Cryptocephalinae",
+   "Clytrini",
+   "Beetle",
+   "Insect",
+   "Arthropod"
+  ],
+  "cost": 0.002388
+ }
+]

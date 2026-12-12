@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 68, "start": "KCAF-FM", "target": "Vernier", "shortest_path_len": 3, "shortest_path": ["KCAF-FM", "Watt", "Switzerland", "Vernier"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "KCAF-FM", "to": "KCJV-LP", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 2, "kind": "click", "from": "KCJV-LP", "to": "KRPT", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 3, "kind": "click", "from": "KRPT", "to": "WHTZ", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 4, "kind": "click", "from": "WHTZ", "to": "KWGN-TV", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 5, "kind": "click", "from": "KWGN-TV", "to": "Milwaukee", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 6, "kind": "click", "from": "Milwaukee", "to": "Serbs", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 7, "kind": "click", "from": "Serbs", "to": "Slovenes", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 8, "kind": "click", "from": "Slovenes", "to": "Hungarians", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 9, "kind": "click", "from": "Hungarians", "to": "Bulgarians", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 10, "kind": "click", "from": "Bulgarians", "to": "Slovenia", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 11, "kind": "click", "from": "Slovenia", "to": "Jersey", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 12, "kind": "click", "from": "Jersey", "to": "Svalbard", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 13, "kind": "click", "from": "Svalbard", "to": "Croatia", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 14, "kind": "click", "from": "Croatia", "to": "NATO", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 15, "kind": "click", "from": "NATO", "to": "Ukraine", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 16, "kind": "click", "from": "Ukraine", "to": "Hungary", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 17, "kind": "click", "from": "Hungary", "to": "Laos", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 18, "kind": "click", "from": "Laos", "to": "Moldova", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 19, "kind": "click", "from": "Moldova", "to": "Azerbaijan", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 20, "kind": "click", "from": "Azerbaijan", "to": "Belarus", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 21, "kind": "click", "from": "Belarus", "to": "Lithuania", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 22, "kind": "click", "from": "Lithuania", "to": "Benin", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 23, "kind": "click", "from": "Benin", "to": "Bulgaria", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 24, "kind": "click", "from": "Bulgaria", "to": "Guernsey", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 25, "kind": "click", "from": "Guernsey", "to": "Spain", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 26, "kind": "click", "from": "Spain", "to": "Netherlands", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 27, "kind": "click", "from": "Netherlands", "to": "Conscription", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 28, "kind": "click", "from": "Conscription", "to": "Haiti", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 29, "kind": "click", "from": "Haiti", "to": "Martinique", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 30, "kind": "click", "from": "Martinique", "to": "Guinea-Bissau", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "result", "split": "easy", "game_id": 68, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 2.0, "best_dist": 2.0, "best_dist_step": 6, "progress_moves": 1, "wall_time": 0.0, "path": ["KCAF-FM", "KCJV-LP", "KRPT", "WHTZ", "KWGN-TV", "Milwaukee", "Serbs", "Slovenes", "Hungarians", "Bulgarians", "Slovenia", "Jersey", "Svalbard", "Croatia", "NATO", "Ukraine", "Hungary", "Laos", "Moldova", "Azerbaijan", "Belarus", "Lithuania", "Benin", "Bulgaria", "Guernsey", "Spain", "Netherlands", "Conscription", "Haiti", "Martinique", "Guinea-Bissau"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

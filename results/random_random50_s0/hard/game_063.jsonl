@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 63, "start": "Bossoroca", "target": "COMREFAS", "shortest_path_len": 8, "shortest_path": ["Bossoroca", "N\u00e3o-Me-Toque", "Netherlands", "Tulip", "Fritillaria", "Chelgerd", "Rusta", "RUSTA", "COMREFAS"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Bossoroca", "to": "Herveiras", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 2, "kind": "click", "from": "Herveiras", "to": "Itaara", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 3, "kind": "click", "from": "Itaara", "to": "Crissiumal", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 4, "kind": "click", "from": "Crissiumal", "to": "Horizontina", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 5, "kind": "click", "from": "Horizontina", "to": "Para\u00ed", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 6, "kind": "click", "from": "Para\u00ed", "to": "Bozano", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 7, "kind": "click", "from": "Bozano", "to": "Alecrim", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 8, "kind": "click", "from": "Alecrim", "to": "\u00c1urea", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 9, "kind": "click", "from": "\u00c1urea", "to": "Sananduva", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 10, "kind": "click", "from": "Sananduva", "to": "Palmitinho", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 11, "kind": "click", "from": "Palmitinho", "to": "Mostardas", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 12, "kind": "click", "from": "Mostardas", "to": "Sapiranga", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 13, "kind": "click", "from": "Sapiranga", "to": "Araric\u00e1", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 14, "kind": "click", "from": "Araric\u00e1", "to": "Esteio", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 15, "kind": "click", "from": "Esteio", "to": "Turu\u00e7u", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 16, "kind": "click", "from": "Turu\u00e7u", "to": "Brazil", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 1, "agent": {"choice": 0}}
+{"type": "step", "step": 17, "kind": "click", "from": "Brazil", "to": "Romanticism", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 18, "kind": "click", "from": "Romanticism", "to": "Al-Andalus", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 19, "kind": "click", "from": "Al-Andalus", "to": "Ptolemy", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 20, "kind": "click", "from": "Ptolemy", "to": "Quaerendo", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 21, "kind": "click", "from": "Quaerendo", "to": "Bookbinding", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 5, "agent": {"choice": 4}}
+{"type": "step", "step": 22, "kind": "click", "from": "Bookbinding", "to": "Carpentry", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 23, "kind": "click", "from": "Carpentry", "to": "GCSE", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 24, "kind": "click", "from": "GCSE", "to": "Edexcel", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 38, "agent": {"choice": 24}}
+{"type": "step", "step": 25, "kind": "click", "from": "Edexcel", "to": "NEAB", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 17, "agent": {"choice": 11}}
+{"type": "step", "step": 26, "kind": "click", "from": "NEAB", "to": "GCSE", "dist_before": 8.0, "dist_after": 8.0, "revisit": true, "n_links": 7, "agent": {"choice": 4}}
+{"type": "step", "step": 27, "kind": "click", "from": "GCSE", "to": "A-level", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 38, "agent": {"choice": 31}}
+{"type": "step", "step": 28, "kind": "click", "from": "A-level", "to": "Macau", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 29, "kind": "click", "from": "Macau", "to": "Hanzhong", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 30, "kind": "click", "from": "Hanzhong", "to": "Yangquan", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "result", "split": "hard", "game_id": 63, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 6.0, "best_dist": 6.0, "best_dist_step": 28, "progress_moves": 5, "wall_time": 0.0, "path": ["Bossoroca", "Herveiras", "Itaara", "Crissiumal", "Horizontina", "Para\u00ed", "Bozano", "Alecrim", "\u00c1urea", "Sananduva", "Palmitinho", "Mostardas", "Sapiranga", "Araric\u00e1", "Esteio", "Turu\u00e7u", "Brazil", "Romanticism", "Al-Andalus", "Ptolemy", "Quaerendo", "Bookbinding", "Carpentry", "GCSE", "Edexcel", "NEAB", "GCSE", "A-level", "Macau", "Hanzhong", "Yangquan"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

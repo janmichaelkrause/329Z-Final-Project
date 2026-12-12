@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 148, "start": "Oosternieland", "target": "Atrephes", "shortest_path_len": 6, "shortest_path": ["Oosternieland", "Village", "Hainan", "Butterfly", "Noctuoidea", "Acronictinae", "Atrephes"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Oosternieland", "to": "Oldenzijl", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 45, "agent": {"choice": 37}}
+{"type": "step", "step": 2, "kind": "click", "from": "Oldenzijl", "to": "Houwerzijl", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 43, "agent": {"choice": 30}}
+{"type": "step", "step": 3, "kind": "click", "from": "Houwerzijl", "to": "Kloosterburen", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 43, "agent": {"choice": 24}}
+{"type": "step", "step": 4, "kind": "click", "from": "Kloosterburen", "to": "Tinallinge", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 44, "agent": {"choice": 43}}
+{"type": "step", "step": 5, "kind": "click", "from": "Tinallinge", "to": "Adorp", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 46, "agent": {"choice": 21}}
+{"type": "step", "step": 6, "kind": "click", "from": "Adorp", "to": "Kloosterburen", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 43, "agent": {"choice": 22}}
+{"type": "step", "step": 7, "kind": "click", "from": "Kloosterburen", "to": "Zandeweer", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 44, "agent": {"choice": 38}}
+{"type": "step", "step": 8, "kind": "click", "from": "Zandeweer", "to": "Eemshaven", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 43, "agent": {"choice": 8}}
+{"type": "step", "step": 9, "kind": "click", "from": "Eemshaven", "to": "Port", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 10, "kind": "click", "from": "Port", "to": "Alexandria", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 11, "kind": "click", "from": "Alexandria", "to": "Carthage", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 12, "kind": "click", "from": "Carthage", "to": "Plato", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 13, "kind": "click", "from": "Plato", "to": "Cyprus", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 14, "kind": "click", "from": "Cyprus", "to": "Neolithic", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 15, "kind": "click", "from": "Neolithic", "to": "Wheat", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 16, "kind": "click", "from": "Wheat", "to": "Barley", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 17, "kind": "click", "from": "Barley", "to": "Hordeum", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 18, "kind": "click", "from": "Hordeum", "to": "Barley", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 47, "agent": {"choice": 29}}
+{"type": "step", "step": 19, "kind": "click", "from": "Barley", "to": "Bran", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 20, "kind": "click", "from": "Bran", "to": "Straw", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 21, "kind": "click", "from": "Straw", "to": "Grape", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 22, "kind": "click", "from": "Grape", "to": "Salicornia", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 23, "kind": "click", "from": "Salicornia", "to": "Root", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 24, "kind": "click", "from": "Root", "to": "Silurian", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 25, "kind": "click", "from": "Silurian", "to": "Wisconsin", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 26, "kind": "click", "from": "Wisconsin", "to": "Arkansas", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 27, "kind": "click", "from": "Arkansas", "to": "Hawaii", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 28, "kind": "click", "from": "Hawaii", "to": "Hainan", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 29, "kind": "click", "from": "Hainan", "to": "Russia", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 30, "kind": "click", "from": "Russia", "to": "Africa", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "result", "split": "medium", "game_id": 148, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 4.0, "best_dist_step": 14, "progress_moves": 4, "wall_time": 0.0, "path": ["Oosternieland", "Oldenzijl", "Houwerzijl", "Kloosterburen", "Tinallinge", "Adorp", "Kloosterburen", "Zandeweer", "Eemshaven", "Port", "Alexandria", "Carthage", "Plato", "Cyprus", "Neolithic", "Wheat", "Barley", "Hordeum", "Barley", "Bran", "Straw", "Grape", "Salicornia", "Root", "Silurian", "Wisconsin", "Arkansas", "Hawaii", "Hainan", "Russia", "Africa"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 42, "start": "Shadegan", "target": "Iguanomorpha", "shortest_path_len": 3, "shortest_path": ["Shadegan", "Wetland", "Lizard", "Iguanomorpha"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Shadegan", "to": "Mosaffa", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 2, "kind": "click", "from": "Mosaffa", "to": "Eyshan", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 49, "agent": {"choice": 42}}
+{"type": "step", "step": 3, "kind": "click", "from": "Eyshan", "to": "Albusavadi", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 49, "agent": {"choice": 42}}
+{"type": "step", "step": 4, "kind": "click", "from": "Albusavadi", "to": "Geydari", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 49, "agent": {"choice": 14}}
+{"type": "step", "step": 5, "kind": "click", "from": "Geydari", "to": "Albusavadi", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 6, "kind": "click", "from": "Albusavadi", "to": "Madineh", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 49, "agent": {"choice": 22}}
+{"type": "step", "step": 7, "kind": "click", "from": "Madineh", "to": "Albusavadi", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 49, "agent": {"choice": 42}}
+{"type": "step", "step": 8, "kind": "click", "from": "Albusavadi", "to": "Mansuri", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 49, "agent": {"choice": 10}}
+{"type": "step", "step": 9, "kind": "click", "from": "Mansuri", "to": "Mansoori", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 3, "agent": {"choice": 1}}
+{"type": "step", "step": 10, "kind": "click", "from": "Mansoori", "to": "Beary", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 11, "kind": "click", "from": "Beary", "to": "Islam", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 12, "kind": "click", "from": "Islam", "to": "Deism", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 13, "kind": "click", "from": "Deism", "to": "Heraclitus", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 14, "kind": "click", "from": "Heraclitus", "to": "Intension", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 15, "kind": "click", "from": "Intension", "to": "Proposition", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 16, "kind": "click", "from": "Proposition", "to": "Intension", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 17, "kind": "click", "from": "Intension", "to": "Scholasticism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 18, "kind": "click", "from": "Scholasticism", "to": "Neo-medievalism", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 19, "kind": "click", "from": "Neo-medievalism", "to": "Conservatism", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 28, "agent": {"choice": 0}}
+{"type": "step", "step": 20, "kind": "click", "from": "Conservatism", "to": "Existentialism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 21, "kind": "click", "from": "Existentialism", "to": "Non-cognitivism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 22, "kind": "click", "from": "Non-cognitivism", "to": "Virtue", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 23, "kind": "click", "from": "Virtue", "to": "Reality", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 24, "kind": "click", "from": "Reality", "to": "Platonism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 25, "kind": "click", "from": "Platonism", "to": "Neo-scholasticism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 26, "kind": "click", "from": "Neo-scholasticism", "to": "Differentia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 27, "kind": "click", "from": "Differentia", "to": "Aristotelianism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 33, "agent": {"choice": 14}}
+{"type": "step", "step": 28, "kind": "click", "from": "Aristotelianism", "to": "Information", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 29, "kind": "click", "from": "Information", "to": "Communitarianism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 30, "kind": "click", "from": "Communitarianism", "to": "Voltaire", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "result", "split": "easy", "game_id": 42, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 3, "backtracks": 0, "max_visits": 3, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 0, "progress_moves": 3, "wall_time": 0.0, "path": ["Shadegan", "Mosaffa", "Eyshan", "Albusavadi", "Geydari", "Albusavadi", "Madineh", "Albusavadi", "Mansuri", "Mansoori", "Beary", "Islam", "Deism", "Heraclitus", "Intension", "Proposition", "Intension", "Scholasticism", "Neo-medievalism", "Conservatism", "Existentialism", "Non-cognitivism", "Virtue", "Reality", "Platonism", "Neo-scholasticism", "Differentia", "Aristotelianism", "Information", "Communitarianism", "Voltaire"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

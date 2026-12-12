@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 68, "start": "Gal\u00f3w", "target": "Olom", "shortest_path_len": 8, "shortest_path": ["Gal\u00f3w", "Kielce", "Dysentery", "Shivaji", "Basrur", "Nakhara", "Tyubyay", "Tyubya", "Olom"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Gal\u00f3w", "to": "Palonki", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 32, "agent": {"choice": 21}}
+{"type": "step", "step": 2, "kind": "click", "from": "Palonki", "to": "Chotelek", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 32, "agent": {"choice": 15}}
+{"type": "step", "step": 3, "kind": "click", "from": "Chotelek", "to": "Kamedu\u0142y", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 32, "agent": {"choice": 17}}
+{"type": "step", "step": 4, "kind": "click", "from": "Kamedu\u0142y", "to": "S\u0142abkowice", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 32, "agent": {"choice": 26}}
+{"type": "step", "step": 5, "kind": "click", "from": "S\u0142abkowice", "to": "Kamedu\u0142y", "dist_before": 8.0, "dist_after": 8.0, "revisit": true, "n_links": 32, "agent": {"choice": 18}}
+{"type": "step", "step": 6, "kind": "click", "from": "Kamedu\u0142y", "to": "Olgan\u00f3w", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 32, "agent": {"choice": 20}}
+{"type": "step", "step": 7, "kind": "click", "from": "Olgan\u00f3w", "to": "Oleszki", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 31, "agent": {"choice": 19}}
+{"type": "step", "step": 8, "kind": "click", "from": "Oleszki", "to": "Village", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 32, "agent": {"choice": 1}}
+{"type": "step", "step": 9, "kind": "click", "from": "Village", "to": "Belarus", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 10, "kind": "click", "from": "Belarus", "to": "Afghanistan", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 11, "kind": "click", "from": "Afghanistan", "to": "Mongolia", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 12, "kind": "click", "from": "Mongolia", "to": "Afghanistan", "dist_before": 7.0, "dist_after": 7.0, "revisit": true, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 13, "kind": "click", "from": "Afghanistan", "to": "Lebanon", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 14, "kind": "click", "from": "Lebanon", "to": "Libya", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 15, "kind": "click", "from": "Libya", "to": "Malawi", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 16, "kind": "click", "from": "Malawi", "to": "Anguilla", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 17, "kind": "click", "from": "Anguilla", "to": "Niue", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 18, "kind": "click", "from": "Niue", "to": "Taiwan", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 19, "kind": "click", "from": "Taiwan", "to": "Turkmenistan", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 20, "kind": "click", "from": "Turkmenistan", "to": "Republic", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 21, "kind": "click", "from": "Republic", "to": "Bolsheviks", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 22, "kind": "click", "from": "Bolsheviks", "to": "Leninism", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 23, "kind": "click", "from": "Leninism", "to": "Feudalism", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 24, "kind": "click", "from": "Feudalism", "to": "Renaissance", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 25, "kind": "click", "from": "Renaissance", "to": "Baroque", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 26, "kind": "click", "from": "Baroque", "to": "Mexico", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 27, "kind": "click", "from": "Mexico", "to": "Colombia", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 28, "kind": "click", "from": "Colombia", "to": "Haiti", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 29, "kind": "click", "from": "Haiti", "to": "Madagascar", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 30, "kind": "click", "from": "Madagascar", "to": "Namibia", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "result", "split": "hard", "game_id": 68, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 7.0, "best_dist": 7.0, "best_dist_step": 9, "progress_moves": 2, "wall_time": 0.0, "path": ["Gal\u00f3w", "Palonki", "Chotelek", "Kamedu\u0142y", "S\u0142abkowice", "Kamedu\u0142y", "Olgan\u00f3w", "Oleszki", "Village", "Belarus", "Afghanistan", "Mongolia", "Afghanistan", "Lebanon", "Libya", "Malawi", "Anguilla", "Niue", "Taiwan", "Turkmenistan", "Republic", "Bolsheviks", "Leninism", "Feudalism", "Renaissance", "Baroque", "Mexico", "Colombia", "Haiti", "Madagascar", "Namibia"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

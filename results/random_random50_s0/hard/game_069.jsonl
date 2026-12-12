@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 69, "start": "Faselei!", "target": "Gestriklandkammen", "shortest_path_len": 8, "shortest_path": ["Faselei!", "HobbyConsolas", "Madrid", "Longyearbyen", "Barentsburg", "Bohemanflya", "Borebukta", "Nansenbreen", "Gestriklandkammen"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Faselei!", "to": "Enterbrain", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 12, "agent": {"choice": 6}}
+{"type": "step", "step": 2, "kind": "click", "from": "Enterbrain", "to": "Niconico", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 22, "agent": {"choice": 12}}
+{"type": "step", "step": 3, "kind": "click", "from": "Niconico", "to": "Viddsee", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 4, "kind": "click", "from": "Viddsee", "to": "Vision+", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 5, "kind": "click", "from": "Vision+", "to": "Fanseat", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 6, "kind": "click", "from": "Fanseat", "to": "Voot", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 7, "kind": "click", "from": "Voot", "to": "Satire", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 8, "kind": "click", "from": "Satire", "to": "Almanac", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 9, "kind": "click", "from": "Almanac", "to": "Medicine", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 10, "kind": "click", "from": "Medicine", "to": "Auscultation", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 11, "kind": "click", "from": "Auscultation", "to": "Pericardium", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 32, "agent": {"choice": 13}}
+{"type": "step", "step": 12, "kind": "click", "from": "Pericardium", "to": "Lymphadenopathy", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 23, "agent": {"choice": 17}}
+{"type": "step", "step": 13, "kind": "click", "from": "Lymphadenopathy", "to": "Sarcoidosis", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 14, "kind": "click", "from": "Sarcoidosis", "to": "Biopsy", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 15, "kind": "click", "from": "Biopsy", "to": "X-ray", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 39, "agent": {"choice": 8}}
+{"type": "step", "step": 16, "kind": "click", "from": "X-ray", "to": "Helium", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 17, "kind": "click", "from": "Helium", "to": "Kainosymmetry", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 18, "kind": "click", "from": "Kainosymmetry", "to": "Helium", "dist_before": 8.0, "dist_after": 8.0, "revisit": true, "n_links": 12, "agent": {"choice": 4}}
+{"type": "step", "step": 19, "kind": "click", "from": "Helium", "to": "Helium-3", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 20, "kind": "click", "from": "Helium-3", "to": "Atom", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 21, "kind": "click", "from": "Atom", "to": "Cadmium", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 22, "kind": "click", "from": "Cadmium", "to": "Density", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 23, "kind": "click", "from": "Density", "to": "Ice", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 24, "kind": "click", "from": "Ice", "to": "Dynamite", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 25, "kind": "click", "from": "Dynamite", "to": "TNT", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 31, "agent": {"choice": 8}}
+{"type": "step", "step": 26, "kind": "click", "from": "TNT", "to": "Hexanite", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 27, "kind": "click", "from": "Hexanite", "to": "Explosive", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 8, "agent": {"choice": 0}}
+{"type": "step", "step": 28, "kind": "click", "from": "Explosive", "to": "Octaazacubane", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 29, "kind": "click", "from": "Octaazacubane", "to": "Atom", "dist_before": 8.0, "dist_after": 7.0, "revisit": true, "n_links": 15, "agent": {"choice": 0}}
+{"type": "step", "step": 30, "kind": "click", "from": "Atom", "to": "Dilaton", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "result", "split": "hard", "game_id": 69, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 8.0, "best_dist": 7.0, "best_dist_step": 5, "progress_moves": 7, "wall_time": 0.0, "path": ["Faselei!", "Enterbrain", "Niconico", "Viddsee", "Vision+", "Fanseat", "Voot", "Satire", "Almanac", "Medicine", "Auscultation", "Pericardium", "Lymphadenopathy", "Sarcoidosis", "Biopsy", "X-ray", "Helium", "Kainosymmetry", "Helium", "Helium-3", "Atom", "Cadmium", "Density", "Ice", "Dynamite", "TNT", "Hexanite", "Explosive", "Octaazacubane", "Atom", "Dilaton"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

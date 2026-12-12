@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 186, "start": "Incantesimo", "target": "Name.com", "shortest_path_len": 4, "shortest_path": ["Incantesimo", "RAI", "NPR", "Squarespace", "Name.com"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Incantesimo", "to": "Eurocops", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 16, "agent": {"choice": 5}}
+{"type": "step", "step": 2, "kind": "click", "from": "Eurocops", "to": "Gawayn", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 35, "agent": {"choice": 15}}
+{"type": "step", "step": 3, "kind": "click", "from": "Gawayn", "to": "Australia", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 44, "agent": {"choice": 22}}
+{"type": "step", "step": 4, "kind": "click", "from": "Australia", "to": "Wi-Fi", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 5, "kind": "click", "from": "Wi-Fi", "to": "Broadcasting", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 6, "kind": "click", "from": "Broadcasting", "to": "Narrowcasting", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 7, "kind": "click", "from": "Narrowcasting", "to": "Internet", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 16, "agent": {"choice": 1}}
+{"type": "step", "step": 8, "kind": "click", "from": "Internet", "to": "Collaboration", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 9, "kind": "click", "from": "Collaboration", "to": "Castell", "dist_before": 2.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 10, "kind": "click", "from": "Castell", "to": "Germany", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 11, "kind": "click", "from": "Germany", "to": "Israel", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 12, "kind": "click", "from": "Israel", "to": "Intel", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 13, "kind": "click", "from": "Intel", "to": "I486SX", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 14, "kind": "click", "from": "I486SX", "to": "Crippleware", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 26, "agent": {"choice": 10}}
+{"type": "step", "step": 15, "kind": "click", "from": "Crippleware", "to": "Adware", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 48, "agent": {"choice": 1}}
+{"type": "step", "step": 16, "kind": "click", "from": "Adware", "to": "Authentication", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 17, "kind": "click", "from": "Authentication", "to": "Botnet", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 18, "kind": "click", "from": "Botnet", "to": "Bitcoin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 19, "kind": "click", "from": "Bitcoin", "to": "Delft", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 20, "kind": "click", "from": "Delft", "to": "Alblasserdam", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 21, "kind": "click", "from": "Alblasserdam", "to": "Delft", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 22, "kind": "click", "from": "Delft", "to": "Legermuseum", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 23, "kind": "click", "from": "Legermuseum", "to": "Leiden", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 3, "agent": {"choice": 1}}
+{"type": "step", "step": 24, "kind": "click", "from": "Leiden", "to": "Lisse", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 25, "kind": "click", "from": "Lisse", "to": "Wassenaar", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 26, "kind": "click", "from": "Wassenaar", "to": "Netherlands", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 27, "kind": "click", "from": "Netherlands", "to": "Eurostat", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 28, "kind": "click", "from": "Eurostat", "to": "Belgium", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 29, "kind": "click", "from": "Belgium", "to": "England", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 30, "kind": "click", "from": "England", "to": "Wicca", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "result", "split": "easy", "game_id": 186, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 7, "progress_moves": 7, "wall_time": 0.0, "path": ["Incantesimo", "Eurocops", "Gawayn", "Australia", "Wi-Fi", "Broadcasting", "Narrowcasting", "Internet", "Collaboration", "Castell", "Germany", "Israel", "Intel", "I486SX", "Crippleware", "Adware", "Authentication", "Botnet", "Bitcoin", "Delft", "Alblasserdam", "Delft", "Legermuseum", "Leiden", "Lisse", "Wassenaar", "Netherlands", "Eurostat", "Belgium", "England", "Wicca"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

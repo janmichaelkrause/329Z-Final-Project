@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 134, "start": "Washboarding", "target": "AppleLink", "shortest_path_len": 4, "shortest_path": ["Washboarding", "Stroad", "YouTube", "AOL", "AppleLink"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Washboarding", "to": "Jughandle", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 38, "agent": {"choice": 24}}
+{"type": "step", "step": 2, "kind": "click", "from": "Jughandle", "to": "Aquaplaning", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 3, "kind": "click", "from": "Aquaplaning", "to": "Puddle", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 19, "agent": {"choice": 15}}
+{"type": "step", "step": 4, "kind": "click", "from": "Puddle", "to": "Mosquito", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 31, "agent": {"choice": 7}}
+{"type": "step", "step": 5, "kind": "click", "from": "Mosquito", "to": "Iceland", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 6, "kind": "click", "from": "Iceland", "to": "Andorra", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 7, "kind": "click", "from": "Andorra", "to": "Lithuania", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 8, "kind": "click", "from": "Lithuania", "to": "Conscription", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 9, "kind": "click", "from": "Conscription", "to": "Chile", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 10, "kind": "click", "from": "Chile", "to": "Santiago", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 11, "kind": "click", "from": "Santiago", "to": "Montevideo", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 12, "kind": "click", "from": "Montevideo", "to": "Bogot\u00e1", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 13, "kind": "click", "from": "Bogot\u00e1", "to": "Thailand", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 14, "kind": "click", "from": "Thailand", "to": "Assam", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 15, "kind": "click", "from": "Assam", "to": "Chennai", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 16, "kind": "click", "from": "Chennai", "to": "Hindi", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 17, "kind": "click", "from": "Hindi", "to": "YouTube", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 18, "kind": "click", "from": "YouTube", "to": "Jaiku", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 19, "kind": "click", "from": "Jaiku", "to": "IWiW", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 20, "kind": "click", "from": "IWiW", "to": "EWorld", "dist_before": 2.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 21, "kind": "click", "from": "EWorld", "to": "XING", "dist_before": 1.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 22, "kind": "click", "from": "XING", "to": "AsianAve", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 23, "kind": "click", "from": "AsianAve", "to": "Facebook", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 24, "kind": "click", "from": "Facebook", "to": "CNBC", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 25, "kind": "click", "from": "CNBC", "to": "WKAQ-TV", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 26, "kind": "click", "from": "WKAQ-TV", "to": "KTLA", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 27, "kind": "click", "from": "KTLA", "to": "KXMD-TV", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 28, "kind": "click", "from": "KXMD-TV", "to": "WBNX-TV", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 29, "kind": "click", "from": "WBNX-TV", "to": "WTVO", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 30, "kind": "click", "from": "WTVO", "to": "WTNH", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "result", "split": "easy", "game_id": 134, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 2.0, "best_dist": 1.0, "best_dist_step": 20, "progress_moves": 4, "wall_time": 0.0, "path": ["Washboarding", "Jughandle", "Aquaplaning", "Puddle", "Mosquito", "Iceland", "Andorra", "Lithuania", "Conscription", "Chile", "Santiago", "Montevideo", "Bogot\u00e1", "Thailand", "Assam", "Chennai", "Hindi", "YouTube", "Jaiku", "IWiW", "EWorld", "XING", "AsianAve", "Facebook", "CNBC", "WKAQ-TV", "KTLA", "KXMD-TV", "WBNX-TV", "WTVO", "WTNH"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 172, "start": "Gamesville", "target": "Doncaster", "shortest_path_len": 4, "shortest_path": ["Gamesville", "WorldWinner", "Boston", "York", "Doncaster"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Gamesville", "to": "EBay", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 10, "agent": {"choice": 1}}
+{"type": "step", "step": 2, "kind": "click", "from": "EBay", "to": "Newsweek", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 3, "kind": "click", "from": "Newsweek", "to": "Boston", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 34, "agent": {"choice": 30}}
+{"type": "step", "step": 4, "kind": "click", "from": "Boston", "to": "Hanover", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 5, "kind": "click", "from": "Hanover", "to": "Iran", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 6, "kind": "click", "from": "Iran", "to": "Albania", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 7, "kind": "click", "from": "Albania", "to": "Earthquake", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 8, "kind": "click", "from": "Earthquake", "to": "Geomembrane", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 9, "kind": "click", "from": "Geomembrane", "to": "Geosynthetics", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 10, "kind": "click", "from": "Geosynthetics", "to": "Plaxis", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 11, "kind": "click", "from": "Plaxis", "to": "Vegetation", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 49, "agent": {"choice": 22}}
+{"type": "step", "step": 12, "kind": "click", "from": "Vegetation", "to": "Ecosystem", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 13, "kind": "click", "from": "Ecosystem", "to": "Energy", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 14, "kind": "click", "from": "Energy", "to": "Enzyme", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 15, "kind": "click", "from": "Enzyme", "to": "Beta-lactamase", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 16, "kind": "click", "from": "Beta-lactamase", "to": "Gentamicin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 17, "kind": "click", "from": "Gentamicin", "to": "Analgesic", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 18, "kind": "click", "from": "Analgesic", "to": "Antipsychotic", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 19, "kind": "click", "from": "Antipsychotic", "to": "MDMA", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 20, "kind": "click", "from": "MDMA", "to": "Kidney", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 21, "kind": "click", "from": "Kidney", "to": "Reptile", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 22, "kind": "click", "from": "Reptile", "to": "Actinopterygii", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 23, "kind": "click", "from": "Actinopterygii", "to": "Ordovician", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 24, "kind": "click", "from": "Ordovician", "to": "Oligocene", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 25, "kind": "click", "from": "Oligocene", "to": "Asia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 26, "kind": "click", "from": "Asia", "to": "Atlantis", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 27, "kind": "click", "from": "Atlantis", "to": "Greenland", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 28, "kind": "click", "from": "Greenland", "to": "Cargo", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 29, "kind": "click", "from": "Cargo", "to": "Airline", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 30, "kind": "click", "from": "Airline", "to": "Boeing", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "result", "split": "easy", "game_id": 172, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 2.0, "best_dist": 2.0, "best_dist_step": 3, "progress_moves": 4, "wall_time": 0.0, "path": ["Gamesville", "EBay", "Newsweek", "Boston", "Hanover", "Iran", "Albania", "Earthquake", "Geomembrane", "Geosynthetics", "Plaxis", "Vegetation", "Ecosystem", "Energy", "Enzyme", "Beta-lactamase", "Gentamicin", "Analgesic", "Antipsychotic", "MDMA", "Kidney", "Reptile", "Actinopterygii", "Ordovician", "Oligocene", "Asia", "Atlantis", "Greenland", "Cargo", "Airline", "Boeing"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 191, "start": "Okauia", "target": "Talpidae", "shortest_path_len": 4, "shortest_path": ["Okauia", "P\u0101keh\u0101", "Pig", "Hedgehog", "Talpidae"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Okauia", "to": "Ngarua", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 20, "agent": {"choice": 16}}
+{"type": "step", "step": 2, "kind": "click", "from": "Ngarua", "to": "Matamata", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 17, "agent": {"choice": 3}}
+{"type": "step", "step": 3, "kind": "click", "from": "Matamata", "to": "Thoroughbred", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 22, "agent": {"choice": 10}}
+{"type": "step", "step": 4, "kind": "click", "from": "Thoroughbred", "to": "Dressage", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 5, "kind": "click", "from": "Dressage", "to": "Rollkur", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 6, "kind": "click", "from": "Rollkur", "to": "Dressage", "dist_before": 4.0, "dist_after": 3.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 7, "kind": "click", "from": "Dressage", "to": "Gogue", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 8, "kind": "click", "from": "Gogue", "to": "Sidesaddle", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 38, "agent": {"choice": 10}}
+{"type": "step", "step": 9, "kind": "click", "from": "Sidesaddle", "to": "Caparison", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 10, "kind": "click", "from": "Caparison", "to": "Mary", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 13, "agent": {"choice": 4}}
+{"type": "step", "step": 11, "kind": "click", "from": "Mary", "to": "Miriai", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 12, "kind": "click", "from": "Miriai", "to": "Sahduta", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 13, "kind": "click", "from": "Sahduta", "to": "Shem", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 14, "kind": "click", "from": "Shem", "to": "Jeremiah", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 15, "kind": "click", "from": "Jeremiah", "to": "Tafsir", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 16, "kind": "click", "from": "Tafsir", "to": "Petro-Islam", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 17, "kind": "click", "from": "Petro-Islam", "to": "Dhabihah", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 18, "kind": "click", "from": "Dhabihah", "to": "Electronarcosis", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 19, "kind": "click", "from": "Electronarcosis", "to": "Neuroanatomy", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 20, "kind": "click", "from": "Neuroanatomy", "to": "Gracility", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 21, "kind": "click", "from": "Gracility", "to": "Neologism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 20, "agent": {"choice": 8}}
+{"type": "step", "step": 22, "kind": "click", "from": "Neologism", "to": "Aureation", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 23, "kind": "click", "from": "Aureation", "to": "Shield", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 22, "agent": {"choice": 10}}
+{"type": "step", "step": 24, "kind": "click", "from": "Shield", "to": "Schiltron", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 47, "agent": {"choice": 28}}
+{"type": "step", "step": 25, "kind": "click", "from": "Schiltron", "to": "Cavalry", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 8, "agent": {"choice": 1}}
+{"type": "step", "step": 26, "kind": "click", "from": "Cavalry", "to": "Gwalior", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 27, "kind": "click", "from": "Gwalior", "to": "Vasai-Virar", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 28, "kind": "click", "from": "Vasai-Virar", "to": "Hindus", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 29, "kind": "click", "from": "Hindus", "to": "Raga", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 30, "kind": "click", "from": "Raga", "to": "Swaralipi", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "result", "split": "easy", "game_id": 191, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 3, "progress_moves": 9, "wall_time": 0.0, "path": ["Okauia", "Ngarua", "Matamata", "Thoroughbred", "Dressage", "Rollkur", "Dressage", "Gogue", "Sidesaddle", "Caparison", "Mary", "Miriai", "Sahduta", "Shem", "Jeremiah", "Tafsir", "Petro-Islam", "Dhabihah", "Electronarcosis", "Neuroanatomy", "Gracility", "Neologism", "Aureation", "Shield", "Schiltron", "Cavalry", "Gwalior", "Vasai-Virar", "Hindus", "Raga", "Swaralipi"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

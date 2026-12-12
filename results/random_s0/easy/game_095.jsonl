@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 95, "start": "Samango", "target": "Salah", "shortest_path_len": 3, "shortest_path": ["Samango", "Odienn\u00e9", "Mosque", "Salah"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Samango", "to": "Madinani", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 14, "agent": {"choice": 8}}
+{"type": "step", "step": 2, "kind": "click", "from": "Madinani", "to": "Bako", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 15, "agent": {"choice": 2}}
+{"type": "step", "step": 3, "kind": "click", "from": "Bako", "to": "Bac\u0103u", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 3, "agent": {"choice": 1}}
+{"type": "step", "step": 4, "kind": "click", "from": "Bac\u0103u", "to": "Cumans", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 5, "kind": "click", "from": "Cumans", "to": "Bulgarians", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 6, "kind": "click", "from": "Bulgarians", "to": "Finland", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 7, "kind": "click", "from": "Finland", "to": "Greece", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 8, "kind": "click", "from": "Greece", "to": "Finland", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 9, "kind": "click", "from": "Finland", "to": "Monaco", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 10, "kind": "click", "from": "Monaco", "to": "Europe", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 11, "kind": "click", "from": "Europe", "to": "Brazil", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 12, "kind": "click", "from": "Brazil", "to": "Amethyst", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 13, "kind": "click", "from": "Amethyst", "to": "Silver", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 14, "kind": "click", "from": "Silver", "to": "Spain", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 15, "kind": "click", "from": "Spain", "to": "Islam", "dist_before": 2.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 16, "kind": "click", "from": "Islam", "to": "Imam", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 17, "kind": "click", "from": "Imam", "to": "Walayah", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 18, "kind": "click", "from": "Walayah", "to": "Rashidun", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 19, "kind": "click", "from": "Rashidun", "to": "Uthman", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 20, "kind": "click", "from": "Uthman", "to": "Makuria", "dist_before": 1.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 21, "kind": "click", "from": "Makuria", "to": "Saladin", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 22, "kind": "click", "from": "Saladin", "to": "Ramadan", "dist_before": 2.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 23, "kind": "click", "from": "Ramadan", "to": "Prayer", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 24, "kind": "click", "from": "Prayer", "to": "Ibadism", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 25, "kind": "click", "from": "Ibadism", "to": "Jihad", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 26, "kind": "click", "from": "Jihad", "to": "Ihram", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 27, "kind": "click", "from": "Ihram", "to": "Qisas", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 28, "kind": "click", "from": "Qisas", "to": "Witr", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 29, "kind": "click", "from": "Witr", "to": "Mosque", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 30, "kind": "click", "from": "Mosque", "to": "Sheba", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "result", "split": "easy", "game_id": 95, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 1.0, "best_dist": 1.0, "best_dist_step": 15, "progress_moves": 3, "wall_time": 0.0, "path": ["Samango", "Madinani", "Bako", "Bac\u0103u", "Cumans", "Bulgarians", "Finland", "Greece", "Finland", "Monaco", "Europe", "Brazil", "Amethyst", "Silver", "Spain", "Islam", "Imam", "Walayah", "Rashidun", "Uthman", "Makuria", "Saladin", "Ramadan", "Prayer", "Ibadism", "Jihad", "Ihram", "Qisas", "Witr", "Mosque", "Sheba"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

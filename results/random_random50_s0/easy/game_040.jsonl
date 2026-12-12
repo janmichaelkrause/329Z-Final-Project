@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 40, "start": "Qorqan", "target": "Bunjevci", "shortest_path_len": 3, "shortest_path": ["Qorqan", "Kurgan", "Ukrainians", "Bunjevci"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Qorqan", "to": "Kurgan", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 2, "kind": "click", "from": "Kurgan", "to": "Yuezhi", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 3, "kind": "click", "from": "Yuezhi", "to": "Thraco-Cimmerian", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 4, "kind": "click", "from": "Thraco-Cimmerian", "to": "Cimmerians", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 5, "kind": "click", "from": "Cimmerians", "to": "Lycaonia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 6, "kind": "click", "from": "Lycaonia", "to": "Strabo", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 7, "kind": "click", "from": "Strabo", "to": "Kalek\u00f6y", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 8, "kind": "click", "from": "Kalek\u00f6y", "to": "Sak\u00e7ag\u00f6z\u00fc", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 9, "kind": "click", "from": "Sak\u00e7ag\u00f6z\u00fc", "to": "Alt\u0131nova", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 13, "agent": {"choice": 3}}
+{"type": "step", "step": 10, "kind": "click", "from": "Alt\u0131nova", "to": "Kaytazdere", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 8, "agent": {"choice": 7}}
+{"type": "step", "step": 11, "kind": "click", "from": "Kaytazdere", "to": "Yalova", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 8, "agent": {"choice": 3}}
+{"type": "step", "step": 12, "kind": "click", "from": "Yalova", "to": "Medgidia", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 13, "kind": "click", "from": "Medgidia", "to": "Constan\u021ba", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 14, "kind": "click", "from": "Constan\u021ba", "to": "Saturn", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 15, "kind": "click", "from": "Saturn", "to": "Declination", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 16, "kind": "click", "from": "Declination", "to": "Equator", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 14, "agent": {"choice": 12}}
+{"type": "step", "step": 17, "kind": "click", "from": "Equator", "to": "Geometry", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 18, "kind": "click", "from": "Geometry", "to": "Diffeomorphism", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 19, "kind": "click", "from": "Diffeomorphism", "to": "Mathematics", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 36, "agent": {"choice": 8}}
+{"type": "step", "step": 20, "kind": "click", "from": "Mathematics", "to": "Internet", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 21, "kind": "click", "from": "Internet", "to": "Vercel", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 22, "kind": "click", "from": "Vercel", "to": "Heroku", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 23, "kind": "click", "from": "Heroku", "to": "Netlify", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 24, "kind": "click", "from": "Netlify", "to": "OneDrive", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 25, "kind": "click", "from": "OneDrive", "to": "AutoPlay", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 26, "kind": "click", "from": "AutoPlay", "to": "NTLDR", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 27, "kind": "click", "from": "NTLDR", "to": "BitLocker", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 28, "kind": "click", "from": "BitLocker", "to": "AutoRun", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 29, "kind": "click", "from": "AutoRun", "to": "AutoPlay", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 30, "kind": "click", "from": "AutoPlay", "to": "AppLocker", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "result", "split": "easy", "game_id": 40, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 2.0, "best_dist_step": 1, "progress_moves": 4, "wall_time": 0.0, "path": ["Qorqan", "Kurgan", "Yuezhi", "Thraco-Cimmerian", "Cimmerians", "Lycaonia", "Strabo", "Kalek\u00f6y", "Sak\u00e7ag\u00f6z\u00fc", "Alt\u0131nova", "Kaytazdere", "Yalova", "Medgidia", "Constan\u021ba", "Saturn", "Declination", "Equator", "Geometry", "Diffeomorphism", "Mathematics", "Internet", "Vercel", "Heroku", "Netlify", "OneDrive", "AutoPlay", "NTLDR", "BitLocker", "AutoRun", "AutoPlay", "AppLocker"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

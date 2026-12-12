@@ -1,0 +1,21 @@
+{
+  "agent": "tool",
+  "model": "openai/gpt-6-luna",
+  "provider": "openrouter",
+  "reasoning_effort": "low",
+  "tools": [
+    "backlinks",
+    "backtrack",
+    "lookahead",
+    "memory",
+    "rank",
+    "read"
+  ],
+  "embedder": "sbert-all-MiniLM-L6-v2",
+  "max_tool_calls_per_move": 6,
+  "max_steps": 30,
+  "max_choices": 50,
+  "seed": 0,
+  "games": "dev30",
+  "choice_rule": "random"
+}

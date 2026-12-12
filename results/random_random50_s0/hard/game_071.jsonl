@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 71, "start": "CancerQuest", "target": "Alhaarth", "shortest_path_len": 8, "shortest_path": ["CancerQuest", "PubMed", "Telepharmacy", "Japan", "Kyoto", "Kikuka-sh\u014d", "Orfevre", "Solemia", "Alhaarth"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "CancerQuest", "to": "PubMed", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 1, "agent": {"choice": 0}}
+{"type": "step", "step": 2, "kind": "click", "from": "PubMed", "to": "Tele-audiology", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 49, "agent": {"choice": 38}}
+{"type": "step", "step": 3, "kind": "click", "from": "Tele-audiology", "to": "Teleophthalmology", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 17, "agent": {"choice": 15}}
+{"type": "step", "step": 4, "kind": "click", "from": "Teleophthalmology", "to": "Telerehabilitation", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 32, "agent": {"choice": 18}}
+{"type": "step", "step": 5, "kind": "click", "from": "Telerehabilitation", "to": "MHealth", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 45, "agent": {"choice": 35}}
+{"type": "step", "step": 6, "kind": "click", "from": "MHealth", "to": "HRHIS", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 7, "kind": "click", "from": "HRHIS", "to": "LOINC", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 8, "agent": {"choice": 6}}
+{"type": "step", "step": 8, "kind": "click", "from": "LOINC", "to": "ICD-10", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 13, "agent": {"choice": 5}}
+{"type": "step", "step": 9, "kind": "click", "from": "ICD-10", "to": "Greece", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 17, "agent": {"choice": 3}}
+{"type": "step", "step": 10, "kind": "click", "from": "Greece", "to": "Parataxis", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 11, "kind": "click", "from": "Parataxis", "to": "Rhythm", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 9, "agent": {"choice": 2}}
+{"type": "step", "step": 12, "kind": "click", "from": "Rhythm", "to": "Tempo", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 13, "kind": "click", "from": "Tempo", "to": "Drummer", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 14, "kind": "click", "from": "Drummer", "to": "Morale", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 14, "agent": {"choice": 10}}
+{"type": "step", "step": 15, "kind": "click", "from": "Morale", "to": "Airlift", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 16, "kind": "click", "from": "Airlift", "to": "Sonar", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 17, "kind": "click", "from": "Sonar", "to": "Wastewater", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 18, "kind": "click", "from": "Wastewater", "to": "Pollution", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 19, "kind": "click", "from": "Pollution", "to": "Microplastics", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 20, "kind": "click", "from": "Microplastics", "to": "Contamination", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 21, "kind": "click", "from": "Contamination", "to": "Nanoparticle", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 26, "agent": {"choice": 15}}
+{"type": "step", "step": 22, "kind": "click", "from": "Nanoparticle", "to": "Friction", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 23, "kind": "click", "from": "Friction", "to": "Superlubricity", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 24, "kind": "click", "from": "Superlubricity", "to": "Supercomputer", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 12, "agent": {"choice": 6}}
+{"type": "step", "step": 25, "kind": "click", "from": "Supercomputer", "to": "Japan", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 26, "kind": "click", "from": "Japan", "to": "Bonsai", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 27, "kind": "click", "from": "Bonsai", "to": "Dwarfing", "dist_before": 5.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 28, "kind": "click", "from": "Dwarfing", "to": "Herbivore", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 13, "agent": {"choice": 1}}
+{"type": "step", "step": 29, "kind": "click", "from": "Herbivore", "to": "Desmatodon", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 30, "kind": "click", "from": "Desmatodon", "to": "Eldeceeon", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "result", "split": "hard", "game_id": 71, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 7.0, "best_dist": 5.0, "best_dist_step": 25, "progress_moves": 9, "wall_time": 0.0, "path": ["CancerQuest", "PubMed", "Tele-audiology", "Teleophthalmology", "Telerehabilitation", "MHealth", "HRHIS", "LOINC", "ICD-10", "Greece", "Parataxis", "Rhythm", "Tempo", "Drummer", "Morale", "Airlift", "Sonar", "Wastewater", "Pollution", "Microplastics", "Contamination", "Nanoparticle", "Friction", "Superlubricity", "Supercomputer", "Japan", "Bonsai", "Dwarfing", "Herbivore", "Desmatodon", "Eldeceeon"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

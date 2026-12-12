@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 81, "start": "Beringia", "target": "Hippoporidra", "shortest_path_len": 8, "shortest_path": ["Beringia", "Paleoshoreline", "Lake", "Plankton", "Jellyella", "Cheilostomatida", "Ascophora", "Hippoporidridae", "Hippoporidra"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Beringia", "to": "Tyrannosaurus", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 2, "kind": "click", "from": "Tyrannosaurus", "to": "Paleogene", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 3, "kind": "click", "from": "Paleogene", "to": "Cretaceous", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 4, "kind": "click", "from": "Cretaceous", "to": "Shark", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 5, "kind": "click", "from": "Shark", "to": "Sardine", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 6, "kind": "click", "from": "Sardine", "to": "Mussel", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 7, "kind": "click", "from": "Mussel", "to": "Cuttlefish", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 8, "kind": "click", "from": "Cuttlefish", "to": "Animal", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 9, "kind": "click", "from": "Animal", "to": "Ascomycota", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 10, "kind": "click", "from": "Ascomycota", "to": "Spirochaete", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 11, "kind": "click", "from": "Spirochaete", "to": "Choanoflagellate", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 12, "kind": "click", "from": "Choanoflagellate", "to": "Zygomycota", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 13, "kind": "click", "from": "Zygomycota", "to": "Chordate", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 14, "kind": "click", "from": "Chordate", "to": "Jurassic", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 15, "kind": "click", "from": "Jurassic", "to": "Crab", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 16, "kind": "click", "from": "Crab", "to": "Hawaii", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 17, "kind": "click", "from": "Hawaii", "to": "Tokelau", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 18, "kind": "click", "from": "Tokelau", "to": "Spain", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 19, "kind": "click", "from": "Spain", "to": "Morocco", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 20, "kind": "click", "from": "Morocco", "to": "Arabs", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 21, "kind": "click", "from": "Arabs", "to": "Green", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 22, "kind": "click", "from": "Green", "to": "Aristotle", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 23, "kind": "click", "from": "Aristotle", "to": "Athens", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 24, "kind": "click", "from": "Athens", "to": "Geneva", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 25, "kind": "click", "from": "Geneva", "to": "Rome", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 26, "kind": "click", "from": "Rome", "to": "Athens", "dist_before": 7.0, "dist_after": 7.0, "revisit": true, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 27, "kind": "click", "from": "Athens", "to": "Monaco", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 28, "kind": "click", "from": "Monaco", "to": "Limestone", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 29, "kind": "click", "from": "Limestone", "to": "Marble", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 30, "kind": "click", "from": "Marble", "to": "Granite", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "result", "split": "hard", "game_id": 81, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 7.0, "best_dist": 6.0, "best_dist_step": 2, "progress_moves": 2, "wall_time": 0.01, "path": ["Beringia", "Tyrannosaurus", "Paleogene", "Cretaceous", "Shark", "Sardine", "Mussel", "Cuttlefish", "Animal", "Ascomycota", "Spirochaete", "Choanoflagellate", "Zygomycota", "Chordate", "Jurassic", "Crab", "Hawaii", "Tokelau", "Spain", "Morocco", "Arabs", "Green", "Aristotle", "Athens", "Geneva", "Rome", "Athens", "Monaco", "Limestone", "Marble", "Granite"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

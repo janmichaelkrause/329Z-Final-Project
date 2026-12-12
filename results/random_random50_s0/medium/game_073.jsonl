@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 73, "start": "Zilaya", "target": "BTRON", "shortest_path_len": 6, "shortest_path": ["Zilaya", "Lebanon", "Laissez-faire", "Cyberpunk", "Tron", "ElecTRONica", "BTRON"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Zilaya", "to": "Aana", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 19, "agent": {"choice": 3}}
+{"type": "step", "step": 2, "kind": "click", "from": "Aana", "to": "Kefraya", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 24, "agent": {"choice": 16}}
+{"type": "step", "step": 3, "kind": "click", "from": "Kefraya", "to": "Kaukaba", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 4, "kind": "click", "from": "Kaukaba", "to": "Labweh", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 5, "kind": "click", "from": "Labweh", "to": "Bodai", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 6, "kind": "click", "from": "Bodai", "to": "Rashaya", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 7, "kind": "click", "from": "Rashaya", "to": "Goat", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 8, "kind": "click", "from": "Goat", "to": "Ovis", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 9, "kind": "click", "from": "Ovis", "to": "Caprinae", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 10, "kind": "click", "from": "Caprinae", "to": "Olonbulukia", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 11, "kind": "click", "from": "Olonbulukia", "to": "China", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 25, "agent": {"choice": 3}}
+{"type": "step", "step": 12, "kind": "click", "from": "China", "to": "Shanxi", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 13, "kind": "click", "from": "Shanxi", "to": "Fenyang", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 14, "kind": "click", "from": "Fenyang", "to": "Hejin", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 26, "agent": {"choice": 20}}
+{"type": "step", "step": 15, "kind": "click", "from": "Hejin", "to": "Yuanping", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 29, "agent": {"choice": 26}}
+{"type": "step", "step": 16, "kind": "click", "from": "Yuanping", "to": "Huozhou", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 26, "agent": {"choice": 7}}
+{"type": "step", "step": 17, "kind": "click", "from": "Huozhou", "to": "Huairen", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 18, "kind": "click", "from": "Huairen", "to": "Xinzhou", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 26, "agent": {"choice": 17}}
+{"type": "step", "step": 19, "kind": "click", "from": "Xinzhou", "to": "Xiantao", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 20, "kind": "click", "from": "Xiantao", "to": "Yidu", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 21, "kind": "click", "from": "Yidu", "to": "Yangzhong", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 22, "kind": "click", "from": "Yangzhong", "to": "Suqian", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 23, "kind": "click", "from": "Suqian", "to": "Danzhou", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 24, "kind": "click", "from": "Danzhou", "to": "Tumxuk", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 25, "kind": "click", "from": "Tumxuk", "to": "Xinzheng", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 26, "kind": "click", "from": "Xinzheng", "to": "Huixian", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 27, "kind": "click", "from": "Huixian", "to": "Pinyin", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 38, "agent": {"choice": 1}}
+{"type": "step", "step": 28, "kind": "click", "from": "Pinyin", "to": "Zhengzhou", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 29, "kind": "click", "from": "Zhengzhou", "to": "Zhangye", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 30, "kind": "click", "from": "Zhangye", "to": "Benxi", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "result", "split": "medium", "game_id": 73, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 5.0, "best_dist": 4.0, "best_dist_step": 11, "progress_moves": 5, "wall_time": 0.0, "path": ["Zilaya", "Aana", "Kefraya", "Kaukaba", "Labweh", "Bodai", "Rashaya", "Goat", "Ovis", "Caprinae", "Olonbulukia", "China", "Shanxi", "Fenyang", "Hejin", "Yuanping", "Huozhou", "Huairen", "Xinzhou", "Xiantao", "Yidu", "Yangzhong", "Suqian", "Danzhou", "Tumxuk", "Xinzheng", "Huixian", "Pinyin", "Zhengzhou", "Zhangye", "Benxi"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

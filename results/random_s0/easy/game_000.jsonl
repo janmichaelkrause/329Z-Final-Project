@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 0, "start": "Salmacis", "target": "Garnidelia", "shortest_path_len": 3, "shortest_path": ["Salmacis", "Atalanta", "Fate/Apocrypha", "Garnidelia"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Salmacis", "to": "Charybdis", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 2, "kind": "click", "from": "Charybdis", "to": "Marsyas", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 3, "kind": "click", "from": "Marsyas", "to": "Midas", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 4, "kind": "click", "from": "Midas", "to": "Cadmus", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 5, "kind": "click", "from": "Cadmus", "to": "Peleus", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 6, "kind": "click", "from": "Peleus", "to": "Aeacus", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 7, "kind": "click", "from": "Aeacus", "to": "Hypnos", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 8, "kind": "click", "from": "Hypnos", "to": "Midas", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 9, "kind": "click", "from": "Midas", "to": "Scylla", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 10, "kind": "click", "from": "Scylla", "to": "Achelous", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 11, "kind": "click", "from": "Achelous", "to": "Leto", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 12, "kind": "click", "from": "Leto", "to": "Achilles", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 13, "kind": "click", "from": "Achilles", "to": "Agamemnon", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 14, "kind": "click", "from": "Agamemnon", "to": "Erinyes", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 15, "kind": "click", "from": "Erinyes", "to": "Artemis", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 16, "kind": "click", "from": "Artemis", "to": "Athena", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 17, "kind": "click", "from": "Athena", "to": "Charybdis", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 18, "kind": "click", "from": "Charybdis", "to": "Marsyas", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 19, "kind": "click", "from": "Marsyas", "to": "Anaxarete", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 20, "kind": "click", "from": "Anaxarete", "to": "Autonous", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 21, "kind": "click", "from": "Autonous", "to": "Pentheus", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 22, "kind": "click", "from": "Pentheus", "to": "Cadmus", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 23, "kind": "click", "from": "Cadmus", "to": "Amphitryon", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 24, "kind": "click", "from": "Amphitryon", "to": "Moli\u00e8re", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 25, "kind": "click", "from": "Moli\u00e8re", "to": "Com\u00e9die-ballet", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 29, "agent": {"choice": 28}}
+{"type": "step", "step": 26, "kind": "click", "from": "Com\u00e9die-ballet", "to": "Cabaret", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 42, "agent": {"choice": 9}}
+{"type": "step", "step": 27, "kind": "click", "from": "Cabaret", "to": "Orlando", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 35, "agent": {"choice": 19}}
+{"type": "step", "step": 28, "kind": "click", "from": "Orlando", "to": "Orlando", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 3, "agent": {"choice": 0}}
+{"type": "step", "step": 29, "kind": "click", "from": "Orlando", "to": "Olando", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 3, "agent": {"choice": 2}}
+{"type": "step", "step": 30, "kind": "click", "from": "Olando", "to": "Surname", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "result", "split": "easy", "game_id": 0, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 5, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 2.0, "best_dist_step": 12, "progress_moves": 2, "wall_time": 0.0, "path": ["Salmacis", "Charybdis", "Marsyas", "Midas", "Cadmus", "Peleus", "Aeacus", "Hypnos", "Midas", "Scylla", "Achelous", "Leto", "Achilles", "Agamemnon", "Erinyes", "Artemis", "Athena", "Charybdis", "Marsyas", "Anaxarete", "Autonous", "Pentheus", "Cadmus", "Amphitryon", "Moli\u00e8re", "Com\u00e9die-ballet", "Cabaret", "Orlando", "Orlando", "Olando", "Surname"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -1,0 +1,16 @@
+{
+  "agent": "guide",
+  "queries_per_move": 6,
+  "backlinks": "recall",
+  "model": "google/gemini-4-hydrogen",
+  "provider": "openrouter",
+  "reasoning_effort": "low",
+  "search": "dive",
+  "choices": 5,
+  "max_steps": 30,
+  "max_choices": 50,
+  "seed": 0,
+  "games": "dev30",
+  "choice_rule": "random",
+  "max_tokens": 16384
+}

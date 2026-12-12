@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 4, "start": "\u00d6rgryte", "target": "Frommeella", "shortest_path_len": 7, "shortest_path": ["\u00d6rgryte", "Askim", "Moss", "Spore", "Aecium", "Phragmidium", "Phragmidiaceae", "Frommeella"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "\u00d6rgryte", "to": "Biskopsg\u00e5rden", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 21, "agent": {"choice": 17}}
+{"type": "step", "step": 2, "kind": "click", "from": "Biskopsg\u00e5rden", "to": "Hijab", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 13, "agent": {"choice": 5}}
+{"type": "step", "step": 3, "kind": "click", "from": "Hijab", "to": "Bahrain", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 4, "kind": "click", "from": "Bahrain", "to": "Butterfly", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 5, "kind": "click", "from": "Butterfly", "to": "Lepidoptera", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 6, "kind": "click", "from": "Lepidoptera", "to": "Cotton", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 7, "kind": "click", "from": "Cotton", "to": "Soil", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 8, "kind": "click", "from": "Soil", "to": "Cadmium", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 9, "kind": "click", "from": "Cadmium", "to": "Half-life", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 10, "kind": "click", "from": "Half-life", "to": "Microwave", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 22, "agent": {"choice": 5}}
+{"type": "step", "step": 11, "kind": "click", "from": "Microwave", "to": "Diffraction", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 12, "kind": "click", "from": "Diffraction", "to": "Aperture", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 26, "agent": {"choice": 14}}
+{"type": "step", "step": 13, "kind": "click", "from": "Aperture", "to": "Graflex", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 14, "kind": "click", "from": "Graflex", "to": "Logo", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 11, "agent": {"choice": 3}}
+{"type": "step", "step": 15, "kind": "click", "from": "Logo", "to": "LinkedIn", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 35, "agent": {"choice": 22}}
+{"type": "step", "step": 16, "kind": "click", "from": "LinkedIn", "to": "Meetup", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 17, "kind": "click", "from": "Meetup", "to": "FriendFeed", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 18, "kind": "click", "from": "FriendFeed", "to": "Mixi", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 19, "kind": "click", "from": "Mixi", "to": "Pownce", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 20, "kind": "click", "from": "Pownce", "to": "Facebook", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 21, "kind": "click", "from": "Facebook", "to": "Smartphone", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 22, "kind": "click", "from": "Smartphone", "to": "JPEG", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 23, "kind": "click", "from": "JPEG", "to": "Metadata", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 24, "kind": "click", "from": "Metadata", "to": "Metalogic", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 25, "kind": "click", "from": "Metalogic", "to": "Axiom", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 18, "agent": {"choice": 2}}
+{"type": "step", "step": 26, "kind": "click", "from": "Axiom", "to": "Urelement", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 27, "kind": "click", "from": "Urelement", "to": "Logic", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 28, "agent": {"choice": 27}}
+{"type": "step", "step": 28, "kind": "click", "from": "Logic", "to": "Mohism", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 29, "kind": "click", "from": "Mohism", "to": "Metaphysics", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 30, "kind": "click", "from": "Metaphysics", "to": "Metaethics", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "result", "split": "hard", "game_id": 4, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 6.0, "best_dist": 6.0, "best_dist_step": 3, "progress_moves": 3, "wall_time": 0.0, "path": ["\u00d6rgryte", "Biskopsg\u00e5rden", "Hijab", "Bahrain", "Butterfly", "Lepidoptera", "Cotton", "Soil", "Cadmium", "Half-life", "Microwave", "Diffraction", "Aperture", "Graflex", "Logo", "LinkedIn", "Meetup", "FriendFeed", "Mixi", "Pownce", "Facebook", "Smartphone", "JPEG", "Metadata", "Metalogic", "Axiom", "Urelement", "Logic", "Mohism", "Metaphysics", "Metaethics"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

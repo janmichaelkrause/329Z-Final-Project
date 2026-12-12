@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 48, "start": "Mirhajj", "target": "Cacocharis", "shortest_path_len": 7, "shortest_path": ["Mirhajj", "Hemmatabad", "Salami", "Wine", "Aconitum", "Aterpia", "Olethreutini", "Cacocharis"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Mirhajj", "to": "Puyeh", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 16, "agent": {"choice": 10}}
+{"type": "step", "step": 2, "kind": "click", "from": "Puyeh", "to": "Estarband", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 16, "agent": {"choice": 7}}
+{"type": "step", "step": 3, "kind": "click", "from": "Estarband", "to": "Jahanabad", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 16, "agent": {"choice": 2}}
+{"type": "step", "step": 4, "kind": "click", "from": "Jahanabad", "to": "Jahanabad", "dist_before": 8.0, "dist_after": 8.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 5, "kind": "click", "from": "Jahanabad", "to": "Jahanabad", "dist_before": 8.0, "dist_after": 8.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 6, "kind": "click", "from": "Jahanabad", "to": "Jahanabad", "dist_before": 8.0, "dist_after": 8.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 7, "kind": "click", "from": "Jahanabad", "to": "Jahanabad", "dist_before": 8.0, "dist_after": 8.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 8, "kind": "click", "from": "Jahanabad", "to": "Jahanabad", "dist_before": 8.0, "dist_after": 8.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 9, "kind": "click", "from": "Jahanabad", "to": "Jehanabad", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 10, "kind": "click", "from": "Jehanabad", "to": "Rajauli", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 21, "agent": {"choice": 18}}
+{"type": "step", "step": 11, "kind": "click", "from": "Rajauli", "to": "Durga", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 34, "agent": {"choice": 6}}
+{"type": "step", "step": 12, "kind": "click", "from": "Durga", "to": "Bali", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 13, "kind": "click", "from": "Bali", "to": "Christianity", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 14, "kind": "click", "from": "Christianity", "to": "Theism", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 15, "kind": "click", "from": "Theism", "to": "Maimonides", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 16, "kind": "click", "from": "Maimonides", "to": "Creationism", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 17, "kind": "click", "from": "Creationism", "to": "Biogeography", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 18, "kind": "click", "from": "Biogeography", "to": "Anatomy", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 19, "kind": "click", "from": "Anatomy", "to": "Heart", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 20, "kind": "click", "from": "Heart", "to": "Marination", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 21, "kind": "click", "from": "Marination", "to": "Spice", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 22, "kind": "click", "from": "Spice", "to": "Seed", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 23, "kind": "click", "from": "Seed", "to": "Starch", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 24, "kind": "click", "from": "Starch", "to": "Yarn", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 25, "kind": "click", "from": "Yarn", "to": "Cotton", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 26, "kind": "click", "from": "Cotton", "to": "Hemp", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 27, "kind": "click", "from": "Hemp", "to": "Finland", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 28, "kind": "click", "from": "Finland", "to": "Taiga", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 29, "kind": "click", "from": "Taiga", "to": "Finland", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 30, "kind": "click", "from": "Finland", "to": "Moose", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "result", "split": "hard", "game_id": 48, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 6, "backtracks": 0, "max_visits": 6, "final_dist": 5.0, "best_dist": 5.0, "best_dist_step": 14, "progress_moves": 3, "wall_time": 0.0, "path": ["Mirhajj", "Puyeh", "Estarband", "Jahanabad", "Jahanabad", "Jahanabad", "Jahanabad", "Jahanabad", "Jahanabad", "Jehanabad", "Rajauli", "Durga", "Bali", "Christianity", "Theism", "Maimonides", "Creationism", "Biogeography", "Anatomy", "Heart", "Marination", "Spice", "Seed", "Starch", "Yarn", "Cotton", "Hemp", "Finland", "Taiga", "Finland", "Moose"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

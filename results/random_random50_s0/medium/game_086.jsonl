@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 86, "start": "Customs", "target": "Acrobrycon", "shortest_path_len": 6, "shortest_path": ["Customs", "LuxLeaks", "Belgium", "Eel", "Characiformes", "Stevardiidae", "Acrobrycon"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Customs", "to": "Religion", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 33, "agent": {"choice": 1}}
+{"type": "step", "step": 2, "kind": "click", "from": "Religion", "to": "Espiritismo", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 3, "kind": "click", "from": "Espiritismo", "to": "Birongo", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 44, "agent": {"choice": 43}}
+{"type": "step", "step": 4, "kind": "click", "from": "Birongo", "to": "Odinala", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 39, "agent": {"choice": 4}}
+{"type": "step", "step": 5, "kind": "click", "from": "Odinala", "to": "Kejaw\u00e8n", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 6, "kind": "click", "from": "Kejaw\u00e8n", "to": "Marapu", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 7, "kind": "click", "from": "Marapu", "to": "Rastafari", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 8, "kind": "click", "from": "Rastafari", "to": "Racism", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 9, "kind": "click", "from": "Racism", "to": "Stereotype", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 10, "kind": "click", "from": "Stereotype", "to": "Harlequin", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 11, "kind": "click", "from": "Harlequin", "to": "Zanni", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 12, "kind": "click", "from": "Zanni", "to": "Pierrot", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 13, "kind": "click", "from": "Pierrot", "to": "Brighton", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 14, "kind": "click", "from": "Brighton", "to": "Littlehampton", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 15, "kind": "click", "from": "Littlehampton", "to": "Patching", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 16, "kind": "click", "from": "Patching", "to": "Yapton", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 31, "agent": {"choice": 27}}
+{"type": "step", "step": 17, "kind": "click", "from": "Yapton", "to": "Ford", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 32, "agent": {"choice": 31}}
+{"type": "step", "step": 18, "kind": "click", "from": "Ford", "to": "Fforde", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 7, "agent": {"choice": 3}}
+{"type": "step", "step": 19, "kind": "click", "from": "Fforde", "to": "Surname", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 1, "agent": {"choice": 0}}
+{"type": "step", "step": 20, "kind": "click", "from": "Surname", "to": "Pseudonym", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 21, "kind": "click", "from": "Pseudonym", "to": "Surname", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 22, "kind": "click", "from": "Surname", "to": "Ecuador", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 23, "kind": "click", "from": "Ecuador", "to": "Babahoyo", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 24, "kind": "click", "from": "Babahoyo", "to": "Demonym", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 29, "agent": {"choice": 12}}
+{"type": "step", "step": 25, "kind": "click", "from": "Demonym", "to": "Ethnology", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 26, "kind": "click", "from": "Ethnology", "to": "Postcolonialism", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 27, "kind": "click", "from": "Postcolonialism", "to": "Phaleristics", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 28, "kind": "click", "from": "Phaleristics", "to": "Organization", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 46, "agent": {"choice": 8}}
+{"type": "step", "step": 29, "kind": "click", "from": "Organization", "to": "Partnership", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 30, "kind": "click", "from": "Partnership", "to": "Econometrics", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 37, "agent": {"choice": 4}}
+{"type": "result", "split": "medium", "game_id": 86, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 6.0, "best_dist": 5.0, "best_dist_step": 1, "progress_moves": 3, "wall_time": 0.0, "path": ["Customs", "Religion", "Espiritismo", "Birongo", "Odinala", "Kejaw\u00e8n", "Marapu", "Rastafari", "Racism", "Stereotype", "Harlequin", "Zanni", "Pierrot", "Brighton", "Littlehampton", "Patching", "Yapton", "Ford", "Fforde", "Surname", "Pseudonym", "Surname", "Ecuador", "Babahoyo", "Demonym", "Ethnology", "Postcolonialism", "Phaleristics", "Organization", "Partnership", "Econometrics"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

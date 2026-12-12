@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 17, "start": "SCORAD", "target": "XHUD-FM", "shortest_path_len": 7, "shortest_path": ["SCORAD", "Lichenification", "Psoriasis", "Equator", "Colombia", "Todelar", "Radi\u00f3polis", "XHUD-FM"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "SCORAD", "to": "Erythema", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 3, "agent": {"choice": 1}}
+{"type": "step", "step": 2, "kind": "click", "from": "Erythema", "to": "Sunburn", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 12, "agent": {"choice": 10}}
+{"type": "step", "step": 3, "kind": "click", "from": "Sunburn", "to": "Sunglasses", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 4, "kind": "click", "from": "Sunglasses", "to": "Apron", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 5, "kind": "click", "from": "Apron", "to": "Boot", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 6, "kind": "click", "from": "Boot", "to": "Europe", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 7, "kind": "click", "from": "Europe", "to": "Helsinki", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 8, "kind": "click", "from": "Helsinki", "to": "Belfast", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 9, "kind": "click", "from": "Belfast", "to": "Tirana", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 10, "kind": "click", "from": "Tirana", "to": "Berlin", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 11, "kind": "click", "from": "Berlin", "to": "Rotterdam", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 12, "kind": "click", "from": "Rotterdam", "to": "Brussels", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 13, "kind": "click", "from": "Brussels", "to": "Dublin", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 14, "kind": "click", "from": "Dublin", "to": "Skopje", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 15, "kind": "click", "from": "Skopje", "to": "Tallinn", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 16, "kind": "click", "from": "Tallinn", "to": "Paris", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 17, "kind": "click", "from": "Paris", "to": "Arte", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 18, "kind": "click", "from": "Arte", "to": "RTSH", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 19, "kind": "click", "from": "RTSH", "to": "S\u00fcdwestrundfunk", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 20, "kind": "click", "from": "S\u00fcdwestrundfunk", "to": "TVNZ", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 21, "kind": "click", "from": "TVNZ", "to": "TVB", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 22, "kind": "click", "from": "TVB", "to": "S\u00fcdwestrundfunk", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 23, "kind": "click", "from": "S\u00fcdwestrundfunk", "to": "WNET", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 24, "kind": "click", "from": "WNET", "to": "QVC", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 25, "kind": "click", "from": "QVC", "to": "AgustaWestland", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 26, "kind": "click", "from": "AgustaWestland", "to": "NHIndustries", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 36, "agent": {"choice": 13}}
+{"type": "step", "step": 27, "kind": "click", "from": "NHIndustries", "to": "Helicopter", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 14, "agent": {"choice": 13}}
+{"type": "step", "step": 28, "kind": "click", "from": "Helicopter", "to": "C", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 29, "kind": "click", "from": "C", "to": "R", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 30, "kind": "click", "from": "R", "to": "P", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "result", "split": "hard", "game_id": 17, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 5.0, "best_dist": 4.0, "best_dist_step": 6, "progress_moves": 3, "wall_time": 0.0, "path": ["SCORAD", "Erythema", "Sunburn", "Sunglasses", "Apron", "Boot", "Europe", "Helsinki", "Belfast", "Tirana", "Berlin", "Rotterdam", "Brussels", "Dublin", "Skopje", "Tallinn", "Paris", "Arte", "RTSH", "S\u00fcdwestrundfunk", "TVNZ", "TVB", "S\u00fcdwestrundfunk", "WNET", "QVC", "AgustaWestland", "NHIndustries", "Helicopter", "C", "R", "P"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

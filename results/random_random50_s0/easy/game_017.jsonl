@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 17, "start": "Cyclolysis", "target": "Castelfusano", "shortest_path_len": 3, "shortest_path": ["Cyclolysis", "Russia", "Rome", "Castelfusano"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Cyclolysis", "to": "Convection", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 22, "agent": {"choice": 4}}
+{"type": "step", "step": 2, "kind": "click", "from": "Convection", "to": "Pressure", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 3, "kind": "click", "from": "Pressure", "to": "Rheometry", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 4, "kind": "click", "from": "Rheometry", "to": "Hydrostatics", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 19, "agent": {"choice": 9}}
+{"type": "step", "step": 5, "kind": "click", "from": "Hydrostatics", "to": "Ferrofluid", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 44, "agent": {"choice": 30}}
+{"type": "step", "step": 6, "kind": "click", "from": "Ferrofluid", "to": "Polarizer", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 7, "kind": "click", "from": "Polarizer", "to": "Birefringence", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 29, "agent": {"choice": 25}}
+{"type": "step", "step": 8, "kind": "click", "from": "Birefringence", "to": "Light", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 9, "kind": "click", "from": "Light", "to": "White", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 10, "kind": "click", "from": "White", "to": "SRGB", "dist_before": 2.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 11, "kind": "click", "from": "SRGB", "to": "NTSC", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 39, "agent": {"choice": 4}}
+{"type": "step", "step": 12, "kind": "click", "from": "NTSC", "to": "Distortionmeter", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 13, "kind": "click", "from": "Distortionmeter", "to": "NTSC", "dist_before": 4.0, "dist_after": 3.0, "revisit": true, "n_links": 31, "agent": {"choice": 4}}
+{"type": "step", "step": 14, "kind": "click", "from": "NTSC", "to": "Usenet", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 15, "kind": "click", "from": "Usenet", "to": "Tribler", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 16, "kind": "click", "from": "Tribler", "to": "Last.fm", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 17, "kind": "click", "from": "Last.fm", "to": "Icecast", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 18, "kind": "click", "from": "Icecast", "to": "WebM", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 17, "agent": {"choice": 14}}
+{"type": "step", "step": 19, "kind": "click", "from": "WebM", "to": "SILK", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 20, "kind": "click", "from": "SILK", "to": "MPEG-H", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 21, "kind": "click", "from": "MPEG-H", "to": "ISLISP", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 22, "kind": "click", "from": "ISLISP", "to": "UCBLogo", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 23, "kind": "click", "from": "UCBLogo", "to": "MicroWorlds", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 47, "agent": {"choice": 29}}
+{"type": "step", "step": 24, "kind": "click", "from": "MicroWorlds", "to": "X3J13", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 45, "agent": {"choice": 23}}
+{"type": "step", "step": 25, "kind": "click", "from": "X3J13", "to": "Amoco", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 26, "kind": "click", "from": "Amoco", "to": "Michigan", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 27, "kind": "click", "from": "Michigan", "to": "Flint", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 28, "kind": "click", "from": "Flint", "to": "Smouldering", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 29, "kind": "click", "from": "Smouldering", "to": "Cellulose", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 48, "agent": {"choice": 2}}
+{"type": "step", "step": 30, "kind": "click", "from": "Cellulose", "to": "Plywood", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "result", "split": "easy", "game_id": 17, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 9, "progress_moves": 6, "wall_time": 0.0, "path": ["Cyclolysis", "Convection", "Pressure", "Rheometry", "Hydrostatics", "Ferrofluid", "Polarizer", "Birefringence", "Light", "White", "SRGB", "NTSC", "Distortionmeter", "NTSC", "Usenet", "Tribler", "Last.fm", "Icecast", "WebM", "SILK", "MPEG-H", "ISLISP", "UCBLogo", "MicroWorlds", "X3J13", "Amoco", "Michigan", "Flint", "Smouldering", "Cellulose", "Plywood"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

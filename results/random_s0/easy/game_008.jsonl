@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 8, "start": "Aziyad\u00e9", "target": "Fethiye", "shortest_path_len": 3, "shortest_path": ["Aziyad\u00e9", "Istanbul", "Letoon", "Fethiye"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Aziyad\u00e9", "to": "Calmann-L\u00e9vy", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 4, "agent": {"choice": 3}}
+{"type": "step", "step": 2, "kind": "click", "from": "Calmann-L\u00e9vy", "to": "Gautier-Languereau", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 14, "agent": {"choice": 10}}
+{"type": "step", "step": 3, "kind": "click", "from": "Gautier-Languereau", "to": "NewsLink", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 12, "agent": {"choice": 2}}
+{"type": "step", "step": 4, "kind": "click", "from": "NewsLink", "to": "Emart", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 5, "kind": "click", "from": "Emart", "to": "S-Oil", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 31, "agent": {"choice": 15}}
+{"type": "step", "step": 6, "kind": "click", "from": "S-Oil", "to": "LG", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 30, "agent": {"choice": 21}}
+{"type": "step", "step": 7, "kind": "click", "from": "LG", "to": "Nexon", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 43, "agent": {"choice": 26}}
+{"type": "step", "step": 8, "kind": "click", "from": "Nexon", "to": "Suzuki", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 9, "kind": "click", "from": "Suzuki", "to": "Panasonic", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 10, "kind": "click", "from": "Panasonic", "to": "Haier", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 11, "kind": "click", "from": "Haier", "to": "Black+Decker", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 12, "kind": "click", "from": "Black+Decker", "to": "Festool", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 41, "agent": {"choice": 22}}
+{"type": "step", "step": 13, "kind": "click", "from": "Festool", "to": "Metabo", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 36, "agent": {"choice": 24}}
+{"type": "step", "step": 14, "kind": "click", "from": "Metabo", "to": "Skil", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 32, "agent": {"choice": 16}}
+{"type": "step", "step": 15, "kind": "click", "from": "Skil", "to": "Blaupunkt", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 16, "kind": "click", "from": "Blaupunkt", "to": "Maurer-Union", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 17, "kind": "click", "from": "Maurer-Union", "to": "Nuremberg", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 18, "kind": "click", "from": "Nuremberg", "to": "Hungary", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 19, "kind": "click", "from": "Hungary", "to": "Abkhazia", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 20, "kind": "click", "from": "Abkhazia", "to": "Brunei", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 21, "kind": "click", "from": "Brunei", "to": "Myanmar", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 22, "kind": "click", "from": "Myanmar", "to": "Brunei", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 23, "kind": "click", "from": "Brunei", "to": "Egypt", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 24, "kind": "click", "from": "Egypt", "to": "Brunei", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 25, "kind": "click", "from": "Brunei", "to": "Taiwan", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 26, "kind": "click", "from": "Taiwan", "to": "Afghanistan", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 27, "kind": "click", "from": "Afghanistan", "to": "Macau", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 28, "kind": "click", "from": "Macau", "to": "Bahrain", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 29, "kind": "click", "from": "Bahrain", "to": "India", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 30, "kind": "click", "from": "India", "to": "Israel", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "result", "split": "easy", "game_id": 8, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 2, "backtracks": 0, "max_visits": 3, "final_dist": 2.0, "best_dist": 2.0, "best_dist_step": 17, "progress_moves": 4, "wall_time": 0.0, "path": ["Aziyad\u00e9", "Calmann-L\u00e9vy", "Gautier-Languereau", "NewsLink", "Emart", "S-Oil", "LG", "Nexon", "Suzuki", "Panasonic", "Haier", "Black+Decker", "Festool", "Metabo", "Skil", "Blaupunkt", "Maurer-Union", "Nuremberg", "Hungary", "Abkhazia", "Brunei", "Myanmar", "Brunei", "Egypt", "Brunei", "Taiwan", "Afghanistan", "Macau", "Bahrain", "India", "Israel"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

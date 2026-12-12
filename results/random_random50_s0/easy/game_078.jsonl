@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 78, "start": "ESPNcricinfo", "target": "Kaep", "shortest_path_len": 3, "shortest_path": ["ESPNcricinfo", "ESPN", "Oceania", "Kaep"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "ESPNcricinfo", "to": "Layoff", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 27, "agent": {"choice": 4}}
+{"type": "step", "step": 2, "kind": "click", "from": "Layoff", "to": "Training", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 3, "kind": "click", "from": "Training", "to": "Facilitator", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 36, "agent": {"choice": 28}}
+{"type": "step", "step": 4, "kind": "click", "from": "Facilitator", "to": "Empowerment", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 7, "agent": {"choice": 2}}
+{"type": "step", "step": 5, "kind": "click", "from": "Empowerment", "to": "Misogynoir", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 6, "kind": "click", "from": "Misogynoir", "to": "Transmisogyny", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 37, "agent": {"choice": 31}}
+{"type": "step", "step": 7, "kind": "click", "from": "Transmisogyny", "to": "Misandry", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 8, "kind": "click", "from": "Misandry", "to": "Raptio", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 9, "kind": "click", "from": "Raptio", "to": "Miai", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 10, "kind": "click", "from": "Miai", "to": "Freeter", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 11, "kind": "click", "from": "Freeter", "to": "Bijin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 12, "kind": "click", "from": "Bijin", "to": "Pinyin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 12, "agent": {"choice": 3}}
+{"type": "step", "step": 13, "kind": "click", "from": "Pinyin", "to": "PDF", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 14, "kind": "click", "from": "PDF", "to": "PDF417", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 15, "kind": "click", "from": "PDF417", "to": "RM-ODP", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 16, "kind": "click", "from": "RM-ODP", "to": "Abstraction", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 5, "agent": {"choice": 0}}
+{"type": "step", "step": 17, "kind": "click", "from": "Abstraction", "to": "Thought", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 18, "kind": "click", "from": "Thought", "to": "Intuition", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 19, "kind": "click", "from": "Intuition", "to": "Antarctica", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 20, "kind": "click", "from": "Antarctica", "to": "Squid", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 21, "kind": "click", "from": "Squid", "to": "Cambrian", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 22, "kind": "click", "from": "Cambrian", "to": "Vernanimalcula", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 23, "kind": "click", "from": "Vernanimalcula", "to": "Ordovician", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 34, "agent": {"choice": 10}}
+{"type": "step", "step": 24, "kind": "click", "from": "Ordovician", "to": "Miaolingian", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 25, "kind": "click", "from": "Miaolingian", "to": "Halkieriid", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 26, "kind": "click", "from": "Halkieriid", "to": "Lophophore", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 27, "kind": "click", "from": "Lophophore", "to": "Protostome", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 28, "kind": "click", "from": "Protostome", "to": "Animal", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 29, "kind": "click", "from": "Animal", "to": "Hornwort", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 30, "kind": "click", "from": "Hornwort", "to": "Perkinsea", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "result", "split": "easy", "game_id": 78, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 4.0, "best_dist": 2.0, "best_dist_step": 6, "progress_moves": 6, "wall_time": 0.0, "path": ["ESPNcricinfo", "Layoff", "Training", "Facilitator", "Empowerment", "Misogynoir", "Transmisogyny", "Misandry", "Raptio", "Miai", "Freeter", "Bijin", "Pinyin", "PDF", "PDF417", "RM-ODP", "Abstraction", "Thought", "Intuition", "Antarctica", "Squid", "Cambrian", "Vernanimalcula", "Ordovician", "Miaolingian", "Halkieriid", "Lophophore", "Protostome", "Animal", "Hornwort", "Perkinsea"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

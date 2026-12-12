@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 51, "start": "Carmunnock", "target": "Zalaiyka", "shortest_path_len": 8, "shortest_path": ["Carmunnock", "Govanhill", "Shropshire", "Oakengates", "Pinza", "Daylami", "Starborough", "Ashkalani", "Zalaiyka"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Carmunnock", "to": "Castlemilk", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 2, "kind": "click", "from": "Castlemilk", "to": "Scotland", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 3, "kind": "click", "from": "Scotland", "to": "Banknote", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 4, "kind": "click", "from": "Banknote", "to": "Macau", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 5, "kind": "click", "from": "Macau", "to": "Mongolia", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 6, "kind": "click", "from": "Mongolia", "to": "Deforestation", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 7, "kind": "click", "from": "Deforestation", "to": "Madagascar", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 8, "kind": "click", "from": "Madagascar", "to": "Botswana", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 9, "kind": "click", "from": "Botswana", "to": "Boers", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 10, "kind": "click", "from": "Boers", "to": "Stellenbosch", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 11, "kind": "click", "from": "Stellenbosch", "to": "Swartland", "dist_before": 8.0, "dist_after": 9.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 12, "kind": "click", "from": "Swartland", "to": "Darling", "dist_before": 9.0, "dist_after": 9.0, "revisit": false, "n_links": 14, "agent": {"choice": 7}}
+{"type": "step", "step": 13, "kind": "click", "from": "Darling", "to": "Baccara", "dist_before": 9.0, "dist_after": 8.0, "revisit": false, "n_links": 4, "agent": {"choice": 1}}
+{"type": "step", "step": 14, "kind": "click", "from": "Baccara", "to": "A-Ba-Ni-Bi", "dist_before": 8.0, "dist_after": 9.0, "revisit": false, "n_links": 39, "agent": {"choice": 31}}
+{"type": "step", "step": 15, "kind": "click", "from": "A-Ba-Ni-Bi", "to": "TVB", "dist_before": 9.0, "dist_after": 9.0, "revisit": false, "n_links": 33, "agent": {"choice": 8}}
+{"type": "step", "step": 16, "kind": "click", "from": "TVB", "to": "RTSH", "dist_before": 9.0, "dist_after": 9.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 17, "kind": "click", "from": "RTSH", "to": "TASS", "dist_before": 9.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 18, "kind": "click", "from": "TASS", "to": "Delhi", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 19, "kind": "click", "from": "Delhi", "to": "Purvanchal", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 20, "kind": "click", "from": "Purvanchal", "to": "Mewar", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 45, "agent": {"choice": 29}}
+{"type": "step", "step": 21, "kind": "click", "from": "Mewar", "to": "Dhundhar", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 22, "kind": "click", "from": "Dhundhar", "to": "Braj", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 36, "agent": {"choice": 12}}
+{"type": "step", "step": 23, "kind": "click", "from": "Braj", "to": "Charkula", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 24, "kind": "click", "from": "Charkula", "to": "Krishna", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 5, "agent": {"choice": 0}}
+{"type": "step", "step": 25, "kind": "click", "from": "Krishna", "to": "Akrura", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 26, "kind": "click", "from": "Akrura", "to": "Duryodhana", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 27, "kind": "click", "from": "Duryodhana", "to": "Radha", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 28, "kind": "click", "from": "Radha", "to": "Rajasthan", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 29, "kind": "click", "from": "Rajasthan", "to": "Hinduism", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 30, "kind": "click", "from": "Hinduism", "to": "Ahimsa", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "result", "split": "hard", "game_id": 51, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 8.0, "best_dist": 6.0, "best_dist_step": 22, "progress_moves": 7, "wall_time": 0.0, "path": ["Carmunnock", "Castlemilk", "Scotland", "Banknote", "Macau", "Mongolia", "Deforestation", "Madagascar", "Botswana", "Boers", "Stellenbosch", "Swartland", "Darling", "Baccara", "A-Ba-Ni-Bi", "TVB", "RTSH", "TASS", "Delhi", "Purvanchal", "Mewar", "Dhundhar", "Braj", "Charkula", "Krishna", "Akrura", "Duryodhana", "Radha", "Rajasthan", "Hinduism", "Ahimsa"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

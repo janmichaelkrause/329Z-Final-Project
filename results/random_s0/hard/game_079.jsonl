@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 79, "start": "El-Flaye", "target": "Yinoceras", "shortest_path_len": 8, "shortest_path": ["El-Flaye", "Sidi-Ayad", "Olive", "Permian", "Changhsingian", "Neoaganides", "Pseudohaloritidae", "Yinoceratinae", "Yinoceras"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "El-Flaye", "to": "Aokas", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 37, "agent": {"choice": 8}}
+{"type": "step", "step": 2, "kind": "click", "from": "Aokas", "to": "Taskriout", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 39, "agent": {"choice": 31}}
+{"type": "step", "step": 3, "kind": "click", "from": "Taskriout", "to": "Chemini", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 37, "agent": {"choice": 15}}
+{"type": "step", "step": 4, "kind": "click", "from": "Chemini", "to": "B\u00e9ja\u00efa", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 38, "agent": {"choice": 1}}
+{"type": "step", "step": 5, "kind": "click", "from": "B\u00e9ja\u00efa", "to": "France", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 6, "kind": "click", "from": "France", "to": "China", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 7, "kind": "click", "from": "China", "to": "Italy", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 8, "kind": "click", "from": "Italy", "to": "Biodiversity", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 9, "kind": "click", "from": "Biodiversity", "to": "Anatomy", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 10, "kind": "click", "from": "Anatomy", "to": "Echidna", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 11, "kind": "click", "from": "Echidna", "to": "Carboniferous", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 12, "kind": "click", "from": "Carboniferous", "to": "Miocene", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 13, "kind": "click", "from": "Miocene", "to": "Cambrian", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 14, "kind": "click", "from": "Cambrian", "to": "Mammal", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 15, "kind": "click", "from": "Mammal", "to": "Mesozoic", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 16, "kind": "click", "from": "Mesozoic", "to": "Carboniferous", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 17, "kind": "click", "from": "Carboniferous", "to": "Supercontinent", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 18, "kind": "click", "from": "Supercontinent", "to": "Europe", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 19, "kind": "click", "from": "Europe", "to": "Heligoland", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 20, "kind": "click", "from": "Heligoland", "to": "Schleswig-Holstein", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 21, "kind": "click", "from": "Schleswig-Holstein", "to": "Elbe", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 22, "kind": "click", "from": "Elbe", "to": "Hamburg", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 23, "kind": "click", "from": "Hamburg", "to": "Edinburgh", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 24, "kind": "click", "from": "Edinburgh", "to": "Belfast", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 25, "kind": "click", "from": "Belfast", "to": "Birmingham", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 26, "kind": "click", "from": "Birmingham", "to": "Aberdeen", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 27, "kind": "click", "from": "Aberdeen", "to": "Romania", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 28, "kind": "click", "from": "Romania", "to": "Lithuania", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 29, "kind": "click", "from": "Lithuania", "to": "Christianity", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 30, "kind": "click", "from": "Christianity", "to": "Siberia", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "result", "split": "hard", "game_id": 79, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 6.0, "best_dist": 6.0, "best_dist_step": 8, "progress_moves": 6, "wall_time": 0.0, "path": ["El-Flaye", "Aokas", "Taskriout", "Chemini", "B\u00e9ja\u00efa", "France", "China", "Italy", "Biodiversity", "Anatomy", "Echidna", "Carboniferous", "Miocene", "Cambrian", "Mammal", "Mesozoic", "Carboniferous", "Supercontinent", "Europe", "Heligoland", "Schleswig-Holstein", "Elbe", "Hamburg", "Edinburgh", "Belfast", "Birmingham", "Aberdeen", "Romania", "Lithuania", "Christianity", "Siberia"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

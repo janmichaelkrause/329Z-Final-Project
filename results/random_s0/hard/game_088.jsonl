@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 88, "start": "Killemtine", "target": "Renyer", "shortest_path_len": 8, "shortest_path": ["Killemtine", "Vakunayka", "Russia", "Polotsk", "Rogvolod", "Rognvald", "Ragnar", "Reinier", "Renyer"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Killemtine", "to": "Sentinel-2", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 6, "agent": {"choice": 4}}
+{"type": "step", "step": 2, "kind": "click", "from": "Sentinel-2", "to": "CryoSat", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 3, "kind": "click", "from": "CryoSat", "to": "Sentinel-3", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 4, "kind": "click", "from": "Sentinel-3", "to": "Arianespace", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 5, "kind": "click", "from": "Arianespace", "to": "Spain", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 6, "kind": "click", "from": "Spain", "to": "Suebi", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 7, "kind": "click", "from": "Suebi", "to": "Geats", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 8, "kind": "click", "from": "Geats", "to": "Gepids", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 9, "kind": "click", "from": "Gepids", "to": "Scandinavia", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 10, "kind": "click", "from": "Scandinavia", "to": "Pytheas", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 11, "kind": "click", "from": "Pytheas", "to": "Normandy", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 12, "kind": "click", "from": "Normandy", "to": "Rollo", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 13, "kind": "click", "from": "Rollo", "to": "Heimskringla", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 34, "agent": {"choice": 0}}
+{"type": "step", "step": 14, "kind": "click", "from": "Heimskringla", "to": "Dale-Gudbrand", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 24, "agent": {"choice": 23}}
+{"type": "step", "step": 15, "kind": "click", "from": "Dale-Gudbrand", "to": "Heimskringla", "dist_before": 7.0, "dist_after": 6.0, "revisit": true, "n_links": 3, "agent": {"choice": 0}}
+{"type": "step", "step": 16, "kind": "click", "from": "Heimskringla", "to": "Saga", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 24, "agent": {"choice": 11}}
+{"type": "step", "step": 17, "kind": "click", "from": "Saga", "to": "Asgard", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 18, "kind": "click", "from": "Asgard", "to": "Aaru", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 19, "kind": "click", "from": "Aaru", "to": "Sikhism", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 20, "kind": "click", "from": "Sikhism", "to": "BBC", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 21, "kind": "click", "from": "BBC", "to": "Yle", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 22, "kind": "click", "from": "Yle", "to": "RAI", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 23, "kind": "click", "from": "RAI", "to": "Bari", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 24, "kind": "click", "from": "Bari", "to": "Piedmont", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 25, "kind": "click", "from": "Piedmont", "to": "Campania", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 26, "kind": "click", "from": "Campania", "to": "Austria", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 27, "kind": "click", "from": "Austria", "to": "Denmark", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 28, "kind": "click", "from": "Denmark", "to": "Hamburg", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 29, "kind": "click", "from": "Hamburg", "to": "Ajaccio", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 30, "kind": "click", "from": "Ajaccio", "to": "Ptolemy", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "result", "split": "hard", "game_id": 88, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 6.0, "best_dist": 5.0, "best_dist_step": 9, "progress_moves": 5, "wall_time": 0.0, "path": ["Killemtine", "Sentinel-2", "CryoSat", "Sentinel-3", "Arianespace", "Spain", "Suebi", "Geats", "Gepids", "Scandinavia", "Pytheas", "Normandy", "Rollo", "Heimskringla", "Dale-Gudbrand", "Heimskringla", "Saga", "Asgard", "Aaru", "Sikhism", "BBC", "Yle", "RAI", "Bari", "Piedmont", "Campania", "Austria", "Denmark", "Hamburg", "Ajaccio", "Ptolemy"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

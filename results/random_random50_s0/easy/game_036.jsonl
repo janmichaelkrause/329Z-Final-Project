@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 36, "start": "Galbi-jjim", "target": "Vortiporius", "shortest_path_len": 3, "shortest_path": ["Galbi-jjim", "Hangul", "Ogham", "Vortiporius"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Galbi-jjim", "to": "Jajangmyeon", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 2, "kind": "click", "from": "Jajangmyeon", "to": "Kongbap", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 3, "kind": "click", "from": "Kongbap", "to": "Sinseollo", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 4, "kind": "click", "from": "Sinseollo", "to": "Vegetable", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 16, "agent": {"choice": 9}}
+{"type": "step", "step": 5, "kind": "click", "from": "Vegetable", "to": "Pollotarianism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 6, "kind": "click", "from": "Pollotarianism", "to": "Swissveg", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 7, "kind": "click", "from": "Swissveg", "to": "Tofu", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 37, "agent": {"choice": 24}}
+{"type": "step", "step": 8, "kind": "click", "from": "Tofu", "to": "Dashi", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 9, "kind": "click", "from": "Dashi", "to": "Y\u014dkan", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 10, "kind": "click", "from": "Y\u014dkan", "to": "Tonkatsu", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 11, "kind": "click", "from": "Tonkatsu", "to": "Hijiki", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 12, "kind": "click", "from": "Hijiki", "to": "Konpeit\u014d", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 13, "kind": "click", "from": "Konpeit\u014d", "to": "Dango", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 14, "kind": "click", "from": "Dango", "to": "Amanatt\u014d", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 15, "kind": "click", "from": "Amanatt\u014d", "to": "Chopsticks", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 16, "kind": "click", "from": "Chopsticks", "to": "Bibimbap", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 17, "kind": "click", "from": "Bibimbap", "to": "Idiyappam", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 18, "kind": "click", "from": "Idiyappam", "to": "Lemang", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 19, "kind": "click", "from": "Lemang", "to": "Gudeg", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 20, "kind": "click", "from": "Gudeg", "to": "Amplang", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 21, "kind": "click", "from": "Amplang", "to": "Sabah", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 22, "kind": "click", "from": "Sabah", "to": "Weston", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 23, "kind": "click", "from": "Weston", "to": "Weston-on-the-Green", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 8, "agent": {"choice": 6}}
+{"type": "step", "step": 24, "kind": "click", "from": "Weston-on-the-Green", "to": "Clattercote", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 25, "kind": "click", "from": "Clattercote", "to": "Bicester", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 26, "kind": "click", "from": "Bicester", "to": "Bainton", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 27, "kind": "click", "from": "Bainton", "to": "Surname", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 28, "kind": "click", "from": "Surname", "to": "Acronym", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 29, "kind": "click", "from": "Acronym", "to": "Notname", "dist_before": 3.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 30, "kind": "click", "from": "Notname", "to": "Amphora", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 3, "agent": {"choice": 0}}
+{"type": "result", "split": "easy", "game_id": 36, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 0, "progress_moves": 6, "wall_time": 0.0, "path": ["Galbi-jjim", "Jajangmyeon", "Kongbap", "Sinseollo", "Vegetable", "Pollotarianism", "Swissveg", "Tofu", "Dashi", "Y\u014dkan", "Tonkatsu", "Hijiki", "Konpeit\u014d", "Dango", "Amanatt\u014d", "Chopsticks", "Bibimbap", "Idiyappam", "Lemang", "Gudeg", "Amplang", "Sabah", "Weston", "Weston-on-the-Green", "Clattercote", "Bicester", "Bainton", "Surname", "Acronym", "Notname", "Amphora"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

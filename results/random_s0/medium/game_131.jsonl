@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 131, "start": "Lohoodon", "target": "Koagma", "shortest_path_len": 6, "shortest_path": ["Lohoodon", "Dissacus", "France", "Nouvelle-Aquitaine", "Mirebeau", "Bassemyam", "Koagma"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Lohoodon", "to": "Mongolestes", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 46, "agent": {"choice": 44}}
+{"type": "step", "step": 2, "kind": "click", "from": "Mongolestes", "to": "Wikidata", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 45, "agent": {"choice": 44}}
+{"type": "step", "step": 3, "kind": "click", "from": "Wikidata", "to": "ShEx", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 30, "agent": {"choice": 27}}
+{"type": "step", "step": 4, "kind": "click", "from": "ShEx", "to": "Wikidata", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 33, "agent": {"choice": 30}}
+{"type": "step", "step": 5, "kind": "click", "from": "Wikidata", "to": "MediaWiki", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 30, "agent": {"choice": 7}}
+{"type": "step", "step": 6, "kind": "click", "from": "MediaWiki", "to": "PhpWiki", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 7, "kind": "click", "from": "PhpWiki", "to": "CSS", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 32, "agent": {"choice": 22}}
+{"type": "step", "step": 8, "kind": "click", "from": "CSS", "to": "Galeon", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 9, "kind": "click", "from": "Galeon", "to": "OmniWeb", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 10, "kind": "click", "from": "OmniWeb", "to": "W3m", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 11, "kind": "click", "from": "W3m", "to": "Libwww", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 12, "kind": "click", "from": "Libwww", "to": "ARPANET", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 13, "kind": "click", "from": "ARPANET", "to": "CSNET", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 14, "kind": "click", "from": "CSNET", "to": "Cambridge", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 15, "kind": "click", "from": "Cambridge", "to": "Edinburgh", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 16, "kind": "click", "from": "Edinburgh", "to": "Salzburg", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 17, "kind": "click", "from": "Salzburg", "to": "Sarajevo", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 18, "kind": "click", "from": "Sarajevo", "to": "Palermo", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 19, "kind": "click", "from": "Palermo", "to": "Cardiff", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 20, "kind": "click", "from": "Cardiff", "to": "Geneva", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 21, "kind": "click", "from": "Geneva", "to": "Edinburgh", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 22, "kind": "click", "from": "Edinburgh", "to": "Brittany", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 23, "kind": "click", "from": "Brittany", "to": "Bourges", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 24, "kind": "click", "from": "Bourges", "to": "Toulon", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 25, "kind": "click", "from": "Toulon", "to": "Lille", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 26, "kind": "click", "from": "Lille", "to": "Metz", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 27, "kind": "click", "from": "Metz", "to": "Laon", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 28, "kind": "click", "from": "Laon", "to": "Lot-et-Garonne", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 29, "kind": "click", "from": "Lot-et-Garonne", "to": "Finist\u00e8re", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 30, "kind": "click", "from": "Finist\u00e8re", "to": "Corr\u00e8ze", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "result", "split": "medium", "game_id": 131, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 4.0, "best_dist_step": 15, "progress_moves": 3, "wall_time": 0.0, "path": ["Lohoodon", "Mongolestes", "Wikidata", "ShEx", "Wikidata", "MediaWiki", "PhpWiki", "CSS", "Galeon", "OmniWeb", "W3m", "Libwww", "ARPANET", "CSNET", "Cambridge", "Edinburgh", "Salzburg", "Sarajevo", "Palermo", "Cardiff", "Geneva", "Edinburgh", "Brittany", "Bourges", "Toulon", "Lille", "Metz", "Laon", "Lot-et-Garonne", "Finist\u00e8re", "Corr\u00e8ze"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

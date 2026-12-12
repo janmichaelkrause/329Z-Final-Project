@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 188, "start": "Palinuro", "target": "K-Narias", "shortest_path_len": 4, "shortest_path": ["Palinuro", "Demonym", "Argentina", "Reggaeton", "K-Narias"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Palinuro", "to": "Aeneas", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 29, "agent": {"choice": 0}}
+{"type": "step", "step": 2, "kind": "click", "from": "Aeneas", "to": "Hephaestus", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 3, "kind": "click", "from": "Hephaestus", "to": "Herodotus", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 4, "kind": "click", "from": "Herodotus", "to": "Democritus", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 5, "kind": "click", "from": "Democritus", "to": "Neoplatonism", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 6, "kind": "click", "from": "Neoplatonism", "to": "Anglicanism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 7, "kind": "click", "from": "Anglicanism", "to": "Philippines", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 8, "kind": "click", "from": "Philippines", "to": "Katipunan", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 9, "kind": "click", "from": "Katipunan", "to": "Secularism", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 10, "kind": "click", "from": "Secularism", "to": "Taliban", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 11, "kind": "click", "from": "Taliban", "to": "Herat", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 12, "kind": "click", "from": "Herat", "to": "Oasis", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 13, "kind": "click", "from": "Oasis", "to": "Olive", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 14, "kind": "click", "from": "Olive", "to": "Jews", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 15, "kind": "click", "from": "Jews", "to": "Uruguay", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 16, "kind": "click", "from": "Uruguay", "to": "Mural", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 17, "kind": "click", "from": "Mural", "to": "Fresco", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 18, "kind": "click", "from": "Fresco", "to": "Ephesus", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 19, "kind": "click", "from": "Ephesus", "to": "Federation", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 20, "kind": "click", "from": "Federation", "to": "Pakistan", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 21, "kind": "click", "from": "Pakistan", "to": "Ghana", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 22, "kind": "click", "from": "Ghana", "to": "Montserrat", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 23, "kind": "click", "from": "Montserrat", "to": "Namibia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 24, "kind": "click", "from": "Namibia", "to": "Morocco", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 25, "kind": "click", "from": "Morocco", "to": "Laos", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 26, "kind": "click", "from": "Laos", "to": "Guadeloupe", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 27, "kind": "click", "from": "Guadeloupe", "to": "Guinea-Bissau", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 28, "kind": "click", "from": "Guinea-Bissau", "to": "Bangladesh", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 29, "kind": "click", "from": "Bangladesh", "to": "Jainism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 30, "kind": "click", "from": "Jainism", "to": "Gnosticism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "result", "split": "easy", "game_id": 188, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 5, "progress_moves": 4, "wall_time": 0.0, "path": ["Palinuro", "Aeneas", "Hephaestus", "Herodotus", "Democritus", "Neoplatonism", "Anglicanism", "Philippines", "Katipunan", "Secularism", "Taliban", "Herat", "Oasis", "Olive", "Jews", "Uruguay", "Mural", "Fresco", "Ephesus", "Federation", "Pakistan", "Ghana", "Montserrat", "Namibia", "Morocco", "Laos", "Guadeloupe", "Guinea-Bissau", "Bangladesh", "Jainism", "Gnosticism"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

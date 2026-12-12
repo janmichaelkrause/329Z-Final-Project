@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 122, "start": "Kurugodu", "target": "Leimuiderbrug", "shortest_path_len": 4, "shortest_path": ["Kurugodu", "Hosur", "Stellantis", "Hoofddorp", "Leimuiderbrug"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Kurugodu", "to": "Jalihal", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 2, "kind": "click", "from": "Jalihal", "to": "Kudalasangama", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 18, "agent": {"choice": 14}}
+{"type": "step", "step": 3, "kind": "click", "from": "Kudalasangama", "to": "Bankapura", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 4, "kind": "click", "from": "Bankapura", "to": "Haveri", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 9, "agent": {"choice": 6}}
+{"type": "step", "step": 5, "kind": "click", "from": "Haveri", "to": "Karnataka", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 16, "agent": {"choice": 2}}
+{"type": "step", "step": 6, "kind": "click", "from": "Karnataka", "to": "Irrigation", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 7, "kind": "click", "from": "Irrigation", "to": "Mining", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 8, "kind": "click", "from": "Mining", "to": "Microscope", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 9, "kind": "click", "from": "Microscope", "to": "Sonar", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 10, "kind": "click", "from": "Sonar", "to": "Paint", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 11, "kind": "click", "from": "Paint", "to": "Lumber", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 12, "kind": "click", "from": "Lumber", "to": "Oak", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 13, "kind": "click", "from": "Oak", "to": "Deforestation", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 14, "kind": "click", "from": "Deforestation", "to": "Ephesus", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 15, "kind": "click", "from": "Ephesus", "to": "Erosion", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 16, "kind": "click", "from": "Erosion", "to": "Ordovician", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 17, "kind": "click", "from": "Ordovician", "to": "Neogene", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 18, "kind": "click", "from": "Neogene", "to": "Ungulate", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 19, "kind": "click", "from": "Ungulate", "to": "Permian", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 20, "kind": "click", "from": "Permian", "to": "Quaternary", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 21, "kind": "click", "from": "Quaternary", "to": "Latitude", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 22, "kind": "click", "from": "Latitude", "to": "Tropics", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 26, "agent": {"choice": 12}}
+{"type": "step", "step": 23, "kind": "click", "from": "Tropics", "to": "Avocado", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 46, "agent": {"choice": 26}}
+{"type": "step", "step": 24, "kind": "click", "from": "Avocado", "to": "Seed", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 25, "kind": "click", "from": "Seed", "to": "Gluten", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 26, "kind": "click", "from": "Gluten", "to": "Cultivar", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 27, "kind": "click", "from": "Cultivar", "to": "Cabbage", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 28, "kind": "click", "from": "Cabbage", "to": "Kohlrabi", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 29, "kind": "click", "from": "Kohlrabi", "to": "Cabbage", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 38, "agent": {"choice": 13}}
+{"type": "step", "step": 30, "kind": "click", "from": "Cabbage", "to": "Sugar", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "result", "split": "easy", "game_id": 122, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 7, "progress_moves": 2, "wall_time": 0.0, "path": ["Kurugodu", "Jalihal", "Kudalasangama", "Bankapura", "Haveri", "Karnataka", "Irrigation", "Mining", "Microscope", "Sonar", "Paint", "Lumber", "Oak", "Deforestation", "Ephesus", "Erosion", "Ordovician", "Neogene", "Ungulate", "Permian", "Quaternary", "Latitude", "Tropics", "Avocado", "Seed", "Gluten", "Cultivar", "Cabbage", "Kohlrabi", "Cabbage", "Sugar"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

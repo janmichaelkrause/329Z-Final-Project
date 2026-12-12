@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 40, "start": "Psunj", "target": "12-12-1950", "shortest_path_len": 7, "shortest_path": ["Psunj", "Papuk", "Landscape", "Tirunelveli", "Mukkudal", "Aranmanai", "Swaminathan", "12-12-1950"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Psunj", "to": "Summit", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 7, "agent": {"choice": 3}}
+{"type": "step", "step": 2, "kind": "click", "from": "Summit", "to": "Geoid", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 22, "agent": {"choice": 15}}
+{"type": "step", "step": 3, "kind": "click", "from": "Geoid", "to": "Continent", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 4, "kind": "click", "from": "Continent", "to": "Geomatics", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 5, "kind": "click", "from": "Geomatics", "to": "ED50", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 6, "kind": "click", "from": "ED50", "to": "Archangel", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 32, "agent": {"choice": 19}}
+{"type": "step", "step": 7, "kind": "click", "from": "Archangel", "to": "Azrael", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 8, "kind": "click", "from": "Azrael", "to": "Arphugitonos", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 9, "kind": "click", "from": "Arphugitonos", "to": "Teraphim", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 10, "kind": "click", "from": "Teraphim", "to": "Amman", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 11, "kind": "click", "from": "Amman", "to": "Sirghitmish", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 12, "kind": "click", "from": "Sirghitmish", "to": "Arabic", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 14, "agent": {"choice": 0}}
+{"type": "step", "step": 13, "kind": "click", "from": "Arabic", "to": "Consonant", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 14, "kind": "click", "from": "Consonant", "to": "Sulcalization", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 15, "kind": "click", "from": "Sulcalization", "to": "Semivowel", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 23, "agent": {"choice": 9}}
+{"type": "step", "step": 16, "kind": "click", "from": "Semivowel", "to": "Nasalization", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 27, "agent": {"choice": 16}}
+{"type": "step", "step": 17, "kind": "click", "from": "Nasalization", "to": "Allophone", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 18, "kind": "click", "from": "Allophone", "to": "Syllable", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 18, "agent": {"choice": 8}}
+{"type": "step", "step": 19, "kind": "click", "from": "Syllable", "to": "Pausa", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 48, "agent": {"choice": 35}}
+{"type": "step", "step": 20, "kind": "click", "from": "Pausa", "to": "\u02beI\u02bfrab", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 17, "agent": {"choice": 15}}
+{"type": "step", "step": 21, "kind": "click", "from": "\u02beI\u02bfrab", "to": "Aleph", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 49, "agent": {"choice": 25}}
+{"type": "step", "step": 22, "kind": "click", "from": "Aleph", "to": "Solitreo", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 23, "kind": "click", "from": "Solitreo", "to": "Emoji", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 24, "kind": "click", "from": "Emoji", "to": "Meteoroid", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 25, "kind": "click", "from": "Meteoroid", "to": "WT1190F", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 26, "kind": "click", "from": "WT1190F", "to": "6Q0B44E", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 46, "agent": {"choice": 24}}
+{"type": "step", "step": 27, "kind": "click", "from": "6Q0B44E", "to": "Planet", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 34, "agent": {"choice": 4}}
+{"type": "step", "step": 28, "kind": "click", "from": "Planet", "to": "Makemake", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 29, "kind": "click", "from": "Makemake", "to": "Saturn", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 30, "kind": "click", "from": "Saturn", "to": "AVIATR", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "result", "split": "hard", "game_id": 40, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 6.0, "best_dist": 6.0, "best_dist_step": 1, "progress_moves": 1, "wall_time": 0.0, "path": ["Psunj", "Summit", "Geoid", "Continent", "Geomatics", "ED50", "Archangel", "Azrael", "Arphugitonos", "Teraphim", "Amman", "Sirghitmish", "Arabic", "Consonant", "Sulcalization", "Semivowel", "Nasalization", "Allophone", "Syllable", "Pausa", "\u02beI\u02bfrab", "Aleph", "Solitreo", "Emoji", "Meteoroid", "WT1190F", "6Q0B44E", "Planet", "Makemake", "Saturn", "AVIATR"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

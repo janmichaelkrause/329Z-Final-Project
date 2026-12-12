@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 179, "start": "Protoopalina", "target": "Neleus", "shortest_path_len": 4, "shortest_path": ["Protoopalina", "Eukaryote", "Aristotle", "Miletus", "Neleus"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Protoopalina", "to": "Eukaryote", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 2, "kind": "click", "from": "Eukaryote", "to": "Actinophryid", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 3, "kind": "click", "from": "Actinophryid", "to": "Animal", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 4, "kind": "click", "from": "Animal", "to": "Zoology", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 5, "kind": "click", "from": "Zoology", "to": "Elephant", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 6, "kind": "click", "from": "Elephant", "to": "Hinduism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 7, "kind": "click", "from": "Hinduism", "to": "Jainism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 8, "kind": "click", "from": "Jainism", "to": "Gnosticism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 9, "kind": "click", "from": "Gnosticism", "to": "Abraxas", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 10, "kind": "click", "from": "Abraxas", "to": "Isis", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 11, "kind": "click", "from": "Isis", "to": "Gold", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 12, "kind": "click", "from": "Gold", "to": "Berkelium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 13, "kind": "click", "from": "Berkelium", "to": "Caesium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 14, "kind": "click", "from": "Caesium", "to": "Gadolinium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 15, "kind": "click", "from": "Gadolinium", "to": "Holmium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 16, "kind": "click", "from": "Holmium", "to": "Hydrogen", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 17, "kind": "click", "from": "Hydrogen", "to": "Iron", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 18, "kind": "click", "from": "Iron", "to": "Einsteinium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 19, "kind": "click", "from": "Einsteinium", "to": "Americium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 20, "kind": "click", "from": "Americium", "to": "Lawrencium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 21, "kind": "click", "from": "Lawrencium", "to": "Iodine", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 22, "kind": "click", "from": "Iodine", "to": "Cadmium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 23, "kind": "click", "from": "Cadmium", "to": "Curium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 24, "kind": "click", "from": "Curium", "to": "Hydrolysis", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 25, "kind": "click", "from": "Hydrolysis", "to": "Biomolecule", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 26, "kind": "click", "from": "Biomolecule", "to": "Biology", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 27, "kind": "click", "from": "Biology", "to": "Calcium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 28, "kind": "click", "from": "Calcium", "to": "Hydrogen", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 29, "kind": "click", "from": "Hydrogen", "to": "Barium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 30, "kind": "click", "from": "Barium", "to": "Chlorine", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "result", "split": "easy", "game_id": 179, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 10, "progress_moves": 4, "wall_time": 0.0, "path": ["Protoopalina", "Eukaryote", "Actinophryid", "Animal", "Zoology", "Elephant", "Hinduism", "Jainism", "Gnosticism", "Abraxas", "Isis", "Gold", "Berkelium", "Caesium", "Gadolinium", "Holmium", "Hydrogen", "Iron", "Einsteinium", "Americium", "Lawrencium", "Iodine", "Cadmium", "Curium", "Hydrolysis", "Biomolecule", "Biology", "Calcium", "Hydrogen", "Barium", "Chlorine"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

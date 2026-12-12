@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 95, "start": "Klekowiec", "target": "EBK4", "shortest_path_len": 8, "shortest_path": ["Klekowiec", "Amelin", "Russia", "Cuba", "Afro-Cubans", "SpaceGhostPurrp", "\u00a1Mayday!", "Mannibalector", "EBK4"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Klekowiec", "to": "Klekotowe", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 15, "agent": {"choice": 11}}
+{"type": "step", "step": 2, "kind": "click", "from": "Klekotowe", "to": "Okrajsz\u00f3w", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 14, "agent": {"choice": 11}}
+{"type": "step", "step": 3, "kind": "click", "from": "Okrajsz\u00f3w", "to": "Dziep\u00f3\u0142\u0107", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 15, "agent": {"choice": 10}}
+{"type": "step", "step": 4, "kind": "click", "from": "Dziep\u00f3\u0142\u0107", "to": "Poland", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 15, "agent": {"choice": 0}}
+{"type": "step", "step": 5, "kind": "click", "from": "Poland", "to": "Mali", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 6, "kind": "click", "from": "Mali", "to": "Pakistan", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 7, "kind": "click", "from": "Pakistan", "to": "Belarus", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 8, "kind": "click", "from": "Belarus", "to": "Ukraine", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 9, "kind": "click", "from": "Ukraine", "to": "Cossacks", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 10, "kind": "click", "from": "Cossacks", "to": "Croats", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 11, "kind": "click", "from": "Croats", "to": "Germany", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 12, "kind": "click", "from": "Germany", "to": "Namibia", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 13, "kind": "click", "from": "Namibia", "to": "Basters", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 14, "kind": "click", "from": "Basters", "to": "Quadroon", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 15, "kind": "click", "from": "Quadroon", "to": "Sarar\u00e1", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 16, "kind": "click", "from": "Sarar\u00e1", "to": "Mulatto", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 17, "kind": "click", "from": "Mulatto", "to": "Haiti", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 18, "kind": "click", "from": "Haiti", "to": "Uruguay", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 19, "kind": "click", "from": "Uruguay", "to": "Dominica", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 20, "kind": "click", "from": "Dominica", "to": "Panama", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 21, "kind": "click", "from": "Panama", "to": "Bermuda", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 22, "kind": "click", "from": "Bermuda", "to": "Venezuela", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 23, "kind": "click", "from": "Venezuela", "to": "PDVSA", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 24, "kind": "click", "from": "PDVSA", "to": "Bribery", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 25, "kind": "click", "from": "Bribery", "to": "Germany", "dist_before": 7.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 26, "kind": "click", "from": "Germany", "to": "Moldova", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 27, "kind": "click", "from": "Moldova", "to": "Vanuatu", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 28, "kind": "click", "from": "Vanuatu", "to": "Ghana", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 29, "kind": "click", "from": "Ghana", "to": "Tokelau", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 30, "kind": "click", "from": "Tokelau", "to": "Volleyball", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "result", "split": "hard", "game_id": 95, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 6.0, "best_dist": 5.0, "best_dist_step": 16, "progress_moves": 4, "wall_time": 0.0, "path": ["Klekowiec", "Klekotowe", "Okrajsz\u00f3w", "Dziep\u00f3\u0142\u0107", "Poland", "Mali", "Pakistan", "Belarus", "Ukraine", "Cossacks", "Croats", "Germany", "Namibia", "Basters", "Quadroon", "Sarar\u00e1", "Mulatto", "Haiti", "Uruguay", "Dominica", "Panama", "Bermuda", "Venezuela", "PDVSA", "Bribery", "Germany", "Moldova", "Vanuatu", "Ghana", "Tokelau", "Volleyball"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

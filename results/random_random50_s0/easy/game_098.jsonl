@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 98, "start": "Acroloxus", "target": "Rutoceratidae", "shortest_path_len": 3, "shortest_path": ["Acroloxus", "Mollusca", "Nautiloid", "Rutoceratidae"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Acroloxus", "to": "ZooBank", "dist_before": 3.0, "dist_after": 5.0, "revisit": false, "n_links": 12, "agent": {"choice": 7}}
+{"type": "step", "step": 2, "kind": "click", "from": "ZooBank", "to": "Wikidata", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 3, "agent": {"choice": 2}}
+{"type": "step", "step": 3, "kind": "click", "from": "Wikidata", "to": "Wikifunctions", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 30, "agent": {"choice": 29}}
+{"type": "step", "step": 4, "kind": "click", "from": "Wikifunctions", "to": "Wikibooks", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 15, "agent": {"choice": 5}}
+{"type": "step", "step": 5, "kind": "click", "from": "Wikibooks", "to": "FanFiction.Net", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 6, "kind": "click", "from": "FanFiction.Net", "to": "Vistaprint", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 7, "kind": "click", "from": "Vistaprint", "to": "Netherlands", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 24, "agent": {"choice": 2}}
+{"type": "step", "step": 8, "kind": "click", "from": "Netherlands", "to": "Franks", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 9, "kind": "click", "from": "Franks", "to": "Triboci", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 10, "kind": "click", "from": "Triboci", "to": "Cimbri", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 11, "kind": "click", "from": "Cimbri", "to": "Lemovii", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 12, "kind": "click", "from": "Lemovii", "to": "Chaemae", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 13, "kind": "click", "from": "Chaemae", "to": "Gutes", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 14, "kind": "click", "from": "Gutes", "to": "Sippe", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 15, "kind": "click", "from": "Sippe", "to": "Scythians", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 16, "kind": "click", "from": "Scythians", "to": "Gaels", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 17, "kind": "click", "from": "Gaels", "to": "Rounders", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 18, "kind": "click", "from": "Rounders", "to": "Cricket", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 19, "kind": "click", "from": "Cricket", "to": "Peteca", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 20, "kind": "click", "from": "Peteca", "to": "Referee", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 21, "kind": "click", "from": "Referee", "to": "Handball", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 24, "agent": {"choice": 5}}
+{"type": "step", "step": 22, "kind": "click", "from": "Handball", "to": "Munich", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 23, "kind": "click", "from": "Munich", "to": "BMW", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 24, "kind": "click", "from": "BMW", "to": "Beiersdorf", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 25, "kind": "click", "from": "Beiersdorf", "to": "Porsche", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 47, "agent": {"choice": 8}}
+{"type": "step", "step": 26, "kind": "click", "from": "Porsche", "to": "Setra", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 27, "kind": "click", "from": "Setra", "to": "Renntech", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 28, "kind": "click", "from": "Renntech", "to": "Bentley", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 12, "agent": {"choice": 1}}
+{"type": "step", "step": 29, "kind": "click", "from": "Bentley", "to": "LeasePlan", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 30, "kind": "click", "from": "LeasePlan", "to": "Consortium", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "result", "split": "easy", "game_id": 98, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 5.0, "best_dist": 3.0, "best_dist_step": 0, "progress_moves": 6, "wall_time": 0.0, "path": ["Acroloxus", "ZooBank", "Wikidata", "Wikifunctions", "Wikibooks", "FanFiction.Net", "Vistaprint", "Netherlands", "Franks", "Triboci", "Cimbri", "Lemovii", "Chaemae", "Gutes", "Sippe", "Scythians", "Gaels", "Rounders", "Cricket", "Peteca", "Referee", "Handball", "Munich", "BMW", "Beiersdorf", "Porsche", "Setra", "Renntech", "Bentley", "LeasePlan", "Consortium"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

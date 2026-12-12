@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 83, "start": "Scopus", "target": "Pentaho", "shortest_path_len": 3, "shortest_path": ["Scopus", "Mendeley", "OpenOffice.org", "Pentaho"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Scopus", "to": "RELX", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 45, "agent": {"choice": 9}}
+{"type": "step", "step": 2, "kind": "click", "from": "RELX", "to": "Bunzl", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 3, "kind": "click", "from": "Bunzl", "to": "BP", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 4, "kind": "click", "from": "BP", "to": "CH2M", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 5, "kind": "click", "from": "CH2M", "to": "Iraq", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 9, "agent": {"choice": 7}}
+{"type": "step", "step": 6, "kind": "click", "from": "Iraq", "to": "Lebanon", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 7, "kind": "click", "from": "Lebanon", "to": "Somalia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 8, "kind": "click", "from": "Somalia", "to": "Qatar", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 9, "kind": "click", "from": "Qatar", "to": "Democratization", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 10, "kind": "click", "from": "Democratization", "to": "Reaganomics", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 11, "kind": "click", "from": "Reaganomics", "to": "Neoconservatism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 12, "kind": "click", "from": "Neoconservatism", "to": "Israel", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 13, "kind": "click", "from": "Israel", "to": "Likud", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 14, "kind": "click", "from": "Likud", "to": "Knesset", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 15, "kind": "click", "from": "Knesset", "to": "Bicameralism", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 16, "kind": "click", "from": "Bicameralism", "to": "Argentina", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 17, "kind": "click", "from": "Argentina", "to": "Modernism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 18, "kind": "click", "from": "Modernism", "to": "Icon", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 19, "kind": "click", "from": "Icon", "to": "Troparion", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 20, "kind": "click", "from": "Troparion", "to": "Iconostasis", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 21, "kind": "click", "from": "Iconostasis", "to": "Deacon", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 22, "kind": "click", "from": "Deacon", "to": "Monsignor", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 23, "kind": "click", "from": "Monsignor", "to": "Nuncio", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 24, "kind": "click", "from": "Nuncio", "to": "Beatification", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 25, "kind": "click", "from": "Beatification", "to": "Adam", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 26, "kind": "click", "from": "Adam", "to": "Muslims", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 27, "kind": "click", "from": "Muslims", "to": "Joseph", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 28, "kind": "click", "from": "Joseph", "to": "Limburgish", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 42, "agent": {"choice": 20}}
+{"type": "step", "step": 29, "kind": "click", "from": "Limburgish", "to": "Vogtlandian", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 30, "kind": "click", "from": "Vogtlandian", "to": "M\u00fchltroff", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "result", "split": "easy", "game_id": 83, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 0, "progress_moves": 4, "wall_time": 0.0, "path": ["Scopus", "RELX", "Bunzl", "BP", "CH2M", "Iraq", "Lebanon", "Somalia", "Qatar", "Democratization", "Reaganomics", "Neoconservatism", "Israel", "Likud", "Knesset", "Bicameralism", "Argentina", "Modernism", "Icon", "Troparion", "Iconostasis", "Deacon", "Monsignor", "Nuncio", "Beatification", "Adam", "Muslims", "Joseph", "Limburgish", "Vogtlandian", "M\u00fchltroff"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

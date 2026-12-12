@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 86, "start": "Tugarin", "target": "Cha\u0142acie", "shortest_path_len": 8, "shortest_path": ["Tugarin", "Svarozhits", "Kuyavia", "Krajna", "Krajenka", "G\u0142ubczyn", "Ko\u015bcielecki", "Sk\u0119pe", "Cha\u0142acie"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Tugarin", "to": "Svyatogor", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 2, "kind": "click", "from": "Svyatogor", "to": "Domovoy", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 3, "kind": "click", "from": "Domovoy", "to": "Drekavac", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 4, "kind": "click", "from": "Drekavac", "to": "Buyan", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 5, "kind": "click", "from": "Buyan", "to": "Ovinnik", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 6, "kind": "click", "from": "Ovinnik", "to": "Zagovory", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 7, "kind": "click", "from": "Zagovory", "to": "Theotokos", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 21, "agent": {"choice": 6}}
+{"type": "step", "step": 8, "kind": "click", "from": "Theotokos", "to": "Dicastery", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 9, "kind": "click", "from": "Dicastery", "to": "Franciscans", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 10, "kind": "click", "from": "Franciscans", "to": "Camaldolese", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 11, "kind": "click", "from": "Camaldolese", "to": "Poland", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 12, "kind": "click", "from": "Poland", "to": "Gda\u0144sk", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 13, "kind": "click", "from": "Gda\u0144sk", "to": "Ukraine", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 14, "kind": "click", "from": "Ukraine", "to": "Diaspora", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 15, "kind": "click", "from": "Diaspora", "to": "Colonialism", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 16, "kind": "click", "from": "Colonialism", "to": "Tea", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 17, "kind": "click", "from": "Tea", "to": "Bangladesh", "dist_before": 8.0, "dist_after": 9.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 18, "kind": "click", "from": "Bangladesh", "to": "Mahabharata", "dist_before": 9.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 19, "kind": "click", "from": "Mahabharata", "to": "Beowulf", "dist_before": 8.0, "dist_after": 9.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 20, "kind": "click", "from": "Beowulf", "to": "Folklore", "dist_before": 9.0, "dist_after": 9.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 21, "kind": "click", "from": "Folklore", "to": "Genre", "dist_before": 9.0, "dist_after": 9.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 22, "kind": "click", "from": "Genre", "to": "Wuxia", "dist_before": 9.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 23, "kind": "click", "from": "Wuxia", "to": "Lich", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 24, "kind": "click", "from": "Lich", "to": "Undead", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 25, "kind": "click", "from": "Undead", "to": "Strasbourg", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 26, "kind": "click", "from": "Strasbourg", "to": "Croatia", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 27, "kind": "click", "from": "Croatia", "to": "Finland", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 28, "kind": "click", "from": "Finland", "to": "Portugal", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 29, "kind": "click", "from": "Portugal", "to": "Mauritius", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 30, "kind": "click", "from": "Mauritius", "to": "Luxembourg", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "result", "split": "hard", "game_id": 86, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 8.0, "best_dist": 7.0, "best_dist_step": 11, "progress_moves": 3, "wall_time": 0.0, "path": ["Tugarin", "Svyatogor", "Domovoy", "Drekavac", "Buyan", "Ovinnik", "Zagovory", "Theotokos", "Dicastery", "Franciscans", "Camaldolese", "Poland", "Gda\u0144sk", "Ukraine", "Diaspora", "Colonialism", "Tea", "Bangladesh", "Mahabharata", "Beowulf", "Folklore", "Genre", "Wuxia", "Lich", "Undead", "Strasbourg", "Croatia", "Finland", "Portugal", "Mauritius", "Luxembourg"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

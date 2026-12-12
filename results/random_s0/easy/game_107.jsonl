@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 107, "start": "Herstory", "target": "Warth", "shortest_path_len": 4, "shortest_path": ["Herstory", "Ecofeminism", "Oslo", "Bregenz", "Warth"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Herstory", "to": "Neologism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 38, "agent": {"choice": 8}}
+{"type": "step", "step": 2, "kind": "click", "from": "Neologism", "to": "Abbreviation", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 3, "kind": "click", "from": "Abbreviation", "to": "Ordnungspolizei", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 4, "kind": "click", "from": "Ordnungspolizei", "to": "Sicherheitspolizei", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 42, "agent": {"choice": 25}}
+{"type": "step", "step": 5, "kind": "click", "from": "Sicherheitspolizei", "to": "Sudetenquell", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 41, "agent": {"choice": 37}}
+{"type": "step", "step": 6, "kind": "click", "from": "Sudetenquell", "to": "Zollgrenzschutz", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 28, "agent": {"choice": 23}}
+{"type": "step", "step": 7, "kind": "click", "from": "Zollgrenzschutz", "to": "Einsatzgruppen", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 40, "agent": {"choice": 14}}
+{"type": "step", "step": 8, "kind": "click", "from": "Einsatzgruppen", "to": "\u017begota", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 9, "kind": "click", "from": "\u017begota", "to": "Vilnius", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 10, "agent": {"choice": 3}}
+{"type": "step", "step": 10, "kind": "click", "from": "Vilnius", "to": "Amsterdam", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 11, "kind": "click", "from": "Amsterdam", "to": "Ajaccio", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 12, "kind": "click", "from": "Ajaccio", "to": "Seville", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 13, "kind": "click", "from": "Seville", "to": "Dresden", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 14, "kind": "click", "from": "Dresden", "to": "Riga", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 15, "kind": "click", "from": "Riga", "to": "Prague", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 16, "kind": "click", "from": "Prague", "to": "Barcelona", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 17, "kind": "click", "from": "Barcelona", "to": "Sarajevo", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 18, "kind": "click", "from": "Sarajevo", "to": "Athens", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 19, "kind": "click", "from": "Athens", "to": "Munich", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 20, "kind": "click", "from": "Munich", "to": "Moscow", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 21, "kind": "click", "from": "Moscow", "to": "Basel", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 22, "kind": "click", "from": "Basel", "to": "Palermo", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 23, "kind": "click", "from": "Palermo", "to": "Skopje", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 24, "kind": "click", "from": "Skopje", "to": "Copenhagen", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 25, "kind": "click", "from": "Copenhagen", "to": "Oslo", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 26, "kind": "click", "from": "Oslo", "to": "Yerevan", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 27, "kind": "click", "from": "Yerevan", "to": "Bucharest", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 28, "kind": "click", "from": "Bucharest", "to": "Moscow", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 29, "kind": "click", "from": "Moscow", "to": "Baku", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 30, "kind": "click", "from": "Baku", "to": "Athens", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 41}}
+{"type": "result", "split": "easy", "game_id": 107, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 2.0, "best_dist": 2.0, "best_dist_step": 9, "progress_moves": 3, "wall_time": 0.0, "path": ["Herstory", "Neologism", "Abbreviation", "Ordnungspolizei", "Sicherheitspolizei", "Sudetenquell", "Zollgrenzschutz", "Einsatzgruppen", "\u017begota", "Vilnius", "Amsterdam", "Ajaccio", "Seville", "Dresden", "Riga", "Prague", "Barcelona", "Sarajevo", "Athens", "Munich", "Moscow", "Basel", "Palermo", "Skopje", "Copenhagen", "Oslo", "Yerevan", "Bucharest", "Moscow", "Baku", "Athens"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

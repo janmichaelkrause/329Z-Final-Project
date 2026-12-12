@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 31, "start": "Matterdale", "target": "Quasicrystal", "shortest_path_len": 3, "shortest_path": ["Matterdale", "England", "Lead", "Quasicrystal"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Matterdale", "to": "England", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 4, "agent": {"choice": 0}}
+{"type": "step", "step": 2, "kind": "click", "from": "England", "to": "MediaCityUK", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 3, "kind": "click", "from": "MediaCityUK", "to": "Culture", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 4, "kind": "click", "from": "Culture", "to": "Historicism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 5, "kind": "click", "from": "Historicism", "to": "Beauty", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 6, "kind": "click", "from": "Beauty", "to": "Rhetoric", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 7, "kind": "click", "from": "Rhetoric", "to": "Empedocles", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 8, "kind": "click", "from": "Empedocles", "to": "Physiology", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 9, "kind": "click", "from": "Physiology", "to": "Teratology", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 10, "kind": "click", "from": "Teratology", "to": "Apoptosis", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 11, "kind": "click", "from": "Apoptosis", "to": "Cytokine", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 12, "kind": "click", "from": "Cytokine", "to": "Pathogenesis", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 13, "kind": "click", "from": "Pathogenesis", "to": "Immunosuppression", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 20, "agent": {"choice": 9}}
+{"type": "step", "step": 14, "kind": "click", "from": "Immunosuppression", "to": "Micrograph", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 15, "kind": "click", "from": "Micrograph", "to": "Magnification", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 15, "agent": {"choice": 8}}
+{"type": "step", "step": 16, "kind": "click", "from": "Magnification", "to": "Moon", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 13, "agent": {"choice": 2}}
+{"type": "step", "step": 17, "kind": "click", "from": "Moon", "to": "Inertia", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 18, "kind": "click", "from": "Inertia", "to": "Kinematics", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 44, "agent": {"choice": 33}}
+{"type": "step", "step": 19, "kind": "click", "from": "Kinematics", "to": "Speed", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 32, "agent": {"choice": 13}}
+{"type": "step", "step": 20, "kind": "click", "from": "Speed", "to": "Joule-second", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 41, "agent": {"choice": 34}}
+{"type": "step", "step": 21, "kind": "click", "from": "Joule-second", "to": "Energy", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 27, "agent": {"choice": 3}}
+{"type": "step", "step": 22, "kind": "click", "from": "Energy", "to": "Photon", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 23, "kind": "click", "from": "Photon", "to": "Electromagnetism", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 24, "kind": "click", "from": "Electromagnetism", "to": "Voltage", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 25, "kind": "click", "from": "Voltage", "to": "Resonator", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 36, "agent": {"choice": 25}}
+{"type": "step", "step": 26, "kind": "click", "from": "Resonator", "to": "Transformer", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 27, "kind": "click", "from": "Transformer", "to": "Petroleum", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 28, "kind": "click", "from": "Petroleum", "to": "Alkene", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 29, "kind": "click", "from": "Alkene", "to": "Silicon", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 30, "kind": "click", "from": "Silicon", "to": "DNA", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "result", "split": "easy", "game_id": 31, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 2.0, "best_dist": 2.0, "best_dist_step": 1, "progress_moves": 6, "wall_time": 0.0, "path": ["Matterdale", "England", "MediaCityUK", "Culture", "Historicism", "Beauty", "Rhetoric", "Empedocles", "Physiology", "Teratology", "Apoptosis", "Cytokine", "Pathogenesis", "Immunosuppression", "Micrograph", "Magnification", "Moon", "Inertia", "Kinematics", "Speed", "Joule-second", "Energy", "Photon", "Electromagnetism", "Voltage", "Resonator", "Transformer", "Petroleum", "Alkene", "Silicon", "DNA"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

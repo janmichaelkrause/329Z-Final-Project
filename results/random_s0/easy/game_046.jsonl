@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 46, "start": "C\u00e8re", "target": "Edgmond", "shortest_path_len": 3, "shortest_path": ["C\u00e8re", "River", "England", "Edgmond"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "C\u00e8re", "to": "Vic-sur-C\u00e8re", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 10, "agent": {"choice": 7}}
+{"type": "step", "step": 2, "kind": "click", "from": "Vic-sur-C\u00e8re", "to": "Champs-sur-Tarentaine-Marchal", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 3, "kind": "click", "from": "Champs-sur-Tarentaine-Marchal", "to": "Cheylade", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 4, "kind": "click", "from": "Cheylade", "to": "Neussargues-Moissac", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 5, "kind": "click", "from": "Neussargues-Moissac", "to": "Barriac-les-Bosquets", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 6, "kind": "click", "from": "Barriac-les-Bosquets", "to": "Chaudes-Aigues", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 7, "kind": "click", "from": "Chaudes-Aigues", "to": "Carlat", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 8, "kind": "click", "from": "Carlat", "to": "Bassignac", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 9, "kind": "click", "from": "Bassignac", "to": "Chalinargues", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 10, "kind": "click", "from": "Chalinargues", "to": "Andelat", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 11, "kind": "click", "from": "Andelat", "to": "UTC+01:00", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 12, "kind": "click", "from": "UTC+01:00", "to": "Guernsey", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 13, "kind": "click", "from": "Guernsey", "to": "Cnut", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 14, "kind": "click", "from": "Cnut", "to": "Giric", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 15, "kind": "click", "from": "Giric", "to": "Eochaid", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 44, "agent": {"choice": 27}}
+{"type": "step", "step": 16, "kind": "click", "from": "Eochaid", "to": "Fairy", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 6, "agent": {"choice": 1}}
+{"type": "step", "step": 17, "kind": "click", "from": "Fairy", "to": "Paganism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 18, "kind": "click", "from": "Paganism", "to": "Monasticism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 19, "kind": "click", "from": "Monasticism", "to": "Judaism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 20, "kind": "click", "from": "Judaism", "to": "Judaeo-Spanish", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 21, "kind": "click", "from": "Judaeo-Spanish", "to": "Kashrut", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 22, "kind": "click", "from": "Kashrut", "to": "Moses", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 23, "kind": "click", "from": "Moses", "to": "Homer", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 24, "kind": "click", "from": "Homer", "to": "Apollo", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 25, "kind": "click", "from": "Apollo", "to": "Cicero", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 26, "kind": "click", "from": "Cicero", "to": "Rights", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 27, "kind": "click", "from": "Rights", "to": "Egalitarianism", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 28, "kind": "click", "from": "Egalitarianism", "to": "Capitalism", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 29, "kind": "click", "from": "Capitalism", "to": "Utopia", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 30, "kind": "click", "from": "Utopia", "to": "Evil", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "result", "split": "easy", "game_id": 46, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 11, "progress_moves": 4, "wall_time": 0.0, "path": ["C\u00e8re", "Vic-sur-C\u00e8re", "Champs-sur-Tarentaine-Marchal", "Cheylade", "Neussargues-Moissac", "Barriac-les-Bosquets", "Chaudes-Aigues", "Carlat", "Bassignac", "Chalinargues", "Andelat", "UTC+01:00", "Guernsey", "Cnut", "Giric", "Eochaid", "Fairy", "Paganism", "Monasticism", "Judaism", "Judaeo-Spanish", "Kashrut", "Moses", "Homer", "Apollo", "Cicero", "Rights", "Egalitarianism", "Capitalism", "Utopia", "Evil"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

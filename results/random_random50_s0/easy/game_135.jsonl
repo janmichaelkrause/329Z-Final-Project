@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 135, "start": "Paluchy", "target": "Inuoumono", "shortest_path_len": 4, "shortest_path": ["Paluchy", "Poland", "Vanuatu", "Yumi", "Inuoumono"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Paluchy", "to": "Poland", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 12, "agent": {"choice": 0}}
+{"type": "step", "step": 2, "kind": "click", "from": "Poland", "to": "Belarus", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 3, "kind": "click", "from": "Belarus", "to": "Vietnam", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 4, "kind": "click", "from": "Vietnam", "to": "BP", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 5, "kind": "click", "from": "BP", "to": "Petrofac", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 6, "kind": "click", "from": "Petrofac", "to": "TotalEnergies", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 7, "kind": "click", "from": "TotalEnergies", "to": "Austin", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 8, "kind": "click", "from": "Austin", "to": "Austin", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 9, "kind": "click", "from": "Austin", "to": "Augustinians", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 10, "kind": "click", "from": "Augustinians", "to": "Stigmatines", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 11, "kind": "click", "from": "Stigmatines", "to": "Bridgettines", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 29, "agent": {"choice": 14}}
+{"type": "step", "step": 12, "kind": "click", "from": "Bridgettines", "to": "Clergy", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 13, "kind": "click", "from": "Clergy", "to": "Mobad", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 14, "kind": "click", "from": "Mobad", "to": "Kartir", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 11, "agent": {"choice": 8}}
+{"type": "step", "step": 15, "kind": "click", "from": "Kartir", "to": "Eunuch", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 17, "agent": {"choice": 6}}
+{"type": "step", "step": 16, "kind": "click", "from": "Eunuch", "to": "Concubinage", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 17, "kind": "click", "from": "Concubinage", "to": "Latin", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 18, "kind": "click", "from": "Latin", "to": "Orosius", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 19, "kind": "click", "from": "Orosius", "to": "Brittany", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 20, "kind": "click", "from": "Brittany", "to": "Agenais", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 21, "kind": "click", "from": "Agenais", "to": "Angoumois", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 15, "agent": {"choice": 12}}
+{"type": "step", "step": 22, "kind": "click", "from": "Angoumois", "to": "Gascony", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 23, "kind": "click", "from": "Gascony", "to": "Couserans", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 24, "kind": "click", "from": "Couserans", "to": "Belgium", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 23, "agent": {"choice": 0}}
+{"type": "step", "step": 25, "kind": "click", "from": "Belgium", "to": "Ontario", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 26, "kind": "click", "from": "Ontario", "to": "Newmarket", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 27, "kind": "click", "from": "Newmarket", "to": "Newmarket-on-Fergus", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 4, "agent": {"choice": 0}}
+{"type": "step", "step": 28, "kind": "click", "from": "Newmarket-on-Fergus", "to": "Tulla", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 29, "kind": "click", "from": "Tulla", "to": "Kilrush", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 30, "kind": "click", "from": "Kilrush", "to": "Gaelscoil", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "result", "split": "easy", "game_id": 135, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 5.0, "best_dist": 3.0, "best_dist_step": 1, "progress_moves": 6, "wall_time": 0.0, "path": ["Paluchy", "Poland", "Belarus", "Vietnam", "BP", "Petrofac", "TotalEnergies", "Austin", "Austin", "Augustinians", "Stigmatines", "Bridgettines", "Clergy", "Mobad", "Kartir", "Eunuch", "Concubinage", "Latin", "Orosius", "Brittany", "Agenais", "Angoumois", "Gascony", "Couserans", "Belgium", "Ontario", "Newmarket", "Newmarket-on-Fergus", "Tulla", "Kilrush", "Gaelscoil"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

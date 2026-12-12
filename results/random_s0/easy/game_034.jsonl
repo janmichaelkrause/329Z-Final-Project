@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 34, "start": "Bechl\u00edn", "target": "Tijuana", "shortest_path_len": 3, "shortest_path": ["Bechl\u00edn", "Prague", "Zaragoza", "Tijuana"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Bechl\u00edn", "to": "D\u011b\u010dany", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 2, "kind": "click", "from": "D\u011b\u010dany", "to": "Ctin\u011bves", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 3, "kind": "click", "from": "Ctin\u011bves", "to": "Ra\u010din\u011bves", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 4, "kind": "click", "from": "Ra\u010din\u011bves", "to": "Libochovany", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 5, "kind": "click", "from": "Libochovany", "to": "Libotenice", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 6, "kind": "click", "from": "Libotenice", "to": "Doksany", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 7, "kind": "click", "from": "Doksany", "to": "Litom\u011b\u0159ice", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 8, "kind": "click", "from": "Litom\u011b\u0159ice", "to": "Armenti\u00e8res", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 9, "kind": "click", "from": "Armenti\u00e8res", "to": "Denain", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 10, "kind": "click", "from": "Denain", "to": "Bergues", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 11, "kind": "click", "from": "Bergues", "to": "Ghyvelde", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 12, "kind": "click", "from": "Ghyvelde", "to": "Saint-Amand-les-Eaux", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 13, "kind": "click", "from": "Saint-Amand-les-Eaux", "to": "Lezennes", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 14, "kind": "click", "from": "Lezennes", "to": "UTC+02:00", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 15, "kind": "click", "from": "UTC+02:00", "to": "Berlin", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 16, "kind": "click", "from": "Berlin", "to": "Amsterdam", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 17, "kind": "click", "from": "Amsterdam", "to": "Manchester", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 18, "kind": "click", "from": "Manchester", "to": "Edinburgh", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 19, "kind": "click", "from": "Edinburgh", "to": "Poland", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 20, "kind": "click", "from": "Poland", "to": "Italy", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 21, "kind": "click", "from": "Italy", "to": "Morocco", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 22, "kind": "click", "from": "Morocco", "to": "Chad", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 23, "kind": "click", "from": "Chad", "to": "Christianity", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 24, "kind": "click", "from": "Christianity", "to": "Socialism", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 25, "kind": "click", "from": "Socialism", "to": "Holodomor", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 26, "kind": "click", "from": "Holodomor", "to": "Ontario", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 27, "kind": "click", "from": "Ontario", "to": "Honda", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 28, "kind": "click", "from": "Honda", "to": "Ricoh", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 29, "kind": "click", "from": "Ricoh", "to": "Konami", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 30, "kind": "click", "from": "Konami", "to": "Panasonic", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "result", "split": "easy", "game_id": 34, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 2.0, "best_dist": 2.0, "best_dist_step": 14, "progress_moves": 1, "wall_time": 0.0, "path": ["Bechl\u00edn", "D\u011b\u010dany", "Ctin\u011bves", "Ra\u010din\u011bves", "Libochovany", "Libotenice", "Doksany", "Litom\u011b\u0159ice", "Armenti\u00e8res", "Denain", "Bergues", "Ghyvelde", "Saint-Amand-les-Eaux", "Lezennes", "UTC+02:00", "Berlin", "Amsterdam", "Manchester", "Edinburgh", "Poland", "Italy", "Morocco", "Chad", "Christianity", "Socialism", "Holodomor", "Ontario", "Honda", "Ricoh", "Konami", "Panasonic"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

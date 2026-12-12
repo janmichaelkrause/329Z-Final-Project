@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 32, "start": "Cataline", "target": "Hemiphruda", "shortest_path_len": 7, "shortest_path": ["Cataline", "Oloron-Sainte-Marie", "Maize", "Insect", "Hedylidae", "Drepanidae", "Drepaninae", "Hemiphruda"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Cataline", "to": "Catiline", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 8, "agent": {"choice": 0}}
+{"type": "step", "step": 2, "kind": "click", "from": "Catiline", "to": "Praetor", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 22, "agent": {"choice": 9}}
+{"type": "step", "step": 3, "kind": "click", "from": "Praetor", "to": "Arrian", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 4, "kind": "click", "from": "Arrian", "to": "Arius", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 30, "agent": {"choice": 17}}
+{"type": "step", "step": 5, "kind": "click", "from": "Arius", "to": "Origen", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 6, "kind": "click", "from": "Origen", "to": "Culturalism", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 7, "kind": "click", "from": "Culturalism", "to": "Confucianism", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 8, "kind": "click", "from": "Confucianism", "to": "Manichaeism", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 9, "kind": "click", "from": "Manichaeism", "to": "Xuastvanift", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 10, "kind": "click", "from": "Xuastvanift", "to": "Qianku", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 23, "agent": {"choice": 22}}
+{"type": "step", "step": 11, "kind": "click", "from": "Qianku", "to": "Hegemonius", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 24, "agent": {"choice": 16}}
+{"type": "step", "step": 12, "kind": "click", "from": "Hegemonius", "to": "Marcionism", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 13, "kind": "click", "from": "Marcionism", "to": "Boston", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 14, "kind": "click", "from": "Boston", "to": "Montana", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 15, "kind": "click", "from": "Montana", "to": "Iowa", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 16, "kind": "click", "from": "Iowa", "to": "Glenwood", "dist_before": 5.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 17, "kind": "click", "from": "Glenwood", "to": "Glenwood", "dist_before": 7.0, "dist_after": 7.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 18, "kind": "click", "from": "Glenwood", "to": "Castlemilk", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 19, "kind": "click", "from": "Castlemilk", "to": "Eastfield", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 20, "kind": "click", "from": "Eastfield", "to": "Eastfield", "dist_before": 7.0, "dist_after": 7.0, "revisit": true, "n_links": 3, "agent": {"choice": 1}}
+{"type": "step", "step": 21, "kind": "click", "from": "Eastfield", "to": "Eastfields", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 3, "agent": {"choice": 2}}
+{"type": "step", "step": 22, "kind": "click", "from": "Eastfields", "to": "Norbury", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 5, "agent": {"choice": 4}}
+{"type": "step", "step": 23, "kind": "click", "from": "Norbury", "to": "Lambeth", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 24, "kind": "click", "from": "Lambeth", "to": "Rotherhithe", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 25, "kind": "click", "from": "Rotherhithe", "to": "Southampton", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 26, "kind": "click", "from": "Southampton", "to": "Stubbington", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 27, "kind": "click", "from": "Stubbington", "to": "Southampton", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 39, "agent": {"choice": 36}}
+{"type": "step", "step": 28, "kind": "click", "from": "Southampton", "to": "Colchester", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 29, "kind": "click", "from": "Colchester", "to": "Brightlingsea", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 30, "kind": "click", "from": "Brightlingsea", "to": "Southend-on-Sea", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "result", "split": "hard", "game_id": 32, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 3, "backtracks": 0, "max_visits": 2, "final_dist": 5.0, "best_dist": 5.0, "best_dist_step": 13, "progress_moves": 5, "wall_time": 0.0, "path": ["Cataline", "Catiline", "Praetor", "Arrian", "Arius", "Origen", "Culturalism", "Confucianism", "Manichaeism", "Xuastvanift", "Qianku", "Hegemonius", "Marcionism", "Boston", "Montana", "Iowa", "Glenwood", "Glenwood", "Castlemilk", "Eastfield", "Eastfield", "Eastfields", "Norbury", "Lambeth", "Rotherhithe", "Southampton", "Stubbington", "Southampton", "Colchester", "Brightlingsea", "Southend-on-Sea"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 105, "start": "Ptycanthera", "target": "Flabellidae", "shortest_path_len": 4, "shortest_path": ["Ptycanthera", "Plant", "Triassic", "Scleractinia", "Flabellidae"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Ptycanthera", "to": "Wikidata", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 9, "agent": {"choice": 7}}
+{"type": "step", "step": 2, "kind": "click", "from": "Wikidata", "to": "DBpedia", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 30, "agent": {"choice": 15}}
+{"type": "step", "step": 3, "kind": "click", "from": "DBpedia", "to": "HCard", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 4, "kind": "click", "from": "HCard", "to": "HAtom", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 36, "agent": {"choice": 21}}
+{"type": "step", "step": 5, "kind": "click", "from": "HAtom", "to": "SPARQL", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 30, "agent": {"choice": 8}}
+{"type": "step", "step": 6, "kind": "click", "from": "SPARQL", "to": "Wikidata", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 46, "agent": {"choice": 41}}
+{"type": "step", "step": 7, "kind": "click", "from": "Wikidata", "to": "Lexeme", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 30, "agent": {"choice": 2}}
+{"type": "step", "step": 8, "kind": "click", "from": "Lexeme", "to": "Verb", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 25, "agent": {"choice": 14}}
+{"type": "step", "step": 9, "kind": "click", "from": "Verb", "to": "Clause", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 35, "agent": {"choice": 10}}
+{"type": "step", "step": 10, "kind": "click", "from": "Clause", "to": "Language", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 6, "agent": {"choice": 0}}
+{"type": "step", "step": 11, "kind": "click", "from": "Language", "to": "Acoustics", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 12, "kind": "click", "from": "Acoustics", "to": "Hydrophone", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 13, "kind": "click", "from": "Hydrophone", "to": "Soundscape", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 14, "agent": {"choice": 8}}
+{"type": "step", "step": 14, "kind": "click", "from": "Soundscape", "to": "Fishfinder", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 40, "agent": {"choice": 25}}
+{"type": "step", "step": 15, "kind": "click", "from": "Fishfinder", "to": "Jiggerpole", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 16, "kind": "click", "from": "Jiggerpole", "to": "Deadsticking", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 47, "agent": {"choice": 28}}
+{"type": "step", "step": 17, "kind": "click", "from": "Deadsticking", "to": "Snagging", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 47, "agent": {"choice": 26}}
+{"type": "step", "step": 18, "kind": "click", "from": "Snagging", "to": "Bombarda", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 19, "kind": "click", "from": "Bombarda", "to": "Fisherman", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 48, "agent": {"choice": 10}}
+{"type": "step", "step": 20, "kind": "click", "from": "Fisherman", "to": "Tobiko", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 21, "kind": "click", "from": "Tobiko", "to": "Oyakodon", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 22, "kind": "click", "from": "Oyakodon", "to": "Udon", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 23, "kind": "click", "from": "Udon", "to": "Shiitake", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 24, "kind": "click", "from": "Shiitake", "to": "Agaricomycetes", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 25, "kind": "click", "from": "Agaricomycetes", "to": "Gomphales", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 26, "kind": "click", "from": "Gomphales", "to": "Wikidata", "dist_before": 4.0, "dist_after": 5.0, "revisit": true, "n_links": 15, "agent": {"choice": 13}}
+{"type": "step", "step": 27, "kind": "click", "from": "Wikidata", "to": "BabelNet", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 30, "agent": {"choice": 24}}
+{"type": "step", "step": 28, "kind": "click", "from": "BabelNet", "to": "Chatbot", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 34, "agent": {"choice": 7}}
+{"type": "step", "step": 29, "kind": "click", "from": "Chatbot", "to": "Jyllands-Posten", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 30, "kind": "click", "from": "Jyllands-Posten", "to": "Palestinians", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 37, "agent": {"choice": 7}}
+{"type": "result", "split": "easy", "game_id": 105, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 2, "backtracks": 0, "max_visits": 3, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 14, "progress_moves": 4, "wall_time": 0.0, "path": ["Ptycanthera", "Wikidata", "DBpedia", "HCard", "HAtom", "SPARQL", "Wikidata", "Lexeme", "Verb", "Clause", "Language", "Acoustics", "Hydrophone", "Soundscape", "Fishfinder", "Jiggerpole", "Deadsticking", "Snagging", "Bombarda", "Fisherman", "Tobiko", "Oyakodon", "Udon", "Shiitake", "Agaricomycetes", "Gomphales", "Wikidata", "BabelNet", "Chatbot", "Jyllands-Posten", "Palestinians"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

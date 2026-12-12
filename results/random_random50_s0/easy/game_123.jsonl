@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 123, "start": "Athiran", "target": "Novokuznetsk", "shortest_path_len": 4, "shortest_path": ["Athiran", "Filmi", "Singapore", "Bishkek", "Novokuznetsk"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Athiran", "to": "Schizophrenia", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 15, "agent": {"choice": 1}}
+{"type": "step", "step": 2, "kind": "click", "from": "Schizophrenia", "to": "Anxiety", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 3, "kind": "click", "from": "Anxiety", "to": "Remorse", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 4, "kind": "click", "from": "Remorse", "to": "Orestes", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 5, "kind": "click", "from": "Orestes", "to": "Hexameter", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 6, "kind": "click", "from": "Hexameter", "to": "Aeneid", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 28, "agent": {"choice": 7}}
+{"type": "step", "step": 7, "kind": "click", "from": "Aeneid", "to": "Katabasis", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 8, "kind": "click", "from": "Katabasis", "to": "Apotheosis", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 9, "kind": "click", "from": "Apotheosis", "to": "Prometheus", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 10, "kind": "click", "from": "Prometheus", "to": "Thiasus", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 11, "kind": "click", "from": "Thiasus", "to": "Nereids", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 36, "agent": {"choice": 5}}
+{"type": "step", "step": 12, "kind": "click", "from": "Nereids", "to": "Anthropophage", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 13, "kind": "click", "from": "Anthropophage", "to": "Herodotus", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 7, "agent": {"choice": 1}}
+{"type": "step", "step": 14, "kind": "click", "from": "Herodotus", "to": "Dardanelles", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 15, "kind": "click", "from": "Dardanelles", "to": "Cyrene", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 16, "kind": "click", "from": "Cyrene", "to": "Nycerella", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 5, "agent": {"choice": 3}}
+{"type": "step", "step": 17, "kind": "click", "from": "Nycerella", "to": "INaturalist", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 21, "agent": {"choice": 20}}
+{"type": "step", "step": 18, "kind": "click", "from": "INaturalist", "to": "Zooniverse", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 36, "agent": {"choice": 28}}
+{"type": "step", "step": 19, "kind": "click", "from": "Zooniverse", "to": "Plankton", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 20, "kind": "click", "from": "Plankton", "to": "Silicate", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 21, "kind": "click", "from": "Silicate", "to": "Aluminate", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 22, "kind": "click", "from": "Aluminate", "to": "Chrysoberyl", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 9, "agent": {"choice": 4}}
+{"type": "step", "step": 23, "kind": "click", "from": "Chrysoberyl", "to": "Pendant", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 24, "kind": "click", "from": "Pendant", "to": "Ruby", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 25, "kind": "click", "from": "Ruby", "to": "Crown", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 26, "kind": "click", "from": "Crown", "to": "Pettipants", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 27, "kind": "click", "from": "Pettipants", "to": "Stola", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 28, "kind": "click", "from": "Stola", "to": "Bustle", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 29, "kind": "click", "from": "Bustle", "to": "Carbatina", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 30, "kind": "click", "from": "Carbatina", "to": "Footwrap", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "result", "split": "easy", "game_id": 123, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 4, "progress_moves": 3, "wall_time": 0.0, "path": ["Athiran", "Schizophrenia", "Anxiety", "Remorse", "Orestes", "Hexameter", "Aeneid", "Katabasis", "Apotheosis", "Prometheus", "Thiasus", "Nereids", "Anthropophage", "Herodotus", "Dardanelles", "Cyrene", "Nycerella", "INaturalist", "Zooniverse", "Plankton", "Silicate", "Aluminate", "Chrysoberyl", "Pendant", "Ruby", "Crown", "Pettipants", "Stola", "Bustle", "Carbatina", "Footwrap"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

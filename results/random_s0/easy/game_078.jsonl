@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 78, "start": "ESPNcricinfo", "target": "Kaep", "shortest_path_len": 3, "shortest_path": ["ESPNcricinfo", "ESPN", "Oceania", "Kaep"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "ESPNcricinfo", "to": "ESPN", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 27, "agent": {"choice": 3}}
+{"type": "step", "step": 2, "kind": "click", "from": "ESPN", "to": "BMX", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 3, "kind": "click", "from": "BMX", "to": "Rallying", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 4, "kind": "click", "from": "Rallying", "to": "Batmobile", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 5, "kind": "click", "from": "Batmobile", "to": "Parody", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 6, "kind": "click", "from": "Parody", "to": "Copyright", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 7, "kind": "click", "from": "Copyright", "to": "Z-Library", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 8, "kind": "click", "from": "Z-Library", "to": "WinMX", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 9, "kind": "click", "from": "WinMX", "to": "Backup", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 10, "kind": "click", "from": "Backup", "to": "XFS", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 21, "agent": {"choice": 7}}
+{"type": "step", "step": 11, "kind": "click", "from": "XFS", "to": "Xiafs", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 12, "kind": "click", "from": "Xiafs", "to": "MVS", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 13, "kind": "click", "from": "MVS", "to": "Z/Architecture", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 45, "agent": {"choice": 32}}
+{"type": "step", "step": 14, "kind": "click", "from": "Z/Architecture", "to": "Hitachi", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 36, "agent": {"choice": 19}}
+{"type": "step", "step": 15, "kind": "click", "from": "Hitachi", "to": "Keiretsu", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 16, "kind": "click", "from": "Keiretsu", "to": "Cartel", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 26, "agent": {"choice": 7}}
+{"type": "step", "step": 17, "kind": "click", "from": "Cartel", "to": "Vitamin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 29, "agent": {"choice": 10}}
+{"type": "step", "step": 18, "kind": "click", "from": "Vitamin", "to": "Riboflavin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 19, "kind": "click", "from": "Riboflavin", "to": "Pasta", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 20, "kind": "click", "from": "Pasta", "to": "Ham", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 21, "kind": "click", "from": "Ham", "to": "Roasting", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 22, "kind": "click", "from": "Roasting", "to": "Catfish", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 23, "kind": "click", "from": "Catfish", "to": "Thailand", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 24, "kind": "click", "from": "Thailand", "to": "Sculpture", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 25, "kind": "click", "from": "Sculpture", "to": "Architecture", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 26, "kind": "click", "from": "Architecture", "to": "Art", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 27, "kind": "click", "from": "Art", "to": "UNESCO", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 28, "kind": "click", "from": "UNESCO", "to": "Comoros", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 29, "kind": "click", "from": "Comoros", "to": "Bangladesh", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 30, "kind": "click", "from": "Bangladesh", "to": "Somalia", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "result", "split": "easy", "game_id": 78, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 2.0, "best_dist": 2.0, "best_dist_step": 1, "progress_moves": 5, "wall_time": 0.0, "path": ["ESPNcricinfo", "ESPN", "BMX", "Rallying", "Batmobile", "Parody", "Copyright", "Z-Library", "WinMX", "Backup", "XFS", "Xiafs", "MVS", "Z/Architecture", "Hitachi", "Keiretsu", "Cartel", "Vitamin", "Riboflavin", "Pasta", "Ham", "Roasting", "Catfish", "Thailand", "Sculpture", "Architecture", "Art", "UNESCO", "Comoros", "Bangladesh", "Somalia"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

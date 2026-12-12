@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 56, "start": "Tonuzoba", "target": "Tereshikha", "shortest_path_len": 8, "shortest_path": ["Tonuzoba", "Ab\u00e1dszal\u00f3k", "Budapest", "Vologda", "Vozhega", "Syamzha", "Kharitonovskaya", "Afoninskaya", "Tereshikha"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Tonuzoba", "to": "Ab\u00e1dszal\u00f3k", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 2, "kind": "click", "from": "Ab\u00e1dszal\u00f3k", "to": "J\u00e1szber\u00e9ny", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 3, "kind": "click", "from": "J\u00e1szber\u00e9ny", "to": "M\u00e1tra", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 4, "kind": "click", "from": "M\u00e1tra", "to": "B\u00fckk", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 5, "kind": "click", "from": "B\u00fckk", "to": "Szigetk\u00f6z", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 24, "agent": {"choice": 17}}
+{"type": "step", "step": 6, "kind": "click", "from": "Szigetk\u00f6z", "to": "Fauna", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 28, "agent": {"choice": 10}}
+{"type": "step", "step": 7, "kind": "click", "from": "Fauna", "to": "Lingulata", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 8, "kind": "click", "from": "Lingulata", "to": "Ordovician", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 9, "kind": "click", "from": "Ordovician", "to": "Radiation", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 10, "kind": "click", "from": "Radiation", "to": "Proton", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 11, "kind": "click", "from": "Proton", "to": "Fermion", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 12, "kind": "click", "from": "Fermion", "to": "Graviton", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 13, "kind": "click", "from": "Graviton", "to": "Particle", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 14, "kind": "click", "from": "Particle", "to": "Neutron", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 15, "kind": "click", "from": "Neutron", "to": "EGP-6", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 16, "kind": "click", "from": "EGP-6", "to": "Magnox", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 37, "agent": {"choice": 4}}
+{"type": "step", "step": 17, "kind": "click", "from": "Magnox", "to": "WesternGeco", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 18, "kind": "click", "from": "WesternGeco", "to": "EcoHomes", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 30, "agent": {"choice": 10}}
+{"type": "step", "step": 19, "kind": "click", "from": "EcoHomes", "to": "Recycling", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 20, "kind": "click", "from": "Recycling", "to": "Gold", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 21, "kind": "click", "from": "Gold", "to": "Berkelium", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 22, "kind": "click", "from": "Berkelium", "to": "Seaborgium", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 23, "kind": "click", "from": "Seaborgium", "to": "Antimony", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 24, "kind": "click", "from": "Antimony", "to": "Copernicium", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 25, "kind": "click", "from": "Copernicium", "to": "Nihonium", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 26, "kind": "click", "from": "Nihonium", "to": "Chlorine", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 27, "kind": "click", "from": "Chlorine", "to": "Antioxidant", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 28, "kind": "click", "from": "Antioxidant", "to": "Zinc", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 29, "kind": "click", "from": "Zinc", "to": "Alchemy", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 30, "kind": "click", "from": "Alchemy", "to": "Jason", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "result", "split": "hard", "game_id": 56, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 7.0, "best_dist": 6.0, "best_dist_step": 21, "progress_moves": 6, "wall_time": 0.0, "path": ["Tonuzoba", "Ab\u00e1dszal\u00f3k", "J\u00e1szber\u00e9ny", "M\u00e1tra", "B\u00fckk", "Szigetk\u00f6z", "Fauna", "Lingulata", "Ordovician", "Radiation", "Proton", "Fermion", "Graviton", "Particle", "Neutron", "EGP-6", "Magnox", "WesternGeco", "EcoHomes", "Recycling", "Gold", "Berkelium", "Seaborgium", "Antimony", "Copernicium", "Nihonium", "Chlorine", "Antioxidant", "Zinc", "Alchemy", "Jason"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

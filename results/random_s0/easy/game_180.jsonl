@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 180, "start": "Ferapontievca", "target": "Florestal", "shortest_path_len": 4, "shortest_path": ["Ferapontievca", "Moldova", "Evangelicalism", "Lavras", "Florestal"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Ferapontievca", "to": "Be\u0219alma", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 25, "agent": {"choice": 15}}
+{"type": "step", "step": 2, "kind": "click", "from": "Be\u0219alma", "to": "Cead\u00eer-Lunga", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 25, "agent": {"choice": 7}}
+{"type": "step", "step": 3, "kind": "click", "from": "Cead\u00eer-Lunga", "to": "Chi\u0219in\u0103u", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 4, "kind": "click", "from": "Chi\u0219in\u0103u", "to": "Hamburg", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 5, "kind": "click", "from": "Hamburg", "to": "Afghanistan", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 6, "kind": "click", "from": "Afghanistan", "to": "Al-Qaeda", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 7, "kind": "click", "from": "Al-Qaeda", "to": "Decolonization", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 8, "kind": "click", "from": "Decolonization", "to": "Grenada", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 9, "kind": "click", "from": "Grenada", "to": "Indigo", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 10, "kind": "click", "from": "Indigo", "to": "Gnosis", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 11, "kind": "click", "from": "Gnosis", "to": "Bogomilism", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 12, "kind": "click", "from": "Bogomilism", "to": "Druze", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 13, "kind": "click", "from": "Druze", "to": "Baptism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 14, "kind": "click", "from": "Baptism", "to": "Ambrose", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 15, "kind": "click", "from": "Ambrose", "to": "Asceticism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 16, "kind": "click", "from": "Asceticism", "to": "Ashura", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 17, "kind": "click", "from": "Ashura", "to": "Monasticism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 18, "kind": "click", "from": "Monasticism", "to": "Pantheism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 19, "kind": "click", "from": "Pantheism", "to": "Salvation", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 20, "kind": "click", "from": "Salvation", "to": "Ritual", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 21, "kind": "click", "from": "Ritual", "to": "Shinto", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 22, "kind": "click", "from": "Shinto", "to": "Tradition", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 23, "kind": "click", "from": "Tradition", "to": "Fundamentalism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 24, "kind": "click", "from": "Fundamentalism", "to": "Christadelphians", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 25, "kind": "click", "from": "Christadelphians", "to": "Discordianism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 26, "kind": "click", "from": "Discordianism", "to": "Theism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 27, "kind": "click", "from": "Theism", "to": "Monasticism", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 28, "kind": "click", "from": "Monasticism", "to": "Theravada", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 29, "kind": "click", "from": "Theravada", "to": "Methodism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 30, "kind": "click", "from": "Methodism", "to": "Synod", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "result", "split": "easy", "game_id": 180, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 7, "progress_moves": 2, "wall_time": 0.0, "path": ["Ferapontievca", "Be\u0219alma", "Cead\u00eer-Lunga", "Chi\u0219in\u0103u", "Hamburg", "Afghanistan", "Al-Qaeda", "Decolonization", "Grenada", "Indigo", "Gnosis", "Bogomilism", "Druze", "Baptism", "Ambrose", "Asceticism", "Ashura", "Monasticism", "Pantheism", "Salvation", "Ritual", "Shinto", "Tradition", "Fundamentalism", "Christadelphians", "Discordianism", "Theism", "Monasticism", "Theravada", "Methodism", "Synod"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

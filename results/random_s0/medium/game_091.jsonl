@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 91, "start": "Marajul", "target": "Samaantar", "shortest_path_len": 6, "shortest_path": ["Marajul", "Baghestan", "Pardis", "Tamasha", "Natarang", "Bangarwadi", "Samaantar"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Marajul", "to": "Dastjerd", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 2, "kind": "click", "from": "Dastjerd", "to": "Sefidaleh", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 3, "kind": "click", "from": "Sefidaleh", "to": "Venan", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 4, "kind": "click", "from": "Venan", "to": "Dastjerd", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 5, "kind": "click", "from": "Dastjerd", "to": "Ahmadabad", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 6, "kind": "click", "from": "Ahmadabad", "to": "\u018fhm\u0259dabad", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 3, "agent": {"choice": 2}}
+{"type": "step", "step": 7, "kind": "click", "from": "\u018fhm\u0259dabad", "to": "\u018fhm\u0259dabad", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 8, "kind": "click", "from": "\u018fhm\u0259dabad", "to": "Ahmedabad", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 9, "kind": "click", "from": "Ahmedabad", "to": "Pune", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 10, "kind": "click", "from": "Pune", "to": "Pilgrimage", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 11, "kind": "click", "from": "Pilgrimage", "to": "Ganges", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 12, "kind": "click", "from": "Ganges", "to": "Patna", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 13, "kind": "click", "from": "Patna", "to": "Hyderabad", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 14, "kind": "click", "from": "Hyderabad", "to": "Kanyakumari", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 15, "kind": "click", "from": "Kanyakumari", "to": "Vrindavan", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 16, "kind": "click", "from": "Vrindavan", "to": "Madurai", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 17, "kind": "click", "from": "Madurai", "to": "Vadodara", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 18, "kind": "click", "from": "Vadodara", "to": "Madurai", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 19, "kind": "click", "from": "Madurai", "to": "Srinagar", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 20, "kind": "click", "from": "Srinagar", "to": "Ahmedabad", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 21, "kind": "click", "from": "Ahmedabad", "to": "Hangzhou", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 22, "kind": "click", "from": "Hangzhou", "to": "Delhi", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 23, "kind": "click", "from": "Delhi", "to": "Mahabharata", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 24, "kind": "click", "from": "Mahabharata", "to": "Azerbaijan", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 25, "kind": "click", "from": "Azerbaijan", "to": "Japan", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 26, "kind": "click", "from": "Japan", "to": "Moon", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 27, "kind": "click", "from": "Moon", "to": "Silver", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 28, "kind": "click", "from": "Silver", "to": "Jewellery", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 29, "kind": "click", "from": "Jewellery", "to": "Amethyst", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 30, "kind": "click", "from": "Amethyst", "to": "Uruguay", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "result", "split": "medium", "game_id": 91, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 4, "backtracks": 0, "max_visits": 2, "final_dist": 5.0, "best_dist": 4.0, "best_dist_step": 8, "progress_moves": 2, "wall_time": 0.0, "path": ["Marajul", "Dastjerd", "Sefidaleh", "Venan", "Dastjerd", "Ahmadabad", "\u018fhm\u0259dabad", "\u018fhm\u0259dabad", "Ahmedabad", "Pune", "Pilgrimage", "Ganges", "Patna", "Hyderabad", "Kanyakumari", "Vrindavan", "Madurai", "Vadodara", "Madurai", "Srinagar", "Ahmedabad", "Hangzhou", "Delhi", "Mahabharata", "Azerbaijan", "Japan", "Moon", "Silver", "Jewellery", "Amethyst", "Uruguay"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 2, "start": "Mehen", "target": "Bia\u0142eb\u0142oto-Kurza", "shortest_path_len": 7, "shortest_path": ["Mehen", "Griffin", "Silesia", "Polenlager", "Pogrzebie\u0144", "Kobyla", "Bia\u0142eb\u0142oto-Kobyla", "Bia\u0142eb\u0142oto-Kurza"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Mehen", "to": "Aaru", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 2, "kind": "click", "from": "Aaru", "to": "Ammit", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 3, "kind": "click", "from": "Ammit", "to": "Aten", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 4, "kind": "click", "from": "Aten", "to": "Maat", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 5, "kind": "click", "from": "Maat", "to": "Duat", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 6, "kind": "click", "from": "Duat", "to": "Renenutet", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 7, "kind": "click", "from": "Renenutet", "to": "Osiris", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 8, "kind": "click", "from": "Osiris", "to": "Anubis", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 9, "kind": "click", "from": "Anubis", "to": "Khonsu", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 10, "kind": "click", "from": "Khonsu", "to": "Kherty", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 11, "kind": "click", "from": "Kherty", "to": "Anubis", "dist_before": 7.0, "dist_after": 7.0, "revisit": true, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 12, "kind": "click", "from": "Anubis", "to": "Leopard", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 13, "kind": "click", "from": "Leopard", "to": "Anatolia", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 14, "kind": "click", "from": "Anatolia", "to": "Albanians", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 15, "kind": "click", "from": "Albanians", "to": "Evangelicalism", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 16, "kind": "click", "from": "Evangelicalism", "to": "Anabaptism", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 17, "kind": "click", "from": "Anabaptism", "to": "Christology", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 18, "kind": "click", "from": "Christology", "to": "Icon", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 19, "kind": "click", "from": "Icon", "to": "Mannerism", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 20, "kind": "click", "from": "Mannerism", "to": "Futurism", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 21, "kind": "click", "from": "Futurism", "to": "Lombards", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 22, "kind": "click", "from": "Lombards", "to": "Vandals", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 23, "kind": "click", "from": "Vandals", "to": "Arianism", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 24, "kind": "click", "from": "Arianism", "to": "Bible", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 25, "kind": "click", "from": "Bible", "to": "Baroque", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 26, "kind": "click", "from": "Baroque", "to": "Warsaw", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 27, "kind": "click", "from": "Warsaw", "to": "Gda\u0144sk", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 28, "kind": "click", "from": "Gda\u0144sk", "to": "Gliwice", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 29, "kind": "click", "from": "Gliwice", "to": "W\u0142oc\u0142awek", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 30, "kind": "click", "from": "W\u0142oc\u0142awek", "to": "Belarus", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "result", "split": "hard", "game_id": 2, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 6.0, "best_dist": 5.0, "best_dist_step": 28, "progress_moves": 4, "wall_time": 0.0, "path": ["Mehen", "Aaru", "Ammit", "Aten", "Maat", "Duat", "Renenutet", "Osiris", "Anubis", "Khonsu", "Kherty", "Anubis", "Leopard", "Anatolia", "Albanians", "Evangelicalism", "Anabaptism", "Christology", "Icon", "Mannerism", "Futurism", "Lombards", "Vandals", "Arianism", "Bible", "Baroque", "Warsaw", "Gda\u0144sk", "Gliwice", "W\u0142oc\u0142awek", "Belarus"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

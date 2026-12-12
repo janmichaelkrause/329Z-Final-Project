@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 44, "start": "Rupanyup", "target": "Caenopedina", "shortest_path_len": 7, "shortest_path": ["Rupanyup", "Zumsteins", "Emu", "Carboniferous", "Archaeocidaris", "Euechinoidea", "Pedinoida", "Caenopedina"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Rupanyup", "to": "Douglas", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 37, "agent": {"choice": 20}}
+{"type": "step", "step": 2, "kind": "click", "from": "Douglas", "to": "Douglas", "dist_before": 8.0, "dist_after": 8.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 3, "kind": "click", "from": "Douglas", "to": "Douglas", "dist_before": 8.0, "dist_after": 8.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 4, "kind": "click", "from": "Douglas", "to": "Douglas", "dist_before": 8.0, "dist_after": 8.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 5, "kind": "click", "from": "Douglas", "to": "Douglas", "dist_before": 8.0, "dist_after": 8.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 6, "kind": "click", "from": "Douglas", "to": "Doug", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 7, "kind": "click", "from": "Doug", "to": "Hoobastank", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 8, "kind": "click", "from": "Hoobastank", "to": "YouTube", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 14, "agent": {"choice": 10}}
+{"type": "step", "step": 9, "kind": "click", "from": "YouTube", "to": "RightsFlow", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 10, "kind": "click", "from": "RightsFlow", "to": "Zynga", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 4, "agent": {"choice": 3}}
+{"type": "step", "step": 11, "kind": "click", "from": "Zynga", "to": "FarmVille", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 42, "agent": {"choice": 21}}
+{"type": "step", "step": 12, "kind": "click", "from": "FarmVille", "to": "IPhone", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 38, "agent": {"choice": 17}}
+{"type": "step", "step": 13, "kind": "click", "from": "IPhone", "to": "Macworld", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 14, "kind": "click", "from": "Macworld", "to": "InfoWorld", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 10, "agent": {"choice": 7}}
+{"type": "step", "step": 15, "kind": "click", "from": "InfoWorld", "to": "Ethernet", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 6, "agent": {"choice": 0}}
+{"type": "step", "step": 16, "kind": "click", "from": "Ethernet", "to": "WiMAX", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 17, "kind": "click", "from": "WiMAX", "to": "Autoradiopuhelin", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 18, "kind": "click", "from": "Autoradiopuhelin", "to": "Finland", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 34, "agent": {"choice": 1}}
+{"type": "step", "step": 19, "kind": "click", "from": "Finland", "to": "Floorball", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 20, "kind": "click", "from": "Floorball", "to": "Karate", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 21, "kind": "click", "from": "Karate", "to": "J\u014dd\u014d", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 22, "kind": "click", "from": "J\u014dd\u014d", "to": "Karate", "dist_before": 7.0, "dist_after": 7.0, "revisit": true, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 23, "kind": "click", "from": "Karate", "to": "Tessenjutsu", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 24, "kind": "click", "from": "Tessenjutsu", "to": "Chuj\u014d-ry\u016b", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 40, "agent": {"choice": 37}}
+{"type": "step", "step": 25, "kind": "click", "from": "Chuj\u014d-ry\u016b", "to": "H\u014dz\u014din-ry\u016b", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 36, "agent": {"choice": 14}}
+{"type": "step", "step": 26, "kind": "click", "from": "H\u014dz\u014din-ry\u016b", "to": "J\u014dd\u014d", "dist_before": 7.0, "dist_after": 7.0, "revisit": true, "n_links": 41, "agent": {"choice": 24}}
+{"type": "step", "step": 27, "kind": "click", "from": "J\u014dd\u014d", "to": "Bokator", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 28, "kind": "click", "from": "Bokator", "to": "Yunjin", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 29, "kind": "click", "from": "Yunjin", "to": "Yeongsanjae", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 30, "kind": "click", "from": "Yeongsanjae", "to": "Mazu", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "result", "split": "hard", "game_id": 44, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 6, "backtracks": 0, "max_visits": 5, "final_dist": 7.0, "best_dist": 6.0, "best_dist_step": 10, "progress_moves": 4, "wall_time": 0.0, "path": ["Rupanyup", "Douglas", "Douglas", "Douglas", "Douglas", "Douglas", "Doug", "Hoobastank", "YouTube", "RightsFlow", "Zynga", "FarmVille", "IPhone", "Macworld", "InfoWorld", "Ethernet", "WiMAX", "Autoradiopuhelin", "Finland", "Floorball", "Karate", "J\u014dd\u014d", "Karate", "Tessenjutsu", "Chuj\u014d-ry\u016b", "H\u014dz\u014din-ry\u016b", "J\u014dd\u014d", "Bokator", "Yunjin", "Yeongsanjae", "Mazu"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

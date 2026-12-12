@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 66, "start": "Rafi\u2013Mecartin", "target": "Bellefontaine", "shortest_path_len": 3, "shortest_path": ["Rafi\u2013Mecartin", "Jayasurya", "Cincinnati", "Bellefontaine"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Rafi\u2013Mecartin", "to": "Jayaram", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 20, "agent": {"choice": 4}}
+{"type": "step", "step": 2, "kind": "click", "from": "Jayaram", "to": "Doddarangegowda", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 3, "kind": "click", "from": "Doddarangegowda", "to": "Aalemane", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 26, "agent": {"choice": 23}}
+{"type": "step", "step": 4, "kind": "click", "from": "Aalemane", "to": "Doddarangegowda", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 5, "kind": "click", "from": "Doddarangegowda", "to": "Shobana", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 26, "agent": {"choice": 7}}
+{"type": "step", "step": 6, "kind": "click", "from": "Shobana", "to": "Laxmikant\u2013Pyarelal", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 7, "kind": "click", "from": "Laxmikant\u2013Pyarelal", "to": "Vyjayanthimala", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 40, "agent": {"choice": 22}}
+{"type": "step", "step": 8, "kind": "click", "from": "Vyjayanthimala", "to": "Aandhi", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 9, "kind": "click", "from": "Aandhi", "to": "Saregama", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 30, "agent": {"choice": 15}}
+{"type": "step", "step": 10, "kind": "click", "from": "Saregama", "to": "Teenz", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 11, "kind": "click", "from": "Teenz", "to": "NASA", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 9, "agent": {"choice": 4}}
+{"type": "step", "step": 12, "kind": "click", "from": "NASA", "to": "BepiColombo", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 13, "kind": "click", "from": "BepiColombo", "to": "AstroForge", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 14, "kind": "click", "from": "AstroForge", "to": "Hydrogen", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 13, "agent": {"choice": 1}}
+{"type": "step", "step": 15, "kind": "click", "from": "Hydrogen", "to": "Neutron", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 16, "kind": "click", "from": "Neutron", "to": "Quarkonium", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 17, "kind": "click", "from": "Quarkonium", "to": "Y(4260)", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 18, "kind": "click", "from": "Y(4260)", "to": "California", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 8, "agent": {"choice": 0}}
+{"type": "step", "step": 19, "kind": "click", "from": "California", "to": "Berkeley", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 20, "kind": "click", "from": "Berkeley", "to": "Berkelium", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 21, "kind": "click", "from": "Berkelium", "to": "Indium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 22, "kind": "click", "from": "Indium", "to": "Galinstan", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 23, "kind": "click", "from": "Galinstan", "to": "Oxygen", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 17, "agent": {"choice": 6}}
+{"type": "step", "step": 24, "kind": "click", "from": "Oxygen", "to": "Heme", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 25, "kind": "click", "from": "Heme", "to": "Blood", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 26, "kind": "click", "from": "Blood", "to": "Chloride", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 27, "kind": "click", "from": "Chloride", "to": "Carbide", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 28, "kind": "click", "from": "Carbide", "to": "MXenes", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 29, "kind": "click", "from": "MXenes", "to": "Surfactant", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 22, "agent": {"choice": 8}}
+{"type": "step", "step": 30, "kind": "click", "from": "Surfactant", "to": "Disinfectant", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "result", "split": "easy", "game_id": 66, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 11, "progress_moves": 6, "wall_time": 0.0, "path": ["Rafi\u2013Mecartin", "Jayaram", "Doddarangegowda", "Aalemane", "Doddarangegowda", "Shobana", "Laxmikant\u2013Pyarelal", "Vyjayanthimala", "Aandhi", "Saregama", "Teenz", "NASA", "BepiColombo", "AstroForge", "Hydrogen", "Neutron", "Quarkonium", "Y(4260)", "California", "Berkeley", "Berkelium", "Indium", "Galinstan", "Oxygen", "Heme", "Blood", "Chloride", "Carbide", "MXenes", "Surfactant", "Disinfectant"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 39, "start": "Patharpratima", "target": "Mariculture", "shortest_path_len": 3, "shortest_path": ["Patharpratima", "Canning", "Oyster", "Mariculture"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Patharpratima", "to": "Ganespur", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 2, "kind": "click", "from": "Ganespur", "to": "Fraserganj", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 3, "kind": "click", "from": "Fraserganj", "to": "Municipality", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 4, "kind": "click", "from": "Municipality", "to": "Ghetto", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 5, "kind": "click", "from": "Ghetto", "to": "Noun", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 6, "kind": "click", "from": "Noun", "to": "Supine", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 7, "kind": "click", "from": "Supine", "to": "Gerundive", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 28, "agent": {"choice": 22}}
+{"type": "step", "step": 8, "kind": "click", "from": "Gerundive", "to": "Supine", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 33, "agent": {"choice": 18}}
+{"type": "step", "step": 9, "kind": "click", "from": "Supine", "to": "Adjective", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 28, "agent": {"choice": 7}}
+{"type": "step", "step": 10, "kind": "click", "from": "Adjective", "to": "Frequentative", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 43, "agent": {"choice": 15}}
+{"type": "step", "step": 11, "kind": "click", "from": "Frequentative", "to": "Latin", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 39, "agent": {"choice": 4}}
+{"type": "step", "step": 12, "kind": "click", "from": "Latin", "to": "Lutetia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 13, "kind": "click", "from": "Lutetia", "to": "Columella", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 14, "kind": "click", "from": "Columella", "to": "Peafowl", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 39, "agent": {"choice": 20}}
+{"type": "step", "step": 15, "kind": "click", "from": "Peafowl", "to": "Cladistics", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 16, "kind": "click", "from": "Cladistics", "to": "Diapsid", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 49, "agent": {"choice": 23}}
+{"type": "step", "step": 17, "kind": "click", "from": "Diapsid", "to": "Lanthanosuchidae", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 18, "kind": "click", "from": "Lanthanosuchidae", "to": "Nyctiphruretidae", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 19, "kind": "click", "from": "Nyctiphruretidae", "to": "Carboniferous", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 20, "kind": "click", "from": "Carboniferous", "to": "Reef", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 21, "kind": "click", "from": "Reef", "to": "Minentaucher", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 22, "kind": "click", "from": "Minentaucher", "to": "PowerSwim", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 23, "kind": "click", "from": "PowerSwim", "to": "DARPA", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 6, "agent": {"choice": 0}}
+{"type": "step", "step": 24, "kind": "click", "from": "DARPA", "to": "NOMARS", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 37, "agent": {"choice": 35}}
+{"type": "step", "step": 25, "kind": "click", "from": "NOMARS", "to": "Trimaran", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 3, "agent": {"choice": 2}}
+{"type": "step", "step": 26, "kind": "click", "from": "Trimaran", "to": "Micronesia", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 27, "kind": "click", "from": "Micronesia", "to": "Geopolitics", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 28, "kind": "click", "from": "Geopolitics", "to": "Oceania", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 29, "kind": "click", "from": "Oceania", "to": "Territory", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 30, "kind": "click", "from": "Territory", "to": "Voting", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "result", "split": "easy", "game_id": 39, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 20, "progress_moves": 5, "wall_time": 0.0, "path": ["Patharpratima", "Ganespur", "Fraserganj", "Municipality", "Ghetto", "Noun", "Supine", "Gerundive", "Supine", "Adjective", "Frequentative", "Latin", "Lutetia", "Columella", "Peafowl", "Cladistics", "Diapsid", "Lanthanosuchidae", "Nyctiphruretidae", "Carboniferous", "Reef", "Minentaucher", "PowerSwim", "DARPA", "NOMARS", "Trimaran", "Micronesia", "Geopolitics", "Oceania", "Territory", "Voting"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

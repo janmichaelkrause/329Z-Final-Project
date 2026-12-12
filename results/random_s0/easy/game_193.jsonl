@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 193, "start": "Detribalization", "target": "Voudenay", "shortest_path_len": 4, "shortest_path": ["Detribalization", "Koryo-saram", "Volgograd", "Dijon", "Voudenay"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Detribalization", "to": "Pacifism", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 2, "kind": "click", "from": "Pacifism", "to": "Anarchism", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 3, "kind": "click", "from": "Anarchism", "to": "Society", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 4, "kind": "click", "from": "Society", "to": "Capitalism", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 5, "kind": "click", "from": "Capitalism", "to": "Corporation", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 6, "kind": "click", "from": "Corporation", "to": "Africa", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 7, "kind": "click", "from": "Africa", "to": "Sicily", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 8, "kind": "click", "from": "Sicily", "to": "Wheat", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 9, "kind": "click", "from": "Wheat", "to": "Argentina", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 10, "kind": "click", "from": "Argentina", "to": "Cycad", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 11, "kind": "click", "from": "Cycad", "to": "Cnidaria", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 12, "kind": "click", "from": "Cnidaria", "to": "Nemertea", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 13, "kind": "click", "from": "Nemertea", "to": "Polychaete", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 14, "kind": "click", "from": "Polychaete", "to": "Ediacaran", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 15, "kind": "click", "from": "Ediacaran", "to": "Rhyacian", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 16, "kind": "click", "from": "Rhyacian", "to": "Miaolingian", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 17, "kind": "click", "from": "Miaolingian", "to": "Permian", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 18, "kind": "click", "from": "Permian", "to": "Dinosaur", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 19, "kind": "click", "from": "Dinosaur", "to": "Reptile", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 20, "kind": "click", "from": "Reptile", "to": "Anapsid", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 21, "kind": "click", "from": "Anapsid", "to": "Captorhinidae", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 22, "kind": "click", "from": "Captorhinidae", "to": "Triassic", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 23, "kind": "click", "from": "Triassic", "to": "Permian", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 24, "kind": "click", "from": "Permian", "to": "Echinoderm", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 25, "kind": "click", "from": "Echinoderm", "to": "Basidiomycota", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 26, "kind": "click", "from": "Basidiomycota", "to": "Acanthocephala", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 27, "kind": "click", "from": "Acanthocephala", "to": "Utah", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 28, "kind": "click", "from": "Utah", "to": "Aztecs", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 29, "kind": "click", "from": "Aztecs", "to": "Olmecs", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 30, "kind": "click", "from": "Olmecs", "to": "Aztecs", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 29}}
+{"type": "result", "split": "easy", "game_id": 193, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 1, "progress_moves": 3, "wall_time": 0.0, "path": ["Detribalization", "Pacifism", "Anarchism", "Society", "Capitalism", "Corporation", "Africa", "Sicily", "Wheat", "Argentina", "Cycad", "Cnidaria", "Nemertea", "Polychaete", "Ediacaran", "Rhyacian", "Miaolingian", "Permian", "Dinosaur", "Reptile", "Anapsid", "Captorhinidae", "Triassic", "Permian", "Echinoderm", "Basidiomycota", "Acanthocephala", "Utah", "Aztecs", "Olmecs", "Aztecs"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

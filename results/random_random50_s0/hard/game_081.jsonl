@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 81, "start": "Beringia", "target": "Hippoporidra", "shortest_path_len": 8, "shortest_path": ["Beringia", "Paleoshoreline", "Lake", "Plankton", "Jellyella", "Cheilostomatida", "Ascophora", "Hippoporidridae", "Hippoporidra"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Beringia", "to": "Galilee", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 2, "kind": "click", "from": "Galilee", "to": "Solomon", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 3, "kind": "click", "from": "Solomon", "to": "Reamde", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 4, "kind": "click", "from": "Reamde", "to": "Cougar", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 18, "agent": {"choice": 4}}
+{"type": "step", "step": 5, "kind": "click", "from": "Cougar", "to": "Cacomistle", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 6, "kind": "click", "from": "Cacomistle", "to": "Xeno-canto", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 7, "kind": "click", "from": "Xeno-canto", "to": "Observation.org", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 14, "agent": {"choice": 13}}
+{"type": "step", "step": 8, "kind": "click", "from": "Observation.org", "to": "EBird", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 17, "agent": {"choice": 9}}
+{"type": "step", "step": 9, "kind": "click", "from": "EBird", "to": "Europe", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 25, "agent": {"choice": 4}}
+{"type": "step", "step": 10, "kind": "click", "from": "Europe", "to": "Nicosia", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 11, "kind": "click", "from": "Nicosia", "to": "Ulaanbaatar", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 12, "kind": "click", "from": "Ulaanbaatar", "to": "Mammoth", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 13, "kind": "click", "from": "Mammoth", "to": "Afrotheria", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 14, "kind": "click", "from": "Afrotheria", "to": "Yinotheria", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 15, "kind": "click", "from": "Yinotheria", "to": "Multituberculata", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 16, "kind": "click", "from": "Multituberculata", "to": "Guimarotodon", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 17, "kind": "click", "from": "Guimarotodon", "to": "Haramiyida", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 18, "kind": "click", "from": "Haramiyida", "to": "Storchodon", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 19, "kind": "click", "from": "Storchodon", "to": "Silurian", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 20, "kind": "click", "from": "Silurian", "to": "Primate", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 21, "kind": "click", "from": "Primate", "to": "Bigfoot", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 22, "kind": "click", "from": "Bigfoot", "to": "Bipedalism", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 23, "kind": "click", "from": "Bipedalism", "to": "Ctenosaura", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 24, "kind": "click", "from": "Ctenosaura", "to": "Sympatry", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 35, "agent": {"choice": 19}}
+{"type": "step", "step": 25, "kind": "click", "from": "Sympatry", "to": "Phlox", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 14, "agent": {"choice": 8}}
+{"type": "step", "step": 26, "kind": "click", "from": "Phlox", "to": "Prairie", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 19, "agent": {"choice": 7}}
+{"type": "step", "step": 27, "kind": "click", "from": "Prairie", "to": "Minneapolis", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 28, "kind": "click", "from": "Minneapolis", "to": "Plymouth", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 29, "kind": "click", "from": "Plymouth", "to": "Portobelo", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 30, "kind": "click", "from": "Portobelo", "to": "Portobello", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 21, "agent": {"choice": 6}}
+{"type": "result", "split": "hard", "game_id": 81, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 8.0, "best_dist": 6.0, "best_dist_step": 19, "progress_moves": 5, "wall_time": 0.0, "path": ["Beringia", "Galilee", "Solomon", "Reamde", "Cougar", "Cacomistle", "Xeno-canto", "Observation.org", "EBird", "Europe", "Nicosia", "Ulaanbaatar", "Mammoth", "Afrotheria", "Yinotheria", "Multituberculata", "Guimarotodon", "Haramiyida", "Storchodon", "Silurian", "Primate", "Bigfoot", "Bipedalism", "Ctenosaura", "Sympatry", "Phlox", "Prairie", "Minneapolis", "Plymouth", "Portobelo", "Portobello"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

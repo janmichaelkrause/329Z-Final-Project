@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 58, "start": "Wetteraukreis", "target": "Kizoura", "shortest_path_len": 3, "shortest_path": ["Wetteraukreis", "Volcano", "\u00c7atalh\u00f6y\u00fck", "Kizoura"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Wetteraukreis", "to": "Echzell", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 46, "agent": {"choice": 44}}
+{"type": "step", "step": 2, "kind": "click", "from": "Echzell", "to": "Ober-M\u00f6rlen", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 32, "agent": {"choice": 24}}
+{"type": "step", "step": 3, "kind": "click", "from": "Ober-M\u00f6rlen", "to": "Altenstadt", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 33, "agent": {"choice": 11}}
+{"type": "step", "step": 4, "kind": "click", "from": "Altenstadt", "to": "Altenstadt", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 5, "kind": "click", "from": "Altenstadt", "to": "Wissembourg", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 6, "kind": "click", "from": "Wissembourg", "to": "Heilbronn", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 7, "kind": "click", "from": "Heilbronn", "to": "Aalen", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 8, "kind": "click", "from": "Aalen", "to": "Bavaria", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 9, "kind": "click", "from": "Bavaria", "to": "Boii", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 10, "kind": "click", "from": "Boii", "to": "Camogie", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 11, "kind": "click", "from": "Camogie", "to": "Basketball", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 12, "kind": "click", "from": "Basketball", "to": "Hockey", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 13, "kind": "click", "from": "Hockey", "to": "Defenceman", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 14, "kind": "click", "from": "Defenceman", "to": "Hockeytown", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 19, "agent": {"choice": 8}}
+{"type": "step", "step": 15, "kind": "click", "from": "Hockeytown", "to": "Sweden", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 15, "agent": {"choice": 12}}
+{"type": "step", "step": 16, "kind": "click", "from": "Sweden", "to": "England", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 17, "kind": "click", "from": "England", "to": "Dartmoor", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 18, "kind": "click", "from": "Dartmoor", "to": "Menhir", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 19, "kind": "click", "from": "Menhir", "to": "Adze", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 20, "kind": "click", "from": "Adze", "to": "Cairn", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 21, "kind": "click", "from": "Cairn", "to": "Stonehenge", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 22, "kind": "click", "from": "Stonehenge", "to": "Oligocene", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 23, "kind": "click", "from": "Oligocene", "to": "Neogene", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 24, "kind": "click", "from": "Neogene", "to": "Mammoth", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 25, "kind": "click", "from": "Mammoth", "to": "Miocene", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 26, "kind": "click", "from": "Miocene", "to": "Neoproterozoic", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 27, "kind": "click", "from": "Neoproterozoic", "to": "Cenozoic", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 28, "kind": "click", "from": "Cenozoic", "to": "Miocene", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 29, "kind": "click", "from": "Miocene", "to": "Quaternary", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 30, "kind": "click", "from": "Quaternary", "to": "Phanerozoic", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "result", "split": "easy", "game_id": 58, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 0, "progress_moves": 1, "wall_time": 0.0, "path": ["Wetteraukreis", "Echzell", "Ober-M\u00f6rlen", "Altenstadt", "Altenstadt", "Wissembourg", "Heilbronn", "Aalen", "Bavaria", "Boii", "Camogie", "Basketball", "Hockey", "Defenceman", "Hockeytown", "Sweden", "England", "Dartmoor", "Menhir", "Adze", "Cairn", "Stonehenge", "Oligocene", "Neogene", "Mammoth", "Miocene", "Neoproterozoic", "Cenozoic", "Miocene", "Quaternary", "Phanerozoic"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

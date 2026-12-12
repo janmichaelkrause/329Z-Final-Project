@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 83, "start": "Sejida", "target": "Dhusha", "shortest_path_len": 8, "shortest_path": ["Sejida", "Wikidata", "Siri", "Kannada", "Mudgal", "Piklihal", "Tekkalakote", "Jogimara", "Dhusha"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Sejida", "to": "Silurian", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 24, "agent": {"choice": 10}}
+{"type": "step", "step": 2, "kind": "click", "from": "Silurian", "to": "Mudstone", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 3, "kind": "click", "from": "Mudstone", "to": "Travertine", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 4, "kind": "click", "from": "Travertine", "to": "Jaspillite", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 5, "kind": "click", "from": "Jaspillite", "to": "Pyroxenite", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 6, "kind": "click", "from": "Pyroxenite", "to": "Gossan", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 7, "kind": "click", "from": "Gossan", "to": "Aphanite", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 8, "kind": "click", "from": "Aphanite", "to": "Breccia", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 9, "kind": "click", "from": "Breccia", "to": "Aplite", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 10, "kind": "click", "from": "Aplite", "to": "Llanite", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 11, "kind": "click", "from": "Llanite", "to": "Tonalite", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 12, "kind": "click", "from": "Tonalite", "to": "Tephrite", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 13, "kind": "click", "from": "Tephrite", "to": "Syenite", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 14, "kind": "click", "from": "Syenite", "to": "Pantellerite", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 15, "kind": "click", "from": "Pantellerite", "to": "Tephriphonolite", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 16, "kind": "click", "from": "Tephriphonolite", "to": "Foidolite", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 17, "kind": "click", "from": "Foidolite", "to": "Quartzolite", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 18, "kind": "click", "from": "Quartzolite", "to": "Lamproite", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 19, "kind": "click", "from": "Lamproite", "to": "Kimberlite", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 20, "kind": "click", "from": "Kimberlite", "to": "Marble", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 21, "kind": "click", "from": "Marble", "to": "Anthracite", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 22, "kind": "click", "from": "Anthracite", "to": "Essexite", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 23, "kind": "click", "from": "Essexite", "to": "Diamictite", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 24, "kind": "click", "from": "Diamictite", "to": "Napoleonite", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 25, "kind": "click", "from": "Napoleonite", "to": "Wackestone", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 26, "kind": "click", "from": "Wackestone", "to": "Tonalite", "dist_before": 8.0, "dist_after": 8.0, "revisit": true, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 27, "kind": "click", "from": "Tonalite", "to": "Andesite", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 28, "kind": "click", "from": "Andesite", "to": "Felsic", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 29, "kind": "click", "from": "Felsic", "to": "Tonalite", "dist_before": 8.0, "dist_after": 8.0, "revisit": true, "n_links": 44, "agent": {"choice": 29}}
+{"type": "step", "step": 30, "kind": "click", "from": "Tonalite", "to": "Marl", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "result", "split": "hard", "game_id": 83, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 2, "backtracks": 0, "max_visits": 3, "final_dist": 8.0, "best_dist": 7.0, "best_dist_step": 1, "progress_moves": 5, "wall_time": 0.0, "path": ["Sejida", "Silurian", "Mudstone", "Travertine", "Jaspillite", "Pyroxenite", "Gossan", "Aphanite", "Breccia", "Aplite", "Llanite", "Tonalite", "Tephrite", "Syenite", "Pantellerite", "Tephriphonolite", "Foidolite", "Quartzolite", "Lamproite", "Kimberlite", "Marble", "Anthracite", "Essexite", "Diamictite", "Napoleonite", "Wackestone", "Tonalite", "Andesite", "Felsic", "Tonalite", "Marl"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

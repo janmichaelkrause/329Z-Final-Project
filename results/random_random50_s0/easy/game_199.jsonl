@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 199, "start": "Toothache", "target": "Ch\u00e8ze", "shortest_path_len": 4, "shortest_path": ["Toothache", "ICD-10", "France", "Lourdes", "Ch\u00e8ze"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Toothache", "to": "Pathophysiology", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 2, "kind": "click", "from": "Pathophysiology", "to": "Dopamine", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 41, "agent": {"choice": 20}}
+{"type": "step", "step": 3, "kind": "click", "from": "Dopamine", "to": "Alimemazine", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 4, "kind": "click", "from": "Alimemazine", "to": "Aceclidine", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 5, "kind": "click", "from": "Aceclidine", "to": "Desipramine", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 6, "kind": "click", "from": "Desipramine", "to": "Neurotransmission", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 7, "kind": "click", "from": "Neurotransmission", "to": "Glycine", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 22, "agent": {"choice": 1}}
+{"type": "step", "step": 8, "kind": "click", "from": "Glycine", "to": "Tetrazolylglycine", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 9, "kind": "click", "from": "Tetrazolylglycine", "to": "24S-Hydroxycholesterol", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 10, "kind": "click", "from": "24S-Hydroxycholesterol", "to": "Pheromone", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 11, "kind": "click", "from": "Pheromone", "to": "Apocrine", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 12, "kind": "click", "from": "Apocrine", "to": "Budding", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 18, "agent": {"choice": 6}}
+{"type": "step", "step": 13, "kind": "click", "from": "Budding", "to": "Horticulture", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 25, "agent": {"choice": 13}}
+{"type": "step", "step": 14, "kind": "click", "from": "Horticulture", "to": "Staminode", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 15, "kind": "click", "from": "Staminode", "to": "Hypanthium", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 16, "kind": "click", "from": "Hypanthium", "to": "Fruit", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 17, "kind": "click", "from": "Fruit", "to": "Chlorophyll", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 18, "kind": "click", "from": "Chlorophyll", "to": "Aleurone", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 19, "kind": "click", "from": "Aleurone", "to": "Inflorescence", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 20, "kind": "click", "from": "Inflorescence", "to": "Locule", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 21, "kind": "click", "from": "Locule", "to": "Spore", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 22, "kind": "click", "from": "Spore", "to": "Sugar", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 23, "kind": "click", "from": "Sugar", "to": "Nonylphenol", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 24, "kind": "click", "from": "Nonylphenol", "to": "Dieldrin", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 25, "kind": "click", "from": "Dieldrin", "to": "4", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 26, "kind": "click", "from": "4", "to": "Descender", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 27, "kind": "click", "from": "Descender", "to": "Banbury", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 39, "agent": {"choice": 15}}
+{"type": "step", "step": 28, "kind": "click", "from": "Banbury", "to": "Wool", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 29, "kind": "click", "from": "Wool", "to": "Flanders", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 30, "kind": "click", "from": "Flanders", "to": "Tungri", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "result", "split": "easy", "game_id": 199, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 22, "progress_moves": 6, "wall_time": 0.0, "path": ["Toothache", "Pathophysiology", "Dopamine", "Alimemazine", "Aceclidine", "Desipramine", "Neurotransmission", "Glycine", "Tetrazolylglycine", "24S-Hydroxycholesterol", "Pheromone", "Apocrine", "Budding", "Horticulture", "Staminode", "Hypanthium", "Fruit", "Chlorophyll", "Aleurone", "Inflorescence", "Locule", "Spore", "Sugar", "Nonylphenol", "Dieldrin", "4", "Descender", "Banbury", "Wool", "Flanders", "Tungri"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

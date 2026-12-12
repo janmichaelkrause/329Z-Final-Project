@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 55, "start": "Tarisland", "target": "Trichobaptria", "shortest_path_len": 8, "shortest_path": ["Tarisland", "Tencent", "TikTok", "Rajasthan", "Paota", "Sterrhinae", "Larentiinae", "Cidariini", "Trichobaptria"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Tarisland", "to": "Tencent", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 2, "kind": "click", "from": "Tencent", "to": "Malaysia", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 3, "kind": "click", "from": "Malaysia", "to": "Apostasy", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 4, "kind": "click", "from": "Apostasy", "to": "Caodaism", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 5, "kind": "click", "from": "Caodaism", "to": "Atheism", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 6, "kind": "click", "from": "Atheism", "to": "Ethnocentrism", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 7, "kind": "click", "from": "Ethnocentrism", "to": "Ethnohistory", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 8, "kind": "click", "from": "Ethnohistory", "to": "Nation-building", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 9, "kind": "click", "from": "Nation-building", "to": "Ethnocinema", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 10, "kind": "click", "from": "Ethnocinema", "to": "Nation-building", "dist_before": 7.0, "dist_after": 7.0, "revisit": true, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 11, "kind": "click", "from": "Nation-building", "to": "Ethnostatistics", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 12, "kind": "click", "from": "Ethnostatistics", "to": "Metroethnicity", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 13, "kind": "click", "from": "Metroethnicity", "to": "Ethnofuturism", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 14, "kind": "click", "from": "Ethnofuturism", "to": "Imperialism", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 11, "agent": {"choice": 1}}
+{"type": "step", "step": 15, "kind": "click", "from": "Imperialism", "to": "Ideology", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 16, "kind": "click", "from": "Ideology", "to": "Indoctrination", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 17, "kind": "click", "from": "Indoctrination", "to": "Dissident", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 18, "kind": "click", "from": "Dissident", "to": "China", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 19, "kind": "click", "from": "China", "to": "India", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 20, "kind": "click", "from": "India", "to": "Garlic", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 21, "kind": "click", "from": "Garlic", "to": "Chipotle", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 22, "kind": "click", "from": "Chipotle", "to": "Nopal", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 23, "kind": "click", "from": "Nopal", "to": "Memela", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 24, "kind": "click", "from": "Memela", "to": "Blini", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 25, "kind": "click", "from": "Blini", "to": "Ploye", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 26, "kind": "click", "from": "Ploye", "to": "Appam", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 27, "kind": "click", "from": "Appam", "to": "Halva", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 28, "kind": "click", "from": "Halva", "to": "Noumboulo", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 29, "kind": "click", "from": "Noumboulo", "to": "Charcuterie", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 7, "agent": {"choice": 6}}
+{"type": "step", "step": 30, "kind": "click", "from": "Charcuterie", "to": "Entr\u00e9e", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "result", "split": "hard", "game_id": 55, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 7.0, "best_dist": 6.0, "best_dist_step": 14, "progress_moves": 6, "wall_time": 0.0, "path": ["Tarisland", "Tencent", "Malaysia", "Apostasy", "Caodaism", "Atheism", "Ethnocentrism", "Ethnohistory", "Nation-building", "Ethnocinema", "Nation-building", "Ethnostatistics", "Metroethnicity", "Ethnofuturism", "Imperialism", "Ideology", "Indoctrination", "Dissident", "China", "India", "Garlic", "Chipotle", "Nopal", "Memela", "Blini", "Ploye", "Appam", "Halva", "Noumboulo", "Charcuterie", "Entr\u00e9e"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

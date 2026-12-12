@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 28, "start": "Ellipsograph", "target": "Silanes", "shortest_path_len": 3, "shortest_path": ["Ellipsograph", "Wood", "Silicon", "Silanes"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Ellipsograph", "to": "Proclus", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 8, "agent": {"choice": 3}}
+{"type": "step", "step": 2, "kind": "click", "from": "Proclus", "to": "Hegias", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 3, "kind": "click", "from": "Hegias", "to": "Syrianus", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 37, "agent": {"choice": 25}}
+{"type": "step", "step": 4, "kind": "click", "from": "Syrianus", "to": "Druze", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 5, "kind": "click", "from": "Druze", "to": "Aqaba", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 6, "kind": "click", "from": "Aqaba", "to": "China", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 44, "agent": {"choice": 1}}
+{"type": "step", "step": 7, "kind": "click", "from": "China", "to": "Guangdong", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 8, "kind": "click", "from": "Guangdong", "to": "Heilongjiang", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 9, "kind": "click", "from": "Heilongjiang", "to": "Jixi", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 10, "kind": "click", "from": "Jixi", "to": "Qitaihe", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 11, "kind": "click", "from": "Qitaihe", "to": "Xinyu", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 12, "kind": "click", "from": "Xinyu", "to": "Jiaozuo", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 13, "kind": "click", "from": "Jiaozuo", "to": "Henan", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 14, "kind": "click", "from": "Henan", "to": "Jiyuan", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 15, "kind": "click", "from": "Jiyuan", "to": "Zhangzhou", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 16, "kind": "click", "from": "Zhangzhou", "to": "Mudanjiang", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 17, "kind": "click", "from": "Mudanjiang", "to": "Yichang", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 18, "kind": "click", "from": "Yichang", "to": "Baoji", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 19, "kind": "click", "from": "Baoji", "to": "Tianjin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 20, "kind": "click", "from": "Tianjin", "to": "Huyanghe", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 21, "kind": "click", "from": "Huyanghe", "to": "Longnan", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 22, "kind": "click", "from": "Longnan", "to": "Laibin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 23, "kind": "click", "from": "Laibin", "to": "Dandong", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 24, "kind": "click", "from": "Dandong", "to": "Heze", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 25, "kind": "click", "from": "Heze", "to": "Yingkou", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 26, "kind": "click", "from": "Yingkou", "to": "Linfen", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 27, "kind": "click", "from": "Linfen", "to": "Neijiang", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 28, "kind": "click", "from": "Neijiang", "to": "Hezhou", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 29, "kind": "click", "from": "Hezhou", "to": "Nagqu", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 30, "kind": "click", "from": "Nagqu", "to": "Binzhou", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "result", "split": "easy", "game_id": 28, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 0, "progress_moves": 1, "wall_time": 0.0, "path": ["Ellipsograph", "Proclus", "Hegias", "Syrianus", "Druze", "Aqaba", "China", "Guangdong", "Heilongjiang", "Jixi", "Qitaihe", "Xinyu", "Jiaozuo", "Henan", "Jiyuan", "Zhangzhou", "Mudanjiang", "Yichang", "Baoji", "Tianjin", "Huyanghe", "Longnan", "Laibin", "Dandong", "Heze", "Yingkou", "Linfen", "Neijiang", "Hezhou", "Nagqu", "Binzhou"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

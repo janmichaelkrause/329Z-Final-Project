@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 69, "start": "Faselei!", "target": "Gestriklandkammen", "shortest_path_len": 8, "shortest_path": ["Faselei!", "HobbyConsolas", "Madrid", "Longyearbyen", "Barentsburg", "Bohemanflya", "Borebukta", "Nansenbreen", "Gestriklandkammen"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Faselei!", "to": "Sacnoth", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 12, "agent": {"choice": 8}}
+{"type": "step", "step": 2, "kind": "click", "from": "Sacnoth", "to": "Koudelka", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 19, "agent": {"choice": 7}}
+{"type": "step", "step": 3, "kind": "click", "from": "Koudelka", "to": "Mistwalker", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 18, "agent": {"choice": 12}}
+{"type": "step", "step": 4, "kind": "click", "from": "Mistwalker", "to": "Tokyo", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 30, "agent": {"choice": 6}}
+{"type": "step", "step": 5, "kind": "click", "from": "Tokyo", "to": "Baku", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 6, "kind": "click", "from": "Baku", "to": "Portugal", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 7, "kind": "click", "from": "Portugal", "to": "Jersey", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 8, "kind": "click", "from": "Jersey", "to": "Slovenia", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 9, "kind": "click", "from": "Slovenia", "to": "Greece", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 10, "kind": "click", "from": "Greece", "to": "Denmark", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 11, "kind": "click", "from": "Denmark", "to": "Svalbard", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 12, "kind": "click", "from": "Svalbard", "to": "Azerbaijan", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 13, "kind": "click", "from": "Azerbaijan", "to": "Malta", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 14, "kind": "click", "from": "Malta", "to": "Luxembourg", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 15, "kind": "click", "from": "Luxembourg", "to": "Andorra", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 16, "kind": "click", "from": "Andorra", "to": "Switzerland", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 17, "kind": "click", "from": "Switzerland", "to": "Svalbard", "dist_before": 6.0, "dist_after": 5.0, "revisit": true, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 18, "kind": "click", "from": "Svalbard", "to": "Europe", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 19, "kind": "click", "from": "Europe", "to": "Barcelona", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 20, "kind": "click", "from": "Barcelona", "to": "Cardiff", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 21, "kind": "click", "from": "Cardiff", "to": "Monaco", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 22, "kind": "click", "from": "Monaco", "to": "Croatia", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 23, "kind": "click", "from": "Croatia", "to": "Norway", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 24, "kind": "click", "from": "Norway", "to": "Hungary", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 25, "kind": "click", "from": "Hungary", "to": "Europe", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 26, "kind": "click", "from": "Europe", "to": "Albania", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 27, "kind": "click", "from": "Albania", "to": "Ukraine", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 28, "kind": "click", "from": "Ukraine", "to": "Moldova", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 29, "kind": "click", "from": "Moldova", "to": "Greece", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 30, "kind": "click", "from": "Greece", "to": "Balkans", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "result", "split": "hard", "game_id": 69, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 3, "backtracks": 0, "max_visits": 2, "final_dist": 6.0, "best_dist": 5.0, "best_dist_step": 11, "progress_moves": 4, "wall_time": 0.0, "path": ["Faselei!", "Sacnoth", "Koudelka", "Mistwalker", "Tokyo", "Baku", "Portugal", "Jersey", "Slovenia", "Greece", "Denmark", "Svalbard", "Azerbaijan", "Malta", "Luxembourg", "Andorra", "Switzerland", "Svalbard", "Europe", "Barcelona", "Cardiff", "Monaco", "Croatia", "Norway", "Hungary", "Europe", "Albania", "Ukraine", "Moldova", "Greece", "Balkans"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

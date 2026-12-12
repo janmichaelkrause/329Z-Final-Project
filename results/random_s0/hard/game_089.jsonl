@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 89, "start": "Kyrbasia", "target": "LW12", "shortest_path_len": 8, "shortest_path": ["Kyrbasia", "Arbinas", "Zoroastrianism", "Sydney", "2GB", "4BC", "BC4", "BC3", "LW12"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Kyrbasia", "to": "Parthia", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 8, "agent": {"choice": 5}}
+{"type": "step", "step": 2, "kind": "click", "from": "Parthia", "to": "Margiana", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 3, "kind": "click", "from": "Margiana", "to": "Asoristan", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 4, "kind": "click", "from": "Asoristan", "to": "Zakho", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 5, "kind": "click", "from": "Zakho", "to": "Samarra", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 6, "kind": "click", "from": "Samarra", "to": "Duhok", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 7, "kind": "click", "from": "Duhok", "to": "Ramadi", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 8, "kind": "click", "from": "Ramadi", "to": "Haditha", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 9, "kind": "click", "from": "Haditha", "to": "Akre", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 10, "kind": "click", "from": "Akre", "to": "Baqubah", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 11, "kind": "click", "from": "Baqubah", "to": "Fallujah", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 12, "kind": "click", "from": "Fallujah", "to": "Hillah", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 13, "kind": "click", "from": "Hillah", "to": "Al-Faw", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 14, "kind": "click", "from": "Al-Faw", "to": "Fallujah", "dist_before": 7.0, "dist_after": 7.0, "revisit": true, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 15, "kind": "click", "from": "Fallujah", "to": "Babylonia", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 16, "kind": "click", "from": "Babylonia", "to": "Cyprus", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 17, "kind": "click", "from": "Cyprus", "to": "Samoa", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 18, "kind": "click", "from": "Samoa", "to": "Italy", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 19, "kind": "click", "from": "Italy", "to": "OpenStreetMap", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 20, "kind": "click", "from": "OpenStreetMap", "to": "Microsoft", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 21, "kind": "click", "from": "Microsoft", "to": "Paccar", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 22, "kind": "click", "from": "Paccar", "to": "Nvidia", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 23, "kind": "click", "from": "Nvidia", "to": "Qualcomm", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 24, "kind": "click", "from": "Qualcomm", "to": "Biogen", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 25, "kind": "click", "from": "Biogen", "to": "Dexcom", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 26, "kind": "click", "from": "Dexcom", "to": "Fortinet", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 27, "kind": "click", "from": "Fortinet", "to": "Fastenal", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 28, "kind": "click", "from": "Fastenal", "to": "Amgen", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 29, "kind": "click", "from": "Amgen", "to": "Datadog", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 30, "kind": "click", "from": "Datadog", "to": "DoorDash", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "result", "split": "hard", "game_id": 89, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 6.0, "best_dist": 6.0, "best_dist_step": 4, "progress_moves": 4, "wall_time": 0.0, "path": ["Kyrbasia", "Parthia", "Margiana", "Asoristan", "Zakho", "Samarra", "Duhok", "Ramadi", "Haditha", "Akre", "Baqubah", "Fallujah", "Hillah", "Al-Faw", "Fallujah", "Babylonia", "Cyprus", "Samoa", "Italy", "OpenStreetMap", "Microsoft", "Paccar", "Nvidia", "Qualcomm", "Biogen", "Dexcom", "Fortinet", "Fastenal", "Amgen", "Datadog", "DoorDash"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

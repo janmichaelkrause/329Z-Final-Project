@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 167, "start": "Quilap\u00e1n", "target": "Aciclovir", "shortest_path_len": 4, "shortest_path": ["Quilap\u00e1n", "Mapuche", "Sheep", "Virus", "Aciclovir"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Quilap\u00e1n", "to": "Ma\u00f1il", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 4, "agent": {"choice": 3}}
+{"type": "step", "step": 2, "kind": "click", "from": "Ma\u00f1il", "to": "Quilap\u00e1n", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 21, "agent": {"choice": 18}}
+{"type": "step", "step": 3, "kind": "click", "from": "Quilap\u00e1n", "to": "Ma\u00f1il", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 4, "agent": {"choice": 3}}
+{"type": "step", "step": 4, "kind": "click", "from": "Ma\u00f1il", "to": "Mal\u00f3n", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 21, "agent": {"choice": 9}}
+{"type": "step", "step": 5, "kind": "click", "from": "Mal\u00f3n", "to": "Chile", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 21, "agent": {"choice": 0}}
+{"type": "step", "step": 6, "kind": "click", "from": "Chile", "to": "Kiwifruit", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 7, "kind": "click", "from": "Kiwifruit", "to": "Actinidain", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 48, "agent": {"choice": 44}}
+{"type": "step", "step": 8, "kind": "click", "from": "Actinidain", "to": "Calpain-3", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 43, "agent": {"choice": 36}}
+{"type": "step", "step": 9, "kind": "click", "from": "Calpain-3", "to": "Caspase-9", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 27, "agent": {"choice": 14}}
+{"type": "step", "step": 10, "kind": "click", "from": "Caspase-9", "to": "Ficain", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 11, "kind": "click", "from": "Ficain", "to": "Protease", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 47, "agent": {"choice": 4}}
+{"type": "step", "step": 12, "kind": "click", "from": "Protease", "to": "Pepsin", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 13, "kind": "click", "from": "Pepsin", "to": "Cooperativity", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 14, "kind": "click", "from": "Cooperativity", "to": "DNA", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 17, "agent": {"choice": 0}}
+{"type": "step", "step": 15, "kind": "click", "from": "DNA", "to": "Bacteriophage", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 16, "kind": "click", "from": "Bacteriophage", "to": "Overpopulation", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 17, "kind": "click", "from": "Overpopulation", "to": "Immunocontraception", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 18, "kind": "click", "from": "Immunocontraception", "to": "Epididymis", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 19, "kind": "click", "from": "Epididymis", "to": "Thioredoxin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 44, "agent": {"choice": 25}}
+{"type": "step", "step": 20, "kind": "click", "from": "Thioredoxin", "to": "NRF1", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 33, "agent": {"choice": 24}}
+{"type": "step", "step": 21, "kind": "click", "from": "NRF1", "to": "MEOX1", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 22, "kind": "click", "from": "MEOX1", "to": "NeuroD", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 23, "kind": "click", "from": "NeuroD", "to": "GLI3", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 24, "kind": "click", "from": "GLI3", "to": "NFE2L2", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 25, "kind": "click", "from": "NFE2L2", "to": "HOXC11", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 26, "kind": "click", "from": "HOXC11", "to": "GRLF1", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 27, "kind": "click", "from": "GRLF1", "to": "HOXD13", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 28, "kind": "click", "from": "HOXD13", "to": "KDM5A", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 29, "kind": "click", "from": "KDM5A", "to": "SOX13", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 30, "kind": "click", "from": "SOX13", "to": "FOXO3", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "result", "split": "easy", "game_id": 167, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 11, "progress_moves": 4, "wall_time": 0.0, "path": ["Quilap\u00e1n", "Ma\u00f1il", "Quilap\u00e1n", "Ma\u00f1il", "Mal\u00f3n", "Chile", "Kiwifruit", "Actinidain", "Calpain-3", "Caspase-9", "Ficain", "Protease", "Pepsin", "Cooperativity", "DNA", "Bacteriophage", "Overpopulation", "Immunocontraception", "Epididymis", "Thioredoxin", "NRF1", "MEOX1", "NeuroD", "GLI3", "NFE2L2", "HOXC11", "GRLF1", "HOXD13", "KDM5A", "SOX13", "FOXO3"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

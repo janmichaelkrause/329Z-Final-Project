@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 75, "start": "Macrocalymma", "target": "Imperium", "shortest_path_len": 3, "shortest_path": ["Macrocalymma", "Insect", "Latin", "Imperium"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Macrocalymma", "to": "Wikidata", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 8, "agent": {"choice": 6}}
+{"type": "step", "step": 2, "kind": "click", "from": "Wikidata", "to": "Lexeme", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 30, "agent": {"choice": 2}}
+{"type": "step", "step": 3, "kind": "click", "from": "Lexeme", "to": "Glossary", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 25, "agent": {"choice": 17}}
+{"type": "step", "step": 4, "kind": "click", "from": "Glossary", "to": "Typography", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 44, "agent": {"choice": 11}}
+{"type": "step", "step": 5, "kind": "click", "from": "Typography", "to": "Descender", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 6, "kind": "click", "from": "Descender", "to": "Typesetting", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 39, "agent": {"choice": 14}}
+{"type": "step", "step": 7, "kind": "click", "from": "Typesetting", "to": "Glyph", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 8, "kind": "click", "from": "Glyph", "to": "Interpunct", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 9, "kind": "click", "from": "Interpunct", "to": "Pe\u030dh-\u014de-j\u012b", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 10, "kind": "click", "from": "Pe\u030dh-\u014de-j\u012b", "to": "Christians", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 11, "kind": "click", "from": "Christians", "to": "Septuagint", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 12, "kind": "click", "from": "Septuagint", "to": "Ketuvim", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 13, "kind": "click", "from": "Ketuvim", "to": "Judaeo-Spanish", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 14, "kind": "click", "from": "Judaeo-Spanish", "to": "Molisan", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 15, "kind": "click", "from": "Molisan", "to": "Royasc", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 16, "kind": "click", "from": "Royasc", "to": "Imperia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 17, "kind": "click", "from": "Imperia", "to": "Perinaldo", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 18, "kind": "click", "from": "Perinaldo", "to": "Camporosso", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 19, "kind": "click", "from": "Camporosso", "to": "Rezzo", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 49, "agent": {"choice": 37}}
+{"type": "step", "step": 20, "kind": "click", "from": "Rezzo", "to": "Cipressa", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 49, "agent": {"choice": 22}}
+{"type": "step", "step": 21, "kind": "click", "from": "Cipressa", "to": "Cervo", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 48, "agent": {"choice": 45}}
+{"type": "step", "step": 22, "kind": "click", "from": "Cervo", "to": "Cervo", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 23, "kind": "click", "from": "Cervo", "to": "Cervo", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 24, "kind": "click", "from": "Cervo", "to": "Cervo", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 25, "kind": "click", "from": "Cervo", "to": "Suzuki", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 26, "kind": "click", "from": "Suzuki", "to": "Smyrna", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 27, "kind": "click", "from": "Smyrna", "to": "Tesderamoska", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 28, "kind": "click", "from": "Tesderamoska", "to": "Pytheion", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 29, "kind": "click", "from": "Pytheion", "to": "Hypokremnos", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 30, "kind": "click", "from": "Hypokremnos", "to": "Polybotus", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "result", "split": "easy", "game_id": 75, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 3, "backtracks": 0, "max_visits": 4, "final_dist": 2.0, "best_dist": 2.0, "best_dist_step": 4, "progress_moves": 7, "wall_time": 0.0, "path": ["Macrocalymma", "Wikidata", "Lexeme", "Glossary", "Typography", "Descender", "Typesetting", "Glyph", "Interpunct", "Pe\u030dh-\u014de-j\u012b", "Christians", "Septuagint", "Ketuvim", "Judaeo-Spanish", "Molisan", "Royasc", "Imperia", "Perinaldo", "Camporosso", "Rezzo", "Cipressa", "Cervo", "Cervo", "Cervo", "Cervo", "Suzuki", "Smyrna", "Tesderamoska", "Pytheion", "Hypokremnos", "Polybotus"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

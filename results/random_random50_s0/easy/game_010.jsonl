@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 10, "start": "Lewiston\u2013Auburn", "target": "Pseudotaxus", "shortest_path_len": 3, "shortest_path": ["Lewiston\u2013Auburn", "Maine", "Pine", "Pseudotaxus"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Lewiston\u2013Auburn", "to": "Maine", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 1, "agent": {"choice": 0}}
+{"type": "step", "step": 2, "kind": "click", "from": "Maine", "to": "Massachusetts", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 3, "kind": "click", "from": "Massachusetts", "to": "Mytoi", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 4, "kind": "click", "from": "Mytoi", "to": "Forest", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 19, "agent": {"choice": 0}}
+{"type": "step", "step": 5, "kind": "click", "from": "Forest", "to": "India", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 6, "kind": "click", "from": "India", "to": "Teak", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 7, "kind": "click", "from": "Teak", "to": "Termite", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 8, "kind": "click", "from": "Termite", "to": "Fruitafossor", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 9, "kind": "click", "from": "Fruitafossor", "to": "Amphidon", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 10, "kind": "click", "from": "Amphidon", "to": "Wikidata", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 11, "kind": "click", "from": "Wikidata", "to": "Euro", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 30, "agent": {"choice": 0}}
+{"type": "step", "step": 12, "kind": "click", "from": "Euro", "to": "Hansard", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 13, "kind": "click", "from": "Hansard", "to": "Obscenity", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 7, "agent": {"choice": 6}}
+{"type": "step", "step": 14, "kind": "click", "from": "Obscenity", "to": "Propaganda", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 15, "kind": "click", "from": "Propaganda", "to": "Doomscrolling", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 16, "kind": "click", "from": "Doomscrolling", "to": "Enshittification", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 34, "agent": {"choice": 33}}
+{"type": "step", "step": 17, "kind": "click", "from": "Enshittification", "to": "Neologism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 39, "agent": {"choice": 6}}
+{"type": "step", "step": 18, "kind": "click", "from": "Neologism", "to": "Routledge", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 19, "kind": "click", "from": "Routledge", "to": "Psychology", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 23, "agent": {"choice": 3}}
+{"type": "step", "step": 20, "kind": "click", "from": "Psychology", "to": "Behaviorism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 21, "kind": "click", "from": "Behaviorism", "to": "Mother", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 22, "kind": "click", "from": "Mother", "to": "Philia", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 23, "kind": "click", "from": "Philia", "to": "Adoption", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 24, "kind": "click", "from": "Adoption", "to": "Rape", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 25, "kind": "click", "from": "Rape", "to": "Censorship", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 26, "kind": "click", "from": "Censorship", "to": "Sales", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 27, "kind": "click", "from": "Sales", "to": "Carpet", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 28, "kind": "click", "from": "Carpet", "to": "1", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 29, "kind": "click", "from": "1", "to": "Computing", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 30, "kind": "click", "from": "Computing", "to": "Middleware", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 42, "agent": {"choice": 40}}
+{"type": "result", "split": "easy", "game_id": 10, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 4.0, "best_dist": 2.0, "best_dist_step": 1, "progress_moves": 7, "wall_time": 0.0, "path": ["Lewiston\u2013Auburn", "Maine", "Massachusetts", "Mytoi", "Forest", "India", "Teak", "Termite", "Fruitafossor", "Amphidon", "Wikidata", "Euro", "Hansard", "Obscenity", "Propaganda", "Doomscrolling", "Enshittification", "Neologism", "Routledge", "Psychology", "Behaviorism", "Mother", "Philia", "Adoption", "Rape", "Censorship", "Sales", "Carpet", "1", "Computing", "Middleware"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

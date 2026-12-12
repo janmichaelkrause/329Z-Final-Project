@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 52, "start": "Bolotsky", "target": "RaiPlay", "shortest_path_len": 3, "shortest_path": ["Bolotsky", "Russia", "PBS", "RaiPlay"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Bolotsky", "to": "Russia", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 3, "agent": {"choice": 0}}
+{"type": "step", "step": 2, "kind": "click", "from": "Russia", "to": "Belgium", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 3, "kind": "click", "from": "Belgium", "to": "Stromae", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 4, "kind": "click", "from": "Stromae", "to": "Laeken", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 38, "agent": {"choice": 16}}
+{"type": "step", "step": 5, "kind": "click", "from": "Laeken", "to": "Cureghem", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 43, "agent": {"choice": 39}}
+{"type": "step", "step": 6, "kind": "click", "from": "Cureghem", "to": "Etterbeek", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 45, "agent": {"choice": 12}}
+{"type": "step", "step": 7, "kind": "click", "from": "Etterbeek", "to": "Herg\u00e9", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 42, "agent": {"choice": 4}}
+{"type": "step", "step": 8, "kind": "click", "from": "Herg\u00e9", "to": "Antwerp", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 9, "kind": "click", "from": "Antwerp", "to": "Atlanta", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 10, "kind": "click", "from": "Atlanta", "to": "Woodstock", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 11, "kind": "click", "from": "Woodstock", "to": "Beatlemania", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 12, "kind": "click", "from": "Beatlemania", "to": "Lisztomania", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 34, "agent": {"choice": 33}}
+{"type": "step", "step": 13, "kind": "click", "from": "Lisztomania", "to": "Schwanengesang", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 9, "agent": {"choice": 2}}
+{"type": "step", "step": 14, "kind": "click", "from": "Schwanengesang", "to": "Amphiaraus", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 13, "agent": {"choice": 1}}
+{"type": "step", "step": 15, "kind": "click", "from": "Amphiaraus", "to": "Salmacis", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 16, "kind": "click", "from": "Salmacis", "to": "Hephaestus", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 17, "kind": "click", "from": "Hephaestus", "to": "Arsenic", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 18, "kind": "click", "from": "Arsenic", "to": "DDT", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 19, "kind": "click", "from": "DDT", "to": "Cadmium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 20, "kind": "click", "from": "Cadmium", "to": "Lanthanum", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 21, "kind": "click", "from": "Lanthanum", "to": "Palladium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 22, "kind": "click", "from": "Palladium", "to": "Barium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 23, "kind": "click", "from": "Barium", "to": "Halogen", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 24, "kind": "click", "from": "Halogen", "to": "Caesium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 25, "kind": "click", "from": "Caesium", "to": "Chlorine", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 26, "kind": "click", "from": "Chlorine", "to": "Boron", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 27, "kind": "click", "from": "Boron", "to": "Chocolate", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 28, "kind": "click", "from": "Chocolate", "to": "Flavoring", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 29, "kind": "click", "from": "Flavoring", "to": "Pear", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 30, "kind": "click", "from": "Pear", "to": "Rosaceae", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "result", "split": "easy", "game_id": 52, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 4.0, "best_dist": 2.0, "best_dist_step": 1, "progress_moves": 5, "wall_time": 0.0, "path": ["Bolotsky", "Russia", "Belgium", "Stromae", "Laeken", "Cureghem", "Etterbeek", "Herg\u00e9", "Antwerp", "Atlanta", "Woodstock", "Beatlemania", "Lisztomania", "Schwanengesang", "Amphiaraus", "Salmacis", "Hephaestus", "Arsenic", "DDT", "Cadmium", "Lanthanum", "Palladium", "Barium", "Halogen", "Caesium", "Chlorine", "Boron", "Chocolate", "Flavoring", "Pear", "Rosaceae"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

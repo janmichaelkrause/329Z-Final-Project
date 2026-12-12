@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 108, "start": "GABARAPL2", "target": "Periodontium", "shortest_path_len": 4, "shortest_path": ["GABARAPL2", "GeneCards", "Cancer", "Smoking", "Periodontium"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "GABARAPL2", "to": "Entrez", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 12, "agent": {"choice": 3}}
+{"type": "step", "step": 2, "kind": "click", "from": "Entrez", "to": "Epidemiology", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 9, "agent": {"choice": 2}}
+{"type": "step", "step": 3, "kind": "click", "from": "Epidemiology", "to": "Polymer", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 4, "kind": "click", "from": "Polymer", "to": "Nylon", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 5, "kind": "click", "from": "Nylon", "to": "Electrode", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 6, "kind": "click", "from": "Electrode", "to": "Electrolysis", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 42, "agent": {"choice": 18}}
+{"type": "step", "step": 7, "kind": "click", "from": "Electrolysis", "to": "Tin", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 8, "kind": "click", "from": "Tin", "to": "Cadmium", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 9, "kind": "click", "from": "Cadmium", "to": "Algae", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 10, "kind": "click", "from": "Algae", "to": "Reproduction", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 11, "kind": "click", "from": "Reproduction", "to": "Death", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 12, "kind": "click", "from": "Death", "to": "Microorganism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 13, "kind": "click", "from": "Microorganism", "to": "Microvillus", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 14, "kind": "click", "from": "Microvillus", "to": "Stomach", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 46, "agent": {"choice": 3}}
+{"type": "step", "step": 15, "kind": "click", "from": "Stomach", "to": "Epithelium", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 16, "kind": "click", "from": "Epithelium", "to": "Polyhedron", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 17, "kind": "click", "from": "Polyhedron", "to": "Euclid", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 18, "kind": "click", "from": "Euclid", "to": "Hypatia", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 19, "kind": "click", "from": "Hypatia", "to": "Chrysippus", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 20, "kind": "click", "from": "Chrysippus", "to": "Demeter", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 21, "kind": "click", "from": "Demeter", "to": "Monotheism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 22, "kind": "click", "from": "Monotheism", "to": "Mormonism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 23, "kind": "click", "from": "Mormonism", "to": "Prayer", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 24, "kind": "click", "from": "Prayer", "to": "Chakra", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 25, "kind": "click", "from": "Chakra", "to": "Meditation", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 26, "kind": "click", "from": "Meditation", "to": "Latin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 27, "kind": "click", "from": "Latin", "to": "Ovid", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 28, "kind": "click", "from": "Ovid", "to": "Agalmatophilia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 29, "kind": "click", "from": "Agalmatophilia", "to": "Biastophilia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 46, "agent": {"choice": 21}}
+{"type": "step", "step": 30, "kind": "click", "from": "Biastophilia", "to": "Czechoslovakia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 46, "agent": {"choice": 0}}
+{"type": "result", "split": "easy", "game_id": 108, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 2, "progress_moves": 6, "wall_time": 0.0, "path": ["GABARAPL2", "Entrez", "Epidemiology", "Polymer", "Nylon", "Electrode", "Electrolysis", "Tin", "Cadmium", "Algae", "Reproduction", "Death", "Microorganism", "Microvillus", "Stomach", "Epithelium", "Polyhedron", "Euclid", "Hypatia", "Chrysippus", "Demeter", "Monotheism", "Mormonism", "Prayer", "Chakra", "Meditation", "Latin", "Ovid", "Agalmatophilia", "Biastophilia", "Czechoslovakia"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

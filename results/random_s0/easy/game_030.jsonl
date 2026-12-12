@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 30, "start": "Pseudaristus", "target": "Messiah", "shortest_path_len": 3, "shortest_path": ["Pseudaristus", "INaturalist", "Extinction", "Messiah"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Pseudaristus", "to": "Harpalinae", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 15, "agent": {"choice": 3}}
+{"type": "step", "step": 2, "kind": "click", "from": "Harpalinae", "to": "Cyclosomini", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 42, "agent": {"choice": 34}}
+{"type": "step", "step": 3, "kind": "click", "from": "Cyclosomini", "to": "Trichopiezia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 29, "agent": {"choice": 24}}
+{"type": "step", "step": 4, "kind": "click", "from": "Trichopiezia", "to": "Lebiinae", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 9, "agent": {"choice": 6}}
+{"type": "step", "step": 5, "kind": "click", "from": "Lebiinae", "to": "Arthropod", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 14, "agent": {"choice": 4}}
+{"type": "step", "step": 6, "kind": "click", "from": "Arthropod", "to": "Biodiversity", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 7, "kind": "click", "from": "Biodiversity", "to": "Morocco", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 8, "kind": "click", "from": "Morocco", "to": "Bangladesh", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 9, "kind": "click", "from": "Bangladesh", "to": "Jainism", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 10, "kind": "click", "from": "Jainism", "to": "Tengrism", "dist_before": 2.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 11, "kind": "click", "from": "Tengrism", "to": "Bishkek", "dist_before": 1.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 12, "kind": "click", "from": "Bishkek", "to": "Brunei", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 13, "kind": "click", "from": "Brunei", "to": "Islam", "dist_before": 2.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 14, "kind": "click", "from": "Islam", "to": "Adventism", "dist_before": 1.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 15, "kind": "click", "from": "Adventism", "to": "Anglicanism", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 16, "kind": "click", "from": "Anglicanism", "to": "Animism", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 17, "kind": "click", "from": "Animism", "to": "Pasipha\u00eb", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 18, "kind": "click", "from": "Pasipha\u00eb", "to": "Animism", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 19, "kind": "click", "from": "Animism", "to": "Jainism", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 20, "kind": "click", "from": "Jainism", "to": "Ahimsa", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 21, "kind": "click", "from": "Ahimsa", "to": "Hindus", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 22, "kind": "click", "from": "Hindus", "to": "Hindi", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 23, "kind": "click", "from": "Hindi", "to": "Maharashtra", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 24, "kind": "click", "from": "Maharashtra", "to": "Mango", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 25, "kind": "click", "from": "Mango", "to": "Embroidery", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 26, "kind": "click", "from": "Embroidery", "to": "Florence", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 27, "kind": "click", "from": "Florence", "to": "Ukraine", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 28, "kind": "click", "from": "Ukraine", "to": "England", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 29, "kind": "click", "from": "England", "to": "Hinduism", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 30, "kind": "click", "from": "Hinduism", "to": "Druze", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "result", "split": "easy", "game_id": 30, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 2.0, "best_dist": 1.0, "best_dist_step": 10, "progress_moves": 4, "wall_time": 0.0, "path": ["Pseudaristus", "Harpalinae", "Cyclosomini", "Trichopiezia", "Lebiinae", "Arthropod", "Biodiversity", "Morocco", "Bangladesh", "Jainism", "Tengrism", "Bishkek", "Brunei", "Islam", "Adventism", "Anglicanism", "Animism", "Pasipha\u00eb", "Animism", "Jainism", "Ahimsa", "Hindus", "Hindi", "Maharashtra", "Mango", "Embroidery", "Florence", "Ukraine", "England", "Hinduism", "Druze"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

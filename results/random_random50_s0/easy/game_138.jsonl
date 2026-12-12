@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 138, "start": "Gribtsovo", "target": "Plebgate", "shortest_path_len": 4, "shortest_path": ["Gribtsovo", "Sloboda", "Cossacks", "Plebeians", "Plebgate"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Gribtsovo", "to": "Mamonkino", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 2, "kind": "click", "from": "Mamonkino", "to": "Nesterovo", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 3, "kind": "click", "from": "Nesterovo", "to": "Sharza", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 45, "agent": {"choice": 23}}
+{"type": "step", "step": 4, "kind": "click", "from": "Sharza", "to": "Samarta", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 44, "agent": {"choice": 18}}
+{"type": "step", "step": 5, "kind": "click", "from": "Samarta", "to": "Shasnur", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 44, "agent": {"choice": 22}}
+{"type": "step", "step": 6, "kind": "click", "from": "Shasnur", "to": "Klochnevo", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 44, "agent": {"choice": 32}}
+{"type": "step", "step": 7, "kind": "click", "from": "Klochnevo", "to": "Shasnur", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 44, "agent": {"choice": 23}}
+{"type": "step", "step": 8, "kind": "click", "from": "Shasnur", "to": "Village", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 44, "agent": {"choice": 1}}
+{"type": "step", "step": 9, "kind": "click", "from": "Village", "to": "Manchester", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 10, "kind": "click", "from": "Manchester", "to": "Suffragette", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 11, "kind": "click", "from": "Suffragette", "to": "Suffrage", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 12, "kind": "click", "from": "Suffrage", "to": "Paulsdale", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 13, "kind": "click", "from": "Paulsdale", "to": "Riverton", "dist_before": 4.0, "dist_after": 6.0, "revisit": false, "n_links": 8, "agent": {"choice": 3}}
+{"type": "step", "step": 14, "kind": "click", "from": "Riverton", "to": "Riverton", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 15, "kind": "click", "from": "Riverton", "to": "Riverton", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 16, "kind": "click", "from": "Riverton", "to": "Riverton", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 17, "kind": "click", "from": "Riverton", "to": "Kimberley", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 18, "kind": "click", "from": "Kimberley", "to": "Kimberley", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 19, "kind": "click", "from": "Kimberley", "to": "Kimberly-Clark", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 20, "kind": "click", "from": "Kimberly-Clark", "to": "Cadbury", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 27, "agent": {"choice": 8}}
+{"type": "step", "step": 21, "kind": "click", "from": "Cadbury", "to": "Samsung", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 22, "kind": "click", "from": "Samsung", "to": "Ontario", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 23, "kind": "click", "from": "Ontario", "to": "Whitby", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 24, "kind": "click", "from": "Whitby", "to": "Flamborough", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 25, "kind": "click", "from": "Flamborough", "to": "Hornsea", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 20, "agent": {"choice": 11}}
+{"type": "step", "step": 26, "kind": "click", "from": "Hornsea", "to": "Holderness", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 38, "agent": {"choice": 20}}
+{"type": "step", "step": 27, "kind": "click", "from": "Holderness", "to": "Drumlin", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 28, "agent": {"choice": 6}}
+{"type": "step", "step": 28, "kind": "click", "from": "Drumlin", "to": "Paleozoic", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 29, "kind": "click", "from": "Paleozoic", "to": "Hadean", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 30, "kind": "click", "from": "Hadean", "to": "Lopingian", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "result", "split": "easy", "game_id": 138, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 5, "backtracks": 0, "max_visits": 4, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 8, "progress_moves": 4, "wall_time": 0.0, "path": ["Gribtsovo", "Mamonkino", "Nesterovo", "Sharza", "Samarta", "Shasnur", "Klochnevo", "Shasnur", "Village", "Manchester", "Suffragette", "Suffrage", "Paulsdale", "Riverton", "Riverton", "Riverton", "Riverton", "Kimberley", "Kimberley", "Kimberly-Clark", "Cadbury", "Samsung", "Ontario", "Whitby", "Flamborough", "Hornsea", "Holderness", "Drumlin", "Paleozoic", "Hadean", "Lopingian"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 151, "start": "854", "target": "Hofgartenkaserne", "shortest_path_len": 4, "shortest_path": ["854", "Ulm", "Munich", "Maxvorstadt", "Hofgartenkaserne"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "854", "to": "Wessex", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 34, "agent": {"choice": 6}}
+{"type": "step", "step": 2, "kind": "click", "from": "Wessex", "to": "Hacksilver", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 3, "kind": "click", "from": "Hacksilver", "to": "Levant", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 11, "agent": {"choice": 1}}
+{"type": "step", "step": 4, "kind": "click", "from": "Levant", "to": "Amman", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 5, "kind": "click", "from": "Amman", "to": "Mogadishu", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 6, "kind": "click", "from": "Mogadishu", "to": "Metropolis", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 7, "kind": "click", "from": "Metropolis", "to": "Grenoble", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 8, "kind": "click", "from": "Grenoble", "to": "Saint-Ondras", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 9, "kind": "click", "from": "Saint-Ondras", "to": "Saint-Marcellin", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 10, "kind": "click", "from": "Saint-Marcellin", "to": "Etorki", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 34, "agent": {"choice": 25}}
+{"type": "step", "step": 11, "kind": "click", "from": "Etorki", "to": "Cab\u00e9cou", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 32, "agent": {"choice": 11}}
+{"type": "step", "step": 12, "kind": "click", "from": "Cab\u00e9cou", "to": "Sarasson", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 34, "agent": {"choice": 33}}
+{"type": "step", "step": 13, "kind": "click", "from": "Sarasson", "to": "Clochette", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 32, "agent": {"choice": 28}}
+{"type": "step", "step": 14, "kind": "click", "from": "Clochette", "to": "P\u00e9lardon", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 30, "agent": {"choice": 22}}
+{"type": "step", "step": 15, "kind": "click", "from": "P\u00e9lardon", "to": "Vieux-Boulogne", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 30, "agent": {"choice": 8}}
+{"type": "step", "step": 16, "kind": "click", "from": "Vieux-Boulogne", "to": "Clochette", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 29, "agent": {"choice": 24}}
+{"type": "step", "step": 17, "kind": "click", "from": "Clochette", "to": "Saint-Marcellin", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 30, "agent": {"choice": 10}}
+{"type": "step", "step": 18, "kind": "click", "from": "Saint-Marcellin", "to": "Saint-Nectaire", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 34, "agent": {"choice": 11}}
+{"type": "step", "step": 19, "kind": "click", "from": "Saint-Nectaire", "to": "Chabichou", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 31, "agent": {"choice": 20}}
+{"type": "step", "step": 20, "kind": "click", "from": "Chabichou", "to": "Gaperon", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 41, "agent": {"choice": 25}}
+{"type": "step", "step": 21, "kind": "click", "from": "Gaperon", "to": "Reblochon", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 31, "agent": {"choice": 8}}
+{"type": "step", "step": 22, "kind": "click", "from": "Reblochon", "to": "Vieux-Boulogne", "dist_before": 4.0, "dist_after": 5.0, "revisit": true, "n_links": 36, "agent": {"choice": 11}}
+{"type": "step", "step": 23, "kind": "click", "from": "Vieux-Boulogne", "to": "Chaumes", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 29, "agent": {"choice": 5}}
+{"type": "step", "step": 24, "kind": "click", "from": "Chaumes", "to": "Clochette", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 31, "agent": {"choice": 26}}
+{"type": "step", "step": 25, "kind": "click", "from": "Clochette", "to": "Goat", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 30, "agent": {"choice": 23}}
+{"type": "step", "step": 26, "kind": "click", "from": "Goat", "to": "Scapegoat", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 27, "kind": "click", "from": "Scapegoat", "to": "Hipponax", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 24, "agent": {"choice": 6}}
+{"type": "step", "step": 28, "kind": "click", "from": "Hipponax", "to": "Xyston", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 29, "kind": "click", "from": "Xyston", "to": "Agora", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 30, "kind": "click", "from": "Agora", "to": "Himera", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "result", "split": "easy", "game_id": 151, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 4, "backtracks": 0, "max_visits": 3, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 6, "progress_moves": 4, "wall_time": 0.0, "path": ["854", "Wessex", "Hacksilver", "Levant", "Amman", "Mogadishu", "Metropolis", "Grenoble", "Saint-Ondras", "Saint-Marcellin", "Etorki", "Cab\u00e9cou", "Sarasson", "Clochette", "P\u00e9lardon", "Vieux-Boulogne", "Clochette", "Saint-Marcellin", "Saint-Nectaire", "Chabichou", "Gaperon", "Reblochon", "Vieux-Boulogne", "Chaumes", "Clochette", "Goat", "Scapegoat", "Hipponax", "Xyston", "Agora", "Himera"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

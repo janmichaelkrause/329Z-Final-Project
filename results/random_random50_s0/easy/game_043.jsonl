@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 43, "start": "Tokuji", "target": "Pitha", "shortest_path_len": 3, "shortest_path": ["Tokuji", "Japan", "Mochi", "Pitha"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Tokuji", "to": "Ninna", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 2, "kind": "click", "from": "Ninna", "to": "Tentoku", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 3, "kind": "click", "from": "Tentoku", "to": "J\u014dhei", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 4, "kind": "click", "from": "J\u014dhei", "to": "Genroku", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 5, "kind": "click", "from": "Genroku", "to": "Kantoku", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 6, "kind": "click", "from": "Kantoku", "to": "Tenpy\u014d-sh\u014dh\u014d", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 7, "kind": "click", "from": "Tenpy\u014d-sh\u014dh\u014d", "to": "Kansei", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 8, "kind": "click", "from": "Kansei", "to": "Sh\u014dh\u014d", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 9, "kind": "click", "from": "Sh\u014dh\u014d", "to": "Mei\u014d", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 10, "kind": "click", "from": "Mei\u014d", "to": "Sh\u014ds\u014din", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 11, "kind": "click", "from": "Sh\u014ds\u014din", "to": "Karamon", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 12, "kind": "click", "from": "Karamon", "to": "S\u014drin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 13, "kind": "click", "from": "S\u014drin", "to": "Shoji", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 14, "kind": "click", "from": "Shoji", "to": "Genkan", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 15, "kind": "click", "from": "Genkan", "to": "Parlour", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 16, "kind": "click", "from": "Parlour", "to": "Cloister", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 17, "kind": "click", "from": "Cloister", "to": "Peristyle", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 35, "agent": {"choice": 26}}
+{"type": "step", "step": 18, "kind": "click", "from": "Peristyle", "to": "Lares", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 16, "agent": {"choice": 12}}
+{"type": "step", "step": 19, "kind": "click", "from": "Lares", "to": "Liber", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 20, "kind": "click", "from": "Liber", "to": "Orosius", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 21, "kind": "click", "from": "Orosius", "to": "Arianism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 22, "kind": "click", "from": "Arianism", "to": "Narco-saint", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 23, "kind": "click", "from": "Narco-saint", "to": "Narco-Pentecostalism", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 4, "agent": {"choice": 3}}
+{"type": "step", "step": 24, "kind": "click", "from": "Narco-Pentecostalism", "to": "Torah", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 12, "agent": {"choice": 0}}
+{"type": "step", "step": 25, "kind": "click", "from": "Torah", "to": "Al-Fil", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 26, "kind": "click", "from": "Al-Fil", "to": "Yagh\u016bth", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 27, "kind": "click", "from": "Yagh\u016bth", "to": "Al-J\u0101nn", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 28, "kind": "click", "from": "Al-J\u0101nn", "to": "Tafsir", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 38, "agent": {"choice": 24}}
+{"type": "step", "step": 29, "kind": "click", "from": "Tafsir", "to": "Sufism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 30, "kind": "click", "from": "Sufism", "to": "Presbyterianism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "result", "split": "easy", "game_id": 43, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 0, "progress_moves": 5, "wall_time": 0.0, "path": ["Tokuji", "Ninna", "Tentoku", "J\u014dhei", "Genroku", "Kantoku", "Tenpy\u014d-sh\u014dh\u014d", "Kansei", "Sh\u014dh\u014d", "Mei\u014d", "Sh\u014ds\u014din", "Karamon", "S\u014drin", "Shoji", "Genkan", "Parlour", "Cloister", "Peristyle", "Lares", "Liber", "Orosius", "Arianism", "Narco-saint", "Narco-Pentecostalism", "Torah", "Al-Fil", "Yagh\u016bth", "Al-J\u0101nn", "Tafsir", "Sufism", "Presbyterianism"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

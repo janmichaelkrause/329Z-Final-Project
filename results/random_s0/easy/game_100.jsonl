@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 100, "start": "Compassberg", "target": "Mafikizolo", "shortest_path_len": 4, "shortest_path": ["Compassberg", "Graaff-Reinet", "Potchefstroom", "Krugersdorp", "Mafikizolo"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Compassberg", "to": "Summit", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 4, "agent": {"choice": 1}}
+{"type": "step", "step": 2, "kind": "click", "from": "Summit", "to": "Elevation", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 22, "agent": {"choice": 19}}
+{"type": "step", "step": 3, "kind": "click", "from": "Elevation", "to": "Altitude", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 15, "agent": {"choice": 6}}
+{"type": "step", "step": 4, "kind": "click", "from": "Altitude", "to": "Cloud", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 18, "agent": {"choice": 10}}
+{"type": "step", "step": 5, "kind": "click", "from": "Cloud", "to": "Contrail", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 6, "kind": "click", "from": "Contrail", "to": "Water", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 25, "agent": {"choice": 9}}
+{"type": "step", "step": 7, "kind": "click", "from": "Water", "to": "Barcelona", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 8, "kind": "click", "from": "Barcelona", "to": "Brazil", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 9, "kind": "click", "from": "Brazil", "to": "Tunisia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 10, "kind": "click", "from": "Tunisia", "to": "Madagascar", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 11, "kind": "click", "from": "Madagascar", "to": "Cameroon", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 12, "kind": "click", "from": "Cameroon", "to": "Oman", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 13, "kind": "click", "from": "Oman", "to": "Monarch", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 14, "kind": "click", "from": "Monarch", "to": "Democratization", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 15, "kind": "click", "from": "Democratization", "to": "Ethnocentrism", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 16, "kind": "click", "from": "Ethnocentrism", "to": "Tribalism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 17, "kind": "click", "from": "Tribalism", "to": "Anthropology", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 18, "kind": "click", "from": "Anthropology", "to": "Econometrics", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 19, "kind": "click", "from": "Econometrics", "to": "Marginalism", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 20, "agent": {"choice": 12}}
+{"type": "step", "step": 20, "kind": "click", "from": "Marginalism", "to": "Risk", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 21, "kind": "click", "from": "Risk", "to": "Finance", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 22, "kind": "click", "from": "Finance", "to": "Indemnity", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 23, "kind": "click", "from": "Indemnity", "to": "Verizon", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 48, "agent": {"choice": 43}}
+{"type": "step", "step": 24, "kind": "click", "from": "Verizon", "to": "FuboTV", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 25, "kind": "click", "from": "FuboTV", "to": "Discovery+", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 26, "kind": "click", "from": "Discovery+", "to": "Xumo", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 27, "kind": "click", "from": "Xumo", "to": "Youku", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 28, "kind": "click", "from": "Youku", "to": "FilmOn", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 29, "kind": "click", "from": "FilmOn", "to": "Xunlei", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 30, "kind": "click", "from": "Xunlei", "to": "Buzznet", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "result", "split": "easy", "game_id": 100, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 8, "progress_moves": 4, "wall_time": 0.0, "path": ["Compassberg", "Summit", "Elevation", "Altitude", "Cloud", "Contrail", "Water", "Barcelona", "Brazil", "Tunisia", "Madagascar", "Cameroon", "Oman", "Monarch", "Democratization", "Ethnocentrism", "Tribalism", "Anthropology", "Econometrics", "Marginalism", "Risk", "Finance", "Indemnity", "Verizon", "FuboTV", "Discovery+", "Xumo", "Youku", "FilmOn", "Xunlei", "Buzznet"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

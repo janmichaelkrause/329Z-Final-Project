@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 66, "start": "Bestuzhevo", "target": "XHCPCT-FM", "shortest_path_len": 8, "shortest_path": ["Bestuzhevo", "Russia", "PBS", "Teleritmo", "CORTV", "XHGES-FM", "XHPNK-FM", "XHOS-FM", "XHCPCT-FM"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Bestuzhevo", "to": "Bestuzhevo", "dist_before": 8.0, "dist_after": 8.0, "revisit": true, "n_links": 3, "agent": {"choice": 2}}
+{"type": "step", "step": 2, "kind": "click", "from": "Bestuzhevo", "to": "Russia", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 3, "agent": {"choice": 0}}
+{"type": "step", "step": 3, "kind": "click", "from": "Russia", "to": "Lebanon", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 4, "kind": "click", "from": "Lebanon", "to": "Euronews", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 5, "kind": "click", "from": "Euronews", "to": "RT\u00c9", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 6, "kind": "click", "from": "RT\u00c9", "to": "Belteleradio", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 7, "kind": "click", "from": "Belteleradio", "to": "Teledoce", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 8, "kind": "click", "from": "Teledoce", "to": "VPRO", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 9, "kind": "click", "from": "VPRO", "to": "Euronews", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 10, "kind": "click", "from": "Euronews", "to": "Russia-1", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 11, "kind": "click", "from": "Russia-1", "to": "ZNS-TV", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 12, "kind": "click", "from": "ZNS-TV", "to": "Euronews", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 13, "kind": "click", "from": "Euronews", "to": "Brussels", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 14, "kind": "click", "from": "Brussels", "to": "Helsinki", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 15, "kind": "click", "from": "Helsinki", "to": "Liverpool", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 16, "kind": "click", "from": "Liverpool", "to": "Riga", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 17, "kind": "click", "from": "Riga", "to": "China", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 18, "kind": "click", "from": "China", "to": "NPR", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 19, "kind": "click", "from": "NPR", "to": "WBBR", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 20, "kind": "click", "from": "WBBR", "to": "CFZM", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 21, "kind": "click", "from": "CFZM", "to": "KBBI", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 22, "kind": "click", "from": "KBBI", "to": "KOTZ", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 23, "kind": "click", "from": "KOTZ", "to": "WLAC", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 24, "kind": "click", "from": "WLAC", "to": "CBEF", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 25, "kind": "click", "from": "CBEF", "to": "KVNT", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 26, "kind": "click", "from": "KVNT", "to": "XEB-AM", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 27, "kind": "click", "from": "XEB-AM", "to": "XEPRS-AM", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 28, "kind": "click", "from": "XEPRS-AM", "to": "XHA-FM", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 29, "kind": "click", "from": "XHA-FM", "to": "XHMORE-FM", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 36, "agent": {"choice": 7}}
+{"type": "step", "step": 30, "kind": "click", "from": "XHMORE-FM", "to": "XHGLX-FM", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 41, "agent": {"choice": 20}}
+{"type": "result", "split": "hard", "game_id": 66, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 3, "backtracks": 0, "max_visits": 3, "final_dist": 6.0, "best_dist": 6.0, "best_dist_step": 4, "progress_moves": 3, "wall_time": 0.0, "path": ["Bestuzhevo", "Bestuzhevo", "Russia", "Lebanon", "Euronews", "RT\u00c9", "Belteleradio", "Teledoce", "VPRO", "Euronews", "Russia-1", "ZNS-TV", "Euronews", "Brussels", "Helsinki", "Liverpool", "Riga", "China", "NPR", "WBBR", "CFZM", "KBBI", "KOTZ", "WLAC", "CBEF", "KVNT", "XEB-AM", "XEPRS-AM", "XHA-FM", "XHMORE-FM", "XHGLX-FM"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

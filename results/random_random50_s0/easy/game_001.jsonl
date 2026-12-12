@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 1, "start": "Luminogram", "target": "Ionides", "shortest_path_len": 3, "shortest_path": ["Luminogram", "Bern", "Chronos", "Ionides"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Luminogram", "to": "Angiography", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 43, "agent": {"choice": 21}}
+{"type": "step", "step": 2, "kind": "click", "from": "Angiography", "to": "Heart", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 3, "kind": "click", "from": "Heart", "to": "Chronotropic", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 4, "kind": "click", "from": "Chronotropic", "to": "Dopamine", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 29, "agent": {"choice": 3}}
+{"type": "step", "step": 5, "kind": "click", "from": "Dopamine", "to": "2-Methylphenethylamine", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 6, "kind": "click", "from": "2-Methylphenethylamine", "to": "N", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 7, "kind": "click", "from": "N", "to": "D\u017e", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 8, "kind": "click", "from": "D\u017e", "to": "N", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 9, "kind": "click", "from": "N", "to": "\u1e44", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 10, "kind": "click", "from": "\u1e44", "to": "QWERTY", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 11, "kind": "click", "from": "QWERTY", "to": "\\\\", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 12, "kind": "click", "from": "\\\\", "to": "Backslash", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 1, "agent": {"choice": 0}}
+{"type": "step", "step": 13, "kind": "click", "from": "Backslash", "to": "Metacharacter", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 14, "kind": "click", "from": "Metacharacter", "to": "Backtick", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 12, "agent": {"choice": 8}}
+{"type": "step", "step": 15, "kind": "click", "from": "Backtick", "to": "OCaml", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 21, "agent": {"choice": 8}}
+{"type": "step", "step": 16, "kind": "click", "from": "OCaml", "to": "Exponentiation", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 17, "kind": "click", "from": "Exponentiation", "to": "Attosecond", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 18, "kind": "click", "from": "Attosecond", "to": "Atom", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 19, "agent": {"choice": 0}}
+{"type": "step", "step": 19, "kind": "click", "from": "Atom", "to": "Copper", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 20, "kind": "click", "from": "Copper", "to": "Hemocyanin", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 21, "kind": "click", "from": "Hemocyanin", "to": "Metmyoglobin", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 22, "kind": "click", "from": "Metmyoglobin", "to": "HBG1", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 28, "agent": {"choice": 22}}
+{"type": "step", "step": 23, "kind": "click", "from": "HBG1", "to": "Chromosome", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 32, "agent": {"choice": 0}}
+{"type": "step", "step": 24, "kind": "click", "from": "Chromosome", "to": "Isochromosome", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 25, "kind": "click", "from": "Isochromosome", "to": "P53", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 14, "agent": {"choice": 7}}
+{"type": "step", "step": 26, "kind": "click", "from": "P53", "to": "CFLAR", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 27, "kind": "click", "from": "CFLAR", "to": "Entrez", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 11, "agent": {"choice": 3}}
+{"type": "step", "step": 28, "kind": "click", "from": "Entrez", "to": "PubChem", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 9, "agent": {"choice": 5}}
+{"type": "step", "step": 29, "kind": "click", "from": "PubChem", "to": "Molecule", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 16, "agent": {"choice": 2}}
+{"type": "step", "step": 30, "kind": "click", "from": "Molecule", "to": "Cyanopolyyne", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "result", "split": "easy", "game_id": 1, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 2.0, "best_dist_step": 19, "progress_moves": 6, "wall_time": 0.0, "path": ["Luminogram", "Angiography", "Heart", "Chronotropic", "Dopamine", "2-Methylphenethylamine", "N", "D\u017e", "N", "\u1e44", "QWERTY", "\\\\", "Backslash", "Metacharacter", "Backtick", "OCaml", "Exponentiation", "Attosecond", "Atom", "Copper", "Hemocyanin", "Metmyoglobin", "HBG1", "Chromosome", "Isochromosome", "P53", "CFLAR", "Entrez", "PubChem", "Molecule", "Cyanopolyyne"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

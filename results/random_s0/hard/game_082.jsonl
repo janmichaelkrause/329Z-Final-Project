@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 82, "start": "Rutwica", "target": "Lights...Camera...Suicidal", "shortest_path_len": 8, "shortest_path": ["Rutwica", "Wa\u0142cz", "Germany", "Kraftwerk", "Skrillex", "JonFX", "Alone", "Lights...Camera...Revolution!", "Lights...Camera...Suicidal"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Rutwica", "to": "Poland", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 27, "agent": {"choice": 0}}
+{"type": "step", "step": 2, "kind": "click", "from": "Poland", "to": "Spain", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 3, "kind": "click", "from": "Spain", "to": "Flamenco", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 4, "kind": "click", "from": "Flamenco", "to": "Aria", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 5, "kind": "click", "from": "Aria", "to": "Singspiel", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 6, "kind": "click", "from": "Singspiel", "to": "Entertainment", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 7, "kind": "click", "from": "Entertainment", "to": "Joke", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 8, "kind": "click", "from": "Joke", "to": "Rhythm", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 9, "kind": "click", "from": "Rhythm", "to": "Gamelan", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 10, "kind": "click", "from": "Gamelan", "to": "Clarinet", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 11, "kind": "click", "from": "Clarinet", "to": "Gong", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 12, "kind": "click", "from": "Gong", "to": "Castanets", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 13, "kind": "click", "from": "Castanets", "to": "Demon", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 14, "kind": "click", "from": "Demon", "to": "Folklore", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 15, "kind": "click", "from": "Folklore", "to": "Memetics", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 16, "kind": "click", "from": "Memetics", "to": "Technology", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 17, "kind": "click", "from": "Technology", "to": "Diode", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 18, "kind": "click", "from": "Diode", "to": "Krytron", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 19, "kind": "click", "from": "Krytron", "to": "Thyratron", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 20, "kind": "click", "from": "Thyratron", "to": "Resistor", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 21, "kind": "click", "from": "Resistor", "to": "Inductance", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 22, "kind": "click", "from": "Inductance", "to": "Transformer", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 39, "agent": {"choice": 16}}
+{"type": "step", "step": 23, "kind": "click", "from": "Transformer", "to": "Microphone", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 24, "kind": "click", "from": "Microphone", "to": "DVD", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 25, "kind": "click", "from": "DVD", "to": "VHS", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 26, "kind": "click", "from": "VHS", "to": "Betacam", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 27, "kind": "click", "from": "Betacam", "to": "Videotape", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 28, "kind": "click", "from": "Videotape", "to": "Audiotape", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 29, "kind": "click", "from": "Audiotape", "to": "Chiptune", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 24, "agent": {"choice": 11}}
+{"type": "step", "step": 30, "kind": "click", "from": "Chiptune", "to": "Dubstep", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "result", "split": "hard", "game_id": 82, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 5.0, "best_dist": 5.0, "best_dist_step": 30, "progress_moves": 6, "wall_time": 0.0, "path": ["Rutwica", "Poland", "Spain", "Flamenco", "Aria", "Singspiel", "Entertainment", "Joke", "Rhythm", "Gamelan", "Clarinet", "Gong", "Castanets", "Demon", "Folklore", "Memetics", "Technology", "Diode", "Krytron", "Thyratron", "Resistor", "Inductance", "Transformer", "Microphone", "DVD", "VHS", "Betacam", "Videotape", "Audiotape", "Chiptune", "Dubstep"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

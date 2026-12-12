@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 62, "start": "Costa!", "target": "Undecylprodigiosin", "shortest_path_len": 8, "shortest_path": ["Costa!", "Nightclub", "Thailand", "Malaria", "Serratia", "Prodigiosin", "Tambjamine", "Prodiginines", "Undecylprodigiosin"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Costa!", "to": "Film", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 12, "agent": {"choice": 7}}
+{"type": "step", "step": 2, "kind": "click", "from": "Film", "to": "Wuxia", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 3, "kind": "click", "from": "Wuxia", "to": "Elf", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 4, "kind": "click", "from": "Elf", "to": "Worldview", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 5, "kind": "click", "from": "Worldview", "to": "Altruism", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 6, "kind": "click", "from": "Altruism", "to": "Plato", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 7, "kind": "click", "from": "Plato", "to": "Democritus", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 8, "kind": "click", "from": "Democritus", "to": "Pythagoras", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 9, "kind": "click", "from": "Pythagoras", "to": "Polybius", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 10, "kind": "click", "from": "Polybius", "to": "Democracy", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 11, "kind": "click", "from": "Democracy", "to": "Athena", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 12, "kind": "click", "from": "Athena", "to": "Hera", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 13, "kind": "click", "from": "Hera", "to": "Meditation", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 14, "kind": "click", "from": "Meditation", "to": "Baptists", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 15, "kind": "click", "from": "Baptists", "to": "Satan", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 16, "kind": "click", "from": "Satan", "to": "Jericho", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 17, "kind": "click", "from": "Jericho", "to": "Gospel", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 18, "kind": "click", "from": "Gospel", "to": "Pelagianism", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 19, "kind": "click", "from": "Pelagianism", "to": "Fraticelli", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 20, "kind": "click", "from": "Fraticelli", "to": "Naples", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 21, "kind": "click", "from": "Naples", "to": "Hydrofoil", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 22, "kind": "click", "from": "Hydrofoil", "to": "Netherlands", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 23, "kind": "click", "from": "Netherlands", "to": "Erasmus", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 24, "kind": "click", "from": "Erasmus", "to": "Dharma", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 25, "kind": "click", "from": "Dharma", "to": "Kshatriya", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 26, "kind": "click", "from": "Kshatriya", "to": "Panchatantra", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 27, "kind": "click", "from": "Panchatantra", "to": "Canopus", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 39, "agent": {"choice": 20}}
+{"type": "step", "step": 28, "kind": "click", "from": "Canopus", "to": "Sun", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 29, "kind": "click", "from": "Sun", "to": "Meteorite", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 30, "kind": "click", "from": "Meteorite", "to": "Silicate", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "result", "split": "hard", "game_id": 62, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 7.0, "best_dist": 7.0, "best_dist_step": 3, "progress_moves": 1, "wall_time": 0.0, "path": ["Costa!", "Film", "Wuxia", "Elf", "Worldview", "Altruism", "Plato", "Democritus", "Pythagoras", "Polybius", "Democracy", "Athena", "Hera", "Meditation", "Baptists", "Satan", "Jericho", "Gospel", "Pelagianism", "Fraticelli", "Naples", "Hydrofoil", "Netherlands", "Erasmus", "Dharma", "Kshatriya", "Panchatantra", "Canopus", "Sun", "Meteorite", "Silicate"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

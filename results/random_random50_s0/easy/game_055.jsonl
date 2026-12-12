@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 55, "start": "Cyclobacterium", "target": "Agamococcidiorida", "shortest_path_len": 3, "shortest_path": ["Cyclobacterium", "Bacteria", "Chrompodellid", "Agamococcidiorida"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Cyclobacterium", "to": "Wikidata", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 7, "agent": {"choice": 4}}
+{"type": "step", "step": 2, "kind": "click", "from": "Wikidata", "to": "Wiktionary", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 30, "agent": {"choice": 5}}
+{"type": "step", "step": 3, "kind": "click", "from": "Wiktionary", "to": "F-Droid", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 43, "agent": {"choice": 41}}
+{"type": "step", "step": 4, "kind": "click", "from": "F-Droid", "to": "CNET", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 5, "kind": "click", "from": "CNET", "to": "PepsiCo", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 6, "kind": "click", "from": "PepsiCo", "to": "Navy", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 7, "kind": "click", "from": "Navy", "to": "Regiment", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 8, "kind": "click", "from": "Regiment", "to": "Howitzer", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 44, "agent": {"choice": 4}}
+{"type": "step", "step": 9, "kind": "click", "from": "Howitzer", "to": "Torpedo", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 10, "kind": "click", "from": "Torpedo", "to": "E-boat", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 11, "kind": "click", "from": "E-boat", "to": "Denmark", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 12, "kind": "click", "from": "Denmark", "to": "Danevirke", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 13, "kind": "click", "from": "Danevirke", "to": "Holmgang", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 14, "kind": "click", "from": "Holmgang", "to": "Hulkoff", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 13, "agent": {"choice": 12}}
+{"type": "step", "step": 15, "kind": "click", "from": "Hulkoff", "to": "Raubtier", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 8, "agent": {"choice": 7}}
+{"type": "step", "step": 16, "kind": "click", "from": "Raubtier", "to": "Sverigetopplistan", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 11, "agent": {"choice": 8}}
+{"type": "step", "step": 17, "kind": "click", "from": "Sverigetopplistan", "to": "Dansband", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 18, "agent": {"choice": 5}}
+{"type": "step", "step": 18, "kind": "click", "from": "Dansband", "to": "Sverigetopplistan", "dist_before": 4.0, "dist_after": 5.0, "revisit": true, "n_links": 32, "agent": {"choice": 21}}
+{"type": "step", "step": 19, "kind": "click", "from": "Sverigetopplistan", "to": "Grammis", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 18, "agent": {"choice": 4}}
+{"type": "step", "step": 20, "kind": "click", "from": "Grammis", "to": "Roosarna", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 21, "kind": "click", "from": "Roosarna", "to": "Dansband", "dist_before": 5.0, "dist_after": 4.0, "revisit": true, "n_links": 6, "agent": {"choice": 4}}
+{"type": "step", "step": 22, "kind": "click", "from": "Dansband", "to": "Jazz", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 32, "agent": {"choice": 3}}
+{"type": "step", "step": 23, "kind": "click", "from": "Jazz", "to": "Winnipeg", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 24, "kind": "click", "from": "Winnipeg", "to": "Quebec", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 25, "kind": "click", "from": "Quebec", "to": "Interculturalism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 26, "kind": "click", "from": "Interculturalism", "to": "Loyalty", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 27, "kind": "click", "from": "Loyalty", "to": "Confucius", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 28, "kind": "click", "from": "Confucius", "to": "Immorality", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 29, "kind": "click", "from": "Immorality", "to": "Dignity", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 30, "kind": "click", "from": "Dignity", "to": "Caste", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "result", "split": "easy", "game_id": 55, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 0, "progress_moves": 7, "wall_time": 0.0, "path": ["Cyclobacterium", "Wikidata", "Wiktionary", "F-Droid", "CNET", "PepsiCo", "Navy", "Regiment", "Howitzer", "Torpedo", "E-boat", "Denmark", "Danevirke", "Holmgang", "Hulkoff", "Raubtier", "Sverigetopplistan", "Dansband", "Sverigetopplistan", "Grammis", "Roosarna", "Dansband", "Jazz", "Winnipeg", "Quebec", "Interculturalism", "Loyalty", "Confucius", "Immorality", "Dignity", "Caste"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

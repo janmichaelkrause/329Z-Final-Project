@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 164, "start": "Siliquamomum", "target": "Chupe", "shortest_path_len": 4, "shortest_path": ["Siliquamomum", "Plant", "Maize", "Humita", "Chupe"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Siliquamomum", "to": "China", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 11, "agent": {"choice": 0}}
+{"type": "step", "step": 2, "kind": "click", "from": "China", "to": "Greece", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 3, "kind": "click", "from": "Greece", "to": "Philhellenism", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 4, "kind": "click", "from": "Philhellenism", "to": "Hilopites", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 5, "kind": "click", "from": "Hilopites", "to": "Magiritsa", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 6, "kind": "click", "from": "Magiritsa", "to": "Kokoretsi", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 7, "kind": "click", "from": "Kokoretsi", "to": "Salami", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 8, "kind": "click", "from": "Salami", "to": "Chorizo", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 9, "kind": "click", "from": "Chorizo", "to": "Adobo", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 10, "kind": "click", "from": "Adobo", "to": "Vinegar", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 11, "kind": "click", "from": "Vinegar", "to": "Bagoong", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 12, "kind": "click", "from": "Bagoong", "to": "Roe", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 13, "kind": "click", "from": "Roe", "to": "Scallop", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 14, "kind": "click", "from": "Scallop", "to": "Rabbit", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 15, "kind": "click", "from": "Rabbit", "to": "Trout", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 16, "kind": "click", "from": "Trout", "to": "Jerky", "dist_before": 2.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 17, "kind": "click", "from": "Jerky", "to": "Merk\u00e9n", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 18, "kind": "click", "from": "Merk\u00e9n", "to": "Pantruca", "dist_before": 1.0, "dist_after": 3.0, "revisit": false, "n_links": 49, "agent": {"choice": 39}}
+{"type": "step", "step": 19, "kind": "click", "from": "Pantruca", "to": "Knedle", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 20, "kind": "click", "from": "Knedle", "to": "Gnocchi", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 21, "kind": "click", "from": "Gnocchi", "to": "Takoyaki", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 22, "kind": "click", "from": "Takoyaki", "to": "Souvlaki", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 23, "kind": "click", "from": "Souvlaki", "to": "Taco", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 24, "kind": "click", "from": "Taco", "to": "Adobo", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 25, "kind": "click", "from": "Adobo", "to": "Chilaquiles", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 26, "kind": "click", "from": "Chilaquiles", "to": "Cocido", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 27, "kind": "click", "from": "Cocido", "to": "Carrot", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 30, "agent": {"choice": 23}}
+{"type": "step", "step": 28, "kind": "click", "from": "Carrot", "to": "Moors", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 29, "kind": "click", "from": "Moors", "to": "Ceuta", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 30, "kind": "click", "from": "Ceuta", "to": "Martinique", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "result", "split": "easy", "game_id": 164, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 1.0, "best_dist_step": 16, "progress_moves": 4, "wall_time": 0.0, "path": ["Siliquamomum", "China", "Greece", "Philhellenism", "Hilopites", "Magiritsa", "Kokoretsi", "Salami", "Chorizo", "Adobo", "Vinegar", "Bagoong", "Roe", "Scallop", "Rabbit", "Trout", "Jerky", "Merk\u00e9n", "Pantruca", "Knedle", "Gnocchi", "Takoyaki", "Souvlaki", "Taco", "Adobo", "Chilaquiles", "Cocido", "Carrot", "Moors", "Ceuta", "Martinique"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}
