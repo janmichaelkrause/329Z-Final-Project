@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 59, "start": "Sauksaik", "target": "Pekarangan", "shortest_path_len": 3, "shortest_path": ["Sauksaik", "Myanmar", "Plant", "Pekarangan"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Sauksaik", "to": "Nampangon", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 2, "kind": "click", "from": "Nampangon", "to": "Namhon", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 3, "kind": "click", "from": "Namhon", "to": "Ngobin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 4, "kind": "click", "from": "Ngobin", "to": "Saguzwe", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 5, "kind": "click", "from": "Saguzwe", "to": "Naungpinlay", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 6, "kind": "click", "from": "Naungpinlay", "to": "Hunaung", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 7, "kind": "click", "from": "Hunaung", "to": "Myintha", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 8, "kind": "click", "from": "Myintha", "to": "Chaunggan", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 9, "kind": "click", "from": "Chaunggan", "to": "Hwekyin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 10, "kind": "click", "from": "Hwekyin", "to": "Nawngkauk", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 11, "kind": "click", "from": "Nawngkauk", "to": "Hehkam", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 12, "kind": "click", "from": "Hehkam", "to": "Nawngpat", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 13, "kind": "click", "from": "Nawngpat", "to": "Namhta", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 14, "kind": "click", "from": "Namhta", "to": "Myauk-ywa", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 15, "kind": "click", "from": "Myauk-ywa", "to": "Hupet", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 16, "kind": "click", "from": "Hupet", "to": "Gyobin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 17, "kind": "click", "from": "Gyobin", "to": "Tonmenan", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 18, "kind": "click", "from": "Tonmenan", "to": "Naungpinlay", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 19, "kind": "click", "from": "Naungpinlay", "to": "Sayetkon", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 20, "kind": "click", "from": "Sayetkon", "to": "Namtalan", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 21, "kind": "click", "from": "Namtalan", "to": "Htawng-u", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 22, "kind": "click", "from": "Htawng-u", "to": "Hepet", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 23, "kind": "click", "from": "Hepet", "to": "Sankat", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 24, "kind": "click", "from": "Sankat", "to": "Pehkwin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 25, "kind": "click", "from": "Pehkwin", "to": "Nawnghkun", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 26, "kind": "click", "from": "Nawnghkun", "to": "Minbwe", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 27, "kind": "click", "from": "Minbwe", "to": "Namaw", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 28, "kind": "click", "from": "Namaw", "to": "Tonmalaw", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 29, "kind": "click", "from": "Tonmalaw", "to": "Tonlonhupang", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 30, "kind": "click", "from": "Tonlonhupang", "to": "Namamo", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "result", "split": "easy", "game_id": 59, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 0, "progress_moves": 0, "wall_time": 0.02, "path": ["Sauksaik", "Nampangon", "Namhon", "Ngobin", "Saguzwe", "Naungpinlay", "Hunaung", "Myintha", "Chaunggan", "Hwekyin", "Nawngkauk", "Hehkam", "Nawngpat", "Namhta", "Myauk-ywa", "Hupet", "Gyobin", "Tonmenan", "Naungpinlay", "Sayetkon", "Namtalan", "Htawng-u", "Hepet", "Sankat", "Pehkwin", "Nawnghkun", "Minbwe", "Namaw", "Tonmalaw", "Tonlonhupang", "Namamo"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

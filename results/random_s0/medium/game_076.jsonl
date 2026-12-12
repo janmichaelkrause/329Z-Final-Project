@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 76, "start": "Partnership", "target": "Arbacioida", "shortest_path_len": 6, "shortest_path": ["Partnership", "Salary", "Karoshi", "Fossil", "Micraster", "Euechinoidea", "Arbacioida"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Partnership", "to": "Economics", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 37, "agent": {"choice": 3}}
+{"type": "step", "step": 2, "kind": "click", "from": "Economics", "to": "Imperialism", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 3, "kind": "click", "from": "Imperialism", "to": "Bolivia", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 4, "kind": "click", "from": "Bolivia", "to": "Privatization", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 5, "kind": "click", "from": "Privatization", "to": "Tax", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 6, "kind": "click", "from": "Tax", "to": "Trade", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 7, "kind": "click", "from": "Trade", "to": "Monopoly", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 8, "kind": "click", "from": "Monopoly", "to": "War", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 9, "kind": "click", "from": "War", "to": "Jurisprudence", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 10, "kind": "click", "from": "Jurisprudence", "to": "Revolution", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 11, "kind": "click", "from": "Revolution", "to": "Lactantius", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 12, "kind": "click", "from": "Lactantius", "to": "Historicism", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 13, "kind": "click", "from": "Historicism", "to": "Historiography", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 14, "kind": "click", "from": "Historiography", "to": "Chaldea", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 15, "kind": "click", "from": "Chaldea", "to": "Syria", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 16, "kind": "click", "from": "Syria", "to": "Hammurabi", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 17, "kind": "click", "from": "Hammurabi", "to": "City-state", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 18, "kind": "click", "from": "City-state", "to": "Empire", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 19, "kind": "click", "from": "Empire", "to": "Guadeloupe", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 20, "kind": "click", "from": "Guadeloupe", "to": "Mesozoic", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 21, "kind": "click", "from": "Mesozoic", "to": "Triassic", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 22, "kind": "click", "from": "Triassic", "to": "Limestone", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 23, "kind": "click", "from": "Limestone", "to": "Jurassic", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 24, "kind": "click", "from": "Jurassic", "to": "Mammal", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 25, "kind": "click", "from": "Mammal", "to": "Neogene", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 26, "kind": "click", "from": "Neogene", "to": "Ungulate", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 27, "kind": "click", "from": "Ungulate", "to": "Mammal", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 28, "kind": "click", "from": "Mammal", "to": "Camel", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 29, "kind": "click", "from": "Camel", "to": "Emu", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 30, "kind": "click", "from": "Emu", "to": "Catfish", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "result", "split": "medium", "game_id": 76, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 4.0, "best_dist_step": 20, "progress_moves": 2, "wall_time": 0.0, "path": ["Partnership", "Economics", "Imperialism", "Bolivia", "Privatization", "Tax", "Trade", "Monopoly", "War", "Jurisprudence", "Revolution", "Lactantius", "Historicism", "Historiography", "Chaldea", "Syria", "Hammurabi", "City-state", "Empire", "Guadeloupe", "Mesozoic", "Triassic", "Limestone", "Jurassic", "Mammal", "Neogene", "Ungulate", "Mammal", "Camel", "Emu", "Catfish"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

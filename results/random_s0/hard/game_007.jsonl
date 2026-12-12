@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 7, "start": "Calema", "target": "Abiromorphus", "shortest_path_len": 7, "shortest_path": ["Calema", "\u00c9vora", "Archaeoastronomy", "Serapis", "Eumolpidae", "Eumolpinae", "Eumolpini", "Abiromorphus"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Calema", "to": "France", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 7, "agent": {"choice": 5}}
+{"type": "step", "step": 2, "kind": "click", "from": "France", "to": "Bordeaux", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 3, "kind": "click", "from": "Bordeaux", "to": "Guadeloupe", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 4, "kind": "click", "from": "Guadeloupe", "to": "Honduras", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 5, "kind": "click", "from": "Honduras", "to": "Genus", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 6, "kind": "click", "from": "Genus", "to": "Insect", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 7, "kind": "click", "from": "Insect", "to": "Aristotle", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 8, "kind": "click", "from": "Aristotle", "to": "Existence", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 9, "kind": "click", "from": "Existence", "to": "Gender", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 10, "kind": "click", "from": "Gender", "to": "Queer", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 11, "kind": "click", "from": "Queer", "to": "Monosexuality", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 12, "kind": "click", "from": "Monosexuality", "to": "Pansexuality", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 13, "kind": "click", "from": "Pansexuality", "to": "Gender", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 14, "kind": "click", "from": "Gender", "to": "Parvati", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 15, "kind": "click", "from": "Parvati", "to": "Tantra", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 16, "kind": "click", "from": "Tantra", "to": "Sufism", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 17, "kind": "click", "from": "Sufism", "to": "Judaism", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 18, "kind": "click", "from": "Judaism", "to": "Atenism", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 19, "kind": "click", "from": "Atenism", "to": "Amunet", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 20, "kind": "click", "from": "Amunet", "to": "Aaru", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 21, "kind": "click", "from": "Aaru", "to": "Nekhbet", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 22, "kind": "click", "from": "Nekhbet", "to": "Bastet", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 23, "kind": "click", "from": "Bastet", "to": "Sobek", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 24, "kind": "click", "from": "Sobek", "to": "Anuket", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 25, "kind": "click", "from": "Anuket", "to": "Sekhmet", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 26, "kind": "click", "from": "Sekhmet", "to": "Thoth", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 27, "kind": "click", "from": "Thoth", "to": "Bes", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 28, "kind": "click", "from": "Bes", "to": "Bastet", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 29, "kind": "click", "from": "Bastet", "to": "Nefertem", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 30, "kind": "click", "from": "Nefertem", "to": "Tefnut", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "result", "split": "hard", "game_id": 7, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 5.0, "best_dist": 5.0, "best_dist_step": 4, "progress_moves": 3, "wall_time": 0.0, "path": ["Calema", "France", "Bordeaux", "Guadeloupe", "Honduras", "Genus", "Insect", "Aristotle", "Existence", "Gender", "Queer", "Monosexuality", "Pansexuality", "Gender", "Parvati", "Tantra", "Sufism", "Judaism", "Atenism", "Amunet", "Aaru", "Nekhbet", "Bastet", "Sobek", "Anuket", "Sekhmet", "Thoth", "Bes", "Bastet", "Nefertem", "Tefnut"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

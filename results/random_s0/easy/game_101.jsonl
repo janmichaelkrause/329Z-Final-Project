@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 101, "start": "Hadrosteidae", "target": "ACKR3", "shortest_path_len": 4, "shortest_path": ["Hadrosteidae", "Animal", "Cercozoa", "Ubiquitin", "ACKR3"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Hadrosteidae", "to": "Antiarchi", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 2, "kind": "click", "from": "Antiarchi", "to": "Acanthothoraci", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 3, "kind": "click", "from": "Acanthothoraci", "to": "Asterosteus", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 4, "kind": "click", "from": "Asterosteus", "to": "Bolivosteus", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 5, "kind": "click", "from": "Bolivosteus", "to": "Austroptyctodus", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 6, "kind": "click", "from": "Austroptyctodus", "to": "Chordate", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 7, "kind": "click", "from": "Chordate", "to": "Symbion", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 8, "kind": "click", "from": "Symbion", "to": "Rotifer", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 9, "kind": "click", "from": "Rotifer", "to": "Ascomycota", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 10, "kind": "click", "from": "Ascomycota", "to": "Symbiosis", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 11, "kind": "click", "from": "Symbiosis", "to": "Life", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 12, "kind": "click", "from": "Life", "to": "Proteolysis", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 13, "kind": "click", "from": "Proteolysis", "to": "Cysteine", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 14, "kind": "click", "from": "Cysteine", "to": "Arginine", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 15, "kind": "click", "from": "Arginine", "to": "Phenylalanine", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 16, "kind": "click", "from": "Phenylalanine", "to": "Lysine", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 17, "kind": "click", "from": "Lysine", "to": "Selenocysteine", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 18, "kind": "click", "from": "Selenocysteine", "to": "EEF-1", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 19, "kind": "click", "from": "EEF-1", "to": "Dynein", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 20, "kind": "click", "from": "Dynein", "to": "Tubulin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 21, "kind": "click", "from": "Tubulin", "to": "Mitochondrion", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 22, "kind": "click", "from": "Mitochondrion", "to": "Endosome", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 23, "kind": "click", "from": "Endosome", "to": "Vacuole", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 24, "kind": "click", "from": "Vacuole", "to": "Organelle", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 25, "kind": "click", "from": "Organelle", "to": "Ejectosome", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 26, "kind": "click", "from": "Ejectosome", "to": "Endosymbiont", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 48, "agent": {"choice": 4}}
+{"type": "step", "step": 27, "kind": "click", "from": "Endosymbiont", "to": "Virusoid", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 28, "kind": "click", "from": "Virusoid", "to": "Apicoplast", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 29, "kind": "click", "from": "Apicoplast", "to": "Ribosome", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 30, "kind": "click", "from": "Ribosome", "to": "Cytosol", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "result", "split": "easy", "game_id": 101, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 2.0, "best_dist": 2.0, "best_dist_step": 12, "progress_moves": 5, "wall_time": 0.0, "path": ["Hadrosteidae", "Antiarchi", "Acanthothoraci", "Asterosteus", "Bolivosteus", "Austroptyctodus", "Chordate", "Symbion", "Rotifer", "Ascomycota", "Symbiosis", "Life", "Proteolysis", "Cysteine", "Arginine", "Phenylalanine", "Lysine", "Selenocysteine", "EEF-1", "Dynein", "Tubulin", "Mitochondrion", "Endosome", "Vacuole", "Organelle", "Ejectosome", "Endosymbiont", "Virusoid", "Apicoplast", "Ribosome", "Cytosol"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

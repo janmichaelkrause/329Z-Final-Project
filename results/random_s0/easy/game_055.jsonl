@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 55, "start": "Cyclobacterium", "target": "Agamococcidiorida", "shortest_path_len": 3, "shortest_path": ["Cyclobacterium", "Bacteria", "Chrompodellid", "Agamococcidiorida"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Cyclobacterium", "to": "Wikispecies", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 7, "agent": {"choice": 1}}
+{"type": "step", "step": 2, "kind": "click", "from": "Wikispecies", "to": "Wikidata", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 16, "agent": {"choice": 14}}
+{"type": "step", "step": 3, "kind": "click", "from": "Wikidata", "to": "Wikifunctions", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 30, "agent": {"choice": 29}}
+{"type": "step", "step": 4, "kind": "click", "from": "Wikifunctions", "to": "Wiki", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 15, "agent": {"choice": 1}}
+{"type": "step", "step": 5, "kind": "click", "from": "Wiki", "to": "Microblogging", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 6, "kind": "click", "from": "Microblogging", "to": "BitTorrent", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 7, "kind": "click", "from": "BitTorrent", "to": "LimeWire", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 8, "kind": "click", "from": "LimeWire", "to": "Megaupload", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 9, "kind": "click", "from": "Megaupload", "to": "LoveFilm", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 10, "kind": "click", "from": "LoveFilm", "to": "Metro-Goldwyn-Mayer", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 11, "kind": "click", "from": "Metro-Goldwyn-Mayer", "to": "CinemaScope", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 12, "kind": "click", "from": "CinemaScope", "to": "Metrocolor", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 28, "agent": {"choice": 24}}
+{"type": "step", "step": 13, "kind": "click", "from": "Metrocolor", "to": "Metro-Goldwyn-Mayer", "dist_before": 5.0, "dist_after": 4.0, "revisit": true, "n_links": 3, "agent": {"choice": 1}}
+{"type": "step", "step": 14, "kind": "click", "from": "Metro-Goldwyn-Mayer", "to": "Mascot", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 15, "kind": "click", "from": "Mascot", "to": "Puppetry", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 43, "agent": {"choice": 20}}
+{"type": "step", "step": 16, "kind": "click", "from": "Puppetry", "to": "Bali", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 17, "kind": "click", "from": "Bali", "to": "Indonesia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 18, "kind": "click", "from": "Indonesia", "to": "Comoros", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 19, "kind": "click", "from": "Comoros", "to": "Greece", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 20, "kind": "click", "from": "Greece", "to": "Ecuador", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 21, "kind": "click", "from": "Ecuador", "to": "Encomienda", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 22, "kind": "click", "from": "Encomienda", "to": "Guam", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 23, "kind": "click", "from": "Guam", "to": "China", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 24, "kind": "click", "from": "China", "to": "Greece", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 25, "kind": "click", "from": "Greece", "to": "Bolivia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 26, "kind": "click", "from": "Bolivia", "to": "Colombia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 27, "kind": "click", "from": "Colombia", "to": "Distillation", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 28, "kind": "click", "from": "Distillation", "to": "Azeotrope", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 29, "kind": "click", "from": "Azeotrope", "to": "UNIFAC", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 46, "agent": {"choice": 40}}
+{"type": "step", "step": 30, "kind": "click", "from": "UNIFAC", "to": "COSMO-RS", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 11, "agent": {"choice": 10}}
+{"type": "result", "split": "easy", "game_id": 55, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 0, "progress_moves": 5, "wall_time": 0.0, "path": ["Cyclobacterium", "Wikispecies", "Wikidata", "Wikifunctions", "Wiki", "Microblogging", "BitTorrent", "LimeWire", "Megaupload", "LoveFilm", "Metro-Goldwyn-Mayer", "CinemaScope", "Metrocolor", "Metro-Goldwyn-Mayer", "Mascot", "Puppetry", "Bali", "Indonesia", "Comoros", "Greece", "Ecuador", "Encomienda", "Guam", "China", "Greece", "Bolivia", "Colombia", "Distillation", "Azeotrope", "UNIFAC", "COSMO-RS"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

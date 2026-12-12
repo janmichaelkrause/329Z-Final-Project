@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 32, "start": "Raghipur", "target": "Hilot", "shortest_path_len": 3, "shortest_path": ["Raghipur", "India", "Ayurveda", "Hilot"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Raghipur", "to": "Salon", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 11, "agent": {"choice": 5}}
+{"type": "step", "step": 2, "kind": "click", "from": "Salon", "to": "Salon", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 4, "agent": {"choice": 1}}
+{"type": "step", "step": 3, "kind": "click", "from": "Salon", "to": "Salon", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 4, "agent": {"choice": 1}}
+{"type": "step", "step": 4, "kind": "click", "from": "Salon", "to": "Salon.com", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 4, "agent": {"choice": 0}}
+{"type": "step", "step": 5, "kind": "click", "from": "Salon.com", "to": "NAACP", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 26, "agent": {"choice": 22}}
+{"type": "step", "step": 6, "kind": "click", "from": "NAACP", "to": "Redlining", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 7, "kind": "click", "from": "Redlining", "to": "Disability", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 8, "kind": "click", "from": "Disability", "to": "Aristotle", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 9, "kind": "click", "from": "Aristotle", "to": "Erasmus", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 10, "kind": "click", "from": "Erasmus", "to": "Transcendentalism", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 11, "kind": "click", "from": "Transcendentalism", "to": "Materialism", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 12, "kind": "click", "from": "Materialism", "to": "Coherentism", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 13, "kind": "click", "from": "Coherentism", "to": "Scientism", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 14, "kind": "click", "from": "Scientism", "to": "Neurophilosophy", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 15, "kind": "click", "from": "Neurophilosophy", "to": "Inductionism", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 16, "kind": "click", "from": "Inductionism", "to": "Underdetermination", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 40, "agent": {"choice": 30}}
+{"type": "step", "step": 17, "kind": "click", "from": "Underdetermination", "to": "Vitalism", "dist_before": 2.0, "dist_after": 1.0, "revisit": false, "n_links": 46, "agent": {"choice": 26}}
+{"type": "step", "step": 18, "kind": "click", "from": "Vitalism", "to": "Homeopathy", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 19, "kind": "click", "from": "Homeopathy", "to": "Acupuncture", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 20, "kind": "click", "from": "Acupuncture", "to": "Hydrotherapy", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 21, "kind": "click", "from": "Hydrotherapy", "to": "Ayurveda", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 22, "kind": "click", "from": "Ayurveda", "to": "Hypnotherapy", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 23, "kind": "click", "from": "Hypnotherapy", "to": "Kayakalpa", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 24, "kind": "click", "from": "Kayakalpa", "to": "Osteopathy", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 25, "kind": "click", "from": "Osteopathy", "to": "Ayurveda", "dist_before": 1.0, "dist_after": 1.0, "revisit": true, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 26, "kind": "click", "from": "Ayurveda", "to": "Rasashastra", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 27, "kind": "click", "from": "Rasashastra", "to": "Reiki", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 28, "kind": "click", "from": "Reiki", "to": "Antiscience", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 29, "kind": "click", "from": "Antiscience", "to": "Balneotherapy", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 30, "kind": "click", "from": "Balneotherapy", "to": "Acupuncture", "dist_before": 1.0, "dist_after": 1.0, "revisit": true, "n_links": 50, "agent": {"choice": 47}}
+{"type": "result", "split": "easy", "game_id": 32, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 4, "backtracks": 0, "max_visits": 3, "final_dist": 1.0, "best_dist": 1.0, "best_dist_step": 17, "progress_moves": 3, "wall_time": 0.0, "path": ["Raghipur", "Salon", "Salon", "Salon", "Salon.com", "NAACP", "Redlining", "Disability", "Aristotle", "Erasmus", "Transcendentalism", "Materialism", "Coherentism", "Scientism", "Neurophilosophy", "Inductionism", "Underdetermination", "Vitalism", "Homeopathy", "Acupuncture", "Hydrotherapy", "Ayurveda", "Hypnotherapy", "Kayakalpa", "Osteopathy", "Ayurveda", "Rasashastra", "Reiki", "Antiscience", "Balneotherapy", "Acupuncture"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

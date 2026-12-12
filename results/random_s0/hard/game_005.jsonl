@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 5, "start": "Diandongosaurus", "target": "Eugonobapta", "shortest_path_len": 7, "shortest_path": ["Diandongosaurus", "Prosantosaurus", "Crustacean", "Coenobita", "Ectropis", "Ennominae", "Ourapterygini", "Eugonobapta"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Diandongosaurus", "to": "Honghesaurus", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 2, "kind": "click", "from": "Honghesaurus", "to": "Paleogene", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 3, "kind": "click", "from": "Paleogene", "to": "Italy", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 4, "kind": "click", "from": "Italy", "to": "Augustus", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 5, "kind": "click", "from": "Augustus", "to": "Arcadius", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 6, "kind": "click", "from": "Arcadius", "to": "Diocletian", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 7, "kind": "click", "from": "Diocletian", "to": "Lactantius", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 8, "kind": "click", "from": "Lactantius", "to": "Maximian", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 9, "kind": "click", "from": "Maximian", "to": "Cleopatra", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 10, "kind": "click", "from": "Cleopatra", "to": "Fresco", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 11, "kind": "click", "from": "Fresco", "to": "Bodhisattva", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 12, "kind": "click", "from": "Bodhisattva", "to": "Samadhi", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 13, "kind": "click", "from": "Samadhi", "to": "Du\u1e25kha", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 14, "kind": "click", "from": "Du\u1e25kha", "to": "Bhavacakra", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 15, "kind": "click", "from": "Bhavacakra", "to": "Guanyin", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 16, "kind": "click", "from": "Guanyin", "to": "Dharma", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 17, "kind": "click", "from": "Dharma", "to": "Bodhidharma", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 18, "kind": "click", "from": "Bodhidharma", "to": "Du\u1e25kha", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 19, "kind": "click", "from": "Du\u1e25kha", "to": "Mahabharata", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 20, "kind": "click", "from": "Mahabharata", "to": "Odyssey", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 21, "kind": "click", "from": "Odyssey", "to": "Centaur", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 22, "kind": "click", "from": "Centaur", "to": "Erinyes", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 23, "kind": "click", "from": "Erinyes", "to": "Artemis", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 24, "kind": "click", "from": "Artemis", "to": "Prometheus", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 25, "kind": "click", "from": "Prometheus", "to": "Hypnos", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 26, "kind": "click", "from": "Hypnos", "to": "Prometheus", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 27, "kind": "click", "from": "Prometheus", "to": "Demeter", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 28, "kind": "click", "from": "Demeter", "to": "Aeacus", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 29, "kind": "click", "from": "Aeacus", "to": "Hermes", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 30, "kind": "click", "from": "Hermes", "to": "Amazons", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "result", "split": "hard", "game_id": 5, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 5.0, "best_dist": 5.0, "best_dist_step": 20, "progress_moves": 2, "wall_time": 0.01, "path": ["Diandongosaurus", "Honghesaurus", "Paleogene", "Italy", "Augustus", "Arcadius", "Diocletian", "Lactantius", "Maximian", "Cleopatra", "Fresco", "Bodhisattva", "Samadhi", "Du\u1e25kha", "Bhavacakra", "Guanyin", "Dharma", "Bodhidharma", "Du\u1e25kha", "Mahabharata", "Odyssey", "Centaur", "Erinyes", "Artemis", "Prometheus", "Hypnos", "Prometheus", "Demeter", "Aeacus", "Hermes", "Amazons"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

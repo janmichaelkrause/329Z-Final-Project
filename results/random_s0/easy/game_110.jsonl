@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 110, "start": "Sz\u00e1lka", "target": "Zone-H", "shortest_path_len": 4, "shortest_path": ["Sz\u00e1lka", "Hungary", "Vietnam", "Hacker", "Zone-H"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Sz\u00e1lka", "to": "Paks", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 2, "kind": "click", "from": "Paks", "to": "Finland", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 3, "kind": "click", "from": "Finland", "to": "Greenland", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 4, "kind": "click", "from": "Greenland", "to": "Lithuania", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 5, "kind": "click", "from": "Lithuania", "to": "Vietnam", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 6, "kind": "click", "from": "Vietnam", "to": "Capitalism", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 7, "kind": "click", "from": "Capitalism", "to": "Monarchy", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 8, "kind": "click", "from": "Monarchy", "to": "Constitution", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 9, "kind": "click", "from": "Constitution", "to": "Denmark", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 10, "kind": "click", "from": "Denmark", "to": "Badminton", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 11, "kind": "click", "from": "Badminton", "to": "Fencing", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 12, "kind": "click", "from": "Fencing", "to": "ESPN2", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 13, "kind": "click", "from": "ESPN2", "to": "TruTV", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 14, "kind": "click", "from": "TruTV", "to": "NESN", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 15, "kind": "click", "from": "NESN", "to": "NewSport", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 16, "kind": "click", "from": "NewSport", "to": "QVC", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 41, "agent": {"choice": 4}}
+{"type": "step", "step": 17, "kind": "click", "from": "QVC", "to": "PREIT", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 18, "kind": "click", "from": "PREIT", "to": "Virginia", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 9, "agent": {"choice": 4}}
+{"type": "step", "step": 19, "kind": "click", "from": "Virginia", "to": "OpenStreetMap", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 20, "kind": "click", "from": "OpenStreetMap", "to": "XML", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 21, "kind": "click", "from": "XML", "to": "BSON", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 22, "kind": "click", "from": "BSON", "to": "Cyphal", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 31, "agent": {"choice": 30}}
+{"type": "step", "step": 23, "kind": "click", "from": "Cyphal", "to": "FlatBuffers", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 22, "agent": {"choice": 21}}
+{"type": "step", "step": 24, "kind": "click", "from": "FlatBuffers", "to": "Cyphal", "dist_before": 2.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 25, "kind": "click", "from": "Cyphal", "to": "BSON", "dist_before": 3.0, "dist_after": 2.0, "revisit": true, "n_links": 22, "agent": {"choice": 15}}
+{"type": "step", "step": 26, "kind": "click", "from": "BSON", "to": "ASN.1", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 31, "agent": {"choice": 12}}
+{"type": "step", "step": 27, "kind": "click", "from": "ASN.1", "to": "MessagePack", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 45, "agent": {"choice": 37}}
+{"type": "step", "step": 28, "kind": "click", "from": "MessagePack", "to": "FlatBuffers", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 28, "agent": {"choice": 26}}
+{"type": "step", "step": 29, "kind": "click", "from": "FlatBuffers", "to": "Facebook", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 30, "kind": "click", "from": "Facebook", "to": "BitTorrent", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "result", "split": "easy", "game_id": 110, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 3, "backtracks": 0, "max_visits": 2, "final_dist": 2.0, "best_dist": 2.0, "best_dist_step": 5, "progress_moves": 10, "wall_time": 0.0, "path": ["Sz\u00e1lka", "Paks", "Finland", "Greenland", "Lithuania", "Vietnam", "Capitalism", "Monarchy", "Constitution", "Denmark", "Badminton", "Fencing", "ESPN2", "TruTV", "NESN", "NewSport", "QVC", "PREIT", "Virginia", "OpenStreetMap", "XML", "BSON", "Cyphal", "FlatBuffers", "Cyphal", "BSON", "ASN.1", "MessagePack", "FlatBuffers", "Facebook", "BitTorrent"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

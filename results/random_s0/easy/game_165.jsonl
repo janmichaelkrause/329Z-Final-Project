@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 165, "start": "Tapentadol", "target": "Semnoz", "shortest_path_len": 4, "shortest_path": ["Tapentadol", "Mianserin", "Lyon", "Annecy", "Semnoz"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Tapentadol", "to": "Morphine", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 2, "kind": "click", "from": "Morphine", "to": "Yeast", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 3, "kind": "click", "from": "Yeast", "to": "Liquor", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 4, "kind": "click", "from": "Liquor", "to": "Honey", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 5, "kind": "click", "from": "Honey", "to": "Monosaccharide", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 6, "kind": "click", "from": "Monosaccharide", "to": "Disaccharide", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 7, "kind": "click", "from": "Disaccharide", "to": "Glucosamine", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 8, "kind": "click", "from": "Glucosamine", "to": "Arthritis", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 9, "kind": "click", "from": "Arthritis", "to": "Ibuprofen", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 10, "kind": "click", "from": "Ibuprofen", "to": "Migraine", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 11, "kind": "click", "from": "Migraine", "to": "Sumatriptan", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 12, "kind": "click", "from": "Sumatriptan", "to": "Mefloquine", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 13, "kind": "click", "from": "Mefloquine", "to": "Alveolate", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 14, "kind": "click", "from": "Alveolate", "to": "Chitinozoan", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 15, "kind": "click", "from": "Chitinozoan", "to": "Pyrite", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 16, "kind": "click", "from": "Pyrite", "to": "Quartz", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 17, "kind": "click", "from": "Quartz", "to": "Earth", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 18, "kind": "click", "from": "Earth", "to": "Comet", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 19, "kind": "click", "from": "Comet", "to": "Protein", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 20, "kind": "click", "from": "Protein", "to": "Biochemistry", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 21, "kind": "click", "from": "Biochemistry", "to": "Glucose", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 22, "kind": "click", "from": "Glucose", "to": "Thyroid", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 23, "kind": "click", "from": "Thyroid", "to": "Redox", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 24, "kind": "click", "from": "Redox", "to": "Iron", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 25, "kind": "click", "from": "Iron", "to": "Samarium", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 26, "kind": "click", "from": "Samarium", "to": "Fermium", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 27, "kind": "click", "from": "Fermium", "to": "Iridium", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 28, "kind": "click", "from": "Iridium", "to": "Chlorine", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 29, "kind": "click", "from": "Chlorine", "to": "Cadmium", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 30, "kind": "click", "from": "Cadmium", "to": "Arsenic", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "result", "split": "easy", "game_id": 165, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 3, "progress_moves": 2, "wall_time": 0.0, "path": ["Tapentadol", "Morphine", "Yeast", "Liquor", "Honey", "Monosaccharide", "Disaccharide", "Glucosamine", "Arthritis", "Ibuprofen", "Migraine", "Sumatriptan", "Mefloquine", "Alveolate", "Chitinozoan", "Pyrite", "Quartz", "Earth", "Comet", "Protein", "Biochemistry", "Glucose", "Thyroid", "Redox", "Iron", "Samarium", "Fermium", "Iridium", "Chlorine", "Cadmium", "Arsenic"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

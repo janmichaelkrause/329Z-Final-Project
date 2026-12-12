@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 59, "start": "Khokhan", "target": "Bruhn", "shortest_path_len": 8, "shortest_path": ["Khokhan", "India", "BRICS", "Kazan", "Braunschweig", "Brunonids", "Brun", "Bruun", "Bruhn"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Khokhan", "to": "Pradhan", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 4, "agent": {"choice": 1}}
+{"type": "step", "step": 2, "kind": "click", "from": "Pradhan", "to": "Patan", "dist_before": 8.0, "dist_after": 9.0, "revisit": false, "n_links": 31, "agent": {"choice": 15}}
+{"type": "step", "step": 3, "kind": "click", "from": "Patan", "to": "Pattan", "dist_before": 9.0, "dist_after": 8.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 4, "kind": "click", "from": "Pattan", "to": "Wavoora", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 5, "kind": "click", "from": "Wavoora", "to": "Kakapora", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 6, "kind": "click", "from": "Kakapora", "to": "Trehgam", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 7, "kind": "click", "from": "Trehgam", "to": "Pahloo", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 8, "kind": "click", "from": "Pahloo", "to": "Yusmarg", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 9, "kind": "click", "from": "Yusmarg", "to": "Achabal", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 10, "kind": "click", "from": "Achabal", "to": "Kathua", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 11, "kind": "click", "from": "Kathua", "to": "Billawar", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 12, "kind": "click", "from": "Billawar", "to": "Wakura", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 13, "kind": "click", "from": "Wakura", "to": "Shopian", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 14, "kind": "click", "from": "Shopian", "to": "Kokernag", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 15, "kind": "click", "from": "Kokernag", "to": "Srinagar", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 16, "kind": "click", "from": "Srinagar", "to": "Ramban", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 17, "kind": "click", "from": "Ramban", "to": "Ramabanam", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 6, "agent": {"choice": 5}}
+{"type": "step", "step": 18, "kind": "click", "from": "Ramabanam", "to": "Rajitha", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 9, "agent": {"choice": 8}}
+{"type": "step", "step": 19, "kind": "click", "from": "Rajitha", "to": "Parugu", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 32, "agent": {"choice": 5}}
+{"type": "step", "step": 20, "kind": "click", "from": "Parugu", "to": "Rajahmundry", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 21, "agent": {"choice": 6}}
+{"type": "step", "step": 21, "kind": "click", "from": "Rajahmundry", "to": "Floriculture", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 22, "kind": "click", "from": "Floriculture", "to": "Sharawadgi", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 23, "kind": "click", "from": "Sharawadgi", "to": "China", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 5, "agent": {"choice": 0}}
+{"type": "step", "step": 24, "kind": "click", "from": "China", "to": "Guizhou", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 25, "kind": "click", "from": "Guizhou", "to": "Metallurgy", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 26, "kind": "click", "from": "Metallurgy", "to": "Lead", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 27, "kind": "click", "from": "Lead", "to": "Hassium", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 28, "kind": "click", "from": "Hassium", "to": "Polonium", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 29, "kind": "click", "from": "Polonium", "to": "Mendelevium", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 30, "kind": "click", "from": "Mendelevium", "to": "Tungsten", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "result", "split": "hard", "game_id": 59, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 7.0, "best_dist": 6.0, "best_dist_step": 27, "progress_moves": 7, "wall_time": 0.0, "path": ["Khokhan", "Pradhan", "Patan", "Pattan", "Wavoora", "Kakapora", "Trehgam", "Pahloo", "Yusmarg", "Achabal", "Kathua", "Billawar", "Wakura", "Shopian", "Kokernag", "Srinagar", "Ramban", "Ramabanam", "Rajitha", "Parugu", "Rajahmundry", "Floriculture", "Sharawadgi", "China", "Guizhou", "Metallurgy", "Lead", "Hassium", "Polonium", "Mendelevium", "Tungsten"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

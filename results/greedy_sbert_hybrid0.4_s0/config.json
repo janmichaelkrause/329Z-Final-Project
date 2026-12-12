@@ -1,0 +1,11 @@
+{
+  "agent": "greedy",
+  "embedder": "sbert-all-MiniLM-L6-v2",
+  "loop_avoidance": true,
+  "policy": "hybrid",
+  "tau": 0.4,
+  "max_steps": 30,
+  "max_choices": 50,
+  "seed": 0,
+  "games": "all"
+}

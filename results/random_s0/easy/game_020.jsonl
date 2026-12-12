@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 20, "start": "Anticipation", "target": "Tokuitsu", "shortest_path_len": 3, "shortest_path": ["Anticipation", "Fatalism", "Dharmakirti", "Tokuitsu"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Anticipation", "to": "Faith", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 2, "kind": "click", "from": "Faith", "to": "H\u014dnen", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 3, "kind": "click", "from": "H\u014dnen", "to": "\u015a\u016bnyat\u0101", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 4, "kind": "click", "from": "\u015a\u016bnyat\u0101", "to": "Shantideva", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 5, "kind": "click", "from": "Shantideva", "to": "Bodhidharma", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 6, "kind": "click", "from": "Bodhidharma", "to": "Nagarjuna", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 7, "kind": "click", "from": "Nagarjuna", "to": "Chandrakirti", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 8, "kind": "click", "from": "Chandrakirti", "to": "Budai", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 9, "kind": "click", "from": "Budai", "to": "Ati\u015ba", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 10, "kind": "click", "from": "Ati\u015ba", "to": "Sarnath", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 11, "kind": "click", "from": "Sarnath", "to": "Ashoka", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 12, "kind": "click", "from": "Ashoka", "to": "Samadhi", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 13, "kind": "click", "from": "Samadhi", "to": "Sa\u1e43s\u0101ra", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 14, "kind": "click", "from": "Sa\u1e43s\u0101ra", "to": "Yoga", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 15, "kind": "click", "from": "Yoga", "to": "Tantra", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 16, "kind": "click", "from": "Tantra", "to": "Chakra", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 17, "kind": "click", "from": "Chakra", "to": "Sanskrit", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 18, "kind": "click", "from": "Sanskrit", "to": "Ashoka", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 19, "kind": "click", "from": "Ashoka", "to": "Nichiren", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 20, "kind": "click", "from": "Nichiren", "to": "Lumbini", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 21, "kind": "click", "from": "Lumbini", "to": "Kum\u0101raj\u012bva", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 22, "kind": "click", "from": "Kum\u0101raj\u012bva", "to": "Sangha", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 23, "kind": "click", "from": "Sangha", "to": "Sarnath", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 24, "kind": "click", "from": "Sarnath", "to": "Kanishka", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 25, "kind": "click", "from": "Kanishka", "to": "Asanga", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 26, "kind": "click", "from": "Asanga", "to": "\u0100nanda", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 27, "kind": "click", "from": "\u0100nanda", "to": "Dign\u0101ga", "dist_before": 2.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 28, "kind": "click", "from": "Dign\u0101ga", "to": "Vajrayana", "dist_before": 1.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 29, "kind": "click", "from": "Vajrayana", "to": "Nirvana", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 30, "kind": "click", "from": "Nirvana", "to": "Ashoka", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 38}}
+{"type": "result", "split": "easy", "game_id": 20, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 3, "backtracks": 0, "max_visits": 3, "final_dist": 2.0, "best_dist": 1.0, "best_dist_step": 27, "progress_moves": 2, "wall_time": 0.0, "path": ["Anticipation", "Faith", "H\u014dnen", "\u015a\u016bnyat\u0101", "Shantideva", "Bodhidharma", "Nagarjuna", "Chandrakirti", "Budai", "Ati\u015ba", "Sarnath", "Ashoka", "Samadhi", "Sa\u1e43s\u0101ra", "Yoga", "Tantra", "Chakra", "Sanskrit", "Ashoka", "Nichiren", "Lumbini", "Kum\u0101raj\u012bva", "Sangha", "Sarnath", "Kanishka", "Asanga", "\u0100nanda", "Dign\u0101ga", "Vajrayana", "Nirvana", "Ashoka"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

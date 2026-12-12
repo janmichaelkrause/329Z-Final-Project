@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 91, "start": "Oviya", "target": "Hysteria", "shortest_path_len": 3, "shortest_path": ["Oviya", "Silambarasan", "Vallavan", "Hysteria"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Oviya", "to": "Namitha", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 21, "agent": {"choice": 7}}
+{"type": "step", "step": 2, "kind": "click", "from": "Namitha", "to": "Gujarat", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 17, "agent": {"choice": 4}}
+{"type": "step", "step": 3, "kind": "click", "from": "Gujarat", "to": "Bihar", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 4, "kind": "click", "from": "Bihar", "to": "OpenStreetMap", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 5, "kind": "click", "from": "OpenStreetMap", "to": "Mapillary", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 6, "kind": "click", "from": "Mapillary", "to": "Panoramax", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 48, "agent": {"choice": 47}}
+{"type": "step", "step": 7, "kind": "click", "from": "Panoramax", "to": "OpenStreetMap", "dist_before": 4.0, "dist_after": 3.0, "revisit": true, "n_links": 8, "agent": {"choice": 3}}
+{"type": "step", "step": 8, "kind": "click", "from": "OpenStreetMap", "to": "Car", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 9, "kind": "click", "from": "Car", "to": "Mannheim", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 10, "kind": "click", "from": "Mannheim", "to": "Mosbach", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 11, "kind": "click", "from": "Mosbach", "to": "Adelsheim", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 12, "kind": "click", "from": "Adelsheim", "to": "Neckar-Odenwald-Kreis", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 13, "kind": "click", "from": "Neckar-Odenwald-Kreis", "to": "Adelsheim", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 14, "kind": "click", "from": "Adelsheim", "to": "H\u00f6pfingen", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 15, "kind": "click", "from": "H\u00f6pfingen", "to": "Neckarzimmern", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 34, "agent": {"choice": 29}}
+{"type": "step", "step": 16, "kind": "click", "from": "Neckarzimmern", "to": "Mudau", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 35, "agent": {"choice": 12}}
+{"type": "step", "step": 17, "kind": "click", "from": "Mudau", "to": "Mainz", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 43, "agent": {"choice": 3}}
+{"type": "step", "step": 18, "kind": "click", "from": "Mainz", "to": "Isis", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 19, "kind": "click", "from": "Isis", "to": "Aati", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 20, "kind": "click", "from": "Aati", "to": "Djedi", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 21, "kind": "click", "from": "Djedi", "to": "Sanctuary", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 22, "kind": "click", "from": "Sanctuary", "to": "Hospitality", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 36, "agent": {"choice": 24}}
+{"type": "step", "step": 23, "kind": "click", "from": "Hospitality", "to": "Self-cultivation", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 24, "kind": "click", "from": "Self-cultivation", "to": "Compassion", "dist_before": 2.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 25, "kind": "click", "from": "Compassion", "to": "Yudhishthira", "dist_before": 1.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 26, "kind": "click", "from": "Yudhishthira", "to": "Bihu", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 27, "kind": "click", "from": "Bihu", "to": "Bwisagu", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 28, "kind": "click", "from": "Bwisagu", "to": "Fowl", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 42, "agent": {"choice": 6}}
+{"type": "step", "step": 29, "kind": "click", "from": "Fowl", "to": "Evolution", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 47, "agent": {"choice": 8}}
+{"type": "step", "step": 30, "kind": "click", "from": "Evolution", "to": "Cyanobacteria", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "result", "split": "easy", "game_id": 91, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 1.0, "best_dist_step": 24, "progress_moves": 5, "wall_time": 0.0, "path": ["Oviya", "Namitha", "Gujarat", "Bihar", "OpenStreetMap", "Mapillary", "Panoramax", "OpenStreetMap", "Car", "Mannheim", "Mosbach", "Adelsheim", "Neckar-Odenwald-Kreis", "Adelsheim", "H\u00f6pfingen", "Neckarzimmern", "Mudau", "Mainz", "Isis", "Aati", "Djedi", "Sanctuary", "Hospitality", "Self-cultivation", "Compassion", "Yudhishthira", "Bihu", "Bwisagu", "Fowl", "Evolution", "Cyanobacteria"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

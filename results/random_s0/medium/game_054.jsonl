@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 54, "start": "Canc\u00fan", "target": "KOKO-LP", "shortest_path_len": 6, "shortest_path": ["Canc\u00fan", "Mexico", "Manila", "HowStuffWorks", "KUBT", "KJMD", "KOKO-LP"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Canc\u00fan", "to": "Xelha", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 40, "agent": {"choice": 32}}
+{"type": "step", "step": 2, "kind": "click", "from": "Xelha", "to": "Coba", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 3, "kind": "click", "from": "Coba", "to": "Guatemala", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 4, "kind": "click", "from": "Guatemala", "to": "Spain", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 5, "kind": "click", "from": "Spain", "to": "Algeria", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 6, "kind": "click", "from": "Algeria", "to": "Lesotho", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 7, "kind": "click", "from": "Lesotho", "to": "Mozambique", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 8, "kind": "click", "from": "Mozambique", "to": "Algeria", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 9, "kind": "click", "from": "Algeria", "to": "Carthage", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 10, "kind": "click", "from": "Carthage", "to": "Tertullian", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 11, "kind": "click", "from": "Tertullian", "to": "Trinity", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 12, "kind": "click", "from": "Trinity", "to": "Samaritanism", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 13, "kind": "click", "from": "Samaritanism", "to": "Objectivism", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 14, "kind": "click", "from": "Objectivism", "to": "Modernism", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 15, "kind": "click", "from": "Modernism", "to": "Mumbai", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 16, "kind": "click", "from": "Mumbai", "to": "Maharashtra", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 17, "kind": "click", "from": "Maharashtra", "to": "Mumbai", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 18, "kind": "click", "from": "Mumbai", "to": "Karachi", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 19, "kind": "click", "from": "Karachi", "to": "1986", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 20, "kind": "click", "from": "1986", "to": "Chad", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 21, "kind": "click", "from": "Chad", "to": "Azerbaijan", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 22, "kind": "click", "from": "Azerbaijan", "to": "Croatia", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 23, "kind": "click", "from": "Croatia", "to": "Cameroon", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 24, "kind": "click", "from": "Cameroon", "to": "Embroidery", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 25, "kind": "click", "from": "Embroidery", "to": "Pottery", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 26, "kind": "click", "from": "Pottery", "to": "Nigeria", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 27, "kind": "click", "from": "Nigeria", "to": "Indonesia", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 28, "kind": "click", "from": "Indonesia", "to": "Guinea", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 29, "kind": "click", "from": "Guinea", "to": "Bulgaria", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 30, "kind": "click", "from": "Bulgaria", "to": "Albania", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "result", "split": "medium", "game_id": 54, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 5.0, "best_dist": 5.0, "best_dist_step": 3, "progress_moves": 1, "wall_time": 0.0, "path": ["Canc\u00fan", "Xelha", "Coba", "Guatemala", "Spain", "Algeria", "Lesotho", "Mozambique", "Algeria", "Carthage", "Tertullian", "Trinity", "Samaritanism", "Objectivism", "Modernism", "Mumbai", "Maharashtra", "Mumbai", "Karachi", "1986", "Chad", "Azerbaijan", "Croatia", "Cameroon", "Embroidery", "Pottery", "Nigeria", "Indonesia", "Guinea", "Bulgaria", "Albania"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

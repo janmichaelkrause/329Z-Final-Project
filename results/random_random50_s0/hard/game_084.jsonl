@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 84, "start": "MECR", "target": "Pontodytes", "shortest_path_len": 8, "shortest_path": ["MECR", "Wikidata", "Linguistics", "Prehistory", "Pyrenees", "Anophthalmus", "Trechinae", "Trechini", "Pontodytes"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "MECR", "to": "GeneCards", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 14, "agent": {"choice": 11}}
+{"type": "step", "step": 2, "kind": "click", "from": "GeneCards", "to": "Protein", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 30, "agent": {"choice": 10}}
+{"type": "step", "step": 3, "kind": "click", "from": "Protein", "to": "Insulin", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 4, "kind": "click", "from": "Insulin", "to": "PDX1", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 5, "kind": "click", "from": "PDX1", "to": "HOXB2", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 6, "kind": "click", "from": "HOXB2", "to": "ZNF7", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 7, "kind": "click", "from": "ZNF7", "to": "DAX1", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 8, "kind": "click", "from": "DAX1", "to": "NOBOX", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 9, "kind": "click", "from": "NOBOX", "to": "RFX2", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 10, "kind": "click", "from": "RFX2", "to": "ZNF384", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 11, "kind": "click", "from": "ZNF384", "to": "TBR1", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 12, "kind": "click", "from": "TBR1", "to": "JUNB", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 13, "kind": "click", "from": "JUNB", "to": "KDM5A", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 14, "kind": "click", "from": "KDM5A", "to": "TBX21", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 15, "kind": "click", "from": "TBX21", "to": "Protein", "dist_before": 8.0, "dist_after": 7.0, "revisit": true, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 16, "kind": "click", "from": "Protein", "to": "Adenine", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 17, "kind": "click", "from": "Adenine", "to": "Tocopherol", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 18, "kind": "click", "from": "Tocopherol", "to": "Ergocalciferol", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 19, "kind": "click", "from": "Ergocalciferol", "to": "Tocotrienol", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 20, "kind": "click", "from": "Tocotrienol", "to": "Riboflavin", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 21, "kind": "click", "from": "Riboflavin", "to": "Metabolism", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 22, "kind": "click", "from": "Metabolism", "to": "Diphyllobothriasis", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 23, "kind": "click", "from": "Diphyllobothriasis", "to": "Aflatoxin", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 24, "kind": "click", "from": "Aflatoxin", "to": "Cryptosporidiosis", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 25, "kind": "click", "from": "Cryptosporidiosis", "to": "Infection", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 26, "kind": "click", "from": "Infection", "to": "Covaxin", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 27, "kind": "click", "from": "Covaxin", "to": "INCOVACC", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 28, "kind": "click", "from": "INCOVACC", "to": "TousAntiCovid", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 29, "kind": "click", "from": "TousAntiCovid", "to": "IOS", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 5, "agent": {"choice": 4}}
+{"type": "step", "step": 30, "kind": "click", "from": "IOS", "to": "InformationWeek", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "result", "split": "hard", "game_id": 84, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 7.0, "best_dist": 6.0, "best_dist_step": 22, "progress_moves": 6, "wall_time": 0.0, "path": ["MECR", "GeneCards", "Protein", "Insulin", "PDX1", "HOXB2", "ZNF7", "DAX1", "NOBOX", "RFX2", "ZNF384", "TBR1", "JUNB", "KDM5A", "TBX21", "Protein", "Adenine", "Tocopherol", "Ergocalciferol", "Tocotrienol", "Riboflavin", "Metabolism", "Diphyllobothriasis", "Aflatoxin", "Cryptosporidiosis", "Infection", "Covaxin", "INCOVACC", "TousAntiCovid", "IOS", "InformationWeek"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

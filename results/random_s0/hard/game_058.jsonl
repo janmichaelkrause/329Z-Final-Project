@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 58, "start": "Verdaguer", "target": "Farhh", "shortest_path_len": 8, "shortest_path": ["Verdaguer", "Surname", "Ernle", "Denchworth", "Lambourn", "Nashwan", "Pyledriver", "Addeybb", "Farhh"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Verdaguer", "to": "Surname", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 1, "agent": {"choice": 0}}
+{"type": "step", "step": 2, "kind": "click", "from": "Surname", "to": "Signature", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 3, "kind": "click", "from": "Signature", "to": "Family", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 4, "kind": "click", "from": "Family", "to": "Portugal", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 5, "kind": "click", "from": "Portugal", "to": "Japan", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 6, "kind": "click", "from": "Japan", "to": "Indonesia", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 7, "kind": "click", "from": "Indonesia", "to": "Animism", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 8, "kind": "click", "from": "Animism", "to": "Folklore", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 9, "kind": "click", "from": "Folklore", "to": "Theology", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 10, "kind": "click", "from": "Theology", "to": "Creationism", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 11, "kind": "click", "from": "Creationism", "to": "Belarus", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 12, "kind": "click", "from": "Belarus", "to": "Pakistan", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 13, "kind": "click", "from": "Pakistan", "to": "Gilgit-Baltistan", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 14, "kind": "click", "from": "Gilgit-Baltistan", "to": "Judaism", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 15, "kind": "click", "from": "Judaism", "to": "Druze", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 16, "kind": "click", "from": "Druze", "to": "Anabaptism", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 17, "kind": "click", "from": "Anabaptism", "to": "Arminianism", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 18, "kind": "click", "from": "Arminianism", "to": "Transubstantiation", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 19, "kind": "click", "from": "Transubstantiation", "to": "Vulgate", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 20, "kind": "click", "from": "Vulgate", "to": "Carmelites", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 21, "kind": "click", "from": "Carmelites", "to": "Malta", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 22, "kind": "click", "from": "Malta", "to": "Wales", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 23, "kind": "click", "from": "Wales", "to": "Snowdon", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 24, "kind": "click", "from": "Snowdon", "to": "Carrauntoohil", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 25, "kind": "click", "from": "Carrauntoohil", "to": "Ireland", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 26, "kind": "click", "from": "Ireland", "to": "Celts", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 27, "kind": "click", "from": "Celts", "to": "Aristotle", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 28, "kind": "click", "from": "Aristotle", "to": "Citizenship", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 29, "kind": "click", "from": "Citizenship", "to": "Finland", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 30, "kind": "click", "from": "Finland", "to": "Demonym", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "result", "split": "hard", "game_id": 58, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 6.0, "best_dist": 6.0, "best_dist_step": 12, "progress_moves": 5, "wall_time": 0.0, "path": ["Verdaguer", "Surname", "Signature", "Family", "Portugal", "Japan", "Indonesia", "Animism", "Folklore", "Theology", "Creationism", "Belarus", "Pakistan", "Gilgit-Baltistan", "Judaism", "Druze", "Anabaptism", "Arminianism", "Transubstantiation", "Vulgate", "Carmelites", "Malta", "Wales", "Snowdon", "Carrauntoohil", "Ireland", "Celts", "Aristotle", "Citizenship", "Finland", "Demonym"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

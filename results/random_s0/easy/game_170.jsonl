@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 170, "start": "Tirofiban", "target": "Kyakhulay", "shortest_path_len": 4, "shortest_path": ["Tirofiban", "Warfarin", "Brussels", "Makhachkala", "Kyakhulay"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Tirofiban", "to": "Prostacyclin", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 2, "kind": "click", "from": "Prostacyclin", "to": "Coagulation", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 3, "kind": "click", "from": "Coagulation", "to": "Adsorption", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 4, "kind": "click", "from": "Adsorption", "to": "Sorption", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 24, "agent": {"choice": 19}}
+{"type": "step", "step": 5, "kind": "click", "from": "Sorption", "to": "Physics", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 9, "agent": {"choice": 2}}
+{"type": "step", "step": 6, "kind": "click", "from": "Physics", "to": "Energy", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 7, "kind": "click", "from": "Energy", "to": "Thorium", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 8, "kind": "click", "from": "Thorium", "to": "Norway", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 9, "kind": "click", "from": "Norway", "to": "Demonym", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 10, "kind": "click", "from": "Demonym", "to": "Amsterdam", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 11, "kind": "click", "from": "Amsterdam", "to": "Seville", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 12, "kind": "click", "from": "Seville", "to": "Geneva", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 13, "kind": "click", "from": "Geneva", "to": "Hamburg", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 14, "kind": "click", "from": "Hamburg", "to": "Monaco", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 15, "kind": "click", "from": "Monaco", "to": "Yerevan", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 16, "kind": "click", "from": "Yerevan", "to": "Amsterdam", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 17, "kind": "click", "from": "Amsterdam", "to": "Edinburgh", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 18, "kind": "click", "from": "Edinburgh", "to": "Oslo", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 19, "kind": "click", "from": "Oslo", "to": "Salzburg", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 20, "kind": "click", "from": "Salzburg", "to": "Bucharest", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 21, "kind": "click", "from": "Bucharest", "to": "Ajaccio", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 22, "kind": "click", "from": "Ajaccio", "to": "Sarajevo", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 23, "kind": "click", "from": "Sarajevo", "to": "Cardiff", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 24, "kind": "click", "from": "Cardiff", "to": "Magdeburg", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 25, "kind": "click", "from": "Magdeburg", "to": "Lausanne", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 26, "kind": "click", "from": "Lausanne", "to": "Munich", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 27, "kind": "click", "from": "Munich", "to": "Magdeburg", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 28, "kind": "click", "from": "Magdeburg", "to": "Cardiff", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 29, "kind": "click", "from": "Cardiff", "to": "Budapest", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 30, "kind": "click", "from": "Budapest", "to": "Bucharest", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 9}}
+{"type": "result", "split": "easy", "game_id": 170, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 4, "backtracks": 0, "max_visits": 2, "final_dist": 2.0, "best_dist": 2.0, "best_dist_step": 9, "progress_moves": 2, "wall_time": 0.0, "path": ["Tirofiban", "Prostacyclin", "Coagulation", "Adsorption", "Sorption", "Physics", "Energy", "Thorium", "Norway", "Demonym", "Amsterdam", "Seville", "Geneva", "Hamburg", "Monaco", "Yerevan", "Amsterdam", "Edinburgh", "Oslo", "Salzburg", "Bucharest", "Ajaccio", "Sarajevo", "Cardiff", "Magdeburg", "Lausanne", "Munich", "Magdeburg", "Cardiff", "Budapest", "Bucharest"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

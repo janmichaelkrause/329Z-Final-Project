@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 191, "start": "Okauia", "target": "Talpidae", "shortest_path_len": 4, "shortest_path": ["Okauia", "P\u0101keh\u0101", "Pig", "Hedgehog", "Talpidae"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Okauia", "to": "Walton", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 20, "agent": {"choice": 1}}
+{"type": "step", "step": 2, "kind": "click", "from": "Walton", "to": "Walton-on-the-Naze", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 5, "agent": {"choice": 1}}
+{"type": "step", "step": 3, "kind": "click", "from": "Walton-on-the-Naze", "to": "Pier", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 4, "kind": "click", "from": "Pier", "to": "Progreso", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 28, "agent": {"choice": 23}}
+{"type": "step", "step": 5, "kind": "click", "from": "Progreso", "to": "Ido", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 6, "agent": {"choice": 1}}
+{"type": "step", "step": 6, "kind": "click", "from": "Ido", "to": "Antwerp", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 7, "kind": "click", "from": "Antwerp", "to": "Hamburg", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 8, "kind": "click", "from": "Hamburg", "to": "Belfast", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 9, "kind": "click", "from": "Belfast", "to": "Edinburgh", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 10, "kind": "click", "from": "Edinburgh", "to": "Cholera", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 11, "kind": "click", "from": "Cholera", "to": "Tuberculosis", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 12, "kind": "click", "from": "Tuberculosis", "to": "Lung", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 13, "kind": "click", "from": "Lung", "to": "Scrotum", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 14, "kind": "click", "from": "Scrotum", "to": "Paraphilia", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 15, "kind": "click", "from": "Paraphilia", "to": "Foreplay", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 16, "kind": "click", "from": "Foreplay", "to": "Hypersexuality", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 17, "kind": "click", "from": "Hypersexuality", "to": "Thelema", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 18, "kind": "click", "from": "Thelema", "to": "Incest", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 19, "kind": "click", "from": "Incest", "to": "Freyja", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 20, "kind": "click", "from": "Freyja", "to": "Yggdrasil", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 21, "kind": "click", "from": "Yggdrasil", "to": "J\u00f6tunheimr", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 22, "kind": "click", "from": "J\u00f6tunheimr", "to": "Brokkr", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 23, "kind": "click", "from": "Brokkr", "to": "Sk\u00edrnir", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 24, "kind": "click", "from": "Sk\u00edrnir", "to": "Sleipnir", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 25, "kind": "click", "from": "Sleipnir", "to": "Norway", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 26, "kind": "click", "from": "Norway", "to": "Germany", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 27, "kind": "click", "from": "Germany", "to": "Luxembourg", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 28, "kind": "click", "from": "Luxembourg", "to": "Finland", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 29, "kind": "click", "from": "Finland", "to": "Cyprus", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 30, "kind": "click", "from": "Cyprus", "to": "Belgium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "result", "split": "easy", "game_id": 191, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 13, "progress_moves": 2, "wall_time": 0.0, "path": ["Okauia", "Walton", "Walton-on-the-Naze", "Pier", "Progreso", "Ido", "Antwerp", "Hamburg", "Belfast", "Edinburgh", "Cholera", "Tuberculosis", "Lung", "Scrotum", "Paraphilia", "Foreplay", "Hypersexuality", "Thelema", "Incest", "Freyja", "Yggdrasil", "J\u00f6tunheimr", "Brokkr", "Sk\u00edrnir", "Sleipnir", "Norway", "Germany", "Luxembourg", "Finland", "Cyprus", "Belgium"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

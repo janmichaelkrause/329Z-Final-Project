@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 110, "start": "Sz\u00e1lka", "target": "Zone-H", "shortest_path_len": 4, "shortest_path": ["Sz\u00e1lka", "Hungary", "Vietnam", "Hacker", "Zone-H"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Sz\u00e1lka", "to": "Fels\u0151n\u00e1na", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 2, "kind": "click", "from": "Fels\u0151n\u00e1na", "to": "Kistorm\u00e1s", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 3, "kind": "click", "from": "Kistorm\u00e1s", "to": "Murga", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 4, "kind": "click", "from": "Murga", "to": "Tecnocumbia", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 5, "kind": "click", "from": "Tecnocumbia", "to": "Mariachi", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 9, "agent": {"choice": 4}}
+{"type": "step", "step": 6, "kind": "click", "from": "Mariachi", "to": "XEB-AM", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 7, "kind": "click", "from": "XEB-AM", "to": "XEARZ-AM", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 8, "kind": "click", "from": "XEARZ-AM", "to": "XHINFO-FM", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 9, "kind": "click", "from": "XHINFO-FM", "to": "XEX-AM", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 10, "kind": "click", "from": "XEX-AM", "to": "WWKB", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 11, "kind": "click", "from": "WWKB", "to": "Audacy", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 12, "kind": "click", "from": "Audacy", "to": "WKBU", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 13, "kind": "click", "from": "WKBU", "to": "KHMX", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 14, "kind": "click", "from": "KHMX", "to": "Playlist", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 15, "kind": "click", "from": "Playlist", "to": "DoubleTwist", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 16, "kind": "click", "from": "DoubleTwist", "to": "Wi-Fi", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 10, "agent": {"choice": 4}}
+{"type": "step", "step": 17, "kind": "click", "from": "Wi-Fi", "to": "IBook", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 18, "kind": "click", "from": "IBook", "to": "IPod", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 32, "agent": {"choice": 10}}
+{"type": "step", "step": 19, "kind": "click", "from": "IPod", "to": "YouTube", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 20, "kind": "click", "from": "YouTube", "to": "Chechnya", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 21, "kind": "click", "from": "Chechnya", "to": "Adygea", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 22, "kind": "click", "from": "Adygea", "to": "Guaye", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 23, "kind": "click", "from": "Guaye", "to": "Kabardians", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 26, "agent": {"choice": 4}}
+{"type": "step", "step": 24, "kind": "click", "from": "Kabardians", "to": "Chancellor", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 25, "kind": "click", "from": "Chancellor", "to": "Monarchy", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 26, "kind": "click", "from": "Monarchy", "to": "Emancipation", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 27, "kind": "click", "from": "Emancipation", "to": "Shanghaiing", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 28, "kind": "click", "from": "Shanghaiing", "to": "Coolie", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 29, "kind": "click", "from": "Coolie", "to": "Farang", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 30, "kind": "click", "from": "Farang", "to": "Shqiptar", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "result", "split": "easy", "game_id": 110, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 11, "progress_moves": 3, "wall_time": 0.0, "path": ["Sz\u00e1lka", "Fels\u0151n\u00e1na", "Kistorm\u00e1s", "Murga", "Tecnocumbia", "Mariachi", "XEB-AM", "XEARZ-AM", "XHINFO-FM", "XEX-AM", "WWKB", "Audacy", "WKBU", "KHMX", "Playlist", "DoubleTwist", "Wi-Fi", "IBook", "IPod", "YouTube", "Chechnya", "Adygea", "Guaye", "Kabardians", "Chancellor", "Monarchy", "Emancipation", "Shanghaiing", "Coolie", "Farang", "Shqiptar"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 12, "start": "Shankar\u2013Ganesh", "target": "Friability", "shortest_path_len": 3, "shortest_path": ["Shankar\u2013Ganesh", "Chennai", "Sandstone", "Friability"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Shankar\u2013Ganesh", "to": "Adhisayappiravigal", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 39, "agent": {"choice": 17}}
+{"type": "step", "step": 2, "kind": "click", "from": "Adhisayappiravigal", "to": "Rajyalakshmi", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 10, "agent": {"choice": 7}}
+{"type": "step", "step": 3, "kind": "click", "from": "Rajyalakshmi", "to": "Baakiyalakshmi", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 30, "agent": {"choice": 25}}
+{"type": "step", "step": 4, "kind": "click", "from": "Baakiyalakshmi", "to": "YouTube", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 9, "agent": {"choice": 1}}
+{"type": "step", "step": 5, "kind": "click", "from": "YouTube", "to": "Metro-Goldwyn-Mayer", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 6, "kind": "click", "from": "Metro-Goldwyn-Mayer", "to": "CinemaScope", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 7, "kind": "click", "from": "CinemaScope", "to": "Technirama", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 28, "agent": {"choice": 20}}
+{"type": "step", "step": 8, "kind": "click", "from": "Technirama", "to": "Pillarbox", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 11, "agent": {"choice": 8}}
+{"type": "step", "step": 9, "kind": "click", "from": "Pillarbox", "to": "Cinemiracle", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 15, "agent": {"choice": 13}}
+{"type": "step", "step": 10, "kind": "click", "from": "Cinemiracle", "to": "Kinopanorama", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 11, "agent": {"choice": 10}}
+{"type": "step", "step": 11, "kind": "click", "from": "Kinopanorama", "to": "Techniscope", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 19, "agent": {"choice": 11}}
+{"type": "step", "step": 12, "kind": "click", "from": "Techniscope", "to": "Widescreen", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 14, "agent": {"choice": 1}}
+{"type": "step", "step": 13, "kind": "click", "from": "Widescreen", "to": "Hollywood", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 33, "agent": {"choice": 9}}
+{"type": "step", "step": 14, "kind": "click", "from": "Hollywood", "to": "Holly", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 6, "agent": {"choice": 2}}
+{"type": "step", "step": 15, "kind": "click", "from": "Holly", "to": "Malvales", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 16, "kind": "click", "from": "Malvales", "to": "Magnoliales", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 17, "kind": "click", "from": "Magnoliales", "to": "Shrub", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 18, "kind": "click", "from": "Shrub", "to": "Vine", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 19, "kind": "click", "from": "Vine", "to": "Cultivar", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 20, "kind": "click", "from": "Cultivar", "to": "Shrub", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 21, "kind": "click", "from": "Shrub", "to": "Pollen", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 22, "kind": "click", "from": "Pollen", "to": "Algae", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 23, "kind": "click", "from": "Algae", "to": "Agar", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 24, "kind": "click", "from": "Agar", "to": "Agarose", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 25, "kind": "click", "from": "Agarose", "to": "GelRed", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 30, "agent": {"choice": 29}}
+{"type": "step", "step": 26, "kind": "click", "from": "GelRed", "to": "DNA", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 10, "agent": {"choice": 0}}
+{"type": "step", "step": 27, "kind": "click", "from": "DNA", "to": "Histone", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 28, "kind": "click", "from": "Histone", "to": "Serotonin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 29, "kind": "click", "from": "Serotonin", "to": "Pain", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 30, "kind": "click", "from": "Pain", "to": "Neurotoxin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "result", "split": "easy", "game_id": 12, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 0, "progress_moves": 3, "wall_time": 0.0, "path": ["Shankar\u2013Ganesh", "Adhisayappiravigal", "Rajyalakshmi", "Baakiyalakshmi", "YouTube", "Metro-Goldwyn-Mayer", "CinemaScope", "Technirama", "Pillarbox", "Cinemiracle", "Kinopanorama", "Techniscope", "Widescreen", "Hollywood", "Holly", "Malvales", "Magnoliales", "Shrub", "Vine", "Cultivar", "Shrub", "Pollen", "Algae", "Agar", "Agarose", "GelRed", "DNA", "Histone", "Serotonin", "Pain", "Neurotoxin"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 66, "start": "Kyundyade", "target": "Monacanthomyia", "shortest_path_len": 6, "shortest_path": ["Kyundyade", "Village", "Sheep", "Hippoboscidae", "Stratiomyidae", "Pachygastrinae", "Monacanthomyia"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Kyundyade", "to": "Russia", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 25, "agent": {"choice": 0}}
+{"type": "step", "step": 2, "kind": "click", "from": "Russia", "to": "Millet", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 3, "kind": "click", "from": "Millet", "to": "Nigeria", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 4, "kind": "click", "from": "Nigeria", "to": "Mali", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 5, "kind": "click", "from": "Mali", "to": "Mauritius", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 6, "kind": "click", "from": "Mauritius", "to": "Cameroon", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 7, "kind": "click", "from": "Cameroon", "to": "Mali", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 8, "kind": "click", "from": "Mali", "to": "Desertification", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 9, "kind": "click", "from": "Desertification", "to": "Apocalypse", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 10, "kind": "click", "from": "Apocalypse", "to": "Hypercane", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 11, "kind": "click", "from": "Hypercane", "to": "Frashokereti", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 12, "kind": "click", "from": "Frashokereti", "to": "Naglfar", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 13, "kind": "click", "from": "Naglfar", "to": "Fulla", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 14, "kind": "click", "from": "Fulla", "to": "Edda", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 15, "kind": "click", "from": "Edda", "to": "V\u00f6r", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 16, "kind": "click", "from": "V\u00f6r", "to": "Freyja", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 17, "kind": "click", "from": "Freyja", "to": "Bragi", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 18, "kind": "click", "from": "Bragi", "to": "Vanir", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 19, "kind": "click", "from": "Vanir", "to": "Vaf\u00fer\u00fa\u00f0nir", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 20, "kind": "click", "from": "Vaf\u00fer\u00fa\u00f0nir", "to": "H\u00f6\u00f0r", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 21, "kind": "click", "from": "H\u00f6\u00f0r", "to": "Eitri", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 22, "kind": "click", "from": "Eitri", "to": "Freyja", "dist_before": 4.0, "dist_after": 5.0, "revisit": true, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 23, "kind": "click", "from": "Freyja", "to": "Asgard", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 24, "kind": "click", "from": "Asgard", "to": "Kenning", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 25, "kind": "click", "from": "Kenning", "to": "Carrion", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 26, "kind": "click", "from": "Carrion", "to": "Cadaverine", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 27, "agent": {"choice": 7}}
+{"type": "step", "step": 27, "kind": "click", "from": "Cadaverine", "to": "Alanine", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 28, "kind": "click", "from": "Alanine", "to": "Xylene", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 29, "kind": "click", "from": "Xylene", "to": "Gasoline", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 30, "kind": "click", "from": "Gasoline", "to": "Biodiesel", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "result", "split": "medium", "game_id": 66, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 5.0, "best_dist": 4.0, "best_dist_step": 2, "progress_moves": 5, "wall_time": 0.0, "path": ["Kyundyade", "Russia", "Millet", "Nigeria", "Mali", "Mauritius", "Cameroon", "Mali", "Desertification", "Apocalypse", "Hypercane", "Frashokereti", "Naglfar", "Fulla", "Edda", "V\u00f6r", "Freyja", "Bragi", "Vanir", "Vaf\u00fer\u00fa\u00f0nir", "H\u00f6\u00f0r", "Eitri", "Freyja", "Asgard", "Kenning", "Carrion", "Cadaverine", "Alanine", "Xylene", "Gasoline", "Biodiesel"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

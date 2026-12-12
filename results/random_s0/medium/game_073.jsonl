@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 73, "start": "Zilaya", "target": "BTRON", "shortest_path_len": 6, "shortest_path": ["Zilaya", "Lebanon", "Laissez-faire", "Cyberpunk", "Tron", "ElecTRONica", "BTRON"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Zilaya", "to": "Marj", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 19, "agent": {"choice": 5}}
+{"type": "step", "step": 2, "kind": "click", "from": "Marj", "to": "Ajdabiya", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 19, "agent": {"choice": 14}}
+{"type": "step", "step": 3, "kind": "click", "from": "Ajdabiya", "to": "Shawashina", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 27, "agent": {"choice": 19}}
+{"type": "step", "step": 4, "kind": "click", "from": "Shawashina", "to": "Cyrenaica", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 12, "agent": {"choice": 2}}
+{"type": "step", "step": 5, "kind": "click", "from": "Cyrenaica", "to": "Miocene", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 6, "kind": "click", "from": "Miocene", "to": "Whale", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 7, "kind": "click", "from": "Whale", "to": "Baiji", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 8, "kind": "click", "from": "Baiji", "to": "Chordate", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 9, "kind": "click", "from": "Chordate", "to": "Gastrotrich", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 10, "kind": "click", "from": "Gastrotrich", "to": "Flatworm", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 11, "kind": "click", "from": "Flatworm", "to": "Symbion", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 12, "kind": "click", "from": "Symbion", "to": "Choanoflagellate", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 13, "kind": "click", "from": "Choanoflagellate", "to": "Jellyfish", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 14, "kind": "click", "from": "Jellyfish", "to": "Ganglion", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 15, "kind": "click", "from": "Ganglion", "to": "Latin", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 28, "agent": {"choice": 2}}
+{"type": "step", "step": 16, "kind": "click", "from": "Latin", "to": "Epigraphy", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 17, "kind": "click", "from": "Epigraphy", "to": "Reconquista", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 18, "kind": "click", "from": "Reconquista", "to": "Palaeography", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 19, "kind": "click", "from": "Palaeography", "to": "Catharism", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 20, "kind": "click", "from": "Catharism", "to": "Troubadour", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 21, "kind": "click", "from": "Troubadour", "to": "Parma", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 22, "kind": "click", "from": "Parma", "to": "Romania", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 23, "kind": "click", "from": "Romania", "to": "London", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 24, "kind": "click", "from": "London", "to": "Addlestone", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 25, "kind": "click", "from": "Addlestone", "to": "Walton-on-Thames", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 26, "kind": "click", "from": "Walton-on-Thames", "to": "Guildford", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 27, "kind": "click", "from": "Guildford", "to": "Guild", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 28, "kind": "click", "from": "Guild", "to": "Cologne", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 29, "kind": "click", "from": "Cologne", "to": "Portugal", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 30, "kind": "click", "from": "Portugal", "to": "Germany", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "result", "split": "medium", "game_id": 73, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 5.0, "best_dist": 4.0, "best_dist_step": 24, "progress_moves": 3, "wall_time": 0.0, "path": ["Zilaya", "Marj", "Ajdabiya", "Shawashina", "Cyrenaica", "Miocene", "Whale", "Baiji", "Chordate", "Gastrotrich", "Flatworm", "Symbion", "Choanoflagellate", "Jellyfish", "Ganglion", "Latin", "Epigraphy", "Reconquista", "Palaeography", "Catharism", "Troubadour", "Parma", "Romania", "London", "Addlestone", "Walton-on-Thames", "Guildford", "Guild", "Cologne", "Portugal", "Germany"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

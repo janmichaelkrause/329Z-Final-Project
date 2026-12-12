@@ -4,6 +4,8 @@
   python scripts/play.py --agent greedy --split medium --game 12
   python scripts/play.py --agent tool --model openai/gpt-6-luna --tools all,plan --split hard --game 5 --show-tools
   python scripts/play.py --agent human --split hard --game 5          # play it yourself
+  python scripts/play.py --agent guide --model openai/gpt-6-luna --queries 1 --choice-rule random --split hard --game 19
+  python scripts/play.py --agent landmark --search dive --queries 1 --choice-rule random --split hard --game 19   # no LLM
 """
 
 import argparse
@@ -31,17 +33,23 @@ def main():
     p.add_argument("--split", default="hard")
     p.add_argument("--game", type=int, default=0)
     p.add_argument("--max-steps", type=int, default=30)
+    p.add_argument("--queries", type=int, help="landmark and guide agents: backward lookups per move (default 6)")
+    p.add_argument("--search", choices=["bfs", "dive"], help="order of the backward search (guide: dive; landmark: bfs)")
+    p.add_argument("--choice-rule", choices=["closest", "random", "all"], default="closest",
+                   help="which links a page shows: the benchmark's 50 closest (default), a random 50, or all")
     p.add_argument("--show-tools", action="store_true", help="also print each tool call and the model's text")
     args = p.parse_args()
     load_dotenv(ROOT / ".env")
 
     agent = build_agent(args.agent, model=args.model, provider=args.provider, tools=args.tools,
-                        embedder=args.embedder, reasoning_effort=args.reasoning_effort, player=args.player)
+                        embedder=args.embedder, reasoning_effort=args.reasoning_effort, player=args.player,
+                        queries=args.queries, search=args.search)
     graph = load_graph()
     who = args.agent + (f"-{args.player}" if args.player else "")
     out = ROOT / "results" / "play" / f"{who}_{args.split}_{args.game:03d}.jsonl"
     human = args.agent == "human"
-    r = run_game(agent, graph, args.split, args.game, out, max_steps=args.max_steps, verbose=not human)
+    r = run_game(agent, graph, args.split, args.game, out, max_steps=args.max_steps, verbose=not human,
+                 choice_rule=args.choice_rule)
     if args.show_tools:
         for line in out.read_text().splitlines():
             rec = json.loads(line)

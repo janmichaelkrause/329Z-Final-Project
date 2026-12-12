@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 72, "start": "Sammaste", "target": "Neolimonia", "shortest_path_len": 6, "shortest_path": ["Sammaste", "Estonia", "Sun", "Helios", "Limoniidae", "Limoniinae", "Neolimonia"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Sammaste", "to": "Toosi", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 2, "kind": "click", "from": "Toosi", "to": "Abja-Vanam\u00f5isa", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 3, "kind": "click", "from": "Abja-Vanam\u00f5isa", "to": "M\u00f5\u00f5naste", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 4, "kind": "click", "from": "M\u00f5\u00f5naste", "to": "Village", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 5, "kind": "click", "from": "Village", "to": "Srinagar", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 6, "kind": "click", "from": "Srinagar", "to": "Akbar", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 7, "kind": "click", "from": "Akbar", "to": "Artillery", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 8, "kind": "click", "from": "Artillery", "to": "Grapeshot", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 9, "kind": "click", "from": "Grapeshot", "to": "Projectile", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 15, "agent": {"choice": 8}}
+{"type": "step", "step": 10, "kind": "click", "from": "Projectile", "to": "Paintball", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 11, "kind": "click", "from": "Paintball", "to": "Limassol", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 12, "kind": "click", "from": "Limassol", "to": "Monkey", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 13, "kind": "click", "from": "Monkey", "to": "Proconsulidae", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 14, "kind": "click", "from": "Proconsulidae", "to": "Carboniferous", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 34, "agent": {"choice": 2}}
+{"type": "step", "step": 15, "kind": "click", "from": "Carboniferous", "to": "Eurypterid", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 16, "kind": "click", "from": "Eurypterid", "to": "Avalonia", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 17, "kind": "click", "from": "Avalonia", "to": "Volgo\u2013Uralia", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 18, "kind": "click", "from": "Volgo\u2013Uralia", "to": "Avalonia", "dist_before": 6.0, "dist_after": 5.0, "revisit": true, "n_links": 15, "agent": {"choice": 8}}
+{"type": "step", "step": 19, "kind": "click", "from": "Avalonia", "to": "Arctica", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 20, "kind": "click", "from": "Arctica", "to": "Baltica", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 21, "kind": "click", "from": "Baltica", "to": "Continent", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 22, "kind": "click", "from": "Continent", "to": "Chilenia", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 23, "kind": "click", "from": "Chilenia", "to": "Pampia", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 18, "agent": {"choice": 15}}
+{"type": "step", "step": 24, "kind": "click", "from": "Pampia", "to": "Meropis", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 25, "kind": "click", "from": "Meropis", "to": "Odyssey", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 26, "kind": "click", "from": "Odyssey", "to": "Iolaus", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 27, "kind": "click", "from": "Iolaus", "to": "Leipephilene", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 23, "agent": {"choice": 17}}
+{"type": "step", "step": 28, "kind": "click", "from": "Leipephilene", "to": "Hippotes", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 3, "agent": {"choice": 1}}
+{"type": "step", "step": 29, "kind": "click", "from": "Hippotes", "to": "Caria", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 20, "agent": {"choice": 9}}
+{"type": "step", "step": 30, "kind": "click", "from": "Caria", "to": "Ceramus", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "result", "split": "medium", "game_id": 72, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 5.0, "best_dist": 4.0, "best_dist_step": 25, "progress_moves": 5, "wall_time": 0.0, "path": ["Sammaste", "Toosi", "Abja-Vanam\u00f5isa", "M\u00f5\u00f5naste", "Village", "Srinagar", "Akbar", "Artillery", "Grapeshot", "Projectile", "Paintball", "Limassol", "Monkey", "Proconsulidae", "Carboniferous", "Eurypterid", "Avalonia", "Volgo\u2013Uralia", "Avalonia", "Arctica", "Baltica", "Continent", "Chilenia", "Pampia", "Meropis", "Odyssey", "Iolaus", "Leipephilene", "Hippotes", "Caria", "Ceramus"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

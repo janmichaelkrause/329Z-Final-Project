@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 88, "start": "Killemtine", "target": "Renyer", "shortest_path_len": 8, "shortest_path": ["Killemtine", "Vakunayka", "Russia", "Polotsk", "Rogvolod", "Rognvald", "Ragnar", "Reinier", "Renyer"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Killemtine", "to": "Chona", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 6, "agent": {"choice": 3}}
+{"type": "step", "step": 2, "kind": "click", "from": "Chona", "to": "Russia", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 5, "agent": {"choice": 0}}
+{"type": "step", "step": 3, "kind": "click", "from": "Russia", "to": "Democracy", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 4, "kind": "click", "from": "Democracy", "to": "AUSCANNZUKUS", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 5, "kind": "click", "from": "AUSCANNZUKUS", "to": "Abbreviation", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 24, "agent": {"choice": 0}}
+{"type": "step", "step": 6, "kind": "click", "from": "Abbreviation", "to": "Acronym", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 7, "kind": "click", "from": "Acronym", "to": "Magelang", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 8, "kind": "click", "from": "Magelang", "to": "Diponegoro", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 29, "agent": {"choice": 15}}
+{"type": "step", "step": 9, "kind": "click", "from": "Diponegoro", "to": "Sutomo", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 41, "agent": {"choice": 19}}
+{"type": "step", "step": 10, "kind": "click", "from": "Sutomo", "to": "Soepomo", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 33, "agent": {"choice": 18}}
+{"type": "step", "step": 11, "kind": "click", "from": "Soepomo", "to": "Supeno", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 39, "agent": {"choice": 35}}
+{"type": "step", "step": 12, "kind": "click", "from": "Supeno", "to": "Soetomo", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 42, "agent": {"choice": 35}}
+{"type": "step", "step": 13, "kind": "click", "from": "Soetomo", "to": "Moestopo", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 26, "agent": {"choice": 15}}
+{"type": "step", "step": 14, "kind": "click", "from": "Moestopo", "to": "Kempeitai", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 34, "agent": {"choice": 7}}
+{"type": "step", "step": 15, "kind": "click", "from": "Kempeitai", "to": "Pistol", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 16, "kind": "click", "from": "Pistol", "to": "Musket", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 17, "kind": "click", "from": "Musket", "to": "Crossbow", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 49, "agent": {"choice": 1}}
+{"type": "step", "step": 18, "kind": "click", "from": "Crossbow", "to": "Angkor", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 19, "kind": "click", "from": "Angkor", "to": "Paris", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 20, "kind": "click", "from": "Paris", "to": "Limeil-Br\u00e9vannes", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 21, "kind": "click", "from": "Limeil-Br\u00e9vannes", "to": "Nanterre", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 22, "kind": "click", "from": "Nanterre", "to": "Charente", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 23, "kind": "click", "from": "Charente", "to": "Corr\u00e8ze", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 24, "kind": "click", "from": "Corr\u00e8ze", "to": "Prefecture", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 25, "kind": "click", "from": "Prefecture", "to": "Protectorate", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 26, "kind": "click", "from": "Protectorate", "to": "L\u00e4n", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 27, "kind": "click", "from": "L\u00e4n", "to": "Syssel", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 28, "kind": "click", "from": "Syssel", "to": "Principality", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 29, "kind": "click", "from": "Principality", "to": "Subah", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 30, "kind": "click", "from": "Subah", "to": "Kabul", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 42, "agent": {"choice": 4}}
+{"type": "result", "split": "hard", "game_id": 88, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 7.0, "best_dist": 6.0, "best_dist_step": 2, "progress_moves": 7, "wall_time": 0.0, "path": ["Killemtine", "Chona", "Russia", "Democracy", "AUSCANNZUKUS", "Abbreviation", "Acronym", "Magelang", "Diponegoro", "Sutomo", "Soepomo", "Supeno", "Soetomo", "Moestopo", "Kempeitai", "Pistol", "Musket", "Crossbow", "Angkor", "Paris", "Limeil-Br\u00e9vannes", "Nanterre", "Charente", "Corr\u00e8ze", "Prefecture", "Protectorate", "L\u00e4n", "Syssel", "Principality", "Subah", "Kabul"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

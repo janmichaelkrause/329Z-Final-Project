@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 132, "start": "Remototrachyna", "target": "Stadsholmen", "shortest_path_len": 4, "shortest_path": ["Remototrachyna", "Wikidata", "Wikimania", "Stockholm", "Stadsholmen"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Remototrachyna", "to": "MycoBank", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 23, "agent": {"choice": 11}}
+{"type": "step", "step": 2, "kind": "click", "from": "MycoBank", "to": "Wikidata", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 4, "agent": {"choice": 3}}
+{"type": "step", "step": 3, "kind": "click", "from": "Wikidata", "to": "Wikiversity", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 30, "agent": {"choice": 20}}
+{"type": "step", "step": 4, "kind": "click", "from": "Wikiversity", "to": "WikiEducator", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 18, "agent": {"choice": 13}}
+{"type": "step", "step": 5, "kind": "click", "from": "WikiEducator", "to": "Dunedin", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 3, "agent": {"choice": 1}}
+{"type": "step", "step": 6, "kind": "click", "from": "Dunedin", "to": "Naseby", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 7, "kind": "click", "from": "Naseby", "to": "Spratton", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 8, "kind": "click", "from": "Spratton", "to": "Norton", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 9, "kind": "click", "from": "Norton", "to": "Naughton", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 5, "agent": {"choice": 1}}
+{"type": "step", "step": 10, "kind": "click", "from": "Naughton", "to": "Loughrea", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 9, "agent": {"choice": 4}}
+{"type": "step", "step": 11, "kind": "click", "from": "Loughrea", "to": "Ballymacward", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 12, "kind": "click", "from": "Ballymacward", "to": "Rosmuc", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 13, "kind": "click", "from": "Rosmuc", "to": "Ballybane", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 36, "agent": {"choice": 35}}
+{"type": "step", "step": 14, "kind": "click", "from": "Ballybane", "to": "Pub", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 14, "agent": {"choice": 0}}
+{"type": "step", "step": 15, "kind": "click", "from": "Pub", "to": "Bouncer", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 16, "kind": "click", "from": "Bouncer", "to": "Clergy", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 17, "kind": "click", "from": "Clergy", "to": "Kejaw\u00e8n", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 18, "kind": "click", "from": "Kejaw\u00e8n", "to": "Midewiwin", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 19, "kind": "click", "from": "Midewiwin", "to": "Family", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 29, "agent": {"choice": 21}}
+{"type": "step", "step": 20, "kind": "click", "from": "Family", "to": "Abuse", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 21, "kind": "click", "from": "Abuse", "to": "Destabilisation", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 22, "kind": "click", "from": "Destabilisation", "to": "Murder\u2013suicide", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 47, "agent": {"choice": 25}}
+{"type": "step", "step": 23, "kind": "click", "from": "Murder\u2013suicide", "to": "Sa\u1e43s\u0101ra", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 24, "kind": "click", "from": "Sa\u1e43s\u0101ra", "to": "Samkhya", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 25, "kind": "click", "from": "Samkhya", "to": "Yogachara", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 26, "kind": "click", "from": "Yogachara", "to": "Mara\u1e47asati", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 27, "kind": "click", "from": "Mara\u1e47asati", "to": "Pratyekabuddhay\u0101na", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 30, "agent": {"choice": 29}}
+{"type": "step", "step": 28, "kind": "click", "from": "Pratyekabuddhay\u0101na", "to": "Moksha", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 29, "kind": "click", "from": "Moksha", "to": "Avalon", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 30, "kind": "click", "from": "Avalon", "to": "Merlin", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "result", "split": "easy", "game_id": 132, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 2, "progress_moves": 7, "wall_time": 0.0, "path": ["Remototrachyna", "MycoBank", "Wikidata", "Wikiversity", "WikiEducator", "Dunedin", "Naseby", "Spratton", "Norton", "Naughton", "Loughrea", "Ballymacward", "Rosmuc", "Ballybane", "Pub", "Bouncer", "Clergy", "Kejaw\u00e8n", "Midewiwin", "Family", "Abuse", "Destabilisation", "Murder\u2013suicide", "Sa\u1e43s\u0101ra", "Samkhya", "Yogachara", "Mara\u1e47asati", "Pratyekabuddhay\u0101na", "Moksha", "Avalon", "Merlin"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

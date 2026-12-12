@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 178, "start": "Lobotes", "target": "Pidula", "shortest_path_len": 4, "shortest_path": ["Lobotes", "Animal", "Stromatolite", "K\u00fcbassaare", "Pidula"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Lobotes", "to": "FishBase", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 15, "agent": {"choice": 3}}
+{"type": "step", "step": 2, "kind": "click", "from": "FishBase", "to": "Ecopath", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 32, "agent": {"choice": 22}}
+{"type": "step", "step": 3, "kind": "click", "from": "Ecopath", "to": "Xerosere", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 4, "kind": "click", "from": "Xerosere", "to": "Biodiversity", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 5, "kind": "click", "from": "Biodiversity", "to": "Radiation", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 6, "kind": "click", "from": "Radiation", "to": "Sunlight", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 7, "kind": "click", "from": "Sunlight", "to": "Abiogenesis", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 8, "kind": "click", "from": "Abiogenesis", "to": "Belite", "dist_before": 3.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 9, "kind": "click", "from": "Belite", "to": "Oxide", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 18, "agent": {"choice": 0}}
+{"type": "step", "step": 10, "kind": "click", "from": "Oxide", "to": "Carbon", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 11, "kind": "click", "from": "Carbon", "to": "Neodymium", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 12, "kind": "click", "from": "Neodymium", "to": "Carbon", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 13, "kind": "click", "from": "Carbon", "to": "Kerogen", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 14, "kind": "click", "from": "Kerogen", "to": "Porphyrin", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 15, "kind": "click", "from": "Porphyrin", "to": "Rectangle", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 16, "kind": "click", "from": "Rectangle", "to": "Polygon", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 17, "kind": "click", "from": "Polygon", "to": "Decagon", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 18, "kind": "click", "from": "Decagon", "to": "Dodecahedron", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 19, "kind": "click", "from": "Dodecahedron", "to": "Tesseract", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 20, "kind": "click", "from": "Tesseract", "to": "Cuboid", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 21, "kind": "click", "from": "Cuboid", "to": "Antiprism", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 28, "agent": {"choice": 0}}
+{"type": "step", "step": 22, "kind": "click", "from": "Antiprism", "to": "Rhombicosidodecahedron", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 26, "agent": {"choice": 13}}
+{"type": "step", "step": 23, "kind": "click", "from": "Rhombicosidodecahedron", "to": "Dodecahedron", "dist_before": 5.0, "dist_after": 4.0, "revisit": true, "n_links": 28, "agent": {"choice": 4}}
+{"type": "step", "step": 24, "kind": "click", "from": "Dodecahedron", "to": "Tridecahedron", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 25, "kind": "click", "from": "Tridecahedron", "to": "Tetrahedron", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 36, "agent": {"choice": 8}}
+{"type": "step", "step": 26, "kind": "click", "from": "Tetrahedron", "to": "7-demicube", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 27, "kind": "click", "from": "7-demicube", "to": "10-simplex", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 42, "agent": {"choice": 35}}
+{"type": "step", "step": 28, "kind": "click", "from": "10-simplex", "to": "5-polytope", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 46, "agent": {"choice": 18}}
+{"type": "step", "step": 29, "kind": "click", "from": "5-polytope", "to": "24-cell", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 48, "agent": {"choice": 12}}
+{"type": "step", "step": 30, "kind": "click", "from": "24-cell", "to": "Icositetragon", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "result", "split": "easy", "game_id": 178, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 5.0, "best_dist": 3.0, "best_dist_step": 7, "progress_moves": 5, "wall_time": 0.0, "path": ["Lobotes", "FishBase", "Ecopath", "Xerosere", "Biodiversity", "Radiation", "Sunlight", "Abiogenesis", "Belite", "Oxide", "Carbon", "Neodymium", "Carbon", "Kerogen", "Porphyrin", "Rectangle", "Polygon", "Decagon", "Dodecahedron", "Tesseract", "Cuboid", "Antiprism", "Rhombicosidodecahedron", "Dodecahedron", "Tridecahedron", "Tetrahedron", "7-demicube", "10-simplex", "5-polytope", "24-cell", "Icositetragon"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

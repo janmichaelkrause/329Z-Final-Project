@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 185, "start": "Surkul", "target": "Komarevo", "shortest_path_len": 4, "shortest_path": ["Surkul", "Chur", "Sofia", "Provadia", "Komarevo"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Surkul", "to": "Balek", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 2, "kind": "click", "from": "Balek", "to": "Chenareh", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 3, "kind": "click", "from": "Chenareh", "to": "Shahsavar", "dist_before": 4.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 4, "kind": "click", "from": "Shahsavar", "to": "Tonekabon", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 5, "kind": "click", "from": "Tonekabon", "to": "Katra", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 6, "kind": "click", "from": "Katra", "to": "Katradevi", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 5, "agent": {"choice": 3}}
+{"type": "step", "step": 7, "kind": "click", "from": "Katradevi", "to": "India", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 8, "kind": "click", "from": "India", "to": "Merriam-Webster", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 9, "kind": "click", "from": "Merriam-Webster", "to": "Biography", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 14, "agent": {"choice": 8}}
+{"type": "step", "step": 10, "kind": "click", "from": "Biography", "to": "Pope", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 45, "agent": {"choice": 19}}
+{"type": "step", "step": 11, "kind": "click", "from": "Pope", "to": "Eliakim", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 12, "kind": "click", "from": "Eliakim", "to": "Yemen", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 10, "agent": {"choice": 4}}
+{"type": "step", "step": 13, "kind": "click", "from": "Yemen", "to": "Byzantium", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 14, "kind": "click", "from": "Byzantium", "to": "Zemmeana", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 15, "kind": "click", "from": "Zemmeana", "to": "Kypra", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 16, "kind": "click", "from": "Kypra", "to": "Peltae", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 17, "kind": "click", "from": "Peltae", "to": "Tarpodizo", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 18, "kind": "click", "from": "Tarpodizo", "to": "Ploketta", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 19, "kind": "click", "from": "Ploketta", "to": "Aphrodisias", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 20, "kind": "click", "from": "Aphrodisias", "to": "Carmylessus", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 21, "kind": "click", "from": "Carmylessus", "to": "Aureliane", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 22, "kind": "click", "from": "Aureliane", "to": "Clannuda", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 23, "kind": "click", "from": "Clannuda", "to": "Koraia", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 24, "kind": "click", "from": "Koraia", "to": "Tateikome", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 25, "kind": "click", "from": "Tateikome", "to": "Lampsacus", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 26, "kind": "click", "from": "Lampsacus", "to": "Purushanda", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 27, "kind": "click", "from": "Purushanda", "to": "Semystra", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 28, "kind": "click", "from": "Semystra", "to": "Eluza", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 29, "kind": "click", "from": "Eluza", "to": "Potamonion", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 30, "kind": "click", "from": "Potamonion", "to": "Apsoda", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "result", "split": "easy", "game_id": 185, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 4.0, "best_dist": 4.0, "best_dist_step": 0, "progress_moves": 3, "wall_time": 0.01, "path": ["Surkul", "Balek", "Chenareh", "Shahsavar", "Tonekabon", "Katra", "Katradevi", "India", "Merriam-Webster", "Biography", "Pope", "Eliakim", "Yemen", "Byzantium", "Zemmeana", "Kypra", "Peltae", "Tarpodizo", "Ploketta", "Aphrodisias", "Carmylessus", "Aureliane", "Clannuda", "Koraia", "Tateikome", "Lampsacus", "Purushanda", "Semystra", "Eluza", "Potamonion", "Apsoda"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

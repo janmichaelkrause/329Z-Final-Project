@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 118, "start": "Kliucharky", "target": "Ligabueino", "shortest_path_len": 4, "shortest_path": ["Kliucharky", "Yiddish", "Berlin", "Tyrannosaurus", "Ligabueino"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Kliucharky", "to": "Khust", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 21, "agent": {"choice": 11}}
+{"type": "step", "step": 2, "kind": "click", "from": "Khust", "to": "Sokyrnytsia", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 49, "agent": {"choice": 47}}
+{"type": "step", "step": 3, "kind": "click", "from": "Sokyrnytsia", "to": "Keretsky", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 11, "agent": {"choice": 10}}
+{"type": "step", "step": 4, "kind": "click", "from": "Keretsky", "to": "Hromada", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 1, "agent": {"choice": 0}}
+{"type": "step", "step": 5, "kind": "click", "from": "Hromada", "to": "\u017dupanija", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 6, "kind": "click", "from": "\u017dupanija", "to": "Srez", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 34, "agent": {"choice": 32}}
+{"type": "step", "step": 7, "kind": "click", "from": "Srez", "to": "Jurydyka", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 34, "agent": {"choice": 20}}
+{"type": "step", "step": 8, "kind": "click", "from": "Jurydyka", "to": "Kraj", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 41, "agent": {"choice": 20}}
+{"type": "step", "step": 9, "kind": "click", "from": "Kraj", "to": "Voivodeship", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 40, "agent": {"choice": 4}}
+{"type": "step", "step": 10, "kind": "click", "from": "Voivodeship", "to": "Localit\u00e0", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 11, "kind": "click", "from": "Localit\u00e0", "to": "Principality", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 12, "kind": "click", "from": "Principality", "to": "Territory", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 13, "kind": "click", "from": "Territory", "to": "Emirate", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 14, "kind": "click", "from": "Emirate", "to": "Interregnum", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 15, "kind": "click", "from": "Interregnum", "to": "Margaret", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 16, "kind": "click", "from": "Margaret", "to": "Margareta", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 22, "agent": {"choice": 13}}
+{"type": "step", "step": 17, "kind": "click", "from": "Margareta", "to": "Margaretatop", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 4, "agent": {"choice": 3}}
+{"type": "step", "step": 18, "kind": "click", "from": "Margaretatop", "to": "Revaltoppe", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 8, "agent": {"choice": 6}}
+{"type": "step", "step": 19, "kind": "click", "from": "Revaltoppe", "to": "Greenland", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 15, "agent": {"choice": 0}}
+{"type": "step", "step": 20, "kind": "click", "from": "Greenland", "to": "Polyphony", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 21, "kind": "click", "from": "Polyphony", "to": "Qeleshe", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 42, "agent": {"choice": 28}}
+{"type": "step", "step": 22, "kind": "click", "from": "Qeleshe", "to": "Xhamadan", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 23, "kind": "click", "from": "Xhamadan", "to": "Vyshyvanka", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 24, "kind": "click", "from": "Vyshyvanka", "to": "Chapan", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 25, "kind": "click", "from": "Chapan", "to": "Papakha", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 26, "kind": "click", "from": "Papakha", "to": "Mantilla", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 27, "kind": "click", "from": "Mantilla", "to": "Casquette", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 28, "kind": "click", "from": "Casquette", "to": "Lappet", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 29, "kind": "click", "from": "Lappet", "to": "Nemes", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 17, "agent": {"choice": 15}}
+{"type": "step", "step": 30, "kind": "click", "from": "Nemes", "to": "Qebui", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "result", "split": "easy", "game_id": 118, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 13, "progress_moves": 6, "wall_time": 0.0, "path": ["Kliucharky", "Khust", "Sokyrnytsia", "Keretsky", "Hromada", "\u017dupanija", "Srez", "Jurydyka", "Kraj", "Voivodeship", "Localit\u00e0", "Principality", "Territory", "Emirate", "Interregnum", "Margaret", "Margareta", "Margaretatop", "Revaltoppe", "Greenland", "Polyphony", "Qeleshe", "Xhamadan", "Vyshyvanka", "Chapan", "Papakha", "Mantilla", "Casquette", "Lappet", "Nemes", "Qebui"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

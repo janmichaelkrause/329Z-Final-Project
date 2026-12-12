@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 12, "start": "Caenocara", "target": "Janes", "shortest_path_len": 7, "shortest_path": ["Caenocara", "INaturalist", "Crowdsourcing", "Digitization", "Jayna", "Jayne", "Jaynes", "Janes"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Caenocara", "to": "Wikispecies", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 14, "agent": {"choice": 3}}
+{"type": "step", "step": 2, "kind": "click", "from": "Wikispecies", "to": "Wikibooks", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 16, "agent": {"choice": 5}}
+{"type": "step", "step": 3, "kind": "click", "from": "Wikibooks", "to": "Kitabu", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 4, "kind": "click", "from": "Kitabu", "to": "HelpNDoc", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 39, "agent": {"choice": 20}}
+{"type": "step", "step": 5, "kind": "click", "from": "HelpNDoc", "to": "EPUB", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 7, "agent": {"choice": 6}}
+{"type": "step", "step": 6, "kind": "click", "from": "EPUB", "to": "LZX", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 7, "kind": "click", "from": "LZX", "to": "NTFS", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 45, "agent": {"choice": 10}}
+{"type": "step", "step": 8, "kind": "click", "from": "NTFS", "to": "JFFS2", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 9, "kind": "click", "from": "JFFS2", "to": "GPFS", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 10, "kind": "click", "from": "GPFS", "to": "F2FS", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 11, "kind": "click", "from": "F2FS", "to": "Lnfs", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 12, "kind": "click", "from": "Lnfs", "to": "Debugfs", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 13, "kind": "click", "from": "Debugfs", "to": "Xenomai", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 14, "kind": "click", "from": "Xenomai", "to": "Systemd", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 15, "kind": "click", "from": "Systemd", "to": "Ksplice", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 16, "kind": "click", "from": "Ksplice", "to": "Kexec", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 17, "kind": "click", "from": "Kexec", "to": "Linux.com", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 18, "kind": "click", "from": "Linux.com", "to": "Revenue", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 12, "agent": {"choice": 1}}
+{"type": "step", "step": 19, "kind": "click", "from": "Revenue", "to": "Departmentalization", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 25, "agent": {"choice": 15}}
+{"type": "step", "step": 20, "kind": "click", "from": "Departmentalization", "to": "Expert", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 21, "kind": "click", "from": "Expert", "to": "Authority", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 36, "agent": {"choice": 14}}
+{"type": "step", "step": 22, "kind": "click", "from": "Authority", "to": "Rajasthan", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 23, "kind": "click", "from": "Rajasthan", "to": "Kumbhkot", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 24, "kind": "click", "from": "Kumbhkot", "to": "Modak", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 12, "agent": {"choice": 11}}
+{"type": "step", "step": 25, "kind": "click", "from": "Modak", "to": "Ayurveda", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 26, "kind": "click", "from": "Ayurveda", "to": "Aromatherapy", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 27, "kind": "click", "from": "Aromatherapy", "to": "Chromotherapy", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 28, "kind": "click", "from": "Chromotherapy", "to": "ThetaHealing", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 29, "kind": "click", "from": "ThetaHealing", "to": "Chlorella", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 30, "kind": "click", "from": "Chlorella", "to": "Biochemist", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 34, "agent": {"choice": 13}}
+{"type": "result", "split": "hard", "game_id": 12, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 7.0, "best_dist": 7.0, "best_dist_step": 0, "progress_moves": 3, "wall_time": 0.0, "path": ["Caenocara", "Wikispecies", "Wikibooks", "Kitabu", "HelpNDoc", "EPUB", "LZX", "NTFS", "JFFS2", "GPFS", "F2FS", "Lnfs", "Debugfs", "Xenomai", "Systemd", "Ksplice", "Kexec", "Linux.com", "Revenue", "Departmentalization", "Expert", "Authority", "Rajasthan", "Kumbhkot", "Modak", "Ayurveda", "Aromatherapy", "Chromotherapy", "ThetaHealing", "Chlorella", "Biochemist"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

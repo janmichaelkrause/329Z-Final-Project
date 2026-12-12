@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 21, "start": "Notocrypta", "target": "Kyzyl-Yelga", "shortest_path_len": 7, "shortest_path": ["Notocrypta", "Eukaryote", "Zinc", "Kalmykia", "Chuvashia", "Kalmykovo", "Tugayevo", "Kyzyl-Yelga"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Notocrypta", "to": "Wikispecies", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 10, "agent": {"choice": 2}}
+{"type": "step", "step": 2, "kind": "click", "from": "Wikispecies", "to": "Species", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 16, "agent": {"choice": 13}}
+{"type": "step", "step": 3, "kind": "click", "from": "Species", "to": "Permian", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 4, "kind": "click", "from": "Permian", "to": "Chordate", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 5, "kind": "click", "from": "Chordate", "to": "Iodine", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 6, "kind": "click", "from": "Iodine", "to": "Neon", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 7, "kind": "click", "from": "Neon", "to": "Chromium", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 8, "kind": "click", "from": "Chromium", "to": "Baltimore", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 9, "kind": "click", "from": "Baltimore", "to": "Dagger", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 10, "kind": "click", "from": "Dagger", "to": "Lusitanians", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 11, "kind": "click", "from": "Lusitanians", "to": "Carthage", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 12, "kind": "click", "from": "Carthage", "to": "Monarchy", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 13, "kind": "click", "from": "Monarchy", "to": "Tsar", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 14, "kind": "click", "from": "Tsar", "to": "Emperor", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 15, "kind": "click", "from": "Emperor", "to": "Russia", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 16, "kind": "click", "from": "Russia", "to": "Lithuania", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 17, "kind": "click", "from": "Lithuania", "to": "Island", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 18, "kind": "click", "from": "Island", "to": "Micronesia", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 19, "kind": "click", "from": "Micronesia", "to": "Earth", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 20, "kind": "click", "from": "Earth", "to": "Equinox", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 21, "kind": "click", "from": "Equinox", "to": "Season", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 22, "kind": "click", "from": "Season", "to": "Nicaragua", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 23, "kind": "click", "from": "Nicaragua", "to": "Hammer", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 24, "kind": "click", "from": "Hammer", "to": "Tool", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 25, "kind": "click", "from": "Tool", "to": "Aircraft", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 26, "kind": "click", "from": "Aircraft", "to": "Airfoil", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 27, "kind": "click", "from": "Airfoil", "to": "Wingspan", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 35, "agent": {"choice": 23}}
+{"type": "step", "step": 28, "kind": "click", "from": "Wingspan", "to": "Boeing", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 19, "agent": {"choice": 15}}
+{"type": "step", "step": 29, "kind": "click", "from": "Boeing", "to": "Texas", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 30, "kind": "click", "from": "Texas", "to": "Judaism", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "result", "split": "hard", "game_id": 21, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 5.0, "best_dist": 5.0, "best_dist_step": 6, "progress_moves": 6, "wall_time": 0.0, "path": ["Notocrypta", "Wikispecies", "Species", "Permian", "Chordate", "Iodine", "Neon", "Chromium", "Baltimore", "Dagger", "Lusitanians", "Carthage", "Monarchy", "Tsar", "Emperor", "Russia", "Lithuania", "Island", "Micronesia", "Earth", "Equinox", "Season", "Nicaragua", "Hammer", "Tool", "Aircraft", "Airfoil", "Wingspan", "Boeing", "Texas", "Judaism"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

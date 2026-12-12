@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 30, "start": "Rhizomys", "target": "Varchak", "shortest_path_len": 7, "shortest_path": ["Rhizomys", "Arvicanthini", "Iran", "Istakhr", "Hamashahr", "Margan", "Maraghan", "Varchak"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Rhizomys", "to": "Platacanthomyidae", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 2, "kind": "click", "from": "Platacanthomyidae", "to": "INaturalist", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 46, "agent": {"choice": 45}}
+{"type": "step", "step": 3, "kind": "click", "from": "INaturalist", "to": "Mantis", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 36, "agent": {"choice": 27}}
+{"type": "step", "step": 4, "kind": "click", "from": "Mantis", "to": "Devonian", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 5, "kind": "click", "from": "Devonian", "to": "Mongolia", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 6, "kind": "click", "from": "Mongolia", "to": "Ankara", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 7, "kind": "click", "from": "Ankara", "to": "Arcadius", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 8, "kind": "click", "from": "Arcadius", "to": "Decius", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 9, "kind": "click", "from": "Decius", "to": "Serbia", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 10, "kind": "click", "from": "Serbia", "to": "Arsenic", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 11, "kind": "click", "from": "Arsenic", "to": "Dysprosium", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 12, "kind": "click", "from": "Dysprosium", "to": "Arsenic", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 13, "kind": "click", "from": "Arsenic", "to": "Gallium", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 14, "kind": "click", "from": "Gallium", "to": "Electronegativity", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 15, "kind": "click", "from": "Electronegativity", "to": "Francium", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 16, "kind": "click", "from": "Francium", "to": "Californium", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 17, "kind": "click", "from": "Californium", "to": "Halogen", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 18, "kind": "click", "from": "Halogen", "to": "Density", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 19, "kind": "click", "from": "Density", "to": "Rhodium", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 20, "kind": "click", "from": "Rhodium", "to": "Barium", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 21, "kind": "click", "from": "Barium", "to": "Bohrium", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 22, "kind": "click", "from": "Bohrium", "to": "Fermium", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 23, "kind": "click", "from": "Fermium", "to": "Iodine", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 24, "kind": "click", "from": "Iodine", "to": "Fermium", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 25, "kind": "click", "from": "Fermium", "to": "Iodine", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 26, "kind": "click", "from": "Iodine", "to": "Antimony", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 27, "kind": "click", "from": "Antimony", "to": "Iodine", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 28, "kind": "click", "from": "Iodine", "to": "Diamagnetism", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 29, "kind": "click", "from": "Diamagnetism", "to": "Lead", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 45, "agent": {"choice": 6}}
+{"type": "step", "step": 30, "kind": "click", "from": "Lead", "to": "Aluminium", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "result", "split": "hard", "game_id": 30, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 4, "backtracks": 0, "max_visits": 3, "final_dist": 6.0, "best_dist": 6.0, "best_dist_step": 3, "progress_moves": 2, "wall_time": 0.0, "path": ["Rhizomys", "Platacanthomyidae", "INaturalist", "Mantis", "Devonian", "Mongolia", "Ankara", "Arcadius", "Decius", "Serbia", "Arsenic", "Dysprosium", "Arsenic", "Gallium", "Electronegativity", "Francium", "Californium", "Halogen", "Density", "Rhodium", "Barium", "Bohrium", "Fermium", "Iodine", "Fermium", "Iodine", "Antimony", "Iodine", "Diamagnetism", "Lead", "Aluminium"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

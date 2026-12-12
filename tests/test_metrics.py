@@ -70,7 +70,7 @@ def test_path_ratio_on_commonly_solved_games(tmp_path):
 
     _, pr = pairwise([tmp_path / "a", tmp_path / "b"])
     assert pr == [{"a": "random", "b": "greedy:None", "split": "hard", "n": 2, "both": 1, "only_a": 1,
-                   "only_b": 0, "neither": 0, "ratio_a": 1.0, "ratio_b": 2.0}]
+                   "only_b": 0, "neither": 0, "p_mcnemar": 1.0, "ratio_a": 1.0, "ratio_b": 2.0}]
 
 
 def test_duplicate_methods_get_run_names(tmp_path):
@@ -81,3 +81,11 @@ def test_duplicate_methods_get_run_names(tmp_path):
     assert [r["method"] for r in rows] == ["greedy:None [ours]", "greedy:None [my_greedy]"]
     _, pr = pairwise([tmp_path / "ours", tmp_path / "my_greedy"])
     assert pr[0]["a"] == "greedy:None [ours]" and pr[0]["only_a"] == 1
+
+
+def test_mcnemar_p():
+    from wikiagent.metrics import mcnemar_p
+
+    assert mcnemar_p(0, 0) == 1.0
+    assert abs(mcnemar_p(1, 4) - 0.375) < 1e-9  # the planning-vs-tools medium comparison in the midway report
+    assert mcnemar_p(0, 10) < 0.01

@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 148, "start": "Crolly", "target": "Guellal", "shortest_path_len": 4, "shortest_path": ["Crolly", "Pettigo", "Basilica", "Dj\u00e9mila", "Guellal"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Crolly", "to": "Frosses", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 2, "kind": "click", "from": "Frosses", "to": "Pettigo", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 3, "kind": "click", "from": "Pettigo", "to": "Ranafast", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 4, "kind": "click", "from": "Ranafast", "to": "Dunkineely", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 5, "kind": "click", "from": "Dunkineely", "to": "Bruckless", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 6, "kind": "click", "from": "Bruckless", "to": "Ballintra", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 7, "kind": "click", "from": "Ballintra", "to": "Manorcunningham", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 8, "kind": "click", "from": "Manorcunningham", "to": "Fanad", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 9, "kind": "click", "from": "Fanad", "to": "Tooban", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 10, "kind": "click", "from": "Tooban", "to": "Arranmore", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 11, "kind": "click", "from": "Arranmore", "to": "Youghal", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 12, "kind": "click", "from": "Youghal", "to": "Timoleague", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 13, "kind": "click", "from": "Timoleague", "to": "Buttevant", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 14, "kind": "click", "from": "Buttevant", "to": "Knocknagree", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 15, "kind": "click", "from": "Knocknagree", "to": "Kilbrittain", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 16, "kind": "click", "from": "Kilbrittain", "to": "Leap", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 17, "kind": "click", "from": "Leap", "to": "Leap", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 3, "agent": {"choice": 0}}
+{"type": "step", "step": 18, "kind": "click", "from": "Leap", "to": "Empuriabrava", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 3, "agent": {"choice": 1}}
+{"type": "step", "step": 19, "kind": "click", "from": "Empuriabrava", "to": "Catalonia", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 8, "agent": {"choice": 1}}
+{"type": "step", "step": 20, "kind": "click", "from": "Catalonia", "to": "Esport3", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 21, "kind": "click", "from": "Esport3", "to": "TV3CAT", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 39, "agent": {"choice": 29}}
+{"type": "step", "step": 22, "kind": "click", "from": "TV3CAT", "to": "AXN", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 38, "agent": {"choice": 20}}
+{"type": "step", "step": 23, "kind": "click", "from": "AXN", "to": "Scuzz", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 32, "agent": {"choice": 23}}
+{"type": "step", "step": 24, "kind": "click", "from": "Scuzz", "to": "VH2", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 15, "agent": {"choice": 4}}
+{"type": "step", "step": 25, "kind": "click", "from": "VH2", "to": "KCAL-TV", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 26, "kind": "click", "from": "KCAL-TV", "to": "KCBA", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 27, "kind": "click", "from": "KCBA", "to": "KBAK-TV", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 28, "kind": "click", "from": "KBAK-TV", "to": "WACH", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 29, "kind": "click", "from": "WACH", "to": "WSET-TV", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 30, "kind": "click", "from": "WSET-TV", "to": "WJTC", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "result", "split": "easy", "game_id": 148, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 2, "progress_moves": 3, "wall_time": 0.0, "path": ["Crolly", "Frosses", "Pettigo", "Ranafast", "Dunkineely", "Bruckless", "Ballintra", "Manorcunningham", "Fanad", "Tooban", "Arranmore", "Youghal", "Timoleague", "Buttevant", "Knocknagree", "Kilbrittain", "Leap", "Leap", "Empuriabrava", "Catalonia", "Esport3", "TV3CAT", "AXN", "Scuzz", "VH2", "KCAL-TV", "KCBA", "KBAK-TV", "WACH", "WSET-TV", "WJTC"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

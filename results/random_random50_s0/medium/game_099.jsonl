@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 99, "start": "Margrit", "target": "Wipperdorf", "shortest_path_len": 6, "shortest_path": ["Margrit", "Mette", "Scandinavia", "Stockholm", "M\u00fchlhausen", "Bleicherode", "Wipperdorf"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Margrit", "to": "Margarida", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 14, "agent": {"choice": 4}}
+{"type": "step", "step": 2, "kind": "click", "from": "Margarida", "to": "Margaret", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 3, "agent": {"choice": 2}}
+{"type": "step", "step": 3, "kind": "click", "from": "Margaret", "to": "Margit", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 22, "agent": {"choice": 20}}
+{"type": "step", "step": 4, "kind": "click", "from": "Margit", "to": "Margit", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 5, "kind": "click", "from": "Margit", "to": "Margit", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 6, "kind": "click", "from": "Margit", "to": "Cognate", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 7, "kind": "click", "from": "Cognate", "to": "Latin", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 11, "agent": {"choice": 2}}
+{"type": "step", "step": 8, "kind": "click", "from": "Latin", "to": "Berytus", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 9, "kind": "click", "from": "Berytus", "to": "Ruspina", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 10, "kind": "click", "from": "Ruspina", "to": "Sarepta", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 11, "kind": "click", "from": "Sarepta", "to": "Sulci", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 12, "kind": "click", "from": "Sulci", "to": "Girasole", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 13, "kind": "click", "from": "Girasole", "to": "Perdasdefogu", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 14, "kind": "click", "from": "Perdasdefogu", "to": "Galtell\u00ec", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 15, "kind": "click", "from": "Galtell\u00ec", "to": "Borore", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 16, "kind": "click", "from": "Borore", "to": "Ulassai", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 17, "kind": "click", "from": "Ulassai", "to": "Lod\u00e8", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 18, "kind": "click", "from": "Lod\u00e8", "to": "Mamoiada", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 19, "kind": "click", "from": "Mamoiada", "to": "Ulassai", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 20, "kind": "click", "from": "Ulassai", "to": "Sarule", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 21, "kind": "click", "from": "Sarule", "to": "Ilbono", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 22, "kind": "click", "from": "Ilbono", "to": "Tonara", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 23, "kind": "click", "from": "Tonara", "to": "Desulo", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 24, "kind": "click", "from": "Desulo", "to": "Borore", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 25, "kind": "click", "from": "Borore", "to": "Ovodda", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 26, "kind": "click", "from": "Ovodda", "to": "Orotelli", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 27, "kind": "click", "from": "Orotelli", "to": "Urzulei", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 28, "kind": "click", "from": "Urzulei", "to": "Italy", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 29, "kind": "click", "from": "Italy", "to": "Zadar", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 30, "kind": "click", "from": "Zadar", "to": "Dubrovnik", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "result", "split": "medium", "game_id": 99, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 4, "backtracks": 0, "max_visits": 3, "final_dist": 5.0, "best_dist": 4.0, "best_dist_step": 10, "progress_moves": 2, "wall_time": 0.0, "path": ["Margrit", "Margarida", "Margaret", "Margit", "Margit", "Margit", "Cognate", "Latin", "Berytus", "Ruspina", "Sarepta", "Sulci", "Girasole", "Perdasdefogu", "Galtell\u00ec", "Borore", "Ulassai", "Lod\u00e8", "Mamoiada", "Ulassai", "Sarule", "Ilbono", "Tonara", "Desulo", "Borore", "Ovodda", "Orotelli", "Urzulei", "Italy", "Zadar", "Dubrovnik"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -150,9 +150,10 @@ class LLMClient:
             except json.JSONDecodeError:
                 args = {"_unparsed": tc.function.arguments}
             calls.append(ToolCall(tc.id, tc.function.name, args))
-        usage = resp.usage
+        usage = resp.usage  # occasionally missing from a provider's response; count it as zero then
         cost = getattr(usage, "cost", None)
-        return LLMResponse(msg.content or "", calls, usage.prompt_tokens, usage.completion_tokens, resp,
+        return LLMResponse(msg.content or "", calls, getattr(usage, "prompt_tokens", 0) or 0,
+                           getattr(usage, "completion_tokens", 0) or 0, resp,
                            cost=float(cost) if cost is not None else None)
 
     def describe(self) -> dict:

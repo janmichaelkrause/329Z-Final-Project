@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 83, "start": "Scopus", "target": "Pentaho", "shortest_path_len": 3, "shortest_path": ["Scopus", "Mendeley", "OpenOffice.org", "Pentaho"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Scopus", "to": "Ranking", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 45, "agent": {"choice": 15}}
+{"type": "step", "step": 2, "kind": "click", "from": "Ranking", "to": "Kurtosis", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 3, "kind": "click", "from": "Kurtosis", "to": "Z-test", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 4, "kind": "click", "from": "Z-test", "to": "U-statistic", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 5, "kind": "click", "from": "U-statistic", "to": "Mean", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 37, "agent": {"choice": 9}}
+{"type": "step", "step": 6, "kind": "click", "from": "Mean", "to": "Statistic", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 45, "agent": {"choice": 14}}
+{"type": "step", "step": 7, "kind": "click", "from": "Statistic", "to": "Questionnaire", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 41, "agent": {"choice": 28}}
+{"type": "step", "step": 8, "kind": "click", "from": "Questionnaire", "to": "Geostatistics", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 49, "agent": {"choice": 18}}
+{"type": "step", "step": 9, "kind": "click", "from": "Geostatistics", "to": "V-statistic", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 10, "kind": "click", "from": "V-statistic", "to": "Quasi-experiment", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 36, "agent": {"choice": 31}}
+{"type": "step", "step": 11, "kind": "click", "from": "Quasi-experiment", "to": "Citation", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 12, "kind": "click", "from": "Citation", "to": "Plato", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 13, "kind": "click", "from": "Plato", "to": "Scholasticism", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 14, "kind": "click", "from": "Scholasticism", "to": "Anti-Catholicism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 15, "kind": "click", "from": "Anti-Catholicism", "to": "Karachi", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 16, "kind": "click", "from": "Karachi", "to": "1891", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 17, "kind": "click", "from": "1891", "to": "1900s", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 18, "kind": "click", "from": "1900s", "to": "Brazil", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 19, "kind": "click", "from": "Brazil", "to": "Somalia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 20, "kind": "click", "from": "Somalia", "to": "HIV", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 21, "kind": "click", "from": "HIV", "to": "GW170817", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 22, "kind": "click", "from": "GW170817", "to": "WASP-12b", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 23, "kind": "click", "from": "WASP-12b", "to": "Mile", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 35, "agent": {"choice": 9}}
+{"type": "step", "step": 24, "kind": "click", "from": "Mile", "to": "Monaco", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 25, "kind": "click", "from": "Monaco", "to": "Algeria", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 26, "kind": "click", "from": "Algeria", "to": "Greece", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 27, "kind": "click", "from": "Greece", "to": "Morocco", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 28, "kind": "click", "from": "Morocco", "to": "Italy", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 29, "kind": "click", "from": "Italy", "to": "Moldova", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 30, "kind": "click", "from": "Moldova", "to": "Chad", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "result", "split": "easy", "game_id": 83, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 0, "progress_moves": 3, "wall_time": 0.0, "path": ["Scopus", "Ranking", "Kurtosis", "Z-test", "U-statistic", "Mean", "Statistic", "Questionnaire", "Geostatistics", "V-statistic", "Quasi-experiment", "Citation", "Plato", "Scholasticism", "Anti-Catholicism", "Karachi", "1891", "1900s", "Brazil", "Somalia", "HIV", "GW170817", "WASP-12b", "Mile", "Monaco", "Algeria", "Greece", "Morocco", "Italy", "Moldova", "Chad"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

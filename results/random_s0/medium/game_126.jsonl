@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 126, "start": "Arlescote", "target": "Mediaspree", "shortest_path_len": 6, "shortest_path": ["Arlescote", "Warwickshire", "Herefordshire", "Courtyard", "Kaapelitehdas", "NDSM", "Mediaspree"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Arlescote", "to": "Warmington", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 3, "agent": {"choice": 2}}
+{"type": "step", "step": 2, "kind": "click", "from": "Warmington", "to": "Walmington-on-Sea", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 3, "kind": "click", "from": "Walmington-on-Sea", "to": "Aldhelm", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 17, "agent": {"choice": 9}}
+{"type": "step", "step": 4, "kind": "click", "from": "Aldhelm", "to": "Somerset", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 5, "kind": "click", "from": "Somerset", "to": "Shire", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 6, "kind": "click", "from": "Shire", "to": "Municipality", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 7, "kind": "click", "from": "Municipality", "to": "Beijing", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 8, "kind": "click", "from": "Beijing", "to": "Arnhem", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 9, "kind": "click", "from": "Arnhem", "to": "Madrid", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 10, "kind": "click", "from": "Madrid", "to": "Maribor", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 11, "kind": "click", "from": "Maribor", "to": "Porto", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 12, "kind": "click", "from": "Porto", "to": "Thessaloniki", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 13, "kind": "click", "from": "Thessaloniki", "to": "Finland", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 14, "kind": "click", "from": "Finland", "to": "H\u00e4meenlinna", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 15, "kind": "click", "from": "H\u00e4meenlinna", "to": "Sein\u00e4joki", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 16, "kind": "click", "from": "Sein\u00e4joki", "to": "Town", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 17, "kind": "click", "from": "Town", "to": "Plovdiv", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 18, "kind": "click", "from": "Plovdiv", "to": "Florence", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 19, "kind": "click", "from": "Florence", "to": "Valletta", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 20, "kind": "click", "from": "Valletta", "to": "Basel", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 21, "kind": "click", "from": "Basel", "to": "Edinburgh", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 22, "kind": "click", "from": "Edinburgh", "to": "Athens", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 23, "kind": "click", "from": "Athens", "to": "Krak\u00f3w", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 24, "kind": "click", "from": "Krak\u00f3w", "to": "Dublin", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 25, "kind": "click", "from": "Dublin", "to": "Bordeaux", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 26, "kind": "click", "from": "Bordeaux", "to": "Riga", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 27, "kind": "click", "from": "Riga", "to": "Rotterdam", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 28, "kind": "click", "from": "Rotterdam", "to": "Bicycle", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 29, "kind": "click", "from": "Bicycle", "to": "Plymouth", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 30, "kind": "click", "from": "Plymouth", "to": "Ham", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "result", "split": "medium", "game_id": 126, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 5.0, "best_dist": 3.0, "best_dist_step": 27, "progress_moves": 3, "wall_time": 0.0, "path": ["Arlescote", "Warmington", "Walmington-on-Sea", "Aldhelm", "Somerset", "Shire", "Municipality", "Beijing", "Arnhem", "Madrid", "Maribor", "Porto", "Thessaloniki", "Finland", "H\u00e4meenlinna", "Sein\u00e4joki", "Town", "Plovdiv", "Florence", "Valletta", "Basel", "Edinburgh", "Athens", "Krak\u00f3w", "Dublin", "Bordeaux", "Riga", "Rotterdam", "Bicycle", "Plymouth", "Ham"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

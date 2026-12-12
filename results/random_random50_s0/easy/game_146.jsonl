@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 146, "start": "Elkstone", "target": "Tecpat\u00e1n", "shortest_path_len": 4, "shortest_path": ["Elkstone", "England", "Palace", "Palenque", "Tecpat\u00e1n"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Elkstone", "to": "Councillor", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 7, "agent": {"choice": 5}}
+{"type": "step", "step": 2, "kind": "click", "from": "Councillor", "to": "Unicameralism", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 29, "agent": {"choice": 16}}
+{"type": "step", "step": 3, "kind": "click", "from": "Unicameralism", "to": "Parliament", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 4, "kind": "click", "from": "Parliament", "to": "Budapest", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 5, "kind": "click", "from": "Budapest", "to": "Aquincum", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 6, "kind": "click", "from": "Aquincum", "to": "Christianity", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 14, "agent": {"choice": 0}}
+{"type": "step", "step": 7, "kind": "click", "from": "Christianity", "to": "Henotheism", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 8, "kind": "click", "from": "Henotheism", "to": "Jurisprudence", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 9, "kind": "click", "from": "Jurisprudence", "to": "Populism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 10, "kind": "click", "from": "Populism", "to": "Islamism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 11, "kind": "click", "from": "Islamism", "to": "Syrians", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 12, "kind": "click", "from": "Syrians", "to": "Strabo", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 13, "kind": "click", "from": "Strabo", "to": "Herodotus", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 14, "kind": "click", "from": "Herodotus", "to": "Crete", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 15, "kind": "click", "from": "Crete", "to": "Heraklion", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 16, "kind": "click", "from": "Heraklion", "to": "Gorgolainis", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 17, "kind": "click", "from": "Gorgolainis", "to": "Paliani", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 6, "agent": {"choice": 4}}
+{"type": "step", "step": 18, "kind": "click", "from": "Paliani", "to": "Greece", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 7, "agent": {"choice": 1}}
+{"type": "step", "step": 19, "kind": "click", "from": "Greece", "to": "Ecuador", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 20, "kind": "click", "from": "Ecuador", "to": "Montubio", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 21, "kind": "click", "from": "Montubio", "to": "Machete", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 22, "kind": "click", "from": "Machete", "to": "Interahamwe", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 23, "kind": "click", "from": "Interahamwe", "to": "Illinois", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 28, "agent": {"choice": 1}}
+{"type": "step", "step": 24, "kind": "click", "from": "Illinois", "to": "Cattle", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 25, "kind": "click", "from": "Cattle", "to": "Gazelle", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 26, "kind": "click", "from": "Gazelle", "to": "Damaliscus", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 27, "kind": "click", "from": "Damaliscus", "to": "Nesotragus", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 28, "kind": "click", "from": "Nesotragus", "to": "Argali", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 29, "kind": "click", "from": "Argali", "to": "Markhor", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 30, "kind": "click", "from": "Markhor", "to": "Babirusa", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "result", "split": "easy", "game_id": 146, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 2, "progress_moves": 8, "wall_time": 0.0, "path": ["Elkstone", "Councillor", "Unicameralism", "Parliament", "Budapest", "Aquincum", "Christianity", "Henotheism", "Jurisprudence", "Populism", "Islamism", "Syrians", "Strabo", "Herodotus", "Crete", "Heraklion", "Gorgolainis", "Paliani", "Greece", "Ecuador", "Montubio", "Machete", "Interahamwe", "Illinois", "Cattle", "Gazelle", "Damaliscus", "Nesotragus", "Argali", "Markhor", "Babirusa"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

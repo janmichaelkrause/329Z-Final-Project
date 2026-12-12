@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 144, "start": "Dientamoeba", "target": "Iodoacetone", "shortest_path_len": 4, "shortest_path": ["Dientamoeba", "Gigantomonas", "Termite", "Cantharidin", "Iodoacetone"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Dientamoeba", "to": "Retortamonad", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 2, "kind": "click", "from": "Retortamonad", "to": "Oxymonad", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 46, "agent": {"choice": 12}}
+{"type": "step", "step": 3, "kind": "click", "from": "Oxymonad", "to": "Mitochondrion", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 4, "kind": "click", "from": "Mitochondrion", "to": "MT-TN", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 5, "kind": "click", "from": "MT-TN", "to": "MT-TS2", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 6, "kind": "click", "from": "MT-TS2", "to": "MT-TT", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 44, "agent": {"choice": 41}}
+{"type": "step", "step": 7, "kind": "click", "from": "MT-TT", "to": "Aconitase", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 8, "kind": "click", "from": "Aconitase", "to": "Iron", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 9, "kind": "click", "from": "Iron", "to": "Agriculture", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 10, "kind": "click", "from": "Agriculture", "to": "Andes", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 11, "kind": "click", "from": "Andes", "to": "Socompa", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 12, "kind": "click", "from": "Socompa", "to": "Phenocryst", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 13, "kind": "click", "from": "Phenocryst", "to": "Andesite", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 24, "agent": {"choice": 17}}
+{"type": "step", "step": 14, "kind": "click", "from": "Andesite", "to": "Benmoreite", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 15, "kind": "click", "from": "Benmoreite", "to": "Enderbite", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 16, "kind": "click", "from": "Enderbite", "to": "Tuff", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 17, "kind": "click", "from": "Tuff", "to": "Syenite", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 18, "kind": "click", "from": "Syenite", "to": "Tuff", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 19, "kind": "click", "from": "Tuff", "to": "Hornfels", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 20, "kind": "click", "from": "Hornfels", "to": "Trondhjemite", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 21, "kind": "click", "from": "Trondhjemite", "to": "Trachyte", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 22, "kind": "click", "from": "Trachyte", "to": "Greenschist", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 23, "kind": "click", "from": "Greenschist", "to": "Wollastonite", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 24, "kind": "click", "from": "Wollastonite", "to": "Fireproofing", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 42, "agent": {"choice": 35}}
+{"type": "step", "step": 25, "kind": "click", "from": "Fireproofing", "to": "Forced-air", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 26, "kind": "click", "from": "Forced-air", "to": "Economizer", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 42, "agent": {"choice": 33}}
+{"type": "step", "step": 27, "kind": "click", "from": "Economizer", "to": "Fireplace", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 28, "kind": "click", "from": "Fireplace", "to": "Windcatcher", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 29, "kind": "click", "from": "Windcatcher", "to": "Hydronics", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 30, "kind": "click", "from": "Hydronics", "to": "Bacteria", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "result", "split": "easy", "game_id": 144, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 2.0, "best_dist": 2.0, "best_dist_step": 8, "progress_moves": 4, "wall_time": 0.0, "path": ["Dientamoeba", "Retortamonad", "Oxymonad", "Mitochondrion", "MT-TN", "MT-TS2", "MT-TT", "Aconitase", "Iron", "Agriculture", "Andes", "Socompa", "Phenocryst", "Andesite", "Benmoreite", "Enderbite", "Tuff", "Syenite", "Tuff", "Hornfels", "Trondhjemite", "Trachyte", "Greenschist", "Wollastonite", "Fireproofing", "Forced-air", "Economizer", "Fireplace", "Windcatcher", "Hydronics", "Bacteria"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

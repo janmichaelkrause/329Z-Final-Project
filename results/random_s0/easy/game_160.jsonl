@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 160, "start": "Ballista", "target": "Pudisoo", "shortest_path_len": 4, "shortest_path": ["Ballista", "Castra", "Ordensburg", "Kiiu", "Pudisoo"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Ballista", "to": "Arwad", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 2, "kind": "click", "from": "Arwad", "to": "Agadir", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 3, "kind": "click", "from": "Agadir", "to": "Tangier", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 4, "kind": "click", "from": "Tangier", "to": "Larnaca", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 5, "kind": "click", "from": "Larnaca", "to": "Arqa", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 6, "kind": "click", "from": "Arqa", "to": "Trapani", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 7, "kind": "click", "from": "Trapani", "to": "Baalbek", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 8, "kind": "click", "from": "Baalbek", "to": "Canaan", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 9, "kind": "click", "from": "Canaan", "to": "Dua", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 10, "kind": "click", "from": "Dua", "to": "Noah", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 11, "kind": "click", "from": "Noah", "to": "Poseidon", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 12, "kind": "click", "from": "Poseidon", "to": "Cyprus", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 13, "kind": "click", "from": "Cyprus", "to": "Oman", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 14, "kind": "click", "from": "Oman", "to": "Russia", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 15, "kind": "click", "from": "Russia", "to": "Belgium", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 16, "kind": "click", "from": "Belgium", "to": "Guernsey", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 17, "kind": "click", "from": "Guernsey", "to": "Andorra", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 18, "kind": "click", "from": "Andorra", "to": "\u00c5land", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 19, "kind": "click", "from": "\u00c5land", "to": "Muhu", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 20, "kind": "click", "from": "Muhu", "to": "\u00d6land", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 21, "kind": "click", "from": "\u00d6land", "to": "Kassari", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 22, "kind": "click", "from": "Kassari", "to": "V\u00f5rtsj\u00e4rv", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 23, "kind": "click", "from": "V\u00f5rtsj\u00e4rv", "to": "Vehendi", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 13, "agent": {"choice": 12}}
+{"type": "step", "step": 24, "kind": "click", "from": "Vehendi", "to": "Palupera", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 25, "kind": "click", "from": "Palupera", "to": "Hellenurme", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 26, "kind": "click", "from": "Hellenurme", "to": "Roosna-Alliku", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 27, "kind": "click", "from": "Roosna-Alliku", "to": "Illuka", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 28, "kind": "click", "from": "Illuka", "to": "Kolga", "dist_before": 2.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 29, "kind": "click", "from": "Kolga", "to": "Parksi", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 30, "kind": "click", "from": "Parksi", "to": "Kodasoo", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "result", "split": "easy", "game_id": 160, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 1.0, "best_dist": 1.0, "best_dist_step": 28, "progress_moves": 4, "wall_time": 0.0, "path": ["Ballista", "Arwad", "Agadir", "Tangier", "Larnaca", "Arqa", "Trapani", "Baalbek", "Canaan", "Dua", "Noah", "Poseidon", "Cyprus", "Oman", "Russia", "Belgium", "Guernsey", "Andorra", "\u00c5land", "Muhu", "\u00d6land", "Kassari", "V\u00f5rtsj\u00e4rv", "Vehendi", "Palupera", "Hellenurme", "Roosna-Alliku", "Illuka", "Kolga", "Parksi", "Kodasoo"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

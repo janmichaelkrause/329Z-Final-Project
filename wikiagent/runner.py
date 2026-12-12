@@ -47,11 +47,12 @@ def run_game(
     max_choices: int = 50,
     seed: int = 0,
     verbose: bool = False,
+    choice_rule: str = "closest",
 ) -> dict:
     start, target = load_split(split)[game_id]
     game = WikiRaceGame(
         graph, start, target, max_steps=max_steps, max_choices=max_choices,
-        seed=game_seed(seed, split, game_id), game_id=game_id, split=split,
+        seed=game_seed(seed, split, game_id), game_id=game_id, split=split, choice_rule=choice_rule,
     )
     agent.reset(game)
     records = [{

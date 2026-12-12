@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 87, "start": "Hamadab", "target": "Kaball\u00e0", "shortest_path_len": 8, "shortest_path": ["Hamadab", "Amun", "Astarte", "Helsinki", "Wintersun", "Musiikkituottajat", "Stilelibero", "Perfetto", "Kaball\u00e0"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Hamadab", "to": "Mero\u00eb", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 5, "agent": {"choice": 2}}
+{"type": "step", "step": 2, "kind": "click", "from": "Mero\u00eb", "to": "Phonotactics", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 3, "kind": "click", "from": "Phonotactics", "to": "Sonorant", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 18, "agent": {"choice": 14}}
+{"type": "step", "step": 4, "kind": "click", "from": "Sonorant", "to": "Velarization", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 30, "agent": {"choice": 22}}
+{"type": "step", "step": 5, "kind": "click", "from": "Velarization", "to": "Phonation", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 6, "kind": "click", "from": "Phonation", "to": "Whispering", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 7, "kind": "click", "from": "Whispering", "to": "Larynx", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 10, "agent": {"choice": 3}}
+{"type": "step", "step": 8, "kind": "click", "from": "Larynx", "to": "Phonation", "dist_before": 7.0, "dist_after": 6.0, "revisit": true, "n_links": 41, "agent": {"choice": 8}}
+{"type": "step", "step": 9, "kind": "click", "from": "Phonation", "to": "Approximant", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 10, "kind": "click", "from": "Approximant", "to": "Sibilant", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 32, "agent": {"choice": 15}}
+{"type": "step", "step": 11, "kind": "click", "from": "Sibilant", "to": "Sj-sound", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 38, "agent": {"choice": 25}}
+{"type": "step", "step": 12, "kind": "click", "from": "Sj-sound", "to": "Plosive", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 34, "agent": {"choice": 8}}
+{"type": "step", "step": 13, "kind": "click", "from": "Plosive", "to": "Sibilant", "dist_before": 7.0, "dist_after": 7.0, "revisit": true, "n_links": 35, "agent": {"choice": 16}}
+{"type": "step", "step": 14, "kind": "click", "from": "Sibilant", "to": "Sulcalization", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 38, "agent": {"choice": 36}}
+{"type": "step", "step": 15, "kind": "click", "from": "Sulcalization", "to": "Obstruent", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 23, "agent": {"choice": 16}}
+{"type": "step", "step": 16, "kind": "click", "from": "Obstruent", "to": "Sulcalization", "dist_before": 7.0, "dist_after": 7.0, "revisit": true, "n_links": 25, "agent": {"choice": 22}}
+{"type": "step", "step": 17, "kind": "click", "from": "Sulcalization", "to": "Sonorant", "dist_before": 7.0, "dist_after": 7.0, "revisit": true, "n_links": 23, "agent": {"choice": 15}}
+{"type": "step", "step": 18, "kind": "click", "from": "Sonorant", "to": "Glottalization", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 30, "agent": {"choice": 23}}
+{"type": "step", "step": 19, "kind": "click", "from": "Glottalization", "to": "Larynx", "dist_before": 6.0, "dist_after": 7.0, "revisit": true, "n_links": 17, "agent": {"choice": 6}}
+{"type": "step", "step": 20, "kind": "click", "from": "Larynx", "to": "Cartilage", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 41, "agent": {"choice": 17}}
+{"type": "step", "step": 21, "kind": "click", "from": "Cartilage", "to": "Osteoclast", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 22, "kind": "click", "from": "Osteoclast", "to": "RANKL", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 23, "kind": "click", "from": "RANKL", "to": "Filgrastim", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 24, "kind": "click", "from": "Filgrastim", "to": "7", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 25, "kind": "click", "from": "7", "to": "Philosophy", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 26, "kind": "click", "from": "Philosophy", "to": "Du\u1e25kha", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 27, "kind": "click", "from": "Du\u1e25kha", "to": "Indra", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 28, "kind": "click", "from": "Indra", "to": "Mandala", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 29, "kind": "click", "from": "Mandala", "to": "Karmapa", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 30, "kind": "click", "from": "Karmapa", "to": "Tantra", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "result", "split": "hard", "game_id": 87, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 5, "backtracks": 0, "max_visits": 2, "final_dist": 7.0, "best_dist": 6.0, "best_dist_step": 5, "progress_moves": 6, "wall_time": 0.0, "path": ["Hamadab", "Mero\u00eb", "Phonotactics", "Sonorant", "Velarization", "Phonation", "Whispering", "Larynx", "Phonation", "Approximant", "Sibilant", "Sj-sound", "Plosive", "Sibilant", "Sulcalization", "Obstruent", "Sulcalization", "Sonorant", "Glottalization", "Larynx", "Cartilage", "Osteoclast", "RANKL", "Filgrastim", "7", "Philosophy", "Du\u1e25kha", "Indra", "Mandala", "Karmapa", "Tantra"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

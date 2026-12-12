@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 136, "start": "Kachaghakaberd", "target": "NuAngels", "shortest_path_len": 4, "shortest_path": ["Kachaghakaberd", "Turkey", "Ukraine", "Ruslana", "NuAngels"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Kachaghakaberd", "to": "Teishebaini", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 37, "agent": {"choice": 3}}
+{"type": "step", "step": 2, "kind": "click", "from": "Teishebaini", "to": "Bagras", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 49, "agent": {"choice": 15}}
+{"type": "step", "step": 3, "kind": "click", "from": "Bagras", "to": "Mamluk", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 24, "agent": {"choice": 3}}
+{"type": "step", "step": 4, "kind": "click", "from": "Mamluk", "to": "Aleppo", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 5, "kind": "click", "from": "Aleppo", "to": "Antioch", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 6, "kind": "click", "from": "Antioch", "to": "Dardanelles", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 7, "kind": "click", "from": "Dardanelles", "to": "Ukraine", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 8, "kind": "click", "from": "Ukraine", "to": "Goths", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 9, "kind": "click", "from": "Goths", "to": "Ostrogoths", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 10, "kind": "click", "from": "Ostrogoths", "to": "Marcomanni", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 11, "kind": "click", "from": "Marcomanni", "to": "Attila", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 12, "kind": "click", "from": "Attila", "to": "Pope", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 13, "kind": "click", "from": "Pope", "to": "Avignon", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 14, "kind": "click", "from": "Avignon", "to": "Switzerland", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 15, "kind": "click", "from": "Switzerland", "to": "Albania", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 16, "kind": "click", "from": "Albania", "to": "Guernsey", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 17, "kind": "click", "from": "Guernsey", "to": "Netherlands", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 18, "kind": "click", "from": "Netherlands", "to": "Jersey", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 19, "kind": "click", "from": "Jersey", "to": "Greece", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 20, "kind": "click", "from": "Greece", "to": "Guernsey", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 21, "kind": "click", "from": "Guernsey", "to": "Mauritius", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 22, "kind": "click", "from": "Mauritius", "to": "Jersey", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 23, "kind": "click", "from": "Jersey", "to": "Denmark", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 24, "kind": "click", "from": "Denmark", "to": "Liechtenstein", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 25, "kind": "click", "from": "Liechtenstein", "to": "Netherlands", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 26, "kind": "click", "from": "Netherlands", "to": "Jersey", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 27, "kind": "click", "from": "Jersey", "to": "Vanuatu", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 28, "kind": "click", "from": "Vanuatu", "to": "Slovakia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 29, "kind": "click", "from": "Slovakia", "to": "Hungary", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 30, "kind": "click", "from": "Hungary", "to": "Huns", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "result", "split": "easy", "game_id": 136, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 4, "backtracks": 0, "max_visits": 3, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 7, "progress_moves": 3, "wall_time": 0.0, "path": ["Kachaghakaberd", "Teishebaini", "Bagras", "Mamluk", "Aleppo", "Antioch", "Dardanelles", "Ukraine", "Goths", "Ostrogoths", "Marcomanni", "Attila", "Pope", "Avignon", "Switzerland", "Albania", "Guernsey", "Netherlands", "Jersey", "Greece", "Guernsey", "Mauritius", "Jersey", "Denmark", "Liechtenstein", "Netherlands", "Jersey", "Vanuatu", "Slovakia", "Hungary", "Huns"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 22, "start": "Prosopine", "target": "Succinylsulfathiazole", "shortest_path_len": 3, "shortest_path": ["Prosopine", "Alkaloid", "Codeine", "Succinylsulfathiazole"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Prosopine", "to": "PubChem", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 2, "kind": "click", "from": "PubChem", "to": "PubMed", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 16, "agent": {"choice": 3}}
+{"type": "step", "step": 3, "kind": "click", "from": "PubMed", "to": "Scopus", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 49, "agent": {"choice": 9}}
+{"type": "step", "step": 4, "kind": "click", "from": "Scopus", "to": "Bepress", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 45, "agent": {"choice": 27}}
+{"type": "step", "step": 5, "kind": "click", "from": "Bepress", "to": "Mendeley", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 18, "agent": {"choice": 13}}
+{"type": "step", "step": 6, "kind": "click", "from": "Mendeley", "to": "Bepress", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 7, "kind": "click", "from": "Bepress", "to": "LexisNexis", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 18, "agent": {"choice": 3}}
+{"type": "step", "step": 8, "kind": "click", "from": "LexisNexis", "to": "Reuters", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 33, "agent": {"choice": 26}}
+{"type": "step", "step": 9, "kind": "click", "from": "Reuters", "to": "AllAfrica", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 10, "kind": "click", "from": "AllAfrica", "to": "Pyongyang", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 11, "kind": "click", "from": "Pyongyang", "to": "India", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 12, "kind": "click", "from": "India", "to": "Niue", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 13, "kind": "click", "from": "Niue", "to": "Remittance", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 14, "kind": "click", "from": "Remittance", "to": "Expense", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 15, "kind": "click", "from": "Expense", "to": "Accounting", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 8, "agent": {"choice": 0}}
+{"type": "step", "step": 16, "kind": "click", "from": "Accounting", "to": "Creditor", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 17, "kind": "click", "from": "Creditor", "to": "Debenture", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 30, "agent": {"choice": 13}}
+{"type": "step", "step": 18, "kind": "click", "from": "Debenture", "to": "Distraint", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 20, "agent": {"choice": 13}}
+{"type": "step", "step": 19, "kind": "click", "from": "Distraint", "to": "Bankruptcy", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 22, "agent": {"choice": 0}}
+{"type": "step", "step": 20, "kind": "click", "from": "Bankruptcy", "to": "Insolvency", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 43, "agent": {"choice": 31}}
+{"type": "step", "step": 21, "kind": "click", "from": "Insolvency", "to": "Hyperinflation", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 22, "kind": "click", "from": "Hyperinflation", "to": "Stagflation", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 23, "kind": "click", "from": "Stagflation", "to": "OPEC", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 41, "agent": {"choice": 16}}
+{"type": "step", "step": 24, "kind": "click", "from": "OPEC", "to": "Gabon", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 25, "kind": "click", "from": "Gabon", "to": "Afghanistan", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 26, "kind": "click", "from": "Afghanistan", "to": "Turkmens", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 27, "kind": "click", "from": "Turkmens", "to": "Sabre", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 28, "kind": "click", "from": "Sabre", "to": "Pulwar", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 29, "kind": "click", "from": "Pulwar", "to": "Afghanistan", "dist_before": 4.0, "dist_after": 3.0, "revisit": true, "n_links": 11, "agent": {"choice": 0}}
+{"type": "step", "step": 30, "kind": "click", "from": "Afghanistan", "to": "Khiva", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "result", "split": "easy", "game_id": 22, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 0, "progress_moves": 4, "wall_time": 0.0, "path": ["Prosopine", "PubChem", "PubMed", "Scopus", "Bepress", "Mendeley", "Bepress", "LexisNexis", "Reuters", "AllAfrica", "Pyongyang", "India", "Niue", "Remittance", "Expense", "Accounting", "Creditor", "Debenture", "Distraint", "Bankruptcy", "Insolvency", "Hyperinflation", "Stagflation", "OPEC", "Gabon", "Afghanistan", "Turkmens", "Sabre", "Pulwar", "Afghanistan", "Khiva"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

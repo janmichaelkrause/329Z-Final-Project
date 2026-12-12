@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 58, "start": "Verdaguer", "target": "Farhh", "shortest_path_len": 8, "shortest_path": ["Verdaguer", "Surname", "Ernle", "Denchworth", "Lambourn", "Nashwan", "Pyledriver", "Addeybb", "Farhh"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Verdaguer", "to": "Surname", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 1, "agent": {"choice": 0}}
+{"type": "step", "step": 2, "kind": "click", "from": "Surname", "to": "Chivalry", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 3, "kind": "click", "from": "Chivalry", "to": "Phaleristics", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 4, "kind": "click", "from": "Phaleristics", "to": "Badge", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 46, "agent": {"choice": 26}}
+{"type": "step", "step": 5, "kind": "click", "from": "Badge", "to": "Epaulette", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 6, "kind": "click", "from": "Epaulette", "to": "Pteruges", "dist_before": 8.0, "dist_after": 9.0, "revisit": false, "n_links": 26, "agent": {"choice": 24}}
+{"type": "step", "step": 7, "kind": "click", "from": "Pteruges", "to": "Epaulette", "dist_before": 9.0, "dist_after": 8.0, "revisit": true, "n_links": 4, "agent": {"choice": 2}}
+{"type": "step", "step": 8, "kind": "click", "from": "Epaulette", "to": "Uniform", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 26, "agent": {"choice": 6}}
+{"type": "step", "step": 9, "kind": "click", "from": "Uniform", "to": "Beret", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 10, "kind": "click", "from": "Beret", "to": "Dush-toh", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 11, "kind": "click", "from": "Dush-toh", "to": "Nadaco", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 16, "agent": {"choice": 9}}
+{"type": "step", "step": 12, "kind": "click", "from": "Nadaco", "to": "Oneota", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 13, "kind": "click", "from": "Oneota", "to": "Cucurbita", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 39, "agent": {"choice": 5}}
+{"type": "step", "step": 14, "kind": "click", "from": "Cucurbita", "to": "Russia", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 15, "kind": "click", "from": "Russia", "to": "OpenStreetMap", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 16, "kind": "click", "from": "OpenStreetMap", "to": "Motorcycle", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 17, "kind": "click", "from": "Motorcycle", "to": "Piaggio", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 18, "kind": "click", "from": "Piaggio", "to": "Parachuting", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 19, "kind": "click", "from": "Parachuting", "to": "Ultramarathon", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 20, "kind": "click", "from": "Ultramarathon", "to": "Cyclo-cross", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 21, "kind": "click", "from": "Cyclo-cross", "to": "Skyrunning", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 49, "agent": {"choice": 40}}
+{"type": "step", "step": 22, "kind": "click", "from": "Skyrunning", "to": "Wakeboarding", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 46, "agent": {"choice": 8}}
+{"type": "step", "step": 23, "kind": "click", "from": "Wakeboarding", "to": "Whitewater", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 30, "agent": {"choice": 12}}
+{"type": "step", "step": 24, "kind": "click", "from": "Whitewater", "to": "Weir", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 25, "kind": "click", "from": "Weir", "to": "Buckinghamshire", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 19, "agent": {"choice": 7}}
+{"type": "step", "step": 26, "kind": "click", "from": "Buckinghamshire", "to": "Downley", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 27, "kind": "click", "from": "Downley", "to": "Marsh", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 43, "agent": {"choice": 7}}
+{"type": "step", "step": 28, "kind": "click", "from": "Marsh", "to": "Rhizome", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 29, "kind": "click", "from": "Rhizome", "to": "Chlorophyll", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 30, "kind": "click", "from": "Chlorophyll", "to": "Ovule", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "result", "split": "hard", "game_id": 58, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 8.0, "best_dist": 6.0, "best_dist_step": 25, "progress_moves": 7, "wall_time": 0.0, "path": ["Verdaguer", "Surname", "Chivalry", "Phaleristics", "Badge", "Epaulette", "Pteruges", "Epaulette", "Uniform", "Beret", "Dush-toh", "Nadaco", "Oneota", "Cucurbita", "Russia", "OpenStreetMap", "Motorcycle", "Piaggio", "Parachuting", "Ultramarathon", "Cyclo-cross", "Skyrunning", "Wakeboarding", "Whitewater", "Weir", "Buckinghamshire", "Downley", "Marsh", "Rhizome", "Chlorophyll", "Ovule"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

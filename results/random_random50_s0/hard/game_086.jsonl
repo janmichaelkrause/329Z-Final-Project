@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 86, "start": "Tugarin", "target": "Cha\u0142acie", "shortest_path_len": 8, "shortest_path": ["Tugarin", "Svarozhits", "Kuyavia", "Krajna", "Krajenka", "G\u0142ubczyn", "Ko\u015bcielecki", "Sk\u0119pe", "Cha\u0142acie"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Tugarin", "to": "Podaga", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 2, "kind": "click", "from": "Podaga", "to": "Drekavac", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 3, "kind": "click", "from": "Drekavac", "to": "Levashovism", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 4, "kind": "click", "from": "Levashovism", "to": "California", "dist_before": 8.0, "dist_after": 9.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 5, "kind": "click", "from": "California", "to": "Volcano", "dist_before": 9.0, "dist_after": 9.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 6, "kind": "click", "from": "Volcano", "to": "Halocarbon", "dist_before": 9.0, "dist_after": 9.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 7, "kind": "click", "from": "Halocarbon", "to": "Mosquito", "dist_before": 9.0, "dist_after": 9.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 8, "kind": "click", "from": "Mosquito", "to": "Virus", "dist_before": 9.0, "dist_after": 9.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 9, "kind": "click", "from": "Virus", "to": "Virophage", "dist_before": 9.0, "dist_after": 9.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 10, "kind": "click", "from": "Virophage", "to": "Dinodnavirus", "dist_before": 9.0, "dist_after": 10.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 11, "kind": "click", "from": "Dinodnavirus", "to": "Virus", "dist_before": 10.0, "dist_after": 9.0, "revisit": true, "n_links": 4, "agent": {"choice": 2}}
+{"type": "step", "step": 12, "kind": "click", "from": "Virus", "to": "Phytoplankton", "dist_before": 9.0, "dist_after": 9.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 13, "kind": "click", "from": "Phytoplankton", "to": "Prochlorococcus", "dist_before": 9.0, "dist_after": 9.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 14, "kind": "click", "from": "Prochlorococcus", "to": "Micrometre", "dist_before": 9.0, "dist_after": 9.0, "revisit": false, "n_links": 31, "agent": {"choice": 4}}
+{"type": "step", "step": 15, "kind": "click", "from": "Micrometre", "to": "Wool", "dist_before": 9.0, "dist_after": 9.0, "revisit": false, "n_links": 28, "agent": {"choice": 12}}
+{"type": "step", "step": 16, "kind": "click", "from": "Wool", "to": "Woolen", "dist_before": 9.0, "dist_after": 10.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 17, "kind": "click", "from": "Woolen", "to": "Scutching", "dist_before": 10.0, "dist_after": 9.0, "revisit": false, "n_links": 14, "agent": {"choice": 11}}
+{"type": "step", "step": 18, "kind": "click", "from": "Scutching", "to": "Flax", "dist_before": 9.0, "dist_after": 9.0, "revisit": false, "n_links": 19, "agent": {"choice": 2}}
+{"type": "step", "step": 19, "kind": "click", "from": "Flax", "to": "Fique", "dist_before": 9.0, "dist_after": 9.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 20, "kind": "click", "from": "Fique", "to": "Mattress", "dist_before": 9.0, "dist_after": 9.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 21, "kind": "click", "from": "Mattress", "to": "Saatva", "dist_before": 9.0, "dist_after": 9.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 22, "kind": "click", "from": "Saatva", "to": "Vispring", "dist_before": 9.0, "dist_after": 9.0, "revisit": false, "n_links": 15, "agent": {"choice": 13}}
+{"type": "step", "step": 23, "kind": "click", "from": "Vispring", "to": "Silk", "dist_before": 9.0, "dist_after": 9.0, "revisit": false, "n_links": 12, "agent": {"choice": 5}}
+{"type": "step", "step": 24, "kind": "click", "from": "Silk", "to": "Turkey", "dist_before": 9.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 25, "kind": "click", "from": "Turkey", "to": "OECD", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 26, "kind": "click", "from": "OECD", "to": "G8+5", "dist_before": 8.0, "dist_after": 9.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 27, "kind": "click", "from": "G8+5", "to": "Italy", "dist_before": 9.0, "dist_after": 8.0, "revisit": false, "n_links": 29, "agent": {"choice": 3}}
+{"type": "step", "step": 28, "kind": "click", "from": "Italy", "to": "Gucci", "dist_before": 8.0, "dist_after": 9.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 29, "kind": "click", "from": "Gucci", "to": "Tuscany", "dist_before": 9.0, "dist_after": 9.0, "revisit": false, "n_links": 40, "agent": {"choice": 34}}
+{"type": "step", "step": 30, "kind": "click", "from": "Tuscany", "to": "Veneto", "dist_before": 9.0, "dist_after": 9.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "result", "split": "hard", "game_id": 86, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 9.0, "best_dist": 8.0, "best_dist_step": 0, "progress_moves": 4, "wall_time": 0.0, "path": ["Tugarin", "Podaga", "Drekavac", "Levashovism", "California", "Volcano", "Halocarbon", "Mosquito", "Virus", "Virophage", "Dinodnavirus", "Virus", "Phytoplankton", "Prochlorococcus", "Micrometre", "Wool", "Woolen", "Scutching", "Flax", "Fique", "Mattress", "Saatva", "Vispring", "Silk", "Turkey", "OECD", "G8+5", "Italy", "Gucci", "Tuscany", "Veneto"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

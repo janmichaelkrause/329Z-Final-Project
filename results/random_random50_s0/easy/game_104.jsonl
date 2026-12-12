@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 104, "start": "Lerala", "target": "Barrow-wight", "shortest_path_len": 4, "shortest_path": ["Lerala", "Molapowabojang", "Demonym", "Gondor", "Barrow-wight"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Lerala", "to": "Tonota", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 43, "agent": {"choice": 23}}
+{"type": "step", "step": 2, "kind": "click", "from": "Tonota", "to": "Thamaga", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 43, "agent": {"choice": 21}}
+{"type": "step", "step": 3, "kind": "click", "from": "Thamaga", "to": "Jwaneng", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 4, "kind": "click", "from": "Jwaneng", "to": "Botswana", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 44, "agent": {"choice": 0}}
+{"type": "step", "step": 5, "kind": "click", "from": "Botswana", "to": "Palapye", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 6, "kind": "click", "from": "Palapye", "to": "Otse", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 7, "kind": "click", "from": "Otse", "to": "Selebi-Phikwe", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 45, "agent": {"choice": 4}}
+{"type": "step", "step": 8, "kind": "click", "from": "Selebi-Phikwe", "to": "Molapowabojang", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 9, "kind": "click", "from": "Molapowabojang", "to": "Botswana", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 4, "agent": {"choice": 0}}
+{"type": "step", "step": 10, "kind": "click", "from": "Botswana", "to": "Australia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 11, "kind": "click", "from": "Australia", "to": "Vanuatu", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 12, "kind": "click", "from": "Vanuatu", "to": "Zambia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 13, "kind": "click", "from": "Zambia", "to": "Anguilla", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 14, "kind": "click", "from": "Anguilla", "to": "Heligoland", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 15, "kind": "click", "from": "Heligoland", "to": "Frisians", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 16, "kind": "click", "from": "Frisians", "to": "Charlemagne", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 17, "kind": "click", "from": "Charlemagne", "to": "Tilpin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 18, "kind": "click", "from": "Tilpin", "to": "Vascones", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 19, "kind": "click", "from": "Vascones", "to": "Ilercavones", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 20, "kind": "click", "from": "Ilercavones", "to": "Laietani", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 21, "kind": "click", "from": "Laietani", "to": "Aeolians", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 22, "kind": "click", "from": "Aeolians", "to": "Locris", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 19, "agent": {"choice": 11}}
+{"type": "step", "step": 23, "kind": "click", "from": "Locris", "to": "Kilkis", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 24, "kind": "click", "from": "Kilkis", "to": "Athens", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 25, "kind": "click", "from": "Athens", "to": "Plato", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 26, "kind": "click", "from": "Plato", "to": "Ostracism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 27, "kind": "click", "from": "Ostracism", "to": "Dissenter", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 28, "kind": "click", "from": "Dissenter", "to": "Ireland", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 7, "agent": {"choice": 3}}
+{"type": "step", "step": 29, "kind": "click", "from": "Ireland", "to": "Abwehr", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 30, "kind": "click", "from": "Abwehr", "to": "Commissar", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 47, "agent": {"choice": 26}}
+{"type": "result", "split": "easy", "game_id": 104, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 4, "progress_moves": 4, "wall_time": 0.0, "path": ["Lerala", "Tonota", "Thamaga", "Jwaneng", "Botswana", "Palapye", "Otse", "Selebi-Phikwe", "Molapowabojang", "Botswana", "Australia", "Vanuatu", "Zambia", "Anguilla", "Heligoland", "Frisians", "Charlemagne", "Tilpin", "Vascones", "Ilercavones", "Laietani", "Aeolians", "Locris", "Kilkis", "Athens", "Plato", "Ostracism", "Dissenter", "Ireland", "Abwehr", "Commissar"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

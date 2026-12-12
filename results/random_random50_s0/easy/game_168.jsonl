@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 168, "start": "Unicru", "target": "Qovurma", "shortest_path_len": 4, "shortest_path": ["Unicru", "Oregon", "Blueberry", "Bl\u00e5b\u00e4rssoppa", "Qovurma"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Unicru", "to": "Guru.com", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 3, "agent": {"choice": 1}}
+{"type": "step", "step": 2, "kind": "click", "from": "Guru.com", "to": "Kennametal", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 21, "agent": {"choice": 9}}
+{"type": "step", "step": 3, "kind": "click", "from": "Kennametal", "to": "Aerospace", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 25, "agent": {"choice": 5}}
+{"type": "step", "step": 4, "kind": "click", "from": "Aerospace", "to": "Atmosphere", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 5, "kind": "click", "from": "Atmosphere", "to": "Saturn", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 6, "kind": "click", "from": "Saturn", "to": "Gas", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 7, "kind": "click", "from": "Gas", "to": "Molecule", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 8, "kind": "click", "from": "Molecule", "to": "Ethanethiol", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 9, "kind": "click", "from": "Ethanethiol", "to": "Disulfide", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 29, "agent": {"choice": 13}}
+{"type": "step", "step": 10, "kind": "click", "from": "Disulfide", "to": "Thioredoxin", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 11, "kind": "click", "from": "Thioredoxin", "to": "Ribonuclease", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 33, "agent": {"choice": 12}}
+{"type": "step", "step": 12, "kind": "click", "from": "Ribonuclease", "to": "Translocase", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 13, "kind": "click", "from": "Translocase", "to": "Lanthionine", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 45, "agent": {"choice": 22}}
+{"type": "step", "step": 14, "kind": "click", "from": "Lanthionine", "to": "Nisin", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 36, "agent": {"choice": 15}}
+{"type": "step", "step": 15, "kind": "click", "from": "Nisin", "to": "Pneumolysin", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 27, "agent": {"choice": 21}}
+{"type": "step", "step": 16, "kind": "click", "from": "Pneumolysin", "to": "Blood", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 12, "agent": {"choice": 0}}
+{"type": "step", "step": 17, "kind": "click", "from": "Blood", "to": "Cryosupernatant", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 18, "kind": "click", "from": "Cryosupernatant", "to": "RHAG", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 19, "agent": {"choice": 15}}
+{"type": "step", "step": 19, "kind": "click", "from": "RHAG", "to": "CD3D", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 20, "kind": "click", "from": "CD3D", "to": "LILRB4", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 21, "kind": "click", "from": "LILRB4", "to": "CD31", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 22, "kind": "click", "from": "CD31", "to": "IL18R1", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 23, "kind": "click", "from": "IL18R1", "to": "IL36A", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 24, "kind": "click", "from": "IL36A", "to": "CCL15", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 25, "kind": "click", "from": "CCL15", "to": "Pateclizumab", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 26, "kind": "click", "from": "Pateclizumab", "to": "Bleselumab", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 27, "kind": "click", "from": "Bleselumab", "to": "Teneliximab", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 28, "kind": "click", "from": "Teneliximab", "to": "Andecaliximab", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 29, "kind": "click", "from": "Andecaliximab", "to": "Mepolizumab", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 30, "kind": "click", "from": "Mepolizumab", "to": "Sirukumab", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "result", "split": "easy", "game_id": 168, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 3, "progress_moves": 2, "wall_time": 0.0, "path": ["Unicru", "Guru.com", "Kennametal", "Aerospace", "Atmosphere", "Saturn", "Gas", "Molecule", "Ethanethiol", "Disulfide", "Thioredoxin", "Ribonuclease", "Translocase", "Lanthionine", "Nisin", "Pneumolysin", "Blood", "Cryosupernatant", "RHAG", "CD3D", "LILRB4", "CD31", "IL18R1", "IL36A", "CCL15", "Pateclizumab", "Bleselumab", "Teneliximab", "Andecaliximab", "Mepolizumab", "Sirukumab"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

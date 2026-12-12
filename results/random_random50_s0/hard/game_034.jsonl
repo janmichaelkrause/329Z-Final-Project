@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 34, "start": "Duxford", "target": "Carterica", "shortest_path_len": 7, "shortest_path": ["Duxford", "Essex", "Esbjerg", "Finland", "Onciderini", "Lamiinae", "Colobotheini", "Carterica"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Duxford", "to": "Duxford", "dist_before": 7.0, "dist_after": 7.0, "revisit": true, "n_links": 8, "agent": {"choice": 4}}
+{"type": "step", "step": 2, "kind": "click", "from": "Duxford", "to": "Cambridge", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 8, "agent": {"choice": 3}}
+{"type": "step", "step": 3, "kind": "click", "from": "Cambridge", "to": "Arbury", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 4, "kind": "click", "from": "Arbury", "to": "Cambridgeshire", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 7, "agent": {"choice": 0}}
+{"type": "step", "step": 5, "kind": "click", "from": "Cambridgeshire", "to": "Footlights", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 6, "kind": "click", "from": "Footlights", "to": "BlueSci", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 6, "agent": {"choice": 5}}
+{"type": "step", "step": 7, "kind": "click", "from": "BlueSci", "to": "Magazine", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 3, "agent": {"choice": 0}}
+{"type": "step", "step": 8, "kind": "click", "from": "Magazine", "to": "Statista", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 17, "agent": {"choice": 13}}
+{"type": "step", "step": 9, "kind": "click", "from": "Statista", "to": "OECD", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 6, "agent": {"choice": 4}}
+{"type": "step", "step": 10, "kind": "click", "from": "OECD", "to": "Lithuania", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 11, "kind": "click", "from": "Lithuania", "to": "Chad", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 12, "kind": "click", "from": "Chad", "to": "Balafon", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 13, "kind": "click", "from": "Balafon", "to": "Tabla", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 14, "kind": "click", "from": "Tabla", "to": "Nadaswaram", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 15, "kind": "click", "from": "Nadaswaram", "to": "Pungi", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 16, "kind": "click", "from": "Pungi", "to": "Swarmandal", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 17, "kind": "click", "from": "Swarmandal", "to": "Plectrum", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 18, "kind": "click", "from": "Plectrum", "to": "Downpicking", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 36, "agent": {"choice": 29}}
+{"type": "step", "step": 19, "kind": "click", "from": "Downpicking", "to": "Fingerpick", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 14, "agent": {"choice": 6}}
+{"type": "step", "step": 20, "kind": "click", "from": "Fingerpick", "to": "Dobro", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 12, "agent": {"choice": 1}}
+{"type": "step", "step": 21, "kind": "click", "from": "Dobro", "to": "Tagima", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 36, "agent": {"choice": 24}}
+{"type": "step", "step": 22, "kind": "click", "from": "Tagima", "to": "Hohner", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 37, "agent": {"choice": 19}}
+{"type": "step", "step": 23, "kind": "click", "from": "Hohner", "to": "Prague", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 24, "kind": "click", "from": "Prague", "to": "Phoenix", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 25, "kind": "click", "from": "Phoenix", "to": "Phoenix", "dist_before": 7.0, "dist_after": 7.0, "revisit": true, "n_links": 5, "agent": {"choice": 1}}
+{"type": "step", "step": 26, "kind": "click", "from": "Phoenix", "to": "Phoenix", "dist_before": 7.0, "dist_after": 7.0, "revisit": true, "n_links": 5, "agent": {"choice": 1}}
+{"type": "step", "step": 27, "kind": "click", "from": "Phoenix", "to": "Phenex", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 5, "agent": {"choice": 3}}
+{"type": "step", "step": 28, "kind": "click", "from": "Phenex", "to": "Valac", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 39, "agent": {"choice": 36}}
+{"type": "step", "step": 29, "kind": "click", "from": "Valac", "to": "Beleth", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 40, "agent": {"choice": 11}}
+{"type": "step", "step": 30, "kind": "click", "from": "Beleth", "to": "Gamigin", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 41, "agent": {"choice": 20}}
+{"type": "result", "split": "hard", "game_id": 34, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 3, "backtracks": 0, "max_visits": 3, "final_dist": 7.0, "best_dist": 5.0, "best_dist_step": 9, "progress_moves": 4, "wall_time": 0.0, "path": ["Duxford", "Duxford", "Cambridge", "Arbury", "Cambridgeshire", "Footlights", "BlueSci", "Magazine", "Statista", "OECD", "Lithuania", "Chad", "Balafon", "Tabla", "Nadaswaram", "Pungi", "Swarmandal", "Plectrum", "Downpicking", "Fingerpick", "Dobro", "Tagima", "Hohner", "Prague", "Phoenix", "Phoenix", "Phoenix", "Phenex", "Valac", "Beleth", "Gamigin"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

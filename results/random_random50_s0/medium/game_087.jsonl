@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 87, "start": "Semeltinden", "target": "Lindholmens", "shortest_path_len": 6, "shortest_path": ["Semeltinden", "Innlandet", "Nord-Tr\u00f8ndelag", "Stockholm", "Vallentuna", "Lindholmen", "Lindholmens"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Semeltinden", "to": "Summit", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 15, "agent": {"choice": 2}}
+{"type": "step", "step": 2, "kind": "click", "from": "Summit", "to": "Erosion", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 22, "agent": {"choice": 1}}
+{"type": "step", "step": 3, "kind": "click", "from": "Erosion", "to": "Taiwan", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 4, "kind": "click", "from": "Taiwan", "to": "Kyrgyzstan", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 5, "kind": "click", "from": "Kyrgyzstan", "to": "Russians", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 6, "kind": "click", "from": "Russians", "to": "China", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 7, "kind": "click", "from": "China", "to": "Plateau", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 8, "kind": "click", "from": "Plateau", "to": "Arizona", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 9, "kind": "click", "from": "Arizona", "to": "Massachusetts", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 10, "kind": "click", "from": "Massachusetts", "to": "Portland", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 11, "kind": "click", "from": "Portland", "to": "Fountain", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 3, "agent": {"choice": 0}}
+{"type": "step", "step": 12, "kind": "click", "from": "Fountain", "to": "Hanover", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 13, "kind": "click", "from": "Hanover", "to": "Trento", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 14, "kind": "click", "from": "Trento", "to": "Ergolding", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 15, "kind": "click", "from": "Ergolding", "to": "Vilsheim", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 37, "agent": {"choice": 32}}
+{"type": "step", "step": 16, "kind": "click", "from": "Vilsheim", "to": "Kumhausen", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 36, "agent": {"choice": 24}}
+{"type": "step", "step": 17, "kind": "click", "from": "Kumhausen", "to": "Postau", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 36, "agent": {"choice": 29}}
+{"type": "step", "step": 18, "kind": "click", "from": "Postau", "to": "Neufraunhofen", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 36, "agent": {"choice": 25}}
+{"type": "step", "step": 19, "kind": "click", "from": "Neufraunhofen", "to": "Bruckberg", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 36, "agent": {"choice": 16}}
+{"type": "step", "step": 20, "kind": "click", "from": "Bruckberg", "to": "Bavaria", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 4, "agent": {"choice": 0}}
+{"type": "step", "step": 21, "kind": "click", "from": "Bavaria", "to": "Schweinfurt", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 22, "kind": "click", "from": "Schweinfurt", "to": "Nuremberg", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 23, "kind": "click", "from": "Nuremberg", "to": "Coburg", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 24, "kind": "click", "from": "Coburg", "to": "Frankfurt", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 25, "kind": "click", "from": "Frankfurt", "to": "Basilica", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 26, "kind": "click", "from": "Basilica", "to": "Olympia", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 27, "kind": "click", "from": "Olympia", "to": "Olympia-Werke", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 28, "kind": "click", "from": "Olympia-Werke", "to": "Braunschweig", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 38, "agent": {"choice": 16}}
+{"type": "step", "step": 29, "kind": "click", "from": "Braunschweig", "to": "Napoleon", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 30, "kind": "click", "from": "Napoleon", "to": "Lutheranism", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "result", "split": "medium", "game_id": 87, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 5.0, "best_dist": 4.0, "best_dist_step": 12, "progress_moves": 7, "wall_time": 0.0, "path": ["Semeltinden", "Summit", "Erosion", "Taiwan", "Kyrgyzstan", "Russians", "China", "Plateau", "Arizona", "Massachusetts", "Portland", "Fountain", "Hanover", "Trento", "Ergolding", "Vilsheim", "Kumhausen", "Postau", "Neufraunhofen", "Bruckberg", "Bavaria", "Schweinfurt", "Nuremberg", "Coburg", "Frankfurt", "Basilica", "Olympia", "Olympia-Werke", "Braunschweig", "Napoleon", "Lutheranism"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

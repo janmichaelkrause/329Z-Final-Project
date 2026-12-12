@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 142, "start": "Suur\u00f5suu", "target": "Ballatgi", "shortest_path_len": 4, "shortest_path": ["Suur\u00f5suu", "Pundi", "Karnataka", "Raichur", "Ballatgi"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Suur\u00f5suu", "to": "Hintsiko", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 2, "kind": "click", "from": "Hintsiko", "to": "P\u00e4hni", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 3, "kind": "click", "from": "P\u00e4hni", "to": "Ruusm\u00e4e", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 4, "kind": "click", "from": "Ruusm\u00e4e", "to": "Saka", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 5, "kind": "click", "from": "Saka", "to": "Paris", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 6, "kind": "click", "from": "Paris", "to": "Guinea", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 7, "kind": "click", "from": "Guinea", "to": "Bulgaria", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 8, "kind": "click", "from": "Bulgaria", "to": "Ghana", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 9, "kind": "click", "from": "Ghana", "to": "Christianity", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 10, "kind": "click", "from": "Christianity", "to": "Adventism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 11, "kind": "click", "from": "Adventism", "to": "Jerome", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 12, "kind": "click", "from": "Jerome", "to": "Iconography", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 13, "kind": "click", "from": "Iconography", "to": "Photography", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 14, "kind": "click", "from": "Photography", "to": "Kodak", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 15, "kind": "click", "from": "Kodak", "to": "Silver", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 16, "kind": "click", "from": "Silver", "to": "Acetylene", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 17, "kind": "click", "from": "Acetylene", "to": "Phenols", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 18, "kind": "click", "from": "Phenols", "to": "Tyrosine", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 36, "agent": {"choice": 11}}
+{"type": "step", "step": 19, "kind": "click", "from": "Tyrosine", "to": "Alkaloid", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 20, "kind": "click", "from": "Alkaloid", "to": "Paclitaxel", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 21, "kind": "click", "from": "Paclitaxel", "to": "Cinnamon", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 22, "kind": "click", "from": "Cinnamon", "to": "Indonesia", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 23, "kind": "click", "from": "Indonesia", "to": "Brazil", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 24, "kind": "click", "from": "Brazil", "to": "Hungary", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 25, "kind": "click", "from": "Hungary", "to": "Coal", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 26, "kind": "click", "from": "Coal", "to": "Monsoon", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 27, "kind": "click", "from": "Monsoon", "to": "Kelantan", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 28, "kind": "click", "from": "Kelantan", "to": "Champa", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 29, "kind": "click", "from": "Champa", "to": "Imam", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 30, "kind": "click", "from": "Imam", "to": "Wali", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "result", "split": "easy", "game_id": 142, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 12, "progress_moves": 3, "wall_time": 0.0, "path": ["Suur\u00f5suu", "Hintsiko", "P\u00e4hni", "Ruusm\u00e4e", "Saka", "Paris", "Guinea", "Bulgaria", "Ghana", "Christianity", "Adventism", "Jerome", "Iconography", "Photography", "Kodak", "Silver", "Acetylene", "Phenols", "Tyrosine", "Alkaloid", "Paclitaxel", "Cinnamon", "Indonesia", "Brazil", "Hungary", "Coal", "Monsoon", "Kelantan", "Champa", "Imam", "Wali"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

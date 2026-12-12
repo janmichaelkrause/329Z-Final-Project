@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 24, "start": "Coelotes", "target": "Cameroniola", "shortest_path_len": 7, "shortest_path": ["Coelotes", "Spider", "Triassic", "Birgeria", "Cosmolepis", "Oxygnathus", "Scaritinae", "Cameroniola"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Coelotes", "to": "Araneomorphae", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 13, "agent": {"choice": 3}}
+{"type": "step", "step": 2, "kind": "click", "from": "Araneomorphae", "to": "Malkaridae", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 3, "kind": "click", "from": "Malkaridae", "to": "Trogloraptor", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 4, "kind": "click", "from": "Trogloraptor", "to": "Venom", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 38, "agent": {"choice": 5}}
+{"type": "step", "step": 5, "kind": "click", "from": "Venom", "to": "Clade", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 6, "kind": "click", "from": "Clade", "to": "Ant", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 7, "kind": "click", "from": "Ant", "to": "Mimicry", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 8, "kind": "click", "from": "Mimicry", "to": "Rhopalium", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 9, "kind": "click", "from": "Rhopalium", "to": "Scyphozoa", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 20, "agent": {"choice": 7}}
+{"type": "step", "step": 10, "kind": "click", "from": "Scyphozoa", "to": "Catostylidae", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 11, "kind": "click", "from": "Catostylidae", "to": "Wikispecies", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 27, "agent": {"choice": 13}}
+{"type": "step", "step": 12, "kind": "click", "from": "Wikispecies", "to": "Wiktionary", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 16, "agent": {"choice": 2}}
+{"type": "step", "step": 13, "kind": "click", "from": "Wiktionary", "to": "Wikiversity", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 43, "agent": {"choice": 37}}
+{"type": "step", "step": 14, "kind": "click", "from": "Wikiversity", "to": "OpenStax", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 18, "agent": {"choice": 16}}
+{"type": "step", "step": 15, "kind": "click", "from": "OpenStax", "to": "Revenue", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 9, "agent": {"choice": 3}}
+{"type": "step", "step": 16, "kind": "click", "from": "Revenue", "to": "Currency", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 25, "agent": {"choice": 2}}
+{"type": "step", "step": 17, "kind": "click", "from": "Currency", "to": "Stock", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 18, "kind": "click", "from": "Stock", "to": "Medal", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 19, "kind": "click", "from": "Medal", "to": "Cognomen", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 20, "kind": "click", "from": "Cognomen", "to": "Personification", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 21, "kind": "click", "from": "Personification", "to": "Pun", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 22, "kind": "click", "from": "Pun", "to": "Malapropism", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 23, "kind": "click", "from": "Malapropism", "to": "Eggcorn", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 30, "agent": {"choice": 22}}
+{"type": "step", "step": 24, "kind": "click", "from": "Eggcorn", "to": "Etymology", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 8, "agent": {"choice": 6}}
+{"type": "step", "step": 25, "kind": "click", "from": "Etymology", "to": "Morpheme", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 26, "kind": "click", "from": "Morpheme", "to": "Pragmatics", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 27, "kind": "click", "from": "Pragmatics", "to": "Tense\u2013aspect\u2013mood", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 28, "kind": "click", "from": "Tense\u2013aspect\u2013mood", "to": "Ambiguity", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 43, "agent": {"choice": 0}}
+{"type": "step", "step": 29, "kind": "click", "from": "Ambiguity", "to": "PhilPapers", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 30, "kind": "click", "from": "PhilPapers", "to": "Logic", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 7, "agent": {"choice": 6}}
+{"type": "result", "split": "hard", "game_id": 24, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 8.0, "best_dist": 6.0, "best_dist_step": 1, "progress_moves": 7, "wall_time": 0.0, "path": ["Coelotes", "Araneomorphae", "Malkaridae", "Trogloraptor", "Venom", "Clade", "Ant", "Mimicry", "Rhopalium", "Scyphozoa", "Catostylidae", "Wikispecies", "Wiktionary", "Wikiversity", "OpenStax", "Revenue", "Currency", "Stock", "Medal", "Cognomen", "Personification", "Pun", "Malapropism", "Eggcorn", "Etymology", "Morpheme", "Pragmatics", "Tense\u2013aspect\u2013mood", "Ambiguity", "PhilPapers", "Logic"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

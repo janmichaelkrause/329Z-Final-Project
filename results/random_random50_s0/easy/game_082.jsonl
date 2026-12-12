@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 82, "start": "Pseudosasa", "target": "BlossomWatch", "shortest_path_len": 3, "shortest_path": ["Pseudosasa", "Plant", "Hanami", "BlossomWatch"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Pseudosasa", "to": "Poales", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 30, "agent": {"choice": 4}}
+{"type": "step", "step": 2, "kind": "click", "from": "Poales", "to": "Amborella", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 3, "kind": "click", "from": "Amborella", "to": "Rutaceae", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 4, "kind": "click", "from": "Rutaceae", "to": "Trochodendraceae", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 5, "kind": "click", "from": "Trochodendraceae", "to": "Tepal", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 6, "kind": "click", "from": "Tepal", "to": "Petal", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 7, "kind": "click", "from": "Petal", "to": "Wood", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 8, "kind": "click", "from": "Wood", "to": "Ripsaw", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 9, "kind": "click", "from": "Ripsaw", "to": "\u00c9b\u00e9niste", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 10, "kind": "click", "from": "\u00c9b\u00e9niste", "to": "Sewing", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 11, "kind": "click", "from": "Sewing", "to": "Thimble", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 12, "kind": "click", "from": "Thimble", "to": "Sailmaker", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 13, "kind": "click", "from": "Sailmaker", "to": "Fid", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 5, "agent": {"choice": 3}}
+{"type": "step", "step": 14, "kind": "click", "from": "Fid", "to": "Gripfid", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 26, "agent": {"choice": 24}}
+{"type": "step", "step": 15, "kind": "click", "from": "Gripfid", "to": "Knot", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 17, "agent": {"choice": 0}}
+{"type": "step", "step": 16, "kind": "click", "from": "Knot", "to": "Arborist", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 17, "kind": "click", "from": "Arborist", "to": "Tanbark", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 18, "kind": "click", "from": "Tanbark", "to": "Jackfruit", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 19, "kind": "click", "from": "Jackfruit", "to": "Kanhangad", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 20, "kind": "click", "from": "Kanhangad", "to": "Kinanoor", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 21, "kind": "click", "from": "Kinanoor", "to": "Nileshwaram", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 12, "agent": {"choice": 4}}
+{"type": "step", "step": 22, "kind": "click", "from": "Nileshwaram", "to": "Karipur", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 23, "kind": "click", "from": "Karipur", "to": "Devarshola", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 24, "kind": "click", "from": "Devarshola", "to": "India", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 49, "agent": {"choice": 1}}
+{"type": "step", "step": 25, "kind": "click", "from": "India", "to": "Shiva", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 26, "kind": "click", "from": "Shiva", "to": "Lingodbhava", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 27, "kind": "click", "from": "Lingodbhava", "to": "Devanagari", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 19, "agent": {"choice": 0}}
+{"type": "step", "step": 28, "kind": "click", "from": "Devanagari", "to": "Punctuation", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 29, "kind": "click", "from": "Punctuation", "to": "Z-variant", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 30, "kind": "click", "from": "Z-variant", "to": "Punycode", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 38, "agent": {"choice": 23}}
+{"type": "result", "split": "easy", "game_id": 82, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 0, "progress_moves": 4, "wall_time": 0.0, "path": ["Pseudosasa", "Poales", "Amborella", "Rutaceae", "Trochodendraceae", "Tepal", "Petal", "Wood", "Ripsaw", "\u00c9b\u00e9niste", "Sewing", "Thimble", "Sailmaker", "Fid", "Gripfid", "Knot", "Arborist", "Tanbark", "Jackfruit", "Kanhangad", "Kinanoor", "Nileshwaram", "Karipur", "Devarshola", "India", "Shiva", "Lingodbhava", "Devanagari", "Punctuation", "Z-variant", "Punycode"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

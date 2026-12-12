@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 87, "start": "Hamadab", "target": "Kaball\u00e0", "shortest_path_len": 8, "shortest_path": ["Hamadab", "Amun", "Astarte", "Helsinki", "Wintersun", "Musiikkituottajat", "Stilelibero", "Perfetto", "Kaball\u00e0"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Hamadab", "to": "Amun", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 5, "agent": {"choice": 4}}
+{"type": "step", "step": 2, "kind": "click", "from": "Amun", "to": "Ta-Bitjet", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 3, "kind": "click", "from": "Ta-Bitjet", "to": "Hedjhotep", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 4, "kind": "click", "from": "Hedjhotep", "to": "Anat", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 5, "kind": "click", "from": "Anat", "to": "Pharaoh", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 6, "kind": "click", "from": "Pharaoh", "to": "Iry-Hor", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 7, "kind": "click", "from": "Iry-Hor", "to": "Nerikare", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 8, "kind": "click", "from": "Nerikare", "to": "Galba", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 9, "kind": "click", "from": "Galba", "to": "Pericles", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 10, "kind": "click", "from": "Pericles", "to": "Rhodes", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 11, "kind": "click", "from": "Rhodes", "to": "Rhetoric", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 12, "kind": "click", "from": "Rhetoric", "to": "Decorum", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 13, "kind": "click", "from": "Decorum", "to": "Forgiveness", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 14, "kind": "click", "from": "Forgiveness", "to": "Quran", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 15, "kind": "click", "from": "Quran", "to": "Mahr", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 16, "kind": "click", "from": "Mahr", "to": "Ihram", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 17, "kind": "click", "from": "Ihram", "to": "Amman", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 18, "kind": "click", "from": "Amman", "to": "Marka", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 19, "kind": "click", "from": "Marka", "to": "Markas", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 3, "agent": {"choice": 2}}
+{"type": "step", "step": 20, "kind": "click", "from": "Markas", "to": "Seimas", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 1, "agent": {"choice": 0}}
+{"type": "step", "step": 21, "kind": "click", "from": "Seimas", "to": "Multicameralism", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 28, "agent": {"choice": 27}}
+{"type": "step", "step": 22, "kind": "click", "from": "Multicameralism", "to": "Councillor", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 22, "agent": {"choice": 15}}
+{"type": "step", "step": 23, "kind": "click", "from": "Councillor", "to": "Belgium", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 29, "agent": {"choice": 0}}
+{"type": "step", "step": 24, "kind": "click", "from": "Belgium", "to": "Waterzooi", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 25, "kind": "click", "from": "Waterzooi", "to": "Broth", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 18, "agent": {"choice": 12}}
+{"type": "step", "step": 26, "kind": "click", "from": "Broth", "to": "Laksa", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 27, "kind": "click", "from": "Laksa", "to": "Tapai", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 28, "kind": "click", "from": "Tapai", "to": "Dangke", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 29, "kind": "click", "from": "Dangke", "to": "Sekba", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 30, "kind": "click", "from": "Sekba", "to": "Shallot", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "result", "split": "hard", "game_id": 87, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 7.0, "best_dist": 6.0, "best_dist_step": 21, "progress_moves": 3, "wall_time": 0.0, "path": ["Hamadab", "Amun", "Ta-Bitjet", "Hedjhotep", "Anat", "Pharaoh", "Iry-Hor", "Nerikare", "Galba", "Pericles", "Rhodes", "Rhetoric", "Decorum", "Forgiveness", "Quran", "Mahr", "Ihram", "Amman", "Marka", "Markas", "Seimas", "Multicameralism", "Councillor", "Belgium", "Waterzooi", "Broth", "Laksa", "Tapai", "Dangke", "Sekba", "Shallot"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

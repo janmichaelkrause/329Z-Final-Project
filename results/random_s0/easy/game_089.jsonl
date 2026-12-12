@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 89, "start": "Stummerberg", "target": "Pollein", "shortest_path_len": 3, "shortest_path": ["Stummerberg", "Stans", "Aosta", "Pollein"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Stummerberg", "to": "Gerlos", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 26, "agent": {"choice": 20}}
+{"type": "step", "step": 2, "kind": "click", "from": "Gerlos", "to": "Austria", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 40, "agent": {"choice": 37}}
+{"type": "step", "step": 3, "kind": "click", "from": "Austria", "to": "Latvia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 4, "kind": "click", "from": "Latvia", "to": "Floorball", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 5, "kind": "click", "from": "Floorball", "to": "Cnapan", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 6, "kind": "click", "from": "Cnapan", "to": "Korfball", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 7, "kind": "click", "from": "Korfball", "to": "Bandy", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 8, "kind": "click", "from": "Bandy", "to": "Ice", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 9, "kind": "click", "from": "Ice", "to": "Bushmeat", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 10, "kind": "click", "from": "Bushmeat", "to": "Veganism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 11, "kind": "click", "from": "Veganism", "to": "Plutarch", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 12, "kind": "click", "from": "Plutarch", "to": "Circe", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 13, "kind": "click", "from": "Circe", "to": "Polyphemus", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 14, "kind": "click", "from": "Polyphemus", "to": "Lucian", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 15, "kind": "click", "from": "Lucian", "to": "Sukhumi", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 16, "kind": "click", "from": "Sukhumi", "to": "Moscow", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 17, "kind": "click", "from": "Moscow", "to": "Amsterdam", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 18, "kind": "click", "from": "Amsterdam", "to": "Magdeburg", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 19, "kind": "click", "from": "Magdeburg", "to": "Geneva", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 20, "kind": "click", "from": "Geneva", "to": "Aarau", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 21, "kind": "click", "from": "Aarau", "to": "Magdeburg", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 22, "kind": "click", "from": "Magdeburg", "to": "Ajaccio", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 23, "kind": "click", "from": "Ajaccio", "to": "Moscow", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 24, "kind": "click", "from": "Moscow", "to": "Reykjav\u00edk", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 25, "kind": "click", "from": "Reykjav\u00edk", "to": "Bucharest", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 26, "kind": "click", "from": "Bucharest", "to": "Munich", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 27, "kind": "click", "from": "Munich", "to": "Tbilisi", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 28, "kind": "click", "from": "Tbilisi", "to": "Lausanne", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 29, "kind": "click", "from": "Lausanne", "to": "Moscow", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 30, "kind": "click", "from": "Moscow", "to": "Hanover", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "result", "split": "easy", "game_id": 89, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 3, "backtracks": 0, "max_visits": 3, "final_dist": 2.0, "best_dist": 2.0, "best_dist_step": 15, "progress_moves": 1, "wall_time": 0.0, "path": ["Stummerberg", "Gerlos", "Austria", "Latvia", "Floorball", "Cnapan", "Korfball", "Bandy", "Ice", "Bushmeat", "Veganism", "Plutarch", "Circe", "Polyphemus", "Lucian", "Sukhumi", "Moscow", "Amsterdam", "Magdeburg", "Geneva", "Aarau", "Magdeburg", "Ajaccio", "Moscow", "Reykjav\u00edk", "Bucharest", "Munich", "Tbilisi", "Lausanne", "Moscow", "Hanover"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

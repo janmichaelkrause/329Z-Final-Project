@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 59, "start": "Kannelm\u00e4ki", "target": "Tiunovskaya", "shortest_path_len": 6, "shortest_path": ["Kannelm\u00e4ki", "Alppikyl\u00e4", "Vyborg", "Naro-Fominsk", "Nakhabino", "Nefedyevo", "Tiunovskaya"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Kannelm\u00e4ki", "to": "Eira", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 2, "kind": "click", "from": "Eira", "to": "Kruununhaka", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 3, "kind": "click", "from": "Kruununhaka", "to": "Malminkartano", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 4, "kind": "click", "from": "Malminkartano", "to": "Vanhakaupunki", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 5, "kind": "click", "from": "Vanhakaupunki", "to": "Jollas", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 6, "kind": "click", "from": "Jollas", "to": "Araneomorphae", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 29, "agent": {"choice": 14}}
+{"type": "step", "step": 7, "kind": "click", "from": "Araneomorphae", "to": "Cybaeidae", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 8, "kind": "click", "from": "Cybaeidae", "to": "Thomisidae", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 9, "kind": "click", "from": "Thomisidae", "to": "Deinopidae", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 10, "kind": "click", "from": "Deinopidae", "to": "Paleogene", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 11, "kind": "click", "from": "Paleogene", "to": "Paleozoic", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 12, "kind": "click", "from": "Paleozoic", "to": "Hadean", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 13, "kind": "click", "from": "Hadean", "to": "Ammonia", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 14, "kind": "click", "from": "Ammonia", "to": "Calcium", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 15, "kind": "click", "from": "Calcium", "to": "China", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 16, "kind": "click", "from": "China", "to": "Hefei", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 17, "kind": "click", "from": "Hefei", "to": "Coal", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 18, "kind": "click", "from": "Coal", "to": "Fushun", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 19, "kind": "click", "from": "Fushun", "to": "Shantou", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 20, "kind": "click", "from": "Shantou", "to": "Russia", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 21, "kind": "click", "from": "Russia", "to": "Yaroslavl", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 22, "kind": "click", "from": "Yaroslavl", "to": "Gryazovets", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 23, "kind": "click", "from": "Gryazovets", "to": "Nikolsk", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 30, "agent": {"choice": 14}}
+{"type": "step", "step": 24, "kind": "click", "from": "Nikolsk", "to": "Russia", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 4, "agent": {"choice": 0}}
+{"type": "step", "step": 25, "kind": "click", "from": "Russia", "to": "Myanmar", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 26, "kind": "click", "from": "Myanmar", "to": "Demonym", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 27, "kind": "click", "from": "Demonym", "to": "Damascus", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 28, "kind": "click", "from": "Damascus", "to": "Ramallah", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 29, "kind": "click", "from": "Ramallah", "to": "Astana", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 30, "kind": "click", "from": "Astana", "to": "Amsterdam", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "result", "split": "medium", "game_id": 59, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 5.0, "best_dist": 4.0, "best_dist_step": 21, "progress_moves": 2, "wall_time": 0.0, "path": ["Kannelm\u00e4ki", "Eira", "Kruununhaka", "Malminkartano", "Vanhakaupunki", "Jollas", "Araneomorphae", "Cybaeidae", "Thomisidae", "Deinopidae", "Paleogene", "Paleozoic", "Hadean", "Ammonia", "Calcium", "China", "Hefei", "Coal", "Fushun", "Shantou", "Russia", "Yaroslavl", "Gryazovets", "Nikolsk", "Russia", "Myanmar", "Demonym", "Damascus", "Ramallah", "Astana", "Amsterdam"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

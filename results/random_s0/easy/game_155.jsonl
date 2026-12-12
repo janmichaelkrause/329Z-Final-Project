@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 155, "start": "Technoscience", "target": "Inspectorate", "shortest_path_len": 4, "shortest_path": ["Technoscience", "Policy", "Police", "Volkspolizei", "Inspectorate"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Technoscience", "to": "Innovation", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 41, "agent": {"choice": 14}}
+{"type": "step", "step": 2, "kind": "click", "from": "Innovation", "to": "Aristophanes", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 3, "kind": "click", "from": "Aristophanes", "to": "Zeus", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 4, "kind": "click", "from": "Zeus", "to": "Circe", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 5, "kind": "click", "from": "Circe", "to": "Hecate", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 6, "kind": "click", "from": "Hecate", "to": "Achilles", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 7, "kind": "click", "from": "Achilles", "to": "Hera", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 8, "kind": "click", "from": "Hera", "to": "Selene", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 9, "kind": "click", "from": "Selene", "to": "Eos", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 10, "kind": "click", "from": "Eos", "to": "Henotheism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 11, "kind": "click", "from": "Henotheism", "to": "Sin", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 12, "kind": "click", "from": "Sin", "to": "Trinity", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 13, "kind": "click", "from": "Trinity", "to": "Bible", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 14, "kind": "click", "from": "Bible", "to": "Methodism", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 15, "kind": "click", "from": "Methodism", "to": "Quebec", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 16, "kind": "click", "from": "Quebec", "to": "Saskatchewan", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 17, "kind": "click", "from": "Saskatchewan", "to": "Mining", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 18, "kind": "click", "from": "Mining", "to": "Cement", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 19, "kind": "click", "from": "Cement", "to": "Quarry", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 20, "kind": "click", "from": "Quarry", "to": "Recycling", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 21, "kind": "click", "from": "Recycling", "to": "Polymer", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 22, "kind": "click", "from": "Polymer", "to": "Rheology", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 23, "kind": "click", "from": "Rheology", "to": "Concrete", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 24, "kind": "click", "from": "Concrete", "to": "Sugar", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 25, "kind": "click", "from": "Sugar", "to": "Thorium", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 26, "kind": "click", "from": "Thorium", "to": "Indium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 27, "kind": "click", "from": "Indium", "to": "Arsenic", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 28, "kind": "click", "from": "Arsenic", "to": "Allotropy", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 29, "kind": "click", "from": "Allotropy", "to": "Phosphorus", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 30, "kind": "click", "from": "Phosphorus", "to": "Indium", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 29}}
+{"type": "result", "split": "easy", "game_id": 155, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 17, "progress_moves": 4, "wall_time": 0.0, "path": ["Technoscience", "Innovation", "Aristophanes", "Zeus", "Circe", "Hecate", "Achilles", "Hera", "Selene", "Eos", "Henotheism", "Sin", "Trinity", "Bible", "Methodism", "Quebec", "Saskatchewan", "Mining", "Cement", "Quarry", "Recycling", "Polymer", "Rheology", "Concrete", "Sugar", "Thorium", "Indium", "Arsenic", "Allotropy", "Phosphorus", "Indium"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

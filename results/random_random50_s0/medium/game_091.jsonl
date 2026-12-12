@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 91, "start": "Marajul", "target": "Samaantar", "shortest_path_len": 6, "shortest_path": ["Marajul", "Baghestan", "Pardis", "Tamasha", "Natarang", "Bangarwadi", "Samaantar"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Marajul", "to": "Kakalar", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 2, "kind": "click", "from": "Kakalar", "to": "Sir", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 3, "kind": "click", "from": "Sir", "to": "Ms.", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 28, "agent": {"choice": 6}}
+{"type": "step", "step": 4, "kind": "click", "from": "Ms.", "to": "Esquire", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 19, "agent": {"choice": 7}}
+{"type": "step", "step": 5, "kind": "click", "from": "Esquire", "to": "Castellan", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 6, "kind": "click", "from": "Castellan", "to": "Orl\u00e9anist", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 7, "kind": "click", "from": "Orl\u00e9anist", "to": "Neo-medievalism", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 8, "kind": "click", "from": "Neo-medievalism", "to": "Television", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 28, "agent": {"choice": 8}}
+{"type": "step", "step": 9, "kind": "click", "from": "Television", "to": "Path\u00e9", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 10, "kind": "click", "from": "Path\u00e9", "to": "Radio", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 37, "agent": {"choice": 29}}
+{"type": "step", "step": 11, "kind": "click", "from": "Radio", "to": "Merriam-Webster", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 12, "kind": "click", "from": "Merriam-Webster", "to": "Springfield", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 14, "agent": {"choice": 6}}
+{"type": "step", "step": 13, "kind": "click", "from": "Springfield", "to": "Springfeld", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 4, "agent": {"choice": 2}}
+{"type": "step", "step": 14, "kind": "click", "from": "Springfeld", "to": "Success", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 35, "agent": {"choice": 34}}
+{"type": "step", "step": 15, "kind": "click", "from": "Success", "to": "Probability", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 19, "agent": {"choice": 5}}
+{"type": "step", "step": 16, "kind": "click", "from": "Probability", "to": "Groupthink", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 17, "kind": "click", "from": "Groupthink", "to": "NASA", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 18, "kind": "click", "from": "NASA", "to": "STS-61-A", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 19, "kind": "click", "from": "STS-61-A", "to": "STS-41-B", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 20, "kind": "click", "from": "STS-41-B", "to": "STS-101", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 21, "kind": "click", "from": "STS-101", "to": "STS-79", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 22, "kind": "click", "from": "STS-79", "to": "STS-62", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 23, "kind": "click", "from": "STS-62", "to": "STS-5", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 24, "kind": "click", "from": "STS-5", "to": "STS-124", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 25, "kind": "click", "from": "STS-124", "to": "Celestis", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 26, "kind": "click", "from": "Celestis", "to": "Moon", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 5, "agent": {"choice": 2}}
+{"type": "step", "step": 27, "kind": "click", "from": "Moon", "to": "Inertia", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 28, "kind": "click", "from": "Inertia", "to": "Friction", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 44, "agent": {"choice": 10}}
+{"type": "step", "step": 29, "kind": "click", "from": "Friction", "to": "Adsorption", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 30, "kind": "click", "from": "Adsorption", "to": "Carbonization", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 24, "agent": {"choice": 15}}
+{"type": "result", "split": "medium", "game_id": 91, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 6.0, "best_dist": 5.0, "best_dist_step": 6, "progress_moves": 7, "wall_time": 0.0, "path": ["Marajul", "Kakalar", "Sir", "Ms.", "Esquire", "Castellan", "Orl\u00e9anist", "Neo-medievalism", "Television", "Path\u00e9", "Radio", "Merriam-Webster", "Springfield", "Springfeld", "Success", "Probability", "Groupthink", "NASA", "STS-61-A", "STS-41-B", "STS-101", "STS-79", "STS-62", "STS-5", "STS-124", "Celestis", "Moon", "Inertia", "Friction", "Adsorption", "Carbonization"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

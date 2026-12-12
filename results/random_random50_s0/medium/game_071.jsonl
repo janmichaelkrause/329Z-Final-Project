@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 71, "start": "Wallumatta", "target": "G\u00fclch\u00f6", "shortest_path_len": 6, "shortest_path": ["Wallumatta", "Wallumettagal", "Wilyakali", "Petroglyph", "Osh", "Sary-Tash", "G\u00fclch\u00f6"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Wallumatta", "to": "Bioregion", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 4, "agent": {"choice": 1}}
+{"type": "step", "step": 2, "kind": "click", "from": "Bioregion", "to": "Alaska", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 3, "kind": "click", "from": "Alaska", "to": "Indiana", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 4, "kind": "click", "from": "Indiana", "to": "Indianapolis", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 5, "kind": "click", "from": "Indianapolis", "to": "Columbus", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 6, "kind": "click", "from": "Columbus", "to": "Columba", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 3, "agent": {"choice": 1}}
+{"type": "step", "step": 7, "kind": "click", "from": "Columba", "to": "Clothru", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 8, "kind": "click", "from": "Clothru", "to": "Bricriu", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 9, "kind": "click", "from": "Bricriu", "to": "Findch\u00f3em", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 10, "kind": "click", "from": "Findch\u00f3em", "to": "Celts", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 11, "kind": "click", "from": "Celts", "to": "Catuslugi", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 12, "kind": "click", "from": "Catuslugi", "to": "Avantici", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 13, "kind": "click", "from": "Avantici", "to": "Ceutrones", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 14, "kind": "click", "from": "Ceutrones", "to": "Nearchi", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 15, "kind": "click", "from": "Nearchi", "to": "Avaricum", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 16, "kind": "click", "from": "Avaricum", "to": "Vertamocorii", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 17, "kind": "click", "from": "Vertamocorii", "to": "Bibracte", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 18, "kind": "click", "from": "Bibracte", "to": "Costoboci", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 19, "kind": "click", "from": "Costoboci", "to": "Elateia", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 33, "agent": {"choice": 26}}
+{"type": "step", "step": 20, "kind": "click", "from": "Elateia", "to": "Tithorea", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 22, "agent": {"choice": 18}}
+{"type": "step", "step": 21, "kind": "click", "from": "Tithorea", "to": "Dionysus", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 13, "agent": {"choice": 5}}
+{"type": "step", "step": 22, "kind": "click", "from": "Dionysus", "to": "Titanomachy", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 23, "kind": "click", "from": "Titanomachy", "to": "Theia", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 24, "kind": "click", "from": "Theia", "to": "Lotus-eaters", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 25, "kind": "click", "from": "Lotus-eaters", "to": "Outis", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 26, "kind": "click", "from": "Outis", "to": "Alcinous", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 27, "kind": "click", "from": "Alcinous", "to": "Eurylochus", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 28, "kind": "click", "from": "Eurylochus", "to": "Aeaea", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 29, "kind": "click", "from": "Aeaea", "to": "Colchis", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 30, "kind": "click", "from": "Colchis", "to": "Hapalla", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "result", "split": "medium", "game_id": 71, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 5.0, "best_dist": 5.0, "best_dist_step": 1, "progress_moves": 7, "wall_time": 0.0, "path": ["Wallumatta", "Bioregion", "Alaska", "Indiana", "Indianapolis", "Columbus", "Columba", "Clothru", "Bricriu", "Findch\u00f3em", "Celts", "Catuslugi", "Avantici", "Ceutrones", "Nearchi", "Avaricum", "Vertamocorii", "Bibracte", "Costoboci", "Elateia", "Tithorea", "Dionysus", "Titanomachy", "Theia", "Lotus-eaters", "Outis", "Alcinous", "Eurylochus", "Aeaea", "Colchis", "Hapalla"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

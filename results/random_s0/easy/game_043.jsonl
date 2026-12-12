@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 43, "start": "Tokuji", "target": "Pitha", "shortest_path_len": 3, "shortest_path": ["Tokuji", "Japan", "Mochi", "Pitha"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Tokuji", "to": "Meireki", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 2, "kind": "click", "from": "Meireki", "to": "Sh\u014ds\u014din", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 3, "kind": "click", "from": "Sh\u014ds\u014din", "to": "Sanmon", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 4, "kind": "click", "from": "Sanmon", "to": "Zabuton", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 5, "kind": "click", "from": "Zabuton", "to": "Koku", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 6, "kind": "click", "from": "Koku", "to": "Cheque", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 7, "kind": "click", "from": "Cheque", "to": "Coin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 8, "kind": "click", "from": "Coin", "to": "Silver", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 9, "kind": "click", "from": "Silver", "to": "Abalone", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 10, "kind": "click", "from": "Abalone", "to": "Kyanite", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 11, "kind": "click", "from": "Kyanite", "to": "Ruby", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 12, "kind": "click", "from": "Ruby", "to": "Agate", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 13, "kind": "click", "from": "Agate", "to": "Chile", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 14, "kind": "click", "from": "Chile", "to": "Australia", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 15, "kind": "click", "from": "Australia", "to": "Fiji", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 16, "kind": "click", "from": "Fiji", "to": "Maldives", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 17, "kind": "click", "from": "Maldives", "to": "Belarus", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 18, "kind": "click", "from": "Belarus", "to": "Canada", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 19, "kind": "click", "from": "Canada", "to": "Niue", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 20, "kind": "click", "from": "Niue", "to": "Namibia", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 21, "kind": "click", "from": "Namibia", "to": "Maldives", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 22, "kind": "click", "from": "Maldives", "to": "Mongolia", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 23, "kind": "click", "from": "Mongolia", "to": "Astana", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 24, "kind": "click", "from": "Astana", "to": "Palermo", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 25, "kind": "click", "from": "Palermo", "to": "Liguria", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 26, "kind": "click", "from": "Liguria", "to": "Kibbeh", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 27, "kind": "click", "from": "Kibbeh", "to": "Garlic", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 28, "kind": "click", "from": "Garlic", "to": "Horseradish", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 29, "kind": "click", "from": "Horseradish", "to": "Oregano", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 30, "kind": "click", "from": "Oregano", "to": "Pomegranate", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "result", "split": "easy", "game_id": 43, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 2.0, "best_dist": 2.0, "best_dist_step": 14, "progress_moves": 2, "wall_time": 0.0, "path": ["Tokuji", "Meireki", "Sh\u014ds\u014din", "Sanmon", "Zabuton", "Koku", "Cheque", "Coin", "Silver", "Abalone", "Kyanite", "Ruby", "Agate", "Chile", "Australia", "Fiji", "Maldives", "Belarus", "Canada", "Niue", "Namibia", "Maldives", "Mongolia", "Astana", "Palermo", "Liguria", "Kibbeh", "Garlic", "Horseradish", "Oregano", "Pomegranate"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

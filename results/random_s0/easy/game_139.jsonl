@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 139, "start": "Kimono", "target": "TeleChoice", "shortest_path_len": 4, "shortest_path": ["Kimono", "Dashiki", "Rihanna", "Optus", "TeleChoice"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Kimono", "to": "Yukata", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 2, "kind": "click", "from": "Yukata", "to": "Tefillin", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 3, "kind": "click", "from": "Tefillin", "to": "Samaritans", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 4, "kind": "click", "from": "Samaritans", "to": "Paganism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 5, "kind": "click", "from": "Paganism", "to": "Iceland", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 6, "kind": "click", "from": "Iceland", "to": "Bible", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 7, "kind": "click", "from": "Bible", "to": "Adventism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 8, "kind": "click", "from": "Adventism", "to": "Bible", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 9, "kind": "click", "from": "Bible", "to": "Christadelphians", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 10, "kind": "click", "from": "Christadelphians", "to": "B\u00e1bism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 11, "kind": "click", "from": "B\u00e1bism", "to": "Sect", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 12, "kind": "click", "from": "Sect", "to": "Gerrymandering", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 13, "kind": "click", "from": "Gerrymandering", "to": "Pogrom", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 14, "kind": "click", "from": "Pogrom", "to": "8chan", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 15, "kind": "click", "from": "8chan", "to": "Tor2web", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 16, "kind": "click", "from": "Tor2web", "to": "Mailpile", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 17, "kind": "click", "from": "Mailpile", "to": "Foxmail", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 42, "agent": {"choice": 27}}
+{"type": "step", "step": 18, "kind": "click", "from": "Foxmail", "to": "MacOS", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 19, "kind": "click", "from": "MacOS", "to": "Microkernel", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 20, "kind": "click", "from": "Microkernel", "to": "RTLinux", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 21, "kind": "click", "from": "RTLinux", "to": "Lites", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 22, "kind": "click", "from": "Lites", "to": "OpenHarmony", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 23, "kind": "click", "from": "OpenHarmony", "to": "GNU", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 24, "kind": "click", "from": "GNU", "to": "Unix-like", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 25, "kind": "click", "from": "Unix-like", "to": "Ls", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 26, "kind": "click", "from": "Ls", "to": "Comm", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 27, "kind": "click", "from": "Comm", "to": "Chmod", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 28, "kind": "click", "from": "Chmod", "to": "Basename", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 29, "kind": "click", "from": "Basename", "to": "Netstat", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 30, "kind": "click", "from": "Netstat", "to": "Passwd", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "result", "split": "easy", "game_id": 139, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 2.0, "best_dist_step": 14, "progress_moves": 4, "wall_time": 0.0, "path": ["Kimono", "Yukata", "Tefillin", "Samaritans", "Paganism", "Iceland", "Bible", "Adventism", "Bible", "Christadelphians", "B\u00e1bism", "Sect", "Gerrymandering", "Pogrom", "8chan", "Tor2web", "Mailpile", "Foxmail", "MacOS", "Microkernel", "RTLinux", "Lites", "OpenHarmony", "GNU", "Unix-like", "Ls", "Comm", "Chmod", "Basename", "Netstat", "Passwd"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

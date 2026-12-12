@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 6, "start": "SIGCHI", "target": "Nazz", "shortest_path_len": 3, "shortest_path": ["SIGCHI", "SIGSAM", "Philadelphia", "Nazz"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "SIGCHI", "to": "SIGCOMM", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 14, "agent": {"choice": 1}}
+{"type": "step", "step": 2, "kind": "click", "from": "SIGCOMM", "to": "SIGAI", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 15, "agent": {"choice": 13}}
+{"type": "step", "step": 3, "kind": "click", "from": "SIGAI", "to": "SIGCSE", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 15, "agent": {"choice": 4}}
+{"type": "step", "step": 4, "kind": "click", "from": "SIGCSE", "to": "SIGGRAPH", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 21, "agent": {"choice": 2}}
+{"type": "step", "step": 5, "kind": "click", "from": "SIGGRAPH", "to": "Dallas", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 6, "kind": "click", "from": "Dallas", "to": "Newton", "dist_before": 2.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 7, "kind": "click", "from": "Newton", "to": "Newton", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 8, "kind": "click", "from": "Newton", "to": "Newton", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 9, "kind": "click", "from": "Newton", "to": "Newton", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 10, "kind": "click", "from": "Newton", "to": "XMM-Newton", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 11, "kind": "click", "from": "XMM-Newton", "to": "CBERS-1", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 12, "kind": "click", "from": "CBERS-1", "to": "ABRIXAS", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 27, "agent": {"choice": 16}}
+{"type": "step", "step": 13, "kind": "click", "from": "ABRIXAS", "to": "SACI-2", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 14, "kind": "click", "from": "SACI-2", "to": "Kilogram", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 33, "agent": {"choice": 2}}
+{"type": "step", "step": 15, "kind": "click", "from": "Kilogram", "to": "Krypton", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 44, "agent": {"choice": 38}}
+{"type": "step", "step": 16, "kind": "click", "from": "Krypton", "to": "Silicon", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 17, "kind": "click", "from": "Silicon", "to": "Solid", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 18, "kind": "click", "from": "Solid", "to": "Ductility", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 19, "kind": "click", "from": "Ductility", "to": "Copper", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 16, "agent": {"choice": 6}}
+{"type": "step", "step": 20, "kind": "click", "from": "Copper", "to": "Bromine", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 21, "kind": "click", "from": "Bromine", "to": "Scandium", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 22, "kind": "click", "from": "Scandium", "to": "Bromine", "dist_before": 3.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 23, "kind": "click", "from": "Bromine", "to": "Cobalt", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 24, "kind": "click", "from": "Cobalt", "to": "Slag", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 25, "kind": "click", "from": "Slag", "to": "Pyrometallurgy", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 26, "kind": "click", "from": "Pyrometallurgy", "to": "Recycling", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 36, "agent": {"choice": 13}}
+{"type": "step", "step": 27, "kind": "click", "from": "Recycling", "to": "Balefill", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 28, "kind": "click", "from": "Balefill", "to": "Iqaluit", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 26, "agent": {"choice": 1}}
+{"type": "step", "step": 29, "kind": "click", "from": "Iqaluit", "to": "Toronto", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 30, "kind": "click", "from": "Toronto", "to": "Plateau", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "result", "split": "easy", "game_id": 6, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 4, "backtracks": 0, "max_visits": 4, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 4, "progress_moves": 9, "wall_time": 0.0, "path": ["SIGCHI", "SIGCOMM", "SIGAI", "SIGCSE", "SIGGRAPH", "Dallas", "Newton", "Newton", "Newton", "Newton", "XMM-Newton", "CBERS-1", "ABRIXAS", "SACI-2", "Kilogram", "Krypton", "Silicon", "Solid", "Ductility", "Copper", "Bromine", "Scandium", "Bromine", "Cobalt", "Slag", "Pyrometallurgy", "Recycling", "Balefill", "Iqaluit", "Toronto", "Plateau"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 190, "start": "Turjak", "target": "Bouza", "shortest_path_len": 4, "shortest_path": ["Turjak", "Slovenia", "Niger", "Tillia", "Bouza"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Turjak", "to": "Kaplanovo", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 2, "kind": "click", "from": "Kaplanovo", "to": "Prilesje", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 3, "kind": "click", "from": "Prilesje", "to": "Prilesye", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 4, "kind": "click", "from": "Prilesye", "to": "Dubino", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 13, "agent": {"choice": 3}}
+{"type": "step", "step": 5, "kind": "click", "from": "Dubino", "to": "Demonym", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 6, "kind": "click", "from": "Demonym", "to": "Colombia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 7, "kind": "click", "from": "Colombia", "to": "Bowling", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 8, "kind": "click", "from": "Bowling", "to": "Softball", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 9, "kind": "click", "from": "Softball", "to": "Motoball", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 10, "kind": "click", "from": "Motoball", "to": "Polo", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 12, "agent": {"choice": 5}}
+{"type": "step", "step": 11, "kind": "click", "from": "Polo", "to": "Polocrosse", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 12, "kind": "click", "from": "Polocrosse", "to": "Jianzi", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 13, "kind": "click", "from": "Jianzi", "to": "Harpastum", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 14, "kind": "click", "from": "Harpastum", "to": "Pato", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 15, "kind": "click", "from": "Pato", "to": "Tchoukball", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 16, "kind": "click", "from": "Tchoukball", "to": "Throwball", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 17, "kind": "click", "from": "Throwball", "to": "Prisonball", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 18, "kind": "click", "from": "Prisonball", "to": "Dodgeball", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 19, "kind": "click", "from": "Dodgeball", "to": "Bo-taoshi", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 20, "kind": "click", "from": "Bo-taoshi", "to": "Perpendicular", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 21, "kind": "click", "from": "Perpendicular", "to": "Hypotenuse", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 22, "kind": "click", "from": "Hypotenuse", "to": "Cathetus", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 13, "agent": {"choice": 9}}
+{"type": "step", "step": 23, "kind": "click", "from": "Cathetus", "to": "Hypotenuse", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 5, "agent": {"choice": 2}}
+{"type": "step", "step": 24, "kind": "click", "from": "Hypotenuse", "to": "Geometry", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 13, "agent": {"choice": 12}}
+{"type": "step", "step": 25, "kind": "click", "from": "Geometry", "to": "Euclid", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 26, "kind": "click", "from": "Euclid", "to": "Area", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 27, "kind": "click", "from": "Area", "to": "Aryabhatiya", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 28, "kind": "click", "from": "Aryabhatiya", "to": "Tithi", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 29, "kind": "click", "from": "Tithi", "to": "Dvitiya", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 30, "kind": "click", "from": "Dvitiya", "to": "Tithi", "dist_before": 5.0, "dist_after": 4.0, "revisit": true, "n_links": 22, "agent": {"choice": 4}}
+{"type": "result", "split": "easy", "game_id": 190, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 5, "progress_moves": 6, "wall_time": 0.0, "path": ["Turjak", "Kaplanovo", "Prilesje", "Prilesye", "Dubino", "Demonym", "Colombia", "Bowling", "Softball", "Motoball", "Polo", "Polocrosse", "Jianzi", "Harpastum", "Pato", "Tchoukball", "Throwball", "Prisonball", "Dodgeball", "Bo-taoshi", "Perpendicular", "Hypotenuse", "Cathetus", "Hypotenuse", "Geometry", "Euclid", "Area", "Aryabhatiya", "Tithi", "Dvitiya", "Tithi"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

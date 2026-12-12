@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 125, "start": "Monteliscai", "target": "Stowe", "shortest_path_len": 4, "shortest_path": ["Monteliscai", "Monterongriffoli", "Demonym", "Vermont", "Stowe"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Monteliscai", "to": "Nusenna", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 2, "kind": "click", "from": "Nusenna", "to": "Mensano", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 3, "kind": "click", "from": "Mensano", "to": "Frazione", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 4, "kind": "click", "from": "Frazione", "to": "Bezirk", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 5, "kind": "click", "from": "Bezirk", "to": "Rhineland-Palatinate", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 6, "kind": "click", "from": "Rhineland-Palatinate", "to": "Kosovo", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 7, "kind": "click", "from": "Kosovo", "to": "Diocletian", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 8, "kind": "click", "from": "Diocletian", "to": "Pharaoh", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 9, "kind": "click", "from": "Pharaoh", "to": "Iconography", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 10, "kind": "click", "from": "Iconography", "to": "Krishna", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 11, "kind": "click", "from": "Krishna", "to": "Maharashtra", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 12, "kind": "click", "from": "Maharashtra", "to": "Hinduism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 13, "kind": "click", "from": "Hinduism", "to": "India", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 14, "kind": "click", "from": "India", "to": "India", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 15, "kind": "click", "from": "India", "to": "Fiji", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 16, "kind": "click", "from": "Fiji", "to": "Medicine", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 17, "kind": "click", "from": "Medicine", "to": "Physiology", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 18, "kind": "click", "from": "Physiology", "to": "Epigenetics", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 19, "kind": "click", "from": "Epigenetics", "to": "Botany", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 20, "kind": "click", "from": "Botany", "to": "Climate", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 21, "kind": "click", "from": "Climate", "to": "Wind", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 22, "kind": "click", "from": "Wind", "to": "Bangladesh", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 23, "kind": "click", "from": "Bangladesh", "to": "Togo", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 24, "kind": "click", "from": "Togo", "to": "Chile", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 25, "kind": "click", "from": "Chile", "to": "Demonym", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 26, "kind": "click", "from": "Demonym", "to": "Edinburgh", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 27, "kind": "click", "from": "Edinburgh", "to": "Armagh", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 28, "kind": "click", "from": "Armagh", "to": "Chichester", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 29, "kind": "click", "from": "Chichester", "to": "Derby", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 30, "kind": "click", "from": "Derby", "to": "Dunfermline", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "result", "split": "easy", "game_id": 125, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 2.0, "best_dist": 2.0, "best_dist_step": 21, "progress_moves": 5, "wall_time": 0.0, "path": ["Monteliscai", "Nusenna", "Mensano", "Frazione", "Bezirk", "Rhineland-Palatinate", "Kosovo", "Diocletian", "Pharaoh", "Iconography", "Krishna", "Maharashtra", "Hinduism", "India", "India", "Fiji", "Medicine", "Physiology", "Epigenetics", "Botany", "Climate", "Wind", "Bangladesh", "Togo", "Chile", "Demonym", "Edinburgh", "Armagh", "Chichester", "Derby", "Dunfermline"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

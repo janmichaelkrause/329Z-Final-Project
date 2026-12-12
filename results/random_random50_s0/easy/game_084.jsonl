@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 84, "start": "Xuedytes", "target": "Bohol", "shortest_path_len": 3, "shortest_path": ["Xuedytes", "Guangxi", "Iloilo", "Bohol"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Xuedytes", "to": "Dongodytes", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 15, "agent": {"choice": 13}}
+{"type": "step", "step": 2, "kind": "click", "from": "Dongodytes", "to": "Beetle", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 12, "agent": {"choice": 0}}
+{"type": "step", "step": 3, "kind": "click", "from": "Beetle", "to": "Thanerocleridae", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 4, "kind": "click", "from": "Thanerocleridae", "to": "Callirhipidae", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 5, "kind": "click", "from": "Callirhipidae", "to": "Bostrichoidea", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 6, "kind": "click", "from": "Bostrichoidea", "to": "Epimetopidae", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 7, "kind": "click", "from": "Epimetopidae", "to": "Euxestidae", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 8, "kind": "click", "from": "Euxestidae", "to": "Animal", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 16, "agent": {"choice": 4}}
+{"type": "step", "step": 9, "kind": "click", "from": "Animal", "to": "Crustacean", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 10, "kind": "click", "from": "Crustacean", "to": "Caridea", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 11, "kind": "click", "from": "Caridea", "to": "Acanthinopus", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 12, "kind": "click", "from": "Acanthinopus", "to": "Caridea", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 20, "agent": {"choice": 13}}
+{"type": "step", "step": 13, "kind": "click", "from": "Caridea", "to": "Anomura", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 14, "kind": "click", "from": "Anomura", "to": "Pandaloidea", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 15, "kind": "click", "from": "Pandaloidea", "to": "Campylonotoidea", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 24, "agent": {"choice": 20}}
+{"type": "step", "step": 16, "kind": "click", "from": "Campylonotoidea", "to": "Pasiphaeidae", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 25, "agent": {"choice": 8}}
+{"type": "step", "step": 17, "kind": "click", "from": "Pasiphaeidae", "to": "Oplophoridae", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 27, "agent": {"choice": 8}}
+{"type": "step", "step": 18, "kind": "click", "from": "Oplophoridae", "to": "Eukaryote", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 26, "agent": {"choice": 12}}
+{"type": "step", "step": 19, "kind": "click", "from": "Eukaryote", "to": "Shuiyousphaeridium", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 20, "kind": "click", "from": "Shuiyousphaeridium", "to": "Holozoa", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 21, "kind": "click", "from": "Holozoa", "to": "Fish", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 22, "kind": "click", "from": "Fish", "to": "Clostridium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 23, "kind": "click", "from": "Clostridium", "to": "Garlic", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 24, "kind": "click", "from": "Garlic", "to": "Yunnan", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 25, "kind": "click", "from": "Yunnan", "to": "Taiwan", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 26, "kind": "click", "from": "Taiwan", "to": "Kosovo", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 27, "kind": "click", "from": "Kosovo", "to": "Eurozone", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 28, "kind": "click", "from": "Eurozone", "to": "Intergovernmentalism", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 29, "kind": "click", "from": "Intergovernmentalism", "to": "Europe", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 13, "agent": {"choice": 0}}
+{"type": "step", "step": 30, "kind": "click", "from": "Europe", "to": "Bucharest", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "result", "split": "easy", "game_id": 84, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 2, "progress_moves": 4, "wall_time": 0.0, "path": ["Xuedytes", "Dongodytes", "Beetle", "Thanerocleridae", "Callirhipidae", "Bostrichoidea", "Epimetopidae", "Euxestidae", "Animal", "Crustacean", "Caridea", "Acanthinopus", "Caridea", "Anomura", "Pandaloidea", "Campylonotoidea", "Pasiphaeidae", "Oplophoridae", "Eukaryote", "Shuiyousphaeridium", "Holozoa", "Fish", "Clostridium", "Garlic", "Yunnan", "Taiwan", "Kosovo", "Eurozone", "Intergovernmentalism", "Europe", "Bucharest"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

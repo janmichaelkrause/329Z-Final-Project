@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 141, "start": "Amlodipine/celecoxib", "target": "Oberbergkirchen", "shortest_path_len": 6, "shortest_path": ["Amlodipine/celecoxib", "1", "43", "Austria", "Carinthia", "M\u00fchldorf", "Oberbergkirchen"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Amlodipine/celecoxib", "to": "Gabapentin", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 2, "kind": "click", "from": "Gabapentin", "to": "Oktoberfest", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 3, "kind": "click", "from": "Oktoberfest", "to": "Nazism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 4, "kind": "click", "from": "Nazism", "to": "Lactantius", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 5, "kind": "click", "from": "Lactantius", "to": "Maimonides", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 6, "kind": "click", "from": "Maimonides", "to": "Shamanism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 7, "kind": "click", "from": "Shamanism", "to": "Christianity", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 8, "kind": "click", "from": "Christianity", "to": "Benelux", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 9, "kind": "click", "from": "Benelux", "to": "AUKUS", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 34, "agent": {"choice": 33}}
+{"type": "step", "step": 10, "kind": "click", "from": "AUKUS", "to": "Benelux", "dist_before": 5.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 11, "kind": "click", "from": "Benelux", "to": "Mercosur", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 34, "agent": {"choice": 28}}
+{"type": "step", "step": 12, "kind": "click", "from": "Mercosur", "to": "Benelux", "dist_before": 5.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 13, "kind": "click", "from": "Benelux", "to": "Papiamento", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 34, "agent": {"choice": 19}}
+{"type": "step", "step": 14, "kind": "click", "from": "Papiamento", "to": "Aruba", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 43, "agent": {"choice": 0}}
+{"type": "step", "step": 15, "kind": "click", "from": "Aruba", "to": "Madeira", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 16, "kind": "click", "from": "Madeira", "to": "Mayotte", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 17, "kind": "click", "from": "Mayotte", "to": "Nigeria", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 18, "kind": "click", "from": "Nigeria", "to": "Maldives", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 19, "kind": "click", "from": "Maldives", "to": "India", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 20, "kind": "click", "from": "India", "to": "Christianity", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 21, "kind": "click", "from": "Christianity", "to": "England", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 22, "kind": "click", "from": "England", "to": "Karst", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 23, "kind": "click", "from": "Karst", "to": "Catacombs", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 24, "kind": "click", "from": "Catacombs", "to": "Philippines", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 25, "kind": "click", "from": "Philippines", "to": "Indonesia", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 26, "kind": "click", "from": "Indonesia", "to": "Lebanon", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 27, "kind": "click", "from": "Lebanon", "to": "Comoros", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 28, "kind": "click", "from": "Comoros", "to": "Albania", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 29, "kind": "click", "from": "Albania", "to": "Andorra", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 30, "kind": "click", "from": "Andorra", "to": "Barcelona", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "result", "split": "medium", "game_id": 141, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 3, "backtracks": 0, "max_visits": 3, "final_dist": 4.0, "best_dist": 4.0, "best_dist_step": 2, "progress_moves": 5, "wall_time": 0.0, "path": ["Amlodipine/celecoxib", "Gabapentin", "Oktoberfest", "Nazism", "Lactantius", "Maimonides", "Shamanism", "Christianity", "Benelux", "AUKUS", "Benelux", "Mercosur", "Benelux", "Papiamento", "Aruba", "Madeira", "Mayotte", "Nigeria", "Maldives", "India", "Christianity", "England", "Karst", "Catacombs", "Philippines", "Indonesia", "Lebanon", "Comoros", "Albania", "Andorra", "Barcelona"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

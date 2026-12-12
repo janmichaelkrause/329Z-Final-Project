@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 32, "start": "Cataline", "target": "Hemiphruda", "shortest_path_len": 7, "shortest_path": ["Cataline", "Oloron-Sainte-Marie", "Maize", "Insect", "Hedylidae", "Drepanidae", "Drepaninae", "Hemiphruda"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Cataline", "to": "Victoria", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 8, "agent": {"choice": 7}}
+{"type": "step", "step": 2, "kind": "click", "from": "Victoria", "to": "Victoria", "dist_before": 7.0, "dist_after": 7.0, "revisit": true, "n_links": 4, "agent": {"choice": 3}}
+{"type": "step", "step": 3, "kind": "click", "from": "Victoria", "to": "Nuf\u0103ru", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 4, "agent": {"choice": 2}}
+{"type": "step", "step": 4, "kind": "click", "from": "Nuf\u0103ru", "to": "Baia", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 39, "agent": {"choice": 9}}
+{"type": "step", "step": 5, "kind": "click", "from": "Baia", "to": "Roman", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 6, "kind": "click", "from": "Roman", "to": "Roman", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 4, "agent": {"choice": 1}}
+{"type": "step", "step": 7, "kind": "click", "from": "Roman", "to": "Roman", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 4, "agent": {"choice": 1}}
+{"type": "step", "step": 8, "kind": "click", "from": "Roman", "to": "Romans-sur-Is\u00e8re", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 4, "agent": {"choice": 3}}
+{"type": "step", "step": 9, "kind": "click", "from": "Romans-sur-Is\u00e8re", "to": "Varese", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 10, "kind": "click", "from": "Varese", "to": "Lugano", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 11, "kind": "click", "from": "Lugano", "to": "Lombardy", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 12, "kind": "click", "from": "Lombardy", "to": "Pliocene", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 13, "kind": "click", "from": "Pliocene", "to": "Spain", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 14, "kind": "click", "from": "Spain", "to": "Catalonia", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 15, "kind": "click", "from": "Catalonia", "to": "Celtiberians", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 16, "kind": "click", "from": "Celtiberians", "to": "Celts", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 17, "kind": "click", "from": "Celts", "to": "Proto-Indo-Europeans", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 18, "kind": "click", "from": "Proto-Indo-Europeans", "to": "Sanskrit", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 19, "kind": "click", "from": "Sanskrit", "to": "Homer", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 20, "kind": "click", "from": "Homer", "to": "Hades", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 21, "kind": "click", "from": "Hades", "to": "Hecate", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 22, "kind": "click", "from": "Hecate", "to": "Jinn", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 23, "kind": "click", "from": "Jinn", "to": "Arecaceae", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 24, "kind": "click", "from": "Arecaceae", "to": "Liliales", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 25, "kind": "click", "from": "Liliales", "to": "Saxifragales", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 26, "kind": "click", "from": "Saxifragales", "to": "Fabales", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 27, "kind": "click", "from": "Fabales", "to": "Asparagales", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 28, "kind": "click", "from": "Asparagales", "to": "Orchid", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 29, "kind": "click", "from": "Orchid", "to": "Belize", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 30, "kind": "click", "from": "Belize", "to": "Basketball", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "result", "split": "hard", "game_id": 32, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 3, "backtracks": 0, "max_visits": 3, "final_dist": 5.0, "best_dist": 4.0, "best_dist_step": 26, "progress_moves": 3, "wall_time": 0.0, "path": ["Cataline", "Victoria", "Victoria", "Nuf\u0103ru", "Baia", "Roman", "Roman", "Roman", "Romans-sur-Is\u00e8re", "Varese", "Lugano", "Lombardy", "Pliocene", "Spain", "Catalonia", "Celtiberians", "Celts", "Proto-Indo-Europeans", "Sanskrit", "Homer", "Hades", "Hecate", "Jinn", "Arecaceae", "Liliales", "Saxifragales", "Fabales", "Asparagales", "Orchid", "Belize", "Basketball"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

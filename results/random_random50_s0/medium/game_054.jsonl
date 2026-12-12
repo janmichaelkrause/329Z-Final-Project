@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 54, "start": "Canc\u00fan", "target": "KOKO-LP", "shortest_path_len": 6, "shortest_path": ["Canc\u00fan", "Mexico", "Manila", "HowStuffWorks", "KUBT", "KJMD", "KOKO-LP"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Canc\u00fan", "to": "Cenote", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 40, "agent": {"choice": 22}}
+{"type": "step", "step": 2, "kind": "click", "from": "Cenote", "to": "Pond", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 3, "kind": "click", "from": "Pond", "to": "Moorland", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 4, "kind": "click", "from": "Moorland", "to": "Lancashire", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 5, "kind": "click", "from": "Lancashire", "to": "Chorley", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 6, "kind": "click", "from": "Chorley", "to": "Bretherton", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 7, "kind": "click", "from": "Bretherton", "to": "Cuerden", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 30, "agent": {"choice": 21}}
+{"type": "step", "step": 8, "kind": "click", "from": "Cuerden", "to": "Lancashire", "dist_before": 6.0, "dist_after": 5.0, "revisit": true, "n_links": 25, "agent": {"choice": 1}}
+{"type": "step", "step": 9, "kind": "click", "from": "Lancashire", "to": "Berkshire", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 10, "kind": "click", "from": "Berkshire", "to": "Norfolk", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 11, "kind": "click", "from": "Norfolk", "to": "Lancashire", "dist_before": 6.0, "dist_after": 5.0, "revisit": true, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 12, "kind": "click", "from": "Lancashire", "to": "Pendlebury", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 13, "kind": "click", "from": "Pendlebury", "to": "Bredbury", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 14, "kind": "click", "from": "Bredbury", "to": "Chadderton", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 15, "kind": "click", "from": "Chadderton", "to": "Yarn", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 16, "kind": "click", "from": "Yarn", "to": "Topstitch", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 17, "kind": "click", "from": "Topstitch", "to": "Selvage", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 48, "agent": {"choice": 32}}
+{"type": "step", "step": 18, "kind": "click", "from": "Selvage", "to": "Thimble", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 19, "kind": "click", "from": "Thimble", "to": "Amber", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 20, "kind": "click", "from": "Amber", "to": "Microfossil", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 21, "kind": "click", "from": "Microfossil", "to": "Magnetosome", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 22, "kind": "click", "from": "Magnetosome", "to": "Endosome", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 23, "kind": "click", "from": "Endosome", "to": "Back-Fusion", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 24, "kind": "click", "from": "Back-Fusion", "to": "Anthrax", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 6, "agent": {"choice": 2}}
+{"type": "step", "step": 25, "kind": "click", "from": "Anthrax", "to": "Mediastinum", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 26, "kind": "click", "from": "Mediastinum", "to": "Mediastinitis", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 24, "agent": {"choice": 16}}
+{"type": "step", "step": 27, "kind": "click", "from": "Mediastinitis", "to": "Asthma", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 28, "kind": "click", "from": "Asthma", "to": "Peat", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 29, "kind": "click", "from": "Peat", "to": "Matsutake", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 30, "kind": "click", "from": "Matsutake", "to": "Moss", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "result", "split": "medium", "game_id": 54, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 2, "backtracks": 0, "max_visits": 3, "final_dist": 6.0, "best_dist": 5.0, "best_dist_step": 1, "progress_moves": 8, "wall_time": 0.0, "path": ["Canc\u00fan", "Cenote", "Pond", "Moorland", "Lancashire", "Chorley", "Bretherton", "Cuerden", "Lancashire", "Berkshire", "Norfolk", "Lancashire", "Pendlebury", "Bredbury", "Chadderton", "Yarn", "Topstitch", "Selvage", "Thimble", "Amber", "Microfossil", "Magnetosome", "Endosome", "Back-Fusion", "Anthrax", "Mediastinum", "Mediastinitis", "Asthma", "Peat", "Matsutake", "Moss"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 16, "start": "Fornelli", "target": "Moro\u00e7os", "shortest_path_len": 7, "shortest_path": ["Fornelli", "Venafro", "Renaissance", "Tropic\u00e1lia", "Col\u00e1", "Espargos", "Cagarral", "Moro\u00e7os"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Fornelli", "to": "Pesche", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 32, "agent": {"choice": 24}}
+{"type": "step", "step": 2, "kind": "click", "from": "Pesche", "to": "Campobasso", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 33, "agent": {"choice": 2}}
+{"type": "step", "step": 3, "kind": "click", "from": "Campobasso", "to": "Palermo", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 4, "kind": "click", "from": "Palermo", "to": "Carthage", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 5, "kind": "click", "from": "Carthage", "to": "Galen", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 6, "kind": "click", "from": "Galen", "to": "Caracalla", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 7, "kind": "click", "from": "Caracalla", "to": "Munich", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 8, "kind": "click", "from": "Munich", "to": "Alps", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 9, "kind": "click", "from": "Alps", "to": "Monaco", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 10, "kind": "click", "from": "Monaco", "to": "Helsinki", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 11, "kind": "click", "from": "Helsinki", "to": "Bus", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 12, "kind": "click", "from": "Bus", "to": "Scouting", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 13, "kind": "click", "from": "Scouting", "to": "Humshaugh", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 14, "kind": "click", "from": "Humshaugh", "to": "Cilurnum", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 11, "agent": {"choice": 8}}
+{"type": "step", "step": 15, "kind": "click", "from": "Cilurnum", "to": "Arthuret", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 39, "agent": {"choice": 15}}
+{"type": "step", "step": 16, "kind": "click", "from": "Arthuret", "to": "Rheged", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 19, "agent": {"choice": 1}}
+{"type": "step", "step": 17, "kind": "click", "from": "Rheged", "to": "Nennius", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 37, "agent": {"choice": 14}}
+{"type": "step", "step": 18, "kind": "click", "from": "Nennius", "to": "Radnorshire", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 11, "agent": {"choice": 7}}
+{"type": "step", "step": 19, "kind": "click", "from": "Radnorshire", "to": "Llanyre", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 20, "kind": "click", "from": "Llanyre", "to": "Llanidloes", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 21, "kind": "click", "from": "Llanidloes", "to": "Montgomeryshire", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 22, "kind": "click", "from": "Montgomeryshire", "to": "Machynlleth", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 23, "kind": "click", "from": "Machynlleth", "to": "Census", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 24, "kind": "click", "from": "Census", "to": "Machine", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 25, "kind": "click", "from": "Machine", "to": "Catapult", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 26, "kind": "click", "from": "Catapult", "to": "Longship", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 27, "kind": "click", "from": "Longship", "to": "Hammer", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 28, "kind": "click", "from": "Hammer", "to": "Aluminium", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 29, "kind": "click", "from": "Aluminium", "to": "Nickel", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 30, "kind": "click", "from": "Nickel", "to": "Uranium", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "result", "split": "hard", "game_id": 16, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 6.0, "best_dist": 6.0, "best_dist_step": 3, "progress_moves": 4, "wall_time": 0.0, "path": ["Fornelli", "Pesche", "Campobasso", "Palermo", "Carthage", "Galen", "Caracalla", "Munich", "Alps", "Monaco", "Helsinki", "Bus", "Scouting", "Humshaugh", "Cilurnum", "Arthuret", "Rheged", "Nennius", "Radnorshire", "Llanyre", "Llanidloes", "Montgomeryshire", "Machynlleth", "Census", "Machine", "Catapult", "Longship", "Hammer", "Aluminium", "Nickel", "Uranium"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

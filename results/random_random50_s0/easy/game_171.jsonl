@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 171, "start": "Chil\u00f3n", "target": "Tophane", "shortest_path_len": 4, "shortest_path": ["Chil\u00f3n", "Town", "Burgas", "Galata", "Tophane"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Chil\u00f3n", "to": "Cacahoat\u00e1n", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 2, "kind": "click", "from": "Cacahoat\u00e1n", "to": "Catazaj\u00e1", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 3, "kind": "click", "from": "Catazaj\u00e1", "to": "Chicoas\u00e9n", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 4, "kind": "click", "from": "Chicoas\u00e9n", "to": "Chicomuselo", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 5, "kind": "click", "from": "Chicomuselo", "to": "Chiapas", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 6, "kind": "click", "from": "Chiapas", "to": "Nah\u00e1\u2013Metzabok", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 7, "kind": "click", "from": "Nah\u00e1\u2013Metzabok", "to": "Guarea", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 11, "agent": {"choice": 7}}
+{"type": "step", "step": 8, "kind": "click", "from": "Guarea", "to": "Tropicos", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 20, "agent": {"choice": 19}}
+{"type": "step", "step": 9, "kind": "click", "from": "Tropicos", "to": "Bibliography", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 5, "agent": {"choice": 2}}
+{"type": "step", "step": 10, "kind": "click", "from": "Bibliography", "to": "Bookcase", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 11, "kind": "click", "from": "Bookcase", "to": "Textbook", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 12, "kind": "click", "from": "Textbook", "to": "Evolution", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 45, "agent": {"choice": 3}}
+{"type": "step", "step": 13, "kind": "click", "from": "Evolution", "to": "BBC", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 14, "kind": "click", "from": "BBC", "to": "ZDF", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 15, "kind": "click", "from": "ZDF", "to": "T-Systems", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 16, "kind": "click", "from": "T-Systems", "to": "OTE", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 41, "agent": {"choice": 17}}
+{"type": "step", "step": 17, "kind": "click", "from": "OTE", "to": "Romania", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 28, "agent": {"choice": 6}}
+{"type": "step", "step": 18, "kind": "click", "from": "Romania", "to": "Herodotus", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 19, "kind": "click", "from": "Herodotus", "to": "Bodrum", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 20, "kind": "click", "from": "Bodrum", "to": "Tyrant", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 21, "kind": "click", "from": "Tyrant", "to": "Tyrannicide", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 22, "kind": "click", "from": "Tyrannicide", "to": "Bolsheviks", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 23, "kind": "click", "from": "Bolsheviks", "to": "Husakism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 24, "kind": "click", "from": "Husakism", "to": "Yugoslavism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 33, "agent": {"choice": 23}}
+{"type": "step", "step": 25, "kind": "click", "from": "Yugoslavism", "to": "Pan-Finnicism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 26, "kind": "click", "from": "Pan-Finnicism", "to": "Pan-nationalism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 27, "kind": "click", "from": "Pan-nationalism", "to": "Subsidiarity", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 28, "kind": "click", "from": "Subsidiarity", "to": "Encyclical", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 29, "kind": "click", "from": "Encyclical", "to": "Jurisdiction", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 32, "agent": {"choice": 6}}
+{"type": "step", "step": 30, "kind": "click", "from": "Jurisdiction", "to": "Ripeness", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 36, "agent": {"choice": 22}}
+{"type": "result", "split": "easy", "game_id": 171, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 17, "progress_moves": 5, "wall_time": 0.0, "path": ["Chil\u00f3n", "Cacahoat\u00e1n", "Catazaj\u00e1", "Chicoas\u00e9n", "Chicomuselo", "Chiapas", "Nah\u00e1\u2013Metzabok", "Guarea", "Tropicos", "Bibliography", "Bookcase", "Textbook", "Evolution", "BBC", "ZDF", "T-Systems", "OTE", "Romania", "Herodotus", "Bodrum", "Tyrant", "Tyrannicide", "Bolsheviks", "Husakism", "Yugoslavism", "Pan-Finnicism", "Pan-nationalism", "Subsidiarity", "Encyclical", "Jurisdiction", "Ripeness"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

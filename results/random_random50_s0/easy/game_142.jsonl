@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 142, "start": "Suur\u00f5suu", "target": "Ballatgi", "shortest_path_len": 4, "shortest_path": ["Suur\u00f5suu", "Pundi", "Karnataka", "Raichur", "Ballatgi"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Suur\u00f5suu", "to": "Tursa", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 2, "kind": "click", "from": "Tursa", "to": "Muraski", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 3, "kind": "click", "from": "Muraski", "to": "Jugu", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 4, "kind": "click", "from": "Jugu", "to": "Mirge", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 43, "agent": {"choice": 40}}
+{"type": "step", "step": 5, "kind": "click", "from": "Mirge", "to": "Namdu", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 42, "agent": {"choice": 40}}
+{"type": "step", "step": 6, "kind": "click", "from": "Namdu", "to": "Japhe", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 42, "agent": {"choice": 24}}
+{"type": "step", "step": 7, "kind": "click", "from": "Japhe", "to": "Marbu", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 42, "agent": {"choice": 38}}
+{"type": "step", "step": 8, "kind": "click", "from": "Marbu", "to": "Mali", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 43, "agent": {"choice": 0}}
+{"type": "step", "step": 9, "kind": "click", "from": "Mali", "to": "Christianity", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 10, "kind": "click", "from": "Christianity", "to": "Neoshamanism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 11, "kind": "click", "from": "Neoshamanism", "to": "Bohemianism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 12, "kind": "click", "from": "Bohemianism", "to": "Vegetarianism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 13, "kind": "click", "from": "Vegetarianism", "to": "Seaspiracy", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 14, "kind": "click", "from": "Seaspiracy", "to": "Veganz", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 15, "kind": "click", "from": "Veganz", "to": "Planeat", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 37, "agent": {"choice": 25}}
+{"type": "step", "step": 16, "kind": "click", "from": "Planeat", "to": "Tirumala", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 32, "agent": {"choice": 10}}
+{"type": "step", "step": 17, "kind": "click", "from": "Tirumala", "to": "SVBC", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 18, "kind": "click", "from": "SVBC", "to": "10TV", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 23, "agent": {"choice": 21}}
+{"type": "step", "step": 19, "kind": "click", "from": "10TV", "to": "Marxism", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 28, "agent": {"choice": 13}}
+{"type": "step", "step": 20, "kind": "click", "from": "Marxism", "to": "Ideology", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 21, "kind": "click", "from": "Ideology", "to": "Democracy", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 22, "kind": "click", "from": "Democracy", "to": "Marxism", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 23, "kind": "click", "from": "Marxism", "to": "Dictatorship", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 24, "kind": "click", "from": "Dictatorship", "to": "Marxism", "dist_before": 5.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 25, "kind": "click", "from": "Marxism", "to": "Autonomism", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 26, "kind": "click", "from": "Autonomism", "to": "Platformism", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 27, "kind": "click", "from": "Platformism", "to": "Entryism", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 28, "kind": "click", "from": "Entryism", "to": "Capitalism", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 42, "agent": {"choice": 4}}
+{"type": "step", "step": 29, "kind": "click", "from": "Capitalism", "to": "Monarchism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 30, "kind": "click", "from": "Monarchism", "to": "Kathiri", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "result", "split": "easy", "game_id": 142, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 2, "backtracks": 0, "max_visits": 3, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 17, "progress_moves": 3, "wall_time": 0.0, "path": ["Suur\u00f5suu", "Tursa", "Muraski", "Jugu", "Mirge", "Namdu", "Japhe", "Marbu", "Mali", "Christianity", "Neoshamanism", "Bohemianism", "Vegetarianism", "Seaspiracy", "Veganz", "Planeat", "Tirumala", "SVBC", "10TV", "Marxism", "Ideology", "Democracy", "Marxism", "Dictatorship", "Marxism", "Autonomism", "Platformism", "Entryism", "Capitalism", "Monarchism", "Kathiri"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

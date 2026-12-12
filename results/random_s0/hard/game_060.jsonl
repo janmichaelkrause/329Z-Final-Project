@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 60, "start": "Mojokerto", "target": "METALmorphosis", "shortest_path_len": 8, "shortest_path": ["Mojokerto", "Blitar", "Sukarno", "Portugal", "Ibercivis", "FightAIDS@Home", "Entropia", "Entropa", "METALmorphosis"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Mojokerto", "to": "Indonesia", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 10, "agent": {"choice": 0}}
+{"type": "step", "step": 2, "kind": "click", "from": "Indonesia", "to": "Afghanistan", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 3, "kind": "click", "from": "Afghanistan", "to": "Chromite", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 4, "kind": "click", "from": "Chromite", "to": "Wolframite", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 5, "kind": "click", "from": "Wolframite", "to": "Nickel", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 6, "kind": "click", "from": "Nickel", "to": "Caesium", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 7, "kind": "click", "from": "Caesium", "to": "Iridium", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 8, "kind": "click", "from": "Iridium", "to": "Thorium", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 9, "kind": "click", "from": "Thorium", "to": "Uranium", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 10, "kind": "click", "from": "Uranium", "to": "Kazakhstan", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 11, "kind": "click", "from": "Kazakhstan", "to": "Manganese", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 12, "kind": "click", "from": "Manganese", "to": "Carbon", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 13, "kind": "click", "from": "Carbon", "to": "Nickel", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 14, "kind": "click", "from": "Nickel", "to": "Neutron", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 15, "kind": "click", "from": "Neutron", "to": "Helium", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 16, "kind": "click", "from": "Helium", "to": "Hydrogen", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 17, "kind": "click", "from": "Hydrogen", "to": "Sun", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 18, "kind": "click", "from": "Sun", "to": "Carbon", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 19, "kind": "click", "from": "Carbon", "to": "Potassium", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 20, "kind": "click", "from": "Potassium", "to": "Francium", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 21, "kind": "click", "from": "Francium", "to": "Germanium", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 22, "kind": "click", "from": "Germanium", "to": "Silicon", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 23, "kind": "click", "from": "Silicon", "to": "Francium", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 24, "kind": "click", "from": "Francium", "to": "Silicon", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 25, "kind": "click", "from": "Silicon", "to": "Francium", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 26, "kind": "click", "from": "Francium", "to": "Carbon", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 27, "kind": "click", "from": "Carbon", "to": "Lithium", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 28, "kind": "click", "from": "Lithium", "to": "Crystal", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 29, "kind": "click", "from": "Crystal", "to": "Molecule", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 30, "kind": "click", "from": "Molecule", "to": "Neutron", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 6}}
+{"type": "result", "split": "hard", "game_id": 60, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 7, "backtracks": 0, "max_visits": 3, "final_dist": 6.0, "best_dist": 6.0, "best_dist_step": 3, "progress_moves": 2, "wall_time": 0.0, "path": ["Mojokerto", "Indonesia", "Afghanistan", "Chromite", "Wolframite", "Nickel", "Caesium", "Iridium", "Thorium", "Uranium", "Kazakhstan", "Manganese", "Carbon", "Nickel", "Neutron", "Helium", "Hydrogen", "Sun", "Carbon", "Potassium", "Francium", "Germanium", "Silicon", "Francium", "Silicon", "Francium", "Carbon", "Lithium", "Crystal", "Molecule", "Neutron"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

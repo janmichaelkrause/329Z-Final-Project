@@ -1,0 +1,25 @@
+{"type": "game", "split": "easy", "game_id": 27, "start": "Ta\u015feli", "target": "Belligerent", "shortest_path_len": 3, "shortest_path": ["Ta\u015feli", "Turkey", "Peacekeeping", "Belligerent"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Ta\u015feli", "to": "Karst", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 16, "agent": {"choice": 0}}
+{"type": "step", "step": 2, "kind": "click", "from": "Karst", "to": "Thailand", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 3, "kind": "click", "from": "Thailand", "to": "Manchukuo", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 4, "kind": "click", "from": "Manchukuo", "to": "Pidgin", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 5, "kind": "click", "from": "Pidgin", "to": "Morphophonology", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 35, "agent": {"choice": 4}}
+{"type": "step", "step": 6, "kind": "click", "from": "Morphophonology", "to": "Lexicography", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 31, "agent": {"choice": 4}}
+{"type": "step", "step": 7, "kind": "click", "from": "Lexicography", "to": "Terminology", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 37, "agent": {"choice": 26}}
+{"type": "step", "step": 8, "kind": "click", "from": "Terminology", "to": "Jargon", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 18, "agent": {"choice": 9}}
+{"type": "step", "step": 9, "kind": "click", "from": "Jargon", "to": "Orismology", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 39, "agent": {"choice": 35}}
+{"type": "step", "step": 10, "kind": "click", "from": "Orismology", "to": "Entomology", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 3, "agent": {"choice": 1}}
+{"type": "step", "step": 11, "kind": "click", "from": "Entomology", "to": "Arachnid", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 12, "kind": "click", "from": "Arachnid", "to": "Silurian", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 13, "kind": "click", "from": "Silurian", "to": "Earth", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 14, "kind": "click", "from": "Earth", "to": "Asia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 15, "kind": "click", "from": "Asia", "to": "Plato", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 16, "kind": "click", "from": "Plato", "to": "Socialism", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 17, "kind": "click", "from": "Socialism", "to": "Militarism", "dist_before": 2.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 18, "kind": "click", "from": "Militarism", "to": "Airlift", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 19, "kind": "click", "from": "Airlift", "to": "Morale", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 20, "kind": "click", "from": "Morale", "to": "Blitzkrieg", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 21, "kind": "click", "from": "Blitzkrieg", "to": "Disinformation", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 22, "kind": "click", "from": "Disinformation", "to": "Desertion", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 23, "kind": "click", "from": "Desertion", "to": "Belligerent", "dist_before": 1.0, "dist_after": 0.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "result", "split": "easy", "game_id": 27, "status": "completed", "fail_reason": null, "steps": 23, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 0.0, "best_dist": 0.0, "best_dist_step": 23, "progress_moves": 5, "wall_time": 0.0, "path": ["Ta\u015feli", "Karst", "Thailand", "Manchukuo", "Pidgin", "Morphophonology", "Lexicography", "Terminology", "Jargon", "Orismology", "Entomology", "Arachnid", "Silurian", "Earth", "Asia", "Plato", "Socialism", "Militarism", "Airlift", "Morale", "Blitzkrieg", "Disinformation", "Desertion", "Belligerent"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

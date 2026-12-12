@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 166, "start": "Nishabdham", "target": "Stolin", "shortest_path_len": 4, "shortest_path": ["Nishabdham", "Seattle", "Poland", "Kresy", "Stolin"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Nishabdham", "to": "Subbaraju", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 9, "agent": {"choice": 5}}
+{"type": "step", "step": 2, "kind": "click", "from": "Subbaraju", "to": "Srimanthudu", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 34, "agent": {"choice": 25}}
+{"type": "step", "step": 3, "kind": "click", "from": "Srimanthudu", "to": "Pottel", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 49, "agent": {"choice": 48}}
+{"type": "step", "step": 4, "kind": "click", "from": "Pottel", "to": "Fidaa", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 12, "agent": {"choice": 4}}
+{"type": "step", "step": 5, "kind": "click", "from": "Fidaa", "to": "Akhanda", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 27, "agent": {"choice": 22}}
+{"type": "step", "step": 6, "kind": "click", "from": "Akhanda", "to": "Hindi", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 35, "agent": {"choice": 0}}
+{"type": "step", "step": 7, "kind": "click", "from": "Hindi", "to": "Vowel", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 8, "kind": "click", "from": "Vowel", "to": "Onomatopoeia", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 9, "kind": "click", "from": "Onomatopoeia", "to": "Jay", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 30, "agent": {"choice": 14}}
+{"type": "step", "step": 10, "kind": "click", "from": "Jay", "to": "Eukaryote", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 26, "agent": {"choice": 24}}
+{"type": "step", "step": 11, "kind": "click", "from": "Eukaryote", "to": "Photosynthesis", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 12, "kind": "click", "from": "Photosynthesis", "to": "Author", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 13, "kind": "click", "from": "Author", "to": "Typesetting", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 15, "agent": {"choice": 6}}
+{"type": "step", "step": 14, "kind": "click", "from": "Typesetting", "to": "Minicomputer", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 15, "kind": "click", "from": "Minicomputer", "to": "Fortran", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 16, "kind": "click", "from": "Fortran", "to": "Taligent", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 17, "kind": "click", "from": "Taligent", "to": "IPod", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 18, "kind": "click", "from": "IPod", "to": "PowerBook", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 19, "kind": "click", "from": "PowerBook", "to": "Engadget", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 46, "agent": {"choice": 30}}
+{"type": "step", "step": 20, "kind": "click", "from": "Engadget", "to": "AOLpress", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 40, "agent": {"choice": 12}}
+{"type": "step", "step": 21, "kind": "click", "from": "AOLpress", "to": "NetBeans", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 22, "kind": "click", "from": "NetBeans", "to": "Tarantella", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 23, "kind": "click", "from": "Tarantella", "to": "Apulia", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 38, "agent": {"choice": 12}}
+{"type": "step", "step": 24, "kind": "click", "from": "Apulia", "to": "Odoacer", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 25, "kind": "click", "from": "Odoacer", "to": "Turcilingi", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 26, "kind": "click", "from": "Turcilingi", "to": "Foederati", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 24, "agent": {"choice": 16}}
+{"type": "step", "step": 27, "kind": "click", "from": "Foederati", "to": "Uldin", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 43, "agent": {"choice": 32}}
+{"type": "step", "step": 28, "kind": "click", "from": "Uldin", "to": "Sciri", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 29, "kind": "click", "from": "Sciri", "to": "Hasdingi", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 30, "kind": "click", "from": "Hasdingi", "to": "Gaul", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "result", "split": "easy", "game_id": 166, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 24, "progress_moves": 4, "wall_time": 0.0, "path": ["Nishabdham", "Subbaraju", "Srimanthudu", "Pottel", "Fidaa", "Akhanda", "Hindi", "Vowel", "Onomatopoeia", "Jay", "Eukaryote", "Photosynthesis", "Author", "Typesetting", "Minicomputer", "Fortran", "Taligent", "IPod", "PowerBook", "Engadget", "AOLpress", "NetBeans", "Tarantella", "Apulia", "Odoacer", "Turcilingi", "Foederati", "Uldin", "Sciri", "Hasdingi", "Gaul"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

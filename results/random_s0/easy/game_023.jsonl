@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 23, "start": "Anagallis", "target": "Kapau-a-Nu\u02bbakea", "shortest_path_len": 3, "shortest_path": ["Anagallis", "Lysimachia", "Molokai", "Kapau-a-Nu\u02bbakea"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Anagallis", "to": "Lysimachia", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 4, "agent": {"choice": 2}}
+{"type": "step", "step": 2, "kind": "click", "from": "Lysimachia", "to": "Plant", "dist_before": 2.0, "dist_after": 4.0, "revisit": false, "n_links": 31, "agent": {"choice": 25}}
+{"type": "step", "step": 3, "kind": "click", "from": "Plant", "to": "Bryozoa", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 4, "kind": "click", "from": "Bryozoa", "to": "Biochemistry", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 5, "kind": "click", "from": "Biochemistry", "to": "Ethanol", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 6, "kind": "click", "from": "Ethanol", "to": "Phytol", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 7, "kind": "click", "from": "Phytol", "to": "Liver", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 37, "agent": {"choice": 31}}
+{"type": "step", "step": 8, "kind": "click", "from": "Liver", "to": "Catalase", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 9, "kind": "click", "from": "Catalase", "to": "Staphylococcus", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 10, "kind": "click", "from": "Staphylococcus", "to": "Rabbit", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 11, "kind": "click", "from": "Rabbit", "to": "Yak", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 12, "kind": "click", "from": "Yak", "to": "Dolphin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 13, "kind": "click", "from": "Dolphin", "to": "Polynesia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 14, "kind": "click", "from": "Polynesia", "to": "Micronesia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 15, "kind": "click", "from": "Micronesia", "to": "Polynesians", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 16, "kind": "click", "from": "Polynesians", "to": "Holocene", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 46, "agent": {"choice": 5}}
+{"type": "step", "step": 17, "kind": "click", "from": "Holocene", "to": "Fish", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 18, "kind": "click", "from": "Fish", "to": "Osteichthyes", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 19, "kind": "click", "from": "Osteichthyes", "to": "Xenacanthida", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 20, "kind": "click", "from": "Xenacanthida", "to": "Lancelet", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 21, "kind": "click", "from": "Lancelet", "to": "Fish", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 22, "kind": "click", "from": "Fish", "to": "Testicle", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 23, "kind": "click", "from": "Testicle", "to": "Egg", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 24, "kind": "click", "from": "Egg", "to": "Anseriformes", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 25, "kind": "click", "from": "Anseriformes", "to": "Biziura", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 26, "kind": "click", "from": "Biziura", "to": "Australia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 27, "kind": "click", "from": "Australia", "to": "Indo-Pacific", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 28, "kind": "click", "from": "Indo-Pacific", "to": "Industrialisation", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 40, "agent": {"choice": 27}}
+{"type": "step", "step": 29, "kind": "click", "from": "Industrialisation", "to": "Steel", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 30, "kind": "click", "from": "Steel", "to": "China", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "result", "split": "easy", "game_id": 23, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 2.0, "best_dist_step": 1, "progress_moves": 4, "wall_time": 0.0, "path": ["Anagallis", "Lysimachia", "Plant", "Bryozoa", "Biochemistry", "Ethanol", "Phytol", "Liver", "Catalase", "Staphylococcus", "Rabbit", "Yak", "Dolphin", "Polynesia", "Micronesia", "Polynesians", "Holocene", "Fish", "Osteichthyes", "Xenacanthida", "Lancelet", "Fish", "Testicle", "Egg", "Anseriformes", "Biziura", "Australia", "Indo-Pacific", "Industrialisation", "Steel", "China"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

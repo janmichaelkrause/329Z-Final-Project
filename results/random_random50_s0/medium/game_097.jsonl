@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 97, "start": "Yerra", "target": "Photis", "shortest_path_len": 6, "shortest_path": ["Yerra", "Antigua", "Barbuda", "Amphipoda", "Caprellidira", "Photidae", "Photis"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Yerra", "to": "Craignish", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 30, "agent": {"choice": 14}}
+{"type": "step", "step": 2, "kind": "click", "from": "Craignish", "to": "Jura", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 17, "agent": {"choice": 7}}
+{"type": "step", "step": 3, "kind": "click", "from": "Jura", "to": "J\u016bra", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 5, "agent": {"choice": 2}}
+{"type": "step", "step": 4, "kind": "click", "from": "J\u016bra", "to": "Paddling", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 20, "agent": {"choice": 15}}
+{"type": "step", "step": 5, "kind": "click", "from": "Paddling", "to": "Boat", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 32, "agent": {"choice": 1}}
+{"type": "step", "step": 6, "kind": "click", "from": "Boat", "to": "Jackass-barque", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 7, "kind": "click", "from": "Jackass-barque", "to": "Tessarakonteres", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 8, "kind": "click", "from": "Tessarakonteres", "to": "Tyre", "dist_before": 6.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 9, "kind": "click", "from": "Tyre", "to": "Tyre", "dist_before": 8.0, "dist_after": 8.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 10, "kind": "click", "from": "Tyre", "to": "Tyer", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 11, "kind": "click", "from": "Tyer", "to": "Surname", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 1, "agent": {"choice": 0}}
+{"type": "step", "step": 12, "kind": "click", "from": "Surname", "to": "Maia", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 13, "kind": "click", "from": "Maia", "to": "Kronia", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 14, "kind": "click", "from": "Kronia", "to": "Dice", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 7, "agent": {"choice": 0}}
+{"type": "step", "step": 15, "kind": "click", "from": "Dice", "to": "Password", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 16, "kind": "click", "from": "Password", "to": "Polybius", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 40, "agent": {"choice": 6}}
+{"type": "step", "step": 17, "kind": "click", "from": "Polybius", "to": "Fatsa", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 18, "kind": "click", "from": "Fatsa", "to": "Gozalena", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 19, "kind": "click", "from": "Gozalena", "to": "Halisarna", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 20, "kind": "click", "from": "Halisarna", "to": "Ecobriga", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 21, "kind": "click", "from": "Ecobriga", "to": "Amnista", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 22, "kind": "click", "from": "Amnista", "to": "Idebessos", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 23, "kind": "click", "from": "Idebessos", "to": "Gerga", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 24, "kind": "click", "from": "Gerga", "to": "Takina", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 25, "kind": "click", "from": "Takina", "to": "Mnizus", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 26, "kind": "click", "from": "Mnizus", "to": "Kalelibelen", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 27, "kind": "click", "from": "Kalelibelen", "to": "Myndus", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 28, "kind": "click", "from": "Myndus", "to": "Acrassus", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 29, "kind": "click", "from": "Acrassus", "to": "Bageis", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 30, "kind": "click", "from": "Bageis", "to": "Mochadion", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "result", "split": "medium", "game_id": 97, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 7.0, "best_dist": 6.0, "best_dist_step": 0, "progress_moves": 7, "wall_time": 0.01, "path": ["Yerra", "Craignish", "Jura", "J\u016bra", "Paddling", "Boat", "Jackass-barque", "Tessarakonteres", "Tyre", "Tyre", "Tyer", "Surname", "Maia", "Kronia", "Dice", "Password", "Polybius", "Fatsa", "Gozalena", "Halisarna", "Ecobriga", "Amnista", "Idebessos", "Gerga", "Takina", "Mnizus", "Kalelibelen", "Myndus", "Acrassus", "Bageis", "Mochadion"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 42, "start": "Euxenus", "target": "Clo\u0219ca", "shortest_path_len": 7, "shortest_path": ["Euxenus", "Wikidata", "Google", "Vienna", "Tulcea", "Cri\u0219an", "Chichirgeaua", "Clo\u0219ca"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Euxenus", "to": "BugGuide", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 12, "agent": {"choice": 9}}
+{"type": "step", "step": 2, "kind": "click", "from": "BugGuide", "to": "Canada", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 10, "agent": {"choice": 4}}
+{"type": "step", "step": 3, "kind": "click", "from": "Canada", "to": "Anguilla", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 4, "kind": "click", "from": "Anguilla", "to": "Malawi", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 5, "kind": "click", "from": "Malawi", "to": "Hemp", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 6, "kind": "click", "from": "Hemp", "to": "Paprika", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 7, "kind": "click", "from": "Paprika", "to": "Tamarind", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 8, "kind": "click", "from": "Tamarind", "to": "Sinigang", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 9, "kind": "click", "from": "Sinigang", "to": "Shumai", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 10, "kind": "click", "from": "Shumai", "to": "Hoppang", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 11, "kind": "click", "from": "Hoppang", "to": "Hangul", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 12, "kind": "click", "from": "Hangul", "to": "Morpheme", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 13, "kind": "click", "from": "Morpheme", "to": "Lexicon", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 14, "kind": "click", "from": "Lexicon", "to": "Neologism", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 34, "agent": {"choice": 20}}
+{"type": "step", "step": 15, "kind": "click", "from": "Neologism", "to": "Twitter", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 16, "kind": "click", "from": "Twitter", "to": "Draugiem.lv", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 17, "kind": "click", "from": "Draugiem.lv", "to": "Pump.io", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 18, "kind": "click", "from": "Pump.io", "to": "Redis", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 19, "kind": "click", "from": "Redis", "to": "ActionScript", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 30, "agent": {"choice": 10}}
+{"type": "step", "step": 20, "kind": "click", "from": "ActionScript", "to": "Bytecode", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 21, "kind": "click", "from": "Bytecode", "to": "AWK", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 46, "agent": {"choice": 0}}
+{"type": "step", "step": 22, "kind": "click", "from": "AWK", "to": "Comm", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 23, "kind": "click", "from": "Comm", "to": "Chown", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 24, "kind": "click", "from": "Chown", "to": "Nohup", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 25, "kind": "click", "from": "Nohup", "to": "Tput", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 49, "agent": {"choice": 42}}
+{"type": "step", "step": 26, "kind": "click", "from": "Tput", "to": "Umask", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 39, "agent": {"choice": 23}}
+{"type": "step", "step": 27, "kind": "click", "from": "Umask", "to": "Iconv", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 36, "agent": {"choice": 22}}
+{"type": "step", "step": 28, "kind": "click", "from": "Iconv", "to": "Env", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 44, "agent": {"choice": 27}}
+{"type": "step", "step": 29, "kind": "click", "from": "Env", "to": "GNU", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 30, "kind": "click", "from": "GNU", "to": "WatchOS", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "result", "split": "hard", "game_id": 42, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 6.0, "best_dist": 5.0, "best_dist_step": 2, "progress_moves": 8, "wall_time": 0.0, "path": ["Euxenus", "BugGuide", "Canada", "Anguilla", "Malawi", "Hemp", "Paprika", "Tamarind", "Sinigang", "Shumai", "Hoppang", "Hangul", "Morpheme", "Lexicon", "Neologism", "Twitter", "Draugiem.lv", "Pump.io", "Redis", "ActionScript", "Bytecode", "AWK", "Comm", "Chown", "Nohup", "Tput", "Umask", "Iconv", "Env", "GNU", "WatchOS"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

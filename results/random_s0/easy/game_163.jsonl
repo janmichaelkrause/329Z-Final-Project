@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 163, "start": "Mu2e", "target": "Carruca", "shortest_path_len": 4, "shortest_path": ["Mu2e", "Groundbreaking", "Shovel", "Plough", "Carruca"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Mu2e", "to": "INSPIRE-HEP", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 17, "agent": {"choice": 16}}
+{"type": "step", "step": 2, "kind": "click", "from": "INSPIRE-HEP", "to": "Crowdsourcing", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 7, "agent": {"choice": 4}}
+{"type": "step", "step": 3, "kind": "click", "from": "Crowdsourcing", "to": "Map", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 4, "kind": "click", "from": "Map", "to": "Mecca", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 5, "kind": "click", "from": "Mecca", "to": "Rabbi", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 6, "kind": "click", "from": "Rabbi", "to": "Antisemitism", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 7, "kind": "click", "from": "Antisemitism", "to": "Abraham", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 8, "kind": "click", "from": "Abraham", "to": "Israelites", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 9, "kind": "click", "from": "Israelites", "to": "Caleb", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 10, "kind": "click", "from": "Caleb", "to": "Azrael", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 11, "kind": "click", "from": "Azrael", "to": "Seraph", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 12, "kind": "click", "from": "Seraph", "to": "Hezekiah", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 13, "kind": "click", "from": "Hezekiah", "to": "Yahweh", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 14, "kind": "click", "from": "Yahweh", "to": "Enki", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 15, "kind": "click", "from": "Enki", "to": "Ninhursag", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 16, "kind": "click", "from": "Ninhursag", "to": "Hadad", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 17, "kind": "click", "from": "Hadad", "to": "Jerusalem", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 18, "kind": "click", "from": "Jerusalem", "to": "Arabs", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 19, "kind": "click", "from": "Arabs", "to": "Christianity", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 20, "kind": "click", "from": "Christianity", "to": "Carthage", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 21, "kind": "click", "from": "Carthage", "to": "Marsala", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 22, "kind": "click", "from": "Marsala", "to": "Acre", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 23, "kind": "click", "from": "Acre", "to": "Teaspoon", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 24, "kind": "click", "from": "Teaspoon", "to": "Acre", "dist_before": 3.0, "dist_after": 2.0, "revisit": true, "n_links": 39, "agent": {"choice": 0}}
+{"type": "step", "step": 25, "kind": "click", "from": "Acre", "to": "Fathom", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 26, "kind": "click", "from": "Fathom", "to": "France", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 41, "agent": {"choice": 35}}
+{"type": "step", "step": 27, "kind": "click", "from": "France", "to": "Finland", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 28, "kind": "click", "from": "Finland", "to": "Baseball", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 29, "kind": "click", "from": "Baseball", "to": "Surfing", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 30, "kind": "click", "from": "Surfing", "to": "Seabed", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "result", "split": "easy", "game_id": 163, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 22, "progress_moves": 6, "wall_time": 0.0, "path": ["Mu2e", "INSPIRE-HEP", "Crowdsourcing", "Map", "Mecca", "Rabbi", "Antisemitism", "Abraham", "Israelites", "Caleb", "Azrael", "Seraph", "Hezekiah", "Yahweh", "Enki", "Ninhursag", "Hadad", "Jerusalem", "Arabs", "Christianity", "Carthage", "Marsala", "Acre", "Teaspoon", "Acre", "Fathom", "France", "Finland", "Baseball", "Surfing", "Seabed"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

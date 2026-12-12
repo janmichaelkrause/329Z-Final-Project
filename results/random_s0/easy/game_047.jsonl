@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 47, "start": "KRT32", "target": "CILECT", "shortest_path_len": 3, "shortest_path": ["KRT32", "GeneCards", "Research", "CILECT"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "KRT32", "to": "Plakoglobin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 2, "kind": "click", "from": "Plakoglobin", "to": "Keratin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 3, "kind": "click", "from": "Keratin", "to": "Synemin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 4, "kind": "click", "from": "Synemin", "to": "TPM1", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 5, "kind": "click", "from": "TPM1", "to": "Gelsolin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 6, "kind": "click", "from": "Gelsolin", "to": "Osteonectin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 7, "kind": "click", "from": "Osteonectin", "to": "Aggrecan", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 8, "kind": "click", "from": "Aggrecan", "to": "Human", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 9, "kind": "click", "from": "Human", "to": "Christianity", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 10, "kind": "click", "from": "Christianity", "to": "Brazil", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 11, "kind": "click", "from": "Brazil", "to": "Jaguar", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 12, "kind": "click", "from": "Jaguar", "to": "Animal", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 13, "kind": "click", "from": "Animal", "to": "Religion", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 14, "kind": "click", "from": "Religion", "to": "Arabic", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 15, "kind": "click", "from": "Arabic", "to": "Red", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 16, "kind": "click", "from": "Red", "to": "Europe", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 17, "kind": "click", "from": "Europe", "to": "Classics", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 18, "kind": "click", "from": "Classics", "to": "Greece", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 19, "kind": "click", "from": "Greece", "to": "Ethics", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 20, "kind": "click", "from": "Ethics", "to": "Metatheory", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 21, "kind": "click", "from": "Metatheory", "to": "Meta-emotion", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 43, "agent": {"choice": 32}}
+{"type": "step", "step": 22, "kind": "click", "from": "Meta-emotion", "to": "Grief", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 23, "kind": "click", "from": "Grief", "to": "Hubris", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 24, "kind": "click", "from": "Hubris", "to": "Happiness", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 25, "kind": "click", "from": "Happiness", "to": "Justice", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 26, "kind": "click", "from": "Justice", "to": "Anti-realism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 27, "kind": "click", "from": "Anti-realism", "to": "Avicenna", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 28, "kind": "click", "from": "Avicenna", "to": "India", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 29, "kind": "click", "from": "India", "to": "Malayalam", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 30, "kind": "click", "from": "Malayalam", "to": "Bengaluru", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "result", "split": "easy", "game_id": 47, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 2.0, "best_dist": 2.0, "best_dist_step": 20, "progress_moves": 2, "wall_time": 0.0, "path": ["KRT32", "Plakoglobin", "Keratin", "Synemin", "TPM1", "Gelsolin", "Osteonectin", "Aggrecan", "Human", "Christianity", "Brazil", "Jaguar", "Animal", "Religion", "Arabic", "Red", "Europe", "Classics", "Greece", "Ethics", "Metatheory", "Meta-emotion", "Grief", "Hubris", "Happiness", "Justice", "Anti-realism", "Avicenna", "India", "Malayalam", "Bengaluru"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

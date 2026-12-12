@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 89, "start": "Kyrbasia", "target": "LW12", "shortest_path_len": 8, "shortest_path": ["Kyrbasia", "Arbinas", "Zoroastrianism", "Sydney", "2GB", "4BC", "BC4", "BC3", "LW12"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Kyrbasia", "to": "Parthia", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 8, "agent": {"choice": 5}}
+{"type": "step", "step": 2, "kind": "click", "from": "Parthia", "to": "Abarshahr", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 3, "kind": "click", "from": "Abarshahr", "to": "Parthia", "dist_before": 7.0, "dist_after": 7.0, "revisit": true, "n_links": 32, "agent": {"choice": 22}}
+{"type": "step", "step": 4, "kind": "click", "from": "Parthia", "to": "Phrataphernes", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 5, "kind": "click", "from": "Phrataphernes", "to": "Bagaeus", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 6, "kind": "click", "from": "Bagaeus", "to": "Autophradates", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 15, "agent": {"choice": 4}}
+{"type": "step", "step": 7, "kind": "click", "from": "Autophradates", "to": "Adusius", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 8, "kind": "click", "from": "Adusius", "to": "Arbinas", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 9, "kind": "click", "from": "Arbinas", "to": "Pherendates", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 10, "kind": "click", "from": "Pherendates", "to": "Hydarnes", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 11, "kind": "click", "from": "Hydarnes", "to": "Pherendates", "dist_before": 8.0, "dist_after": 8.0, "revisit": true, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 12, "kind": "click", "from": "Pherendates", "to": "Kuprlli", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 13, "kind": "click", "from": "Kuprlli", "to": "Histiaeus", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 14, "kind": "click", "from": "Histiaeus", "to": "Satibarzanes", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 15, "kind": "click", "from": "Satibarzanes", "to": "Gandhara", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 16, "kind": "click", "from": "Gandhara", "to": "Bindusara", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 17, "kind": "click", "from": "Bindusara", "to": "Samprati", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 18, "kind": "click", "from": "Samprati", "to": "Kunala", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 17, "agent": {"choice": 13}}
+{"type": "step", "step": 19, "kind": "click", "from": "Kunala", "to": "Prakrit", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 12, "agent": {"choice": 1}}
+{"type": "step", "step": 20, "kind": "click", "from": "Prakrit", "to": "Lahnda", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 21, "kind": "click", "from": "Lahnda", "to": "Chambeali", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 22, "kind": "click", "from": "Chambeali", "to": "Apabhra\u1e43\u015ba", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 39, "agent": {"choice": 12}}
+{"type": "step", "step": 23, "kind": "click", "from": "Apabhra\u1e43\u015ba", "to": "Kabir", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 24, "kind": "click", "from": "Kabir", "to": "Yogini", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 25, "kind": "click", "from": "Yogini", "to": "Kinnara", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 26, "kind": "click", "from": "Kinnara", "to": "Himavanta", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 42, "agent": {"choice": 35}}
+{"type": "step", "step": 27, "kind": "click", "from": "Himavanta", "to": "Rama", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 28, "kind": "click", "from": "Rama", "to": "Puru\u1e63\u0101rtha", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 29, "kind": "click", "from": "Puru\u1e63\u0101rtha", "to": "Bhashya", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 30, "kind": "click", "from": "Bhashya", "to": "Parimelalhagar", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 12, "agent": {"choice": 8}}
+{"type": "result", "split": "hard", "game_id": 89, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 7.0, "best_dist": 6.0, "best_dist_step": 27, "progress_moves": 7, "wall_time": 0.0, "path": ["Kyrbasia", "Parthia", "Abarshahr", "Parthia", "Phrataphernes", "Bagaeus", "Autophradates", "Adusius", "Arbinas", "Pherendates", "Hydarnes", "Pherendates", "Kuprlli", "Histiaeus", "Satibarzanes", "Gandhara", "Bindusara", "Samprati", "Kunala", "Prakrit", "Lahnda", "Chambeali", "Apabhra\u1e43\u015ba", "Kabir", "Yogini", "Kinnara", "Himavanta", "Rama", "Puru\u1e63\u0101rtha", "Bhashya", "Parimelalhagar"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

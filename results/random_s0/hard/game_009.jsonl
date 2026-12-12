@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 9, "start": "Birkelse", "target": "Dzba\u0144ce-Osiedle", "shortest_path_len": 7, "shortest_path": ["Birkelse", "Messerschmitt", "Brno", "Lviv", "Radekhiv", "Badeni", "Branice", "Dzba\u0144ce-Osiedle"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Birkelse", "to": "CNN", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 23, "agent": {"choice": 0}}
+{"type": "step", "step": 2, "kind": "click", "from": "CNN", "to": "Havana", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 3, "kind": "click", "from": "Havana", "to": "Horsecar", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 4, "kind": "click", "from": "Horsecar", "to": "Wagonway", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 5, "kind": "click", "from": "Wagonway", "to": "Loughborough", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 47, "agent": {"choice": 31}}
+{"type": "step", "step": 6, "kind": "click", "from": "Loughborough", "to": "Leicestershire", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 7, "kind": "click", "from": "Leicestershire", "to": "Derbyshire", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 8, "kind": "click", "from": "Derbyshire", "to": "Mercia", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 9, "kind": "click", "from": "Mercia", "to": "Northamptonshire", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 10, "kind": "click", "from": "Northamptonshire", "to": "Lactodurum", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 11, "kind": "click", "from": "Lactodurum", "to": "Eboracum", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 45, "agent": {"choice": 31}}
+{"type": "step", "step": 12, "kind": "click", "from": "Eboracum", "to": "Africa", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 13, "kind": "click", "from": "Africa", "to": "Electricity", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 14, "kind": "click", "from": "Electricity", "to": "Hydrogen", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 15, "kind": "click", "from": "Hydrogen", "to": "Iron", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 16, "kind": "click", "from": "Iron", "to": "Uranium", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 17, "kind": "click", "from": "Uranium", "to": "Francium", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 18, "kind": "click", "from": "Francium", "to": "Atom", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 19, "kind": "click", "from": "Atom", "to": "Neon", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 20, "kind": "click", "from": "Neon", "to": "Distillation", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 21, "kind": "click", "from": "Distillation", "to": "Chemistry", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 22, "kind": "click", "from": "Chemistry", "to": "Crystallography", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 23, "kind": "click", "from": "Crystallography", "to": "Biochemistry", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 24, "kind": "click", "from": "Biochemistry", "to": "Bromine", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 25, "kind": "click", "from": "Bromine", "to": "Montpellier", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 26, "kind": "click", "from": "Montpellier", "to": "Ajaccio", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 27, "kind": "click", "from": "Ajaccio", "to": "Hamburg", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 28, "kind": "click", "from": "Hamburg", "to": "Trieste", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 29, "kind": "click", "from": "Trieste", "to": "Florence", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 30, "kind": "click", "from": "Florence", "to": "Brazil", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "result", "split": "hard", "game_id": 9, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 6.0, "best_dist": 5.0, "best_dist_step": 28, "progress_moves": 7, "wall_time": 0.0, "path": ["Birkelse", "CNN", "Havana", "Horsecar", "Wagonway", "Loughborough", "Leicestershire", "Derbyshire", "Mercia", "Northamptonshire", "Lactodurum", "Eboracum", "Africa", "Electricity", "Hydrogen", "Iron", "Uranium", "Francium", "Atom", "Neon", "Distillation", "Chemistry", "Crystallography", "Biochemistry", "Bromine", "Montpellier", "Ajaccio", "Hamburg", "Trieste", "Florence", "Brazil"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

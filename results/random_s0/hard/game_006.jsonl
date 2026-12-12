@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 6, "start": "Airscape", "target": "Bryodelphax", "shortest_path_len": 7, "shortest_path": ["Airscape", "Kosmonova", "Switzerland", "Ocean", "Extremophile", "Echiniscoidea", "Echiniscidae", "Bryodelphax"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Airscape", "to": "Trance.nu", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 10, "agent": {"choice": 8}}
+{"type": "step", "step": 2, "kind": "click", "from": "Trance.nu", "to": "PHP", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 8, "agent": {"choice": 0}}
+{"type": "step", "step": 3, "kind": "click", "from": "PHP", "to": "OCaml", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 4, "kind": "click", "from": "OCaml", "to": "Lua", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 5, "kind": "click", "from": "Lua", "to": "WTFPL", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 6, "kind": "click", "from": "WTFPL", "to": "GitHub", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 12, "agent": {"choice": 8}}
+{"type": "step", "step": 7, "kind": "click", "from": "GitHub", "to": "GW-BASIC", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 8, "kind": "click", "from": "GW-BASIC", "to": "Hertz", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 9, "kind": "click", "from": "Hertz", "to": "Kilogram", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 48, "agent": {"choice": 12}}
+{"type": "step", "step": 10, "kind": "click", "from": "Kilogram", "to": "Metrology", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 44, "agent": {"choice": 25}}
+{"type": "step", "step": 11, "kind": "click", "from": "Metrology", "to": "S\u00e8vres", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 26, "agent": {"choice": 24}}
+{"type": "step", "step": 12, "kind": "click", "from": "S\u00e8vres", "to": "Charenton-le-Pont", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 13, "kind": "click", "from": "Charenton-le-Pont", "to": "Pantin", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 14, "kind": "click", "from": "Pantin", "to": "Vitry-sur-Seine", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 15, "kind": "click", "from": "Vitry-sur-Seine", "to": "Bondy", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 16, "kind": "click", "from": "Bondy", "to": "Dreux", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 17, "kind": "click", "from": "Dreux", "to": "Chartres", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 18, "kind": "click", "from": "Chartres", "to": "UTC+01:00", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 19, "kind": "click", "from": "UTC+01:00", "to": "UTC+13:00", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 20, "kind": "click", "from": "UTC+13:00", "to": "UTC\u221207:00", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 21, "kind": "click", "from": "UTC\u221207:00", "to": "Nayarit", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 22, "kind": "click", "from": "Nayarit", "to": "Demonym", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 23, "kind": "click", "from": "Demonym", "to": "Qatar", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 24, "kind": "click", "from": "Qatar", "to": "Murwab", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 25, "kind": "click", "from": "Murwab", "to": "Zubarah", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 15, "agent": {"choice": 8}}
+{"type": "step", "step": 26, "kind": "click", "from": "Zubarah", "to": "Battlement", "dist_before": 3.0, "dist_after": 6.0, "revisit": false, "n_links": 49, "agent": {"choice": 25}}
+{"type": "step", "step": 27, "kind": "click", "from": "Battlement", "to": "Embrasure", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 28, "kind": "click", "from": "Embrasure", "to": "Aigues-Mortes", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 29, "kind": "click", "from": "Aigues-Mortes", "to": "Vend\u00f4me", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 30, "kind": "click", "from": "Vend\u00f4me", "to": "TGV", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "result", "split": "hard", "game_id": 6, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 6.0, "best_dist": 3.0, "best_dist_step": 25, "progress_moves": 7, "wall_time": 0.0, "path": ["Airscape", "Trance.nu", "PHP", "OCaml", "Lua", "WTFPL", "GitHub", "GW-BASIC", "Hertz", "Kilogram", "Metrology", "S\u00e8vres", "Charenton-le-Pont", "Pantin", "Vitry-sur-Seine", "Bondy", "Dreux", "Chartres", "UTC+01:00", "UTC+13:00", "UTC\u221207:00", "Nayarit", "Demonym", "Qatar", "Murwab", "Zubarah", "Battlement", "Embrasure", "Aigues-Mortes", "Vend\u00f4me", "TGV"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

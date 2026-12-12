@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 39, "start": "Schwarzwaldverein", "target": "Chahestan", "shortest_path_len": 7, "shortest_path": ["Schwarzwaldverein", "Hotzenwald", "Migmatite", "Naissaar", "K\u00f5inastu", "Kargi", "Khargi", "Chahestan"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Schwarzwaldverein", "to": "Ostweg", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 17, "agent": {"choice": 16}}
+{"type": "step", "step": 2, "kind": "click", "from": "Ostweg", "to": "Aichhalden", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 27, "agent": {"choice": 19}}
+{"type": "step", "step": 3, "kind": "click", "from": "Aichhalden", "to": "Regierungsbezirk", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 28, "agent": {"choice": 1}}
+{"type": "step", "step": 4, "kind": "click", "from": "Regierungsbezirk", "to": "Subprefecture", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 5, "kind": "click", "from": "Subprefecture", "to": "Province", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 6, "kind": "click", "from": "Province", "to": "Chile", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 7, "kind": "click", "from": "Chile", "to": "Province", "dist_before": 6.0, "dist_after": 5.0, "revisit": true, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 8, "kind": "click", "from": "Province", "to": "-stan", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 9, "kind": "click", "from": "-stan", "to": "Russia", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 10, "kind": "click", "from": "Russia", "to": "Iceland", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 11, "kind": "click", "from": "Iceland", "to": "Guernsey", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 12, "kind": "click", "from": "Guernsey", "to": "Hungary", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 13, "kind": "click", "from": "Hungary", "to": "Bulgaria", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 14, "kind": "click", "from": "Bulgaria", "to": "Agriculture", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 15, "kind": "click", "from": "Agriculture", "to": "Orchard", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 16, "kind": "click", "from": "Orchard", "to": "Tree", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 17, "kind": "click", "from": "Tree", "to": "Magnolia", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 18, "kind": "click", "from": "Magnolia", "to": "Louisiana", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 19, "kind": "click", "from": "Louisiana", "to": "Acapulco", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 20, "kind": "click", "from": "Acapulco", "to": "Ecuador", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 21, "kind": "click", "from": "Ecuador", "to": "Belize", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 22, "kind": "click", "from": "Belize", "to": "Fiji", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 23, "kind": "click", "from": "Fiji", "to": "Christianity", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 24, "kind": "click", "from": "Christianity", "to": "Europe", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 25, "kind": "click", "from": "Europe", "to": "Poland", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 26, "kind": "click", "from": "Poland", "to": "Belgium", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 27, "kind": "click", "from": "Belgium", "to": "Italy", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 28, "kind": "click", "from": "Italy", "to": "Albania", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 29, "kind": "click", "from": "Albania", "to": "Italy", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 30, "kind": "click", "from": "Italy", "to": "Malta", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "result", "split": "hard", "game_id": 39, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 5.0, "best_dist": 5.0, "best_dist_step": 5, "progress_moves": 4, "wall_time": 0.0, "path": ["Schwarzwaldverein", "Ostweg", "Aichhalden", "Regierungsbezirk", "Subprefecture", "Province", "Chile", "Province", "-stan", "Russia", "Iceland", "Guernsey", "Hungary", "Bulgaria", "Agriculture", "Orchard", "Tree", "Magnolia", "Louisiana", "Acapulco", "Ecuador", "Belize", "Fiji", "Christianity", "Europe", "Poland", "Belgium", "Italy", "Albania", "Italy", "Malta"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

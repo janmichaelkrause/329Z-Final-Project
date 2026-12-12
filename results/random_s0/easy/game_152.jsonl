@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 152, "start": "Oyr\u00e9", "target": "Cylindrosporium", "shortest_path_len": 4, "shortest_path": ["Oyr\u00e9", "Lussac-les-Ch\u00e2teaux", "Neolithic", "Lentil", "Cylindrosporium"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Oyr\u00e9", "to": "Moussac", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 2, "kind": "click", "from": "Moussac", "to": "Gard", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 3, "kind": "click", "from": "Gard", "to": "Aisne", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 4, "kind": "click", "from": "Aisne", "to": "Precipitation", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 5, "kind": "click", "from": "Precipitation", "to": "Storm", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 6, "kind": "click", "from": "Storm", "to": "Bangladesh", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 7, "kind": "click", "from": "Bangladesh", "to": "Belize", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 8, "kind": "click", "from": "Belize", "to": "Nauru", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 9, "kind": "click", "from": "Nauru", "to": "Fiji", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 10, "kind": "click", "from": "Fiji", "to": "Guam", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 11, "kind": "click", "from": "Guam", "to": "Philippines", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 12, "kind": "click", "from": "Philippines", "to": "Hydropower", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 13, "kind": "click", "from": "Hydropower", "to": "Hydroelectricity", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 14, "kind": "click", "from": "Hydroelectricity", "to": "Zambia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 15, "kind": "click", "from": "Zambia", "to": "Fiji", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 16, "kind": "click", "from": "Fiji", "to": "Montserrat", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 17, "kind": "click", "from": "Montserrat", "to": "Suriname", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 18, "kind": "click", "from": "Suriname", "to": "Christianity", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 19, "kind": "click", "from": "Christianity", "to": "Azerbaijan", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 20, "kind": "click", "from": "Azerbaijan", "to": "Kazakhstan", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 21, "kind": "click", "from": "Kazakhstan", "to": "Nepal", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 22, "kind": "click", "from": "Nepal", "to": "Mammal", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 23, "kind": "click", "from": "Mammal", "to": "Paleolithic", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 24, "kind": "click", "from": "Paleolithic", "to": "Knife", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 25, "kind": "click", "from": "Knife", "to": "Dolmen", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 26, "kind": "click", "from": "Dolmen", "to": "Hammerstone", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 27, "kind": "click", "from": "Hammerstone", "to": "Broch", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 28, "kind": "click", "from": "Broch", "to": "Castle", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 29, "kind": "click", "from": "Castle", "to": "Portugal", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 30, "kind": "click", "from": "Portugal", "to": "Euthanasia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "result", "split": "easy", "game_id": 152, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 6, "progress_moves": 4, "wall_time": 0.0, "path": ["Oyr\u00e9", "Moussac", "Gard", "Aisne", "Precipitation", "Storm", "Bangladesh", "Belize", "Nauru", "Fiji", "Guam", "Philippines", "Hydropower", "Hydroelectricity", "Zambia", "Fiji", "Montserrat", "Suriname", "Christianity", "Azerbaijan", "Kazakhstan", "Nepal", "Mammal", "Paleolithic", "Knife", "Dolmen", "Hammerstone", "Broch", "Castle", "Portugal", "Euthanasia"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

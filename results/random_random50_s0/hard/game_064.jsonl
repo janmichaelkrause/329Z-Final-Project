@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 64, "start": "Nueno", "target": "Neyshaburak", "shortest_path_len": 8, "shortest_path": ["Nueno", "Jaca", "Vancouver", "Smallville", "Deathstroke", "Khandaq", "Owrtasu", "Ortakand", "Neyshaburak"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Nueno", "to": "Igri\u00e9s", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 2, "kind": "click", "from": "Igri\u00e9s", "to": "Vencill\u00f3n", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 3, "kind": "click", "from": "Vencill\u00f3n", "to": "Si\u00e9tamo", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 4, "kind": "click", "from": "Si\u00e9tamo", "to": "Salillas", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 5, "kind": "click", "from": "Salillas", "to": "Albelda", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 6, "kind": "click", "from": "Albelda", "to": "Alerre", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 7, "kind": "click", "from": "Alerre", "to": "Monz\u00f3n", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 8, "kind": "click", "from": "Monz\u00f3n", "to": "Snow", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 9, "kind": "click", "from": "Snow", "to": "Physics", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 10, "kind": "click", "from": "Physics", "to": "Thermodynamics", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 11, "kind": "click", "from": "Thermodynamics", "to": "Refrigerant", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 12, "kind": "click", "from": "Refrigerant", "to": "Mechanical", "dist_before": 8.0, "dist_after": 9.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 13, "kind": "click", "from": "Mechanical", "to": "Mechanization", "dist_before": 9.0, "dist_after": 8.0, "revisit": false, "n_links": 5, "agent": {"choice": 4}}
+{"type": "step", "step": 14, "kind": "click", "from": "Mechanization", "to": "Sociology", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 37, "agent": {"choice": 35}}
+{"type": "step", "step": 15, "kind": "click", "from": "Sociology", "to": "Combat", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 16, "kind": "click", "from": "Combat", "to": "Baguazhang", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 17, "kind": "click", "from": "Baguazhang", "to": "Dambe", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 18, "kind": "click", "from": "Dambe", "to": "Chokehold", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 19, "kind": "click", "from": "Chokehold", "to": "Bartitsu", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 20, "kind": "click", "from": "Bartitsu", "to": "Kurash", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 21, "kind": "click", "from": "Kurash", "to": "Kurash", "dist_before": 8.0, "dist_after": 8.0, "revisit": true, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 22, "kind": "click", "from": "Kurash", "to": "Russia", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 23, "kind": "click", "from": "Russia", "to": "Sungir", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 24, "kind": "click", "from": "Sungir", "to": "Moscow", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 11, "agent": {"choice": 1}}
+{"type": "step", "step": 25, "kind": "click", "from": "Moscow", "to": "Graz", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 26, "kind": "click", "from": "Graz", "to": "Villach", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 27, "kind": "click", "from": "Villach", "to": "Wels", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 42, "agent": {"choice": 24}}
+{"type": "step", "step": 28, "kind": "click", "from": "Wels", "to": "Caracalla", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 29, "kind": "click", "from": "Caracalla", "to": "Heraclonas", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 30, "kind": "click", "from": "Heraclonas", "to": "Oxford", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "result", "split": "hard", "game_id": 64, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 7.0, "best_dist": 7.0, "best_dist_step": 15, "progress_moves": 5, "wall_time": 0.0, "path": ["Nueno", "Igri\u00e9s", "Vencill\u00f3n", "Si\u00e9tamo", "Salillas", "Albelda", "Alerre", "Monz\u00f3n", "Snow", "Physics", "Thermodynamics", "Refrigerant", "Mechanical", "Mechanization", "Sociology", "Combat", "Baguazhang", "Dambe", "Chokehold", "Bartitsu", "Kurash", "Kurash", "Russia", "Sungir", "Moscow", "Graz", "Villach", "Wels", "Caracalla", "Heraclonas", "Oxford"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

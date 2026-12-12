@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 140, "start": "Vittonville", "target": "Penelomax", "shortest_path_len": 6, "shortest_path": ["Vittonville", "Uruffe", "Brittany", "Trout", "Mayfly", "Ephemerellidae", "Penelomax"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Vittonville", "to": "Gondrexon", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 2, "kind": "click", "from": "Gondrexon", "to": "Barisey-au-Plain", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 3, "kind": "click", "from": "Barisey-au-Plain", "to": "Azelot", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 4, "kind": "click", "from": "Azelot", "to": "Mattexey", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 5, "kind": "click", "from": "Mattexey", "to": "Longlaville", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 6, "kind": "click", "from": "Longlaville", "to": "Limey-Remenauville", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 7, "kind": "click", "from": "Limey-Remenauville", "to": "Maron", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 8, "kind": "click", "from": "Maron", "to": "Theodoret", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 39, "agent": {"choice": 8}}
+{"type": "step", "step": 9, "kind": "click", "from": "Theodoret", "to": "Philostorgius", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 10, "kind": "click", "from": "Philostorgius", "to": "Constantinople", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 15, "agent": {"choice": 1}}
+{"type": "step", "step": 11, "kind": "click", "from": "Constantinople", "to": "Praetorium", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 12, "kind": "click", "from": "Praetorium", "to": "Jesus", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 9, "agent": {"choice": 5}}
+{"type": "step", "step": 13, "kind": "click", "from": "Jesus", "to": "Elisha", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 14, "kind": "click", "from": "Elisha", "to": "Moab", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 15, "kind": "click", "from": "Moab", "to": "Pahath-Moab", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 16, "kind": "click", "from": "Pahath-Moab", "to": "Earth", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 4, "agent": {"choice": 0}}
+{"type": "step", "step": 17, "kind": "click", "from": "Earth", "to": "Sun", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 18, "kind": "click", "from": "Sun", "to": "Helioseismology", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 19, "kind": "click", "from": "Helioseismology", "to": "Heliosphere", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 14, "agent": {"choice": 9}}
+{"type": "step", "step": 20, "kind": "click", "from": "Heliosphere", "to": "Supernova", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 36, "agent": {"choice": 11}}
+{"type": "step", "step": 21, "kind": "click", "from": "Supernova", "to": "Sundial", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 22, "kind": "click", "from": "Sundial", "to": "Newark-on-Trent", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 23, "kind": "click", "from": "Newark-on-Trent", "to": "Carlton", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 24, "kind": "click", "from": "Carlton", "to": "Carlton", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 3, "agent": {"choice": 0}}
+{"type": "step", "step": 25, "kind": "click", "from": "Carlton", "to": "Helmsley", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 3, "agent": {"choice": 1}}
+{"type": "step", "step": 26, "kind": "click", "from": "Helmsley", "to": "Burgage", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 49, "agent": {"choice": 37}}
+{"type": "step", "step": 27, "kind": "click", "from": "Burgage", "to": "Borough", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 9, "agent": {"choice": 0}}
+{"type": "step", "step": 28, "kind": "click", "from": "Borough", "to": "Navan", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 29, "kind": "click", "from": "Navan", "to": "Athlone", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 30, "kind": "click", "from": "Athlone", "to": "Wikisource", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "result", "split": "medium", "game_id": 140, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 6.0, "best_dist": 5.0, "best_dist_step": 10, "progress_moves": 4, "wall_time": 0.0, "path": ["Vittonville", "Gondrexon", "Barisey-au-Plain", "Azelot", "Mattexey", "Longlaville", "Limey-Remenauville", "Maron", "Theodoret", "Philostorgius", "Constantinople", "Praetorium", "Jesus", "Elisha", "Moab", "Pahath-Moab", "Earth", "Sun", "Helioseismology", "Heliosphere", "Supernova", "Sundial", "Newark-on-Trent", "Carlton", "Carlton", "Helmsley", "Burgage", "Borough", "Navan", "Athlone", "Wikisource"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

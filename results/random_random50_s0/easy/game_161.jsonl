@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 161, "start": "Amikhelline", "target": "Bonfire", "shortest_path_len": 4, "shortest_path": ["Amikhelline", "ChemSpider", "Cambridge", "Sawston", "Bonfire"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Amikhelline", "to": "PubChem", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 4, "agent": {"choice": 0}}
+{"type": "step", "step": 2, "kind": "click", "from": "PubChem", "to": "ChEMBL", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 16, "agent": {"choice": 12}}
+{"type": "step", "step": 3, "kind": "click", "from": "ChEMBL", "to": "Fellow", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 17, "agent": {"choice": 0}}
+{"type": "step", "step": 4, "kind": "click", "from": "Fellow", "to": "Knight", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 5, "kind": "click", "from": "Knight", "to": "Trophy", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 6, "kind": "click", "from": "Trophy", "to": "Guild", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 7, "kind": "click", "from": "Guild", "to": "France", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 8, "kind": "click", "from": "France", "to": "Switzerland", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 9, "kind": "click", "from": "Switzerland", "to": "Neologism", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 10, "kind": "click", "from": "Neologism", "to": "Coca-Cola", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 11, "kind": "click", "from": "Coca-Cola", "to": "Greece", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 12, "kind": "click", "from": "Greece", "to": "Malvasia", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 13, "kind": "click", "from": "Malvasia", "to": "Istria", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 14, "kind": "click", "from": "Istria", "to": "Zagreb", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 15, "kind": "click", "from": "Zagreb", "to": "Barcelona", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 16, "kind": "click", "from": "Barcelona", "to": "Montmel\u00f3", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 17, "kind": "click", "from": "Montmel\u00f3", "to": "Abrera", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 18, "kind": "click", "from": "Abrera", "to": "\u00d2dena", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 19, "kind": "click", "from": "\u00d2dena", "to": "Fonollosa", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 20, "kind": "click", "from": "Fonollosa", "to": "Castellcir", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 21, "kind": "click", "from": "Castellcir", "to": "Palafolls", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 22, "kind": "click", "from": "Palafolls", "to": "Badalona", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 23, "kind": "click", "from": "Badalona", "to": "Moi\u00e0", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 24, "kind": "click", "from": "Moi\u00e0", "to": "Santpedor", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 25, "kind": "click", "from": "Santpedor", "to": "Llu\u00e7\u00e0", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 26, "kind": "click", "from": "Llu\u00e7\u00e0", "to": "Gallifa", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 27, "kind": "click", "from": "Gallifa", "to": "Vallgorguina", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 28, "kind": "click", "from": "Vallgorguina", "to": "Gav\u00e0", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 29, "kind": "click", "from": "Gav\u00e0", "to": "Bag\u00e0", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 30, "kind": "click", "from": "Bag\u00e0", "to": "Sallent", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "result", "split": "easy", "game_id": 161, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 7, "progress_moves": 4, "wall_time": 0.0, "path": ["Amikhelline", "PubChem", "ChEMBL", "Fellow", "Knight", "Trophy", "Guild", "France", "Switzerland", "Neologism", "Coca-Cola", "Greece", "Malvasia", "Istria", "Zagreb", "Barcelona", "Montmel\u00f3", "Abrera", "\u00d2dena", "Fonollosa", "Castellcir", "Palafolls", "Badalona", "Moi\u00e0", "Santpedor", "Llu\u00e7\u00e0", "Gallifa", "Vallgorguina", "Gav\u00e0", "Bag\u00e0", "Sallent"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

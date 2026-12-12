@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 102, "start": "OPPPP", "target": "Taixing", "shortest_path_len": 4, "shortest_path": ["OPPPP", "LY-88329", "Opium", "Beijing", "Taixing"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "OPPPP", "to": "PubChem", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 6, "agent": {"choice": 2}}
+{"type": "step", "step": 2, "kind": "click", "from": "PubChem", "to": "Entrez", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 16, "agent": {"choice": 4}}
+{"type": "step", "step": 3, "kind": "click", "from": "Entrez", "to": "PubChem", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 9, "agent": {"choice": 5}}
+{"type": "step", "step": 4, "kind": "click", "from": "PubChem", "to": "Molecule", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 16, "agent": {"choice": 2}}
+{"type": "step", "step": 5, "kind": "click", "from": "Molecule", "to": "Aristotle", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 6, "kind": "click", "from": "Aristotle", "to": "Democracy", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 7, "kind": "click", "from": "Democracy", "to": "Education", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 8, "kind": "click", "from": "Education", "to": "Alloparenting", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 9, "kind": "click", "from": "Alloparenting", "to": "Surrogacy", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 37, "agent": {"choice": 28}}
+{"type": "step", "step": 10, "kind": "click", "from": "Surrogacy", "to": "Digambara", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 11, "kind": "click", "from": "Digambara", "to": "Kshullak", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 12, "kind": "click", "from": "Kshullak", "to": "JAINA", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 13, "kind": "click", "from": "JAINA", "to": "Gaccha", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 14, "kind": "click", "from": "Gaccha", "to": "Kali", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 15, "kind": "click", "from": "Kali", "to": "Vahana", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 16, "kind": "click", "from": "Vahana", "to": "Sanjna", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 17, "kind": "click", "from": "Sanjna", "to": "Kubera", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 18, "kind": "click", "from": "Kubera", "to": "Devata", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 19, "kind": "click", "from": "Devata", "to": "Kali", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 20, "kind": "click", "from": "Kali", "to": "Sutra", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 21, "kind": "click", "from": "Sutra", "to": "Kali", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 22, "kind": "click", "from": "Kali", "to": "Vaisheshika", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 23, "kind": "click", "from": "Vaisheshika", "to": "Vaishnavism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 24, "kind": "click", "from": "Vaishnavism", "to": "Sadhu", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 25, "kind": "click", "from": "Sadhu", "to": "Samaveda", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 26, "kind": "click", "from": "Samaveda", "to": "Vishnu", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 27, "kind": "click", "from": "Vishnu", "to": "Vishnuswami", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 28, "kind": "click", "from": "Vishnuswami", "to": "Narasimha", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 10, "agent": {"choice": 1}}
+{"type": "step", "step": 29, "kind": "click", "from": "Narasimha", "to": "Vishnuswami", "dist_before": 3.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 30, "kind": "click", "from": "Vishnuswami", "to": "Vedanta", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 10, "agent": {"choice": 2}}
+{"type": "result", "split": "easy", "game_id": 102, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 4, "backtracks": 0, "max_visits": 3, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 4, "progress_moves": 5, "wall_time": 0.0, "path": ["OPPPP", "PubChem", "Entrez", "PubChem", "Molecule", "Aristotle", "Democracy", "Education", "Alloparenting", "Surrogacy", "Digambara", "Kshullak", "JAINA", "Gaccha", "Kali", "Vahana", "Sanjna", "Kubera", "Devata", "Kali", "Sutra", "Kali", "Vaisheshika", "Vaishnavism", "Sadhu", "Samaveda", "Vishnu", "Vishnuswami", "Narasimha", "Vishnuswami", "Vedanta"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

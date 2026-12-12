@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 99, "start": "Netherton", "target": "Orienteering", "shortest_path_len": 3, "shortest_path": ["Netherton", "Nethertown", "Cumbria", "Orienteering"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Netherton", "to": "Netherton", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 2, "kind": "click", "from": "Netherton", "to": "Netherton", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 3, "kind": "click", "from": "Netherton", "to": "Netherton", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 4, "kind": "click", "from": "Netherton", "to": "Netherton", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 5, "kind": "click", "from": "Netherton", "to": "Netherton", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 6, "kind": "click", "from": "Netherton", "to": "Nethertown", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 7, "kind": "click", "from": "Nethertown", "to": "England", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 3, "agent": {"choice": 0}}
+{"type": "step", "step": 8, "kind": "click", "from": "England", "to": "Plain", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 9, "kind": "click", "from": "Plain", "to": "Waterfall", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 10, "kind": "click", "from": "Waterfall", "to": "Erosion", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 11, "kind": "click", "from": "Erosion", "to": "Revetment", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 12, "kind": "click", "from": "Revetment", "to": "Billabong", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 13, "kind": "click", "from": "Billabong", "to": "Wiradjuri", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 19, "agent": {"choice": 4}}
+{"type": "step", "step": 14, "kind": "click", "from": "Wiradjuri", "to": "Kuringgai", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 15, "kind": "click", "from": "Kuringgai", "to": "Gorualgal", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 16, "kind": "click", "from": "Gorualgal", "to": "Gamilaraay", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 17, "kind": "click", "from": "Gamilaraay", "to": "Awabakal", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 18, "kind": "click", "from": "Awabakal", "to": "Bidjigal", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 19, "kind": "click", "from": "Bidjigal", "to": "Chickenpox", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 20, "kind": "click", "from": "Chickenpox", "to": "Erysipelas", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 21, "kind": "click", "from": "Erysipelas", "to": "Chancroid", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 22, "kind": "click", "from": "Chancroid", "to": "Abscess", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 23, "kind": "click", "from": "Abscess", "to": "Freckle", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 24, "kind": "click", "from": "Freckle", "to": "Folliculitis", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 25, "kind": "click", "from": "Folliculitis", "to": "Lesion", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 26, "kind": "click", "from": "Lesion", "to": "Excitotoxicity", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 13, "agent": {"choice": 8}}
+{"type": "step", "step": 27, "kind": "click", "from": "Excitotoxicity", "to": "Dementia", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 34, "agent": {"choice": 16}}
+{"type": "step", "step": 28, "kind": "click", "from": "Dementia", "to": "Constantinople", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 29, "kind": "click", "from": "Constantinople", "to": "Mosque", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 30, "kind": "click", "from": "Mosque", "to": "Arabs", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "result", "split": "easy", "game_id": 99, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 5, "backtracks": 0, "max_visits": 6, "final_dist": 2.0, "best_dist": 2.0, "best_dist_step": 6, "progress_moves": 3, "wall_time": 0.0, "path": ["Netherton", "Netherton", "Netherton", "Netherton", "Netherton", "Netherton", "Nethertown", "England", "Plain", "Waterfall", "Erosion", "Revetment", "Billabong", "Wiradjuri", "Kuringgai", "Gorualgal", "Gamilaraay", "Awabakal", "Bidjigal", "Chickenpox", "Erysipelas", "Chancroid", "Abscess", "Freckle", "Folliculitis", "Lesion", "Excitotoxicity", "Dementia", "Constantinople", "Mosque", "Arabs"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

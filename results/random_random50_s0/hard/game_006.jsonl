@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 6, "start": "Airscape", "target": "Bryodelphax", "shortest_path_len": 7, "shortest_path": ["Airscape", "Kosmonova", "Switzerland", "Ocean", "Extremophile", "Echiniscoidea", "Echiniscidae", "Bryodelphax"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Airscape", "to": "Trance.nu", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 10, "agent": {"choice": 8}}
+{"type": "step", "step": 2, "kind": "click", "from": "Trance.nu", "to": "Sic", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 8, "agent": {"choice": 4}}
+{"type": "step", "step": 3, "kind": "click", "from": "Sic", "to": "Adverb", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 15, "agent": {"choice": 6}}
+{"type": "step", "step": 4, "kind": "click", "from": "Adverb", "to": "Pronoun", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 36, "agent": {"choice": 6}}
+{"type": "step", "step": 5, "kind": "click", "from": "Pronoun", "to": "Gerundive", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 44, "agent": {"choice": 31}}
+{"type": "step", "step": 6, "kind": "click", "from": "Gerundive", "to": "Pali", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 33, "agent": {"choice": 9}}
+{"type": "step", "step": 7, "kind": "click", "from": "Pali", "to": "R\u0101hula", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 8, "kind": "click", "from": "R\u0101hula", "to": "Bodhidharma", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 9, "kind": "click", "from": "Bodhidharma", "to": "Sacca", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 10, "kind": "click", "from": "Sacca", "to": "Khema", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 11, "kind": "click", "from": "Khema", "to": "Dharmachakra", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 12, "kind": "click", "from": "Dharmachakra", "to": "Uposatha", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 13, "kind": "click", "from": "Uposatha", "to": "Lama", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 14, "kind": "click", "from": "Lama", "to": "Sarnath", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 15, "kind": "click", "from": "Sarnath", "to": "P\u0101ramit\u0101", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 16, "kind": "click", "from": "P\u0101ramit\u0101", "to": "Prudence", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 17, "kind": "click", "from": "Prudence", "to": "Econometrica", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 18, "kind": "click", "from": "Econometrica", "to": "Editor-in-chief", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 11, "agent": {"choice": 3}}
+{"type": "step", "step": 19, "kind": "click", "from": "Editor-in-chief", "to": "Columnist", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 14, "agent": {"choice": 8}}
+{"type": "step", "step": 20, "kind": "click", "from": "Columnist", "to": "Sensationalism", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 21, "kind": "click", "from": "Sensationalism", "to": "Lawfare", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 22, "kind": "click", "from": "Lawfare", "to": "Battle", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 23, "kind": "click", "from": "Battle", "to": "Desertion", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 24, "kind": "click", "from": "Desertion", "to": "Envelopment", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 25, "kind": "click", "from": "Envelopment", "to": "Encyclopedia.com", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 26, "kind": "click", "from": "Encyclopedia.com", "to": "Infonautics", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 8, "agent": {"choice": 7}}
+{"type": "step", "step": 27, "kind": "click", "from": "Infonautics", "to": "MarketWatch", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 3, "agent": {"choice": 2}}
+{"type": "step", "step": 28, "kind": "click", "from": "MarketWatch", "to": "Adweek", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 5, "agent": {"choice": 3}}
+{"type": "step", "step": 29, "kind": "click", "from": "Adweek", "to": "MSNBC", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 8, "agent": {"choice": 3}}
+{"type": "step", "step": 30, "kind": "click", "from": "MSNBC", "to": "KHRR", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "result", "split": "hard", "game_id": 6, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 6.0, "best_dist": 6.0, "best_dist_step": 3, "progress_moves": 3, "wall_time": 0.0, "path": ["Airscape", "Trance.nu", "Sic", "Adverb", "Pronoun", "Gerundive", "Pali", "R\u0101hula", "Bodhidharma", "Sacca", "Khema", "Dharmachakra", "Uposatha", "Lama", "Sarnath", "P\u0101ramit\u0101", "Prudence", "Econometrica", "Editor-in-chief", "Columnist", "Sensationalism", "Lawfare", "Battle", "Desertion", "Envelopment", "Encyclopedia.com", "Infonautics", "MarketWatch", "Adweek", "MSNBC", "KHRR"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

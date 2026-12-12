@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 90, "start": "Leiwen", "target": "Fansipan", "shortest_path_len": 3, "shortest_path": ["Leiwen", "Schleich", "Vietnam", "Fansipan"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Leiwen", "to": "Detzem", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 2, "kind": "click", "from": "Detzem", "to": "Gutweiler", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 3, "kind": "click", "from": "Gutweiler", "to": "Baldringen", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 4, "kind": "click", "from": "Baldringen", "to": "K\u00f6werich", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 5, "kind": "click", "from": "K\u00f6werich", "to": "Ayl", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 6, "kind": "click", "from": "Ayl", "to": "Osburg", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 7, "kind": "click", "from": "Osburg", "to": "Zemmer", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 8, "kind": "click", "from": "Zemmer", "to": "Newel", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 9, "kind": "click", "from": "Newel", "to": "Column", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 4, "agent": {"choice": 0}}
+{"type": "step", "step": 10, "kind": "click", "from": "Column", "to": "Peloponnese", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 11, "kind": "click", "from": "Peloponnese", "to": "Ionia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 12, "kind": "click", "from": "Ionia", "to": "Xyston", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 13, "kind": "click", "from": "Xyston", "to": "Herodotus", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 14, "kind": "click", "from": "Herodotus", "to": "Paideia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 15, "kind": "click", "from": "Paideia", "to": "Giresun", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 16, "kind": "click", "from": "Giresun", "to": "Pepuza", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 17, "kind": "click", "from": "Pepuza", "to": "Orni", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 18, "kind": "click", "from": "Orni", "to": "Mochadion", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 19, "kind": "click", "from": "Mochadion", "to": "Sultantepe", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 20, "kind": "click", "from": "Sultantepe", "to": "Polybotus", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 21, "kind": "click", "from": "Polybotus", "to": "Birgena", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 22, "kind": "click", "from": "Birgena", "to": "Euaza", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 23, "kind": "click", "from": "Euaza", "to": "Charadrus", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 24, "kind": "click", "from": "Charadrus", "to": "Leptoia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 25, "kind": "click", "from": "Leptoia", "to": "\u00c7ay\u00f6n\u00fc", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 26, "kind": "click", "from": "\u00c7ay\u00f6n\u00fc", "to": "Cimiata", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 27, "kind": "click", "from": "Cimiata", "to": "Perperene", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 28, "kind": "click", "from": "Perperene", "to": "Nephelis", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 29, "kind": "click", "from": "Nephelis", "to": "Ilistra", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 30, "kind": "click", "from": "Ilistra", "to": "Argiza", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "result", "split": "easy", "game_id": 90, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 0, "progress_moves": 3, "wall_time": 0.01, "path": ["Leiwen", "Detzem", "Gutweiler", "Baldringen", "K\u00f6werich", "Ayl", "Osburg", "Zemmer", "Newel", "Column", "Peloponnese", "Ionia", "Xyston", "Herodotus", "Paideia", "Giresun", "Pepuza", "Orni", "Mochadion", "Sultantepe", "Polybotus", "Birgena", "Euaza", "Charadrus", "Leptoia", "\u00c7ay\u00f6n\u00fc", "Cimiata", "Perperene", "Nephelis", "Ilistra", "Argiza"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

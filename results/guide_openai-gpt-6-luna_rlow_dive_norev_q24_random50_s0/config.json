@@ -1,0 +1,15 @@
+{
+  "agent": "guide",
+  "queries_per_move": 24,
+  "search": "dive",
+  "model": "openai/gpt-6-luna",
+  "provider": "openrouter",
+  "reasoning_effort": "low",
+  "choices": 5,
+  "no_revisit": true,
+  "max_steps": 30,
+  "max_choices": 50,
+  "seed": 0,
+  "games": "all",
+  "choice_rule": "random"
+}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 162, "start": "B-stage", "target": "Balrog", "shortest_path_len": 4, "shortest_path": ["B-stage", "Istanbul", "Demonym", "Gondor", "Balrog"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "B-stage", "to": "Madonna", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 16, "agent": {"choice": 4}}
+{"type": "step", "step": 2, "kind": "click", "from": "Madonna", "to": "Paranoia", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 3, "kind": "click", "from": "Paranoia", "to": "Dogma", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 4, "kind": "click", "from": "Dogma", "to": "Pseudoskepticism", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 5, "kind": "click", "from": "Pseudoskepticism", "to": "Humeanism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 36, "agent": {"choice": 35}}
+{"type": "step", "step": 6, "kind": "click", "from": "Humeanism", "to": "Xenophanes", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 43, "agent": {"choice": 23}}
+{"type": "step", "step": 7, "kind": "click", "from": "Xenophanes", "to": "Elegiac", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 8, "kind": "click", "from": "Elegiac", "to": "Ode", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 12, "agent": {"choice": 2}}
+{"type": "step", "step": 9, "kind": "click", "from": "Ode", "to": "Elegy", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 10, "kind": "click", "from": "Elegy", "to": "Book", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 11, "kind": "click", "from": "Book", "to": "Notebook", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 12, "kind": "click", "from": "Notebook", "to": "Instrumentation", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 13, "kind": "click", "from": "Instrumentation", "to": "Voltage", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 14, "kind": "click", "from": "Voltage", "to": "Four-current", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 36, "agent": {"choice": 30}}
+{"type": "step", "step": 15, "kind": "click", "from": "Four-current", "to": "Magnetization", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 25, "agent": {"choice": 22}}
+{"type": "step", "step": 16, "kind": "click", "from": "Magnetization", "to": "Magnetostatics", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 31, "agent": {"choice": 27}}
+{"type": "step", "step": 17, "kind": "click", "from": "Magnetostatics", "to": "Thermodynamics", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 35, "agent": {"choice": 12}}
+{"type": "step", "step": 18, "kind": "click", "from": "Thermodynamics", "to": "Aristotle", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 19, "kind": "click", "from": "Aristotle", "to": "Olympia", "dist_before": 3.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 20, "kind": "click", "from": "Olympia", "to": "Olympia-Werke", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 21, "kind": "click", "from": "Olympia-Werke", "to": "Braunschweig", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 38, "agent": {"choice": 16}}
+{"type": "step", "step": 22, "kind": "click", "from": "Braunschweig", "to": "Metropolis", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 23, "kind": "click", "from": "Metropolis", "to": "Ekistics", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 24, "kind": "click", "from": "Ekistics", "to": "Urbanization", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 43, "agent": {"choice": 16}}
+{"type": "step", "step": 25, "kind": "click", "from": "Urbanization", "to": "Anthropocene", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 26, "kind": "click", "from": "Anthropocene", "to": "Renaissance", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 27, "kind": "click", "from": "Renaissance", "to": "Transhistoricity", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 28, "kind": "click", "from": "Transhistoricity", "to": "Diplomatics", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 29, "kind": "click", "from": "Diplomatics", "to": "Provenance", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 21, "agent": {"choice": 9}}
+{"type": "step", "step": 30, "kind": "click", "from": "Provenance", "to": "Drawing", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "result", "split": "easy", "game_id": 162, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 1, "progress_moves": 8, "wall_time": 0.0, "path": ["B-stage", "Madonna", "Paranoia", "Dogma", "Pseudoskepticism", "Humeanism", "Xenophanes", "Elegiac", "Ode", "Elegy", "Book", "Notebook", "Instrumentation", "Voltage", "Four-current", "Magnetization", "Magnetostatics", "Thermodynamics", "Aristotle", "Olympia", "Olympia-Werke", "Braunschweig", "Metropolis", "Ekistics", "Urbanization", "Anthropocene", "Renaissance", "Transhistoricity", "Diplomatics", "Provenance", "Drawing"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 4, "start": "\u00d6rgryte", "target": "Frommeella", "shortest_path_len": 7, "shortest_path": ["\u00d6rgryte", "Askim", "Moss", "Spore", "Aecium", "Phragmidium", "Phragmidiaceae", "Frommeella"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "\u00d6rgryte", "to": "Styrs\u00f6", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 21, "agent": {"choice": 6}}
+{"type": "step", "step": 2, "kind": "click", "from": "Styrs\u00f6", "to": "Dons\u00f6", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 41, "agent": {"choice": 11}}
+{"type": "step", "step": 3, "kind": "click", "from": "Dons\u00f6", "to": "Trulseg\u00e5rden", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 22, "agent": {"choice": 19}}
+{"type": "step", "step": 4, "kind": "click", "from": "Trulseg\u00e5rden", "to": "Nolvik", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 22, "agent": {"choice": 17}}
+{"type": "step", "step": 5, "kind": "click", "from": "Nolvik", "to": "Vr\u00e5ng\u00f6", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 22, "agent": {"choice": 8}}
+{"type": "step", "step": 6, "kind": "click", "from": "Vr\u00e5ng\u00f6", "to": "Sweden", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 24, "agent": {"choice": 8}}
+{"type": "step", "step": 7, "kind": "click", "from": "Sweden", "to": "H\u00f6gan\u00e4s", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 8, "kind": "click", "from": "H\u00f6gan\u00e4s", "to": "Mining", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 47, "agent": {"choice": 5}}
+{"type": "step", "step": 9, "kind": "click", "from": "Mining", "to": "Hospital", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 10, "kind": "click", "from": "Hospital", "to": "Almshouse", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 11, "kind": "click", "from": "Almshouse", "to": "Workhouse", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 37, "agent": {"choice": 24}}
+{"type": "step", "step": 12, "kind": "click", "from": "Workhouse", "to": "Oakum", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 45, "agent": {"choice": 33}}
+{"type": "step", "step": 13, "kind": "click", "from": "Oakum", "to": "Lead", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 14, "kind": "click", "from": "Lead", "to": "Hydrogen", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 15, "kind": "click", "from": "Hydrogen", "to": "Germany", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 16, "kind": "click", "from": "Germany", "to": "Czechoslovakia", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 17, "kind": "click", "from": "Czechoslovakia", "to": "France", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 18, "kind": "click", "from": "France", "to": "Pantelleria", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 19, "kind": "click", "from": "Pantelleria", "to": "Malta", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 20, "kind": "click", "from": "Malta", "to": "Azerbaijan", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 21, "kind": "click", "from": "Azerbaijan", "to": "Guyana", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 22, "kind": "click", "from": "Guyana", "to": "Karinambo", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 23, "kind": "click", "from": "Karinambo", "to": "Katoonarib", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 24, "kind": "click", "from": "Katoonarib", "to": "Hiawa", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 25, "kind": "click", "from": "Hiawa", "to": "Suddie", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 26, "kind": "click", "from": "Suddie", "to": "Zeeburg", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 27, "kind": "click", "from": "Zeeburg", "to": "Brentwood", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 26, "agent": {"choice": 8}}
+{"type": "step", "step": 28, "kind": "click", "from": "Brentwood", "to": "Brentwood", "dist_before": 8.0, "dist_after": 8.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 29, "kind": "click", "from": "Brentwood", "to": "Brentwood", "dist_before": 8.0, "dist_after": 8.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 30, "kind": "click", "from": "Brentwood", "to": "Clearview", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "result", "split": "hard", "game_id": 4, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 2, "backtracks": 0, "max_visits": 3, "final_dist": 7.0, "best_dist": 6.0, "best_dist_step": 8, "progress_moves": 5, "wall_time": 0.0, "path": ["\u00d6rgryte", "Styrs\u00f6", "Dons\u00f6", "Trulseg\u00e5rden", "Nolvik", "Vr\u00e5ng\u00f6", "Sweden", "H\u00f6gan\u00e4s", "Mining", "Hospital", "Almshouse", "Workhouse", "Oakum", "Lead", "Hydrogen", "Germany", "Czechoslovakia", "France", "Pantelleria", "Malta", "Azerbaijan", "Guyana", "Karinambo", "Katoonarib", "Hiawa", "Suddie", "Zeeburg", "Brentwood", "Brentwood", "Brentwood", "Clearview"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

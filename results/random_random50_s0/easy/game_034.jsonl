@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 34, "start": "Bechl\u00edn", "target": "Tijuana", "shortest_path_len": 3, "shortest_path": ["Bechl\u00edn", "Prague", "Zaragoza", "Tijuana"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Bechl\u00edn", "to": "Drahobuz", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 2, "kind": "click", "from": "Drahobuz", "to": "\u00dapohlavy", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 3, "kind": "click", "from": "\u00dapohlavy", "to": "Vchynice", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 4, "kind": "click", "from": "Vchynice", "to": "Vrutice", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 5, "kind": "click", "from": "Vrutice", "to": "Sn\u011bdovice", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 6, "kind": "click", "from": "Sn\u011bdovice", "to": "Libotenice", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 7, "kind": "click", "from": "Libotenice", "to": "Libochovice", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 8, "kind": "click", "from": "Libochovice", "to": "Hlinn\u00e1", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 9, "kind": "click", "from": "Hlinn\u00e1", "to": "\u017ditenice", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 10, "kind": "click", "from": "\u017ditenice", "to": "Br\u0148any", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 11, "kind": "click", "from": "Br\u0148any", "to": "Trnovany", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 12, "kind": "click", "from": "Trnovany", "to": "Chotim\u011b\u0159", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 13, "kind": "click", "from": "Chotim\u011b\u0159", "to": "\u010cern\u011bves", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 14, "kind": "click", "from": "\u010cern\u011bves", "to": "Prague", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 15, "kind": "click", "from": "Prague", "to": "Ptolemy", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 16, "kind": "click", "from": "Ptolemy", "to": "Urania", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 17, "kind": "click", "from": "Urania", "to": "Ceto", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 18, "kind": "click", "from": "Ceto", "to": "Caduceus", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 19, "kind": "click", "from": "Caduceus", "to": "Amazons", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 20, "kind": "click", "from": "Amazons", "to": "Onesicritus", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 21, "kind": "click", "from": "Onesicritus", "to": "Thalestris", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 24, "agent": {"choice": 8}}
+{"type": "step", "step": 22, "kind": "click", "from": "Thalestris", "to": "Amazons", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 15, "agent": {"choice": 0}}
+{"type": "step", "step": 23, "kind": "click", "from": "Amazons", "to": "Scamander", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 24, "kind": "click", "from": "Scamander", "to": "Eurydice", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 25, "kind": "click", "from": "Eurydice", "to": "Ixion", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 26, "kind": "click", "from": "Ixion", "to": "Pirithous", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 39, "agent": {"choice": 22}}
+{"type": "step", "step": 27, "kind": "click", "from": "Pirithous", "to": "Aristophanes", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 34, "agent": {"choice": 0}}
+{"type": "step", "step": 28, "kind": "click", "from": "Aristophanes", "to": "Scylletium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 29, "kind": "click", "from": "Scylletium", "to": "Velia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 30, "kind": "click", "from": "Velia", "to": "Casabona", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "result", "split": "easy", "game_id": 34, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 14, "progress_moves": 3, "wall_time": 0.0, "path": ["Bechl\u00edn", "Drahobuz", "\u00dapohlavy", "Vchynice", "Vrutice", "Sn\u011bdovice", "Libotenice", "Libochovice", "Hlinn\u00e1", "\u017ditenice", "Br\u0148any", "Trnovany", "Chotim\u011b\u0159", "\u010cern\u011bves", "Prague", "Ptolemy", "Urania", "Ceto", "Caduceus", "Amazons", "Onesicritus", "Thalestris", "Amazons", "Scamander", "Eurydice", "Ixion", "Pirithous", "Aristophanes", "Scylletium", "Velia", "Casabona"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

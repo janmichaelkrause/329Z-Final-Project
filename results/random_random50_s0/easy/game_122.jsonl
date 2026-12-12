@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 122, "start": "Kurugodu", "target": "Leimuiderbrug", "shortest_path_len": 4, "shortest_path": ["Kurugodu", "Hosur", "Stellantis", "Hoofddorp", "Leimuiderbrug"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Kurugodu", "to": "Halekota", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 2, "kind": "click", "from": "Halekota", "to": "Kandagal", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 3, "kind": "click", "from": "Kandagal", "to": "Karnataka", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 3, "agent": {"choice": 1}}
+{"type": "step", "step": 4, "kind": "click", "from": "Karnataka", "to": "Lakshmisa", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 5, "kind": "click", "from": "Lakshmisa", "to": "Amoghavarsha", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 6, "kind": "click", "from": "Amoghavarsha", "to": "Khottiga", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 7, "kind": "click", "from": "Khottiga", "to": "Dantidurga", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 4, "agent": {"choice": 1}}
+{"type": "step", "step": 8, "kind": "click", "from": "Dantidurga", "to": "Gujarat", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 8, "agent": {"choice": 3}}
+{"type": "step", "step": 9, "kind": "click", "from": "Gujarat", "to": "Narmad", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 10, "kind": "click", "from": "Narmad", "to": "Lexicography", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 28, "agent": {"choice": 2}}
+{"type": "step", "step": 11, "kind": "click", "from": "Lexicography", "to": "Syntax", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 37, "agent": {"choice": 9}}
+{"type": "step", "step": 12, "kind": "click", "from": "Syntax", "to": "Neurolinguistics", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 13, "kind": "click", "from": "Neurolinguistics", "to": "Phoneme", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 14, "kind": "click", "from": "Phoneme", "to": "Allophone", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 15, "kind": "click", "from": "Allophone", "to": "Obstruent", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 18, "agent": {"choice": 14}}
+{"type": "step", "step": 16, "kind": "click", "from": "Obstruent", "to": "Semivowel", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 25, "agent": {"choice": 10}}
+{"type": "step", "step": 17, "kind": "click", "from": "Semivowel", "to": "Approximant", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 27, "agent": {"choice": 0}}
+{"type": "step", "step": 18, "kind": "click", "from": "Approximant", "to": "Pharyngealization", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 32, "agent": {"choice": 16}}
+{"type": "step", "step": 19, "kind": "click", "from": "Pharyngealization", "to": "Turkey", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 33, "agent": {"choice": 26}}
+{"type": "step", "step": 20, "kind": "click", "from": "Turkey", "to": "Urartu", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 21, "kind": "click", "from": "Urartu", "to": "Caliphate", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 22, "kind": "click", "from": "Caliphate", "to": "Al-Muhtadi", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 23, "kind": "click", "from": "Al-Muhtadi", "to": "Al-Hadi", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 32, "agent": {"choice": 8}}
+{"type": "step", "step": 24, "kind": "click", "from": "Al-Hadi", "to": "Al-Qahir", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 38, "agent": {"choice": 21}}
+{"type": "step", "step": 25, "kind": "click", "from": "Al-Qahir", "to": "Al-Mustanjid", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 29, "agent": {"choice": 22}}
+{"type": "step", "step": 26, "kind": "click", "from": "Al-Mustanjid", "to": "Al-Mustakfi", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 30, "agent": {"choice": 18}}
+{"type": "step", "step": 27, "kind": "click", "from": "Al-Mustakfi", "to": "Ayy\u0101r", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 28, "kind": "click", "from": "Ayy\u0101r", "to": "Jav\u0101nmardi", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 29, "kind": "click", "from": "Jav\u0101nmardi", "to": "Ayy\u0101r", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 4, "agent": {"choice": 1}}
+{"type": "step", "step": 30, "kind": "click", "from": "Ayy\u0101r", "to": "Jav\u0101nmardi", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "result", "split": "easy", "game_id": 122, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 5.0, "best_dist": 3.0, "best_dist_step": 19, "progress_moves": 6, "wall_time": 0.0, "path": ["Kurugodu", "Halekota", "Kandagal", "Karnataka", "Lakshmisa", "Amoghavarsha", "Khottiga", "Dantidurga", "Gujarat", "Narmad", "Lexicography", "Syntax", "Neurolinguistics", "Phoneme", "Allophone", "Obstruent", "Semivowel", "Approximant", "Pharyngealization", "Turkey", "Urartu", "Caliphate", "Al-Muhtadi", "Al-Hadi", "Al-Qahir", "Al-Mustanjid", "Al-Mustakfi", "Ayy\u0101r", "Jav\u0101nmardi", "Ayy\u0101r", "Jav\u0101nmardi"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

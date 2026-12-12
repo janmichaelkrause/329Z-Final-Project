@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 134, "start": "Mephenoxalone", "target": "Hirtaeschopalaea", "shortest_path_len": 6, "shortest_path": ["Mephenoxalone", "Flunitrazepam", "Finland", "Onciderini", "Lamiinae", "Xenoleini", "Hirtaeschopalaea"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Mephenoxalone", "to": "Zolpidem", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 2, "kind": "click", "from": "Zolpidem", "to": "Carbamazepine", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 3, "kind": "click", "from": "Carbamazepine", "to": "Schizophrenia", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 4, "kind": "click", "from": "Schizophrenia", "to": "Amphetamine", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 5, "kind": "click", "from": "Amphetamine", "to": "Mephedrone", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 6, "kind": "click", "from": "Mephedrone", "to": "Switzerland", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 7, "kind": "click", "from": "Switzerland", "to": "Bulgaria", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 8, "kind": "click", "from": "Bulgaria", "to": "Latvia", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 9, "kind": "click", "from": "Latvia", "to": "Netherlands", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 10, "kind": "click", "from": "Netherlands", "to": "Greece", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 11, "kind": "click", "from": "Greece", "to": "Rome", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 12, "kind": "click", "from": "Rome", "to": "Kyiv", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 13, "kind": "click", "from": "Kyiv", "to": "Lisbon", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 14, "kind": "click", "from": "Lisbon", "to": "Matera", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 15, "kind": "click", "from": "Matera", "to": "Stockholm", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 16, "kind": "click", "from": "Stockholm", "to": "Greece", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 17, "kind": "click", "from": "Greece", "to": "Latvia", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 18, "kind": "click", "from": "Latvia", "to": "Moose", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 19, "kind": "click", "from": "Moose", "to": "Predation", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 20, "kind": "click", "from": "Predation", "to": "Cnidaria", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 21, "kind": "click", "from": "Cnidaria", "to": "Chordate", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 22, "kind": "click", "from": "Chordate", "to": "Russia", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 23, "kind": "click", "from": "Russia", "to": "Satellite", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 24, "kind": "click", "from": "Satellite", "to": "Energy", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 25, "kind": "click", "from": "Energy", "to": "Geology", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 26, "kind": "click", "from": "Geology", "to": "Archaea", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 27, "kind": "click", "from": "Archaea", "to": "Echinoderm", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 28, "kind": "click", "from": "Echinoderm", "to": "Limestone", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 29, "kind": "click", "from": "Limestone", "to": "Cenozoic", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 30, "kind": "click", "from": "Cenozoic", "to": "Precambrian", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "result", "split": "medium", "game_id": 134, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 6.0, "best_dist": 5.0, "best_dist_step": 5, "progress_moves": 2, "wall_time": 0.01, "path": ["Mephenoxalone", "Zolpidem", "Carbamazepine", "Schizophrenia", "Amphetamine", "Mephedrone", "Switzerland", "Bulgaria", "Latvia", "Netherlands", "Greece", "Rome", "Kyiv", "Lisbon", "Matera", "Stockholm", "Greece", "Latvia", "Moose", "Predation", "Cnidaria", "Chordate", "Russia", "Satellite", "Energy", "Geology", "Archaea", "Echinoderm", "Limestone", "Cenozoic", "Precambrian"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

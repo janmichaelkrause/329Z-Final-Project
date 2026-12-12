@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 91, "start": "Oviya", "target": "Hysteria", "shortest_path_len": 3, "shortest_path": ["Oviya", "Silambarasan", "Vallavan", "Hysteria"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Oviya", "to": "Sathish", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 21, "agent": {"choice": 16}}
+{"type": "step", "step": 2, "kind": "click", "from": "Sathish", "to": "Kannada", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 26, "agent": {"choice": 2}}
+{"type": "step", "step": 3, "kind": "click", "from": "Kannada", "to": "Hindi", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 4, "kind": "click", "from": "Hindi", "to": "Uganda", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 5, "kind": "click", "from": "Uganda", "to": "Adventism", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 6, "kind": "click", "from": "Adventism", "to": "Anglicanism", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 7, "kind": "click", "from": "Anglicanism", "to": "Jainism", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 8, "kind": "click", "from": "Jainism", "to": "Pantheism", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 9, "kind": "click", "from": "Pantheism", "to": "Ethics", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 10, "kind": "click", "from": "Ethics", "to": "Pain", "dist_before": 2.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 11, "kind": "click", "from": "Pain", "to": "Jealousy", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 12, "kind": "click", "from": "Jealousy", "to": "Annoyance", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 13, "kind": "click", "from": "Annoyance", "to": "Insult", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 14, "kind": "click", "from": "Insult", "to": "Revenge", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 15, "kind": "click", "from": "Revenge", "to": "Pain", "dist_before": 1.0, "dist_after": 1.0, "revisit": true, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 16, "kind": "click", "from": "Pain", "to": "Shyness", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 17, "kind": "click", "from": "Shyness", "to": "Insult", "dist_before": 1.0, "dist_after": 1.0, "revisit": true, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 18, "kind": "click", "from": "Insult", "to": "Hubris", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 19, "kind": "click", "from": "Hubris", "to": "Nostalgia", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 20, "kind": "click", "from": "Nostalgia", "to": "Melancholia", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 21, "kind": "click", "from": "Melancholia", "to": "Pathognomy", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 22, "kind": "click", "from": "Pathognomy", "to": "Arousal", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 23, "kind": "click", "from": "Arousal", "to": "Insult", "dist_before": 1.0, "dist_after": 1.0, "revisit": true, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 24, "kind": "click", "from": "Insult", "to": "Pain", "dist_before": 1.0, "dist_after": 1.0, "revisit": true, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 25, "kind": "click", "from": "Pain", "to": "Joy", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 26, "kind": "click", "from": "Joy", "to": "Affection", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 27, "kind": "click", "from": "Affection", "to": "Humiliation", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 28, "kind": "click", "from": "Humiliation", "to": "Enthusiasm", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 29, "kind": "click", "from": "Enthusiasm", "to": "Melancholia", "dist_before": 1.0, "dist_after": 1.0, "revisit": true, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 30, "kind": "click", "from": "Melancholia", "to": "Grief", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "result", "split": "easy", "game_id": 91, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 5, "backtracks": 0, "max_visits": 3, "final_dist": 1.0, "best_dist": 1.0, "best_dist_step": 10, "progress_moves": 3, "wall_time": 0.0, "path": ["Oviya", "Sathish", "Kannada", "Hindi", "Uganda", "Adventism", "Anglicanism", "Jainism", "Pantheism", "Ethics", "Pain", "Jealousy", "Annoyance", "Insult", "Revenge", "Pain", "Shyness", "Insult", "Hubris", "Nostalgia", "Melancholia", "Pathognomy", "Arousal", "Insult", "Pain", "Joy", "Affection", "Humiliation", "Enthusiasm", "Melancholia", "Grief"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

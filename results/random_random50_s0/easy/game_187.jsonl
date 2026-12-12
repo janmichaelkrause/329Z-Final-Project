@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 187, "start": "Korvus", "target": "Rum\u0101l", "shortest_path_len": 4, "shortest_path": ["Korvus", "Chitauri", "Terrorism", "Thuggee", "Rum\u0101l"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Korvus", "to": "Phyla-Vell", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 2, "kind": "click", "from": "Phyla-Vell", "to": "Skrull", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 48, "agent": {"choice": 6}}
+{"type": "step", "step": 3, "kind": "click", "from": "Skrull", "to": "Deadpool", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 4, "kind": "click", "from": "Deadpool", "to": "Neuron", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 5, "kind": "click", "from": "Neuron", "to": "Neurofibroma", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 6, "kind": "click", "from": "Neurofibroma", "to": "Erlotinib", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 7, "kind": "click", "from": "Erlotinib", "to": "Imgatuzumab", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 8, "kind": "click", "from": "Imgatuzumab", "to": "Mitumomab", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 9, "kind": "click", "from": "Mitumomab", "to": "Daratumumab", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 10, "kind": "click", "from": "Daratumumab", "to": "CD38", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 11, "kind": "click", "from": "CD38", "to": "CD278", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 12, "kind": "click", "from": "CD278", "to": "CD177", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 13, "kind": "click", "from": "CD177", "to": "IL13RA2", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 14, "kind": "click", "from": "IL13RA2", "to": "CD37", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 15, "kind": "click", "from": "CD37", "to": "CD248", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 16, "kind": "click", "from": "CD248", "to": "TRAIL", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 17, "kind": "click", "from": "TRAIL", "to": "IFITM1", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 18, "kind": "click", "from": "IFITM1", "to": "IL13RA2", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 19, "kind": "click", "from": "IL13RA2", "to": "CD37", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 20, "kind": "click", "from": "CD37", "to": "CD81", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 21, "kind": "click", "from": "CD81", "to": "CD134", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 22, "kind": "click", "from": "CD134", "to": "ICOSLG", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 23, "kind": "click", "from": "ICOSLG", "to": "KLRD1", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 24, "kind": "click", "from": "KLRD1", "to": "CXCR4", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 25, "kind": "click", "from": "CXCR4", "to": "SIGLEC5", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 26, "kind": "click", "from": "SIGLEC5", "to": "GeneCards", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 27, "kind": "click", "from": "GeneCards", "to": "PubMed", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 30, "agent": {"choice": 22}}
+{"type": "step", "step": 28, "kind": "click", "from": "PubMed", "to": "Essay", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 49, "agent": {"choice": 1}}
+{"type": "step", "step": 29, "kind": "click", "from": "Essay", "to": "Altmetrics", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 30, "kind": "click", "from": "Altmetrics", "to": "Treatise", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 37, "agent": {"choice": 24}}
+{"type": "result", "split": "easy", "game_id": 187, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 3, "progress_moves": 1, "wall_time": 0.0, "path": ["Korvus", "Phyla-Vell", "Skrull", "Deadpool", "Neuron", "Neurofibroma", "Erlotinib", "Imgatuzumab", "Mitumomab", "Daratumumab", "CD38", "CD278", "CD177", "IL13RA2", "CD37", "CD248", "TRAIL", "IFITM1", "IL13RA2", "CD37", "CD81", "CD134", "ICOSLG", "KLRD1", "CXCR4", "SIGLEC5", "GeneCards", "PubMed", "Essay", "Altmetrics", "Treatise"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

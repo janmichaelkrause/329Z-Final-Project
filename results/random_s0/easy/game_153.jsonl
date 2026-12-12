@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 153, "start": "BOLL", "target": "An\u00e9ho", "shortest_path_len": 4, "shortest_path": ["BOLL", "Wikidata", "Euro", "Togo", "An\u00e9ho"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "BOLL", "to": "PubMed", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 15, "agent": {"choice": 4}}
+{"type": "step", "step": 2, "kind": "click", "from": "PubMed", "to": "Scientometrics", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 49, "agent": {"choice": 16}}
+{"type": "step", "step": 3, "kind": "click", "from": "Scientometrics", "to": "Sci-Hub", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 4, "kind": "click", "from": "Sci-Hub", "to": "DuckDuckGo", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 5, "kind": "click", "from": "DuckDuckGo", "to": "Indymedia", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 6, "kind": "click", "from": "Indymedia", "to": "Anti-authoritarianism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 7, "kind": "click", "from": "Anti-authoritarianism", "to": "Revolution", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 8, "kind": "click", "from": "Revolution", "to": "Distributism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 9, "kind": "click", "from": "Distributism", "to": "Egalitarianism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 10, "kind": "click", "from": "Egalitarianism", "to": "Citizenship", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 11, "kind": "click", "from": "Citizenship", "to": "Egalitarianism", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 12, "kind": "click", "from": "Egalitarianism", "to": "Feudalism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 13, "kind": "click", "from": "Feudalism", "to": "Reformation", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 14, "kind": "click", "from": "Reformation", "to": "Franconia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 15, "kind": "click", "from": "Franconia", "to": "Werra", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 16, "kind": "click", "from": "Werra", "to": "Merkers-Kieselbach", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 27, "agent": {"choice": 23}}
+{"type": "step", "step": 17, "kind": "click", "from": "Merkers-Kieselbach", "to": "Dippach", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 10, "agent": {"choice": 6}}
+{"type": "step", "step": 18, "kind": "click", "from": "Dippach", "to": "Useldange", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 19, "kind": "click", "from": "Useldange", "to": "Flaxweiler", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 20, "kind": "click", "from": "Flaxweiler", "to": "Boulaide", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 21, "kind": "click", "from": "Boulaide", "to": "Saeul", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 22, "kind": "click", "from": "Saeul", "to": "Biwer", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 23, "kind": "click", "from": "Biwer", "to": "Useldange", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 24, "kind": "click", "from": "Useldange", "to": "Vichten", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 25, "kind": "click", "from": "Vichten", "to": "Echternach", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 26, "kind": "click", "from": "Echternach", "to": "Dudelange", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 27, "kind": "click", "from": "Dudelange", "to": "Winseler", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 28, "kind": "click", "from": "Winseler", "to": "Berdorf", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 29, "kind": "click", "from": "Berdorf", "to": "Kopstal", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 30, "kind": "click", "from": "Kopstal", "to": "Bech", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "result", "split": "easy", "game_id": 153, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 3, "progress_moves": 2, "wall_time": 0.0, "path": ["BOLL", "PubMed", "Scientometrics", "Sci-Hub", "DuckDuckGo", "Indymedia", "Anti-authoritarianism", "Revolution", "Distributism", "Egalitarianism", "Citizenship", "Egalitarianism", "Feudalism", "Reformation", "Franconia", "Werra", "Merkers-Kieselbach", "Dippach", "Useldange", "Flaxweiler", "Boulaide", "Saeul", "Biwer", "Useldange", "Vichten", "Echternach", "Dudelange", "Winseler", "Berdorf", "Kopstal", "Bech"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

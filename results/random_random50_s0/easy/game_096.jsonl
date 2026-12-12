@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 96, "start": "Endorphins", "target": "Cleanthes", "shortest_path_len": 3, "shortest_path": ["Endorphins", "Heart", "Plato", "Cleanthes"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Endorphins", "to": "Tyrosine", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 2, "kind": "click", "from": "Tyrosine", "to": "Primidolol", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 3, "kind": "click", "from": "Primidolol", "to": "Pfizer", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 4, "agent": {"choice": 0}}
+{"type": "step", "step": 4, "kind": "click", "from": "Pfizer", "to": "Obesity", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 5, "kind": "click", "from": "Obesity", "to": "OECD", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 6, "kind": "click", "from": "OECD", "to": "Realpolitik", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 7, "kind": "click", "from": "Realpolitik", "to": "Communitarianism", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 8, "kind": "click", "from": "Communitarianism", "to": "Feudalism", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 9, "kind": "click", "from": "Feudalism", "to": "Esquire", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 10, "kind": "click", "from": "Esquire", "to": "Madam", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 11, "kind": "click", "from": "Madam", "to": "Inspector", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 20, "agent": {"choice": 11}}
+{"type": "step", "step": 12, "kind": "click", "from": "Inspector", "to": "Corporal", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 20, "agent": {"choice": 11}}
+{"type": "step", "step": 13, "kind": "click", "from": "Corporal", "to": "Tank", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 30, "agent": {"choice": 2}}
+{"type": "step", "step": 14, "kind": "click", "from": "Tank", "to": "T-19", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 15, "kind": "click", "from": "T-19", "to": "Verdeja", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 20, "agent": {"choice": 13}}
+{"type": "step", "step": 16, "kind": "click", "from": "Verdeja", "to": "Tonne", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 21, "agent": {"choice": 3}}
+{"type": "step", "step": 17, "kind": "click", "from": "Tonne", "to": "Aircraft", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 36, "agent": {"choice": 1}}
+{"type": "step", "step": 18, "kind": "click", "from": "Aircraft", "to": "Kytoon", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 19, "kind": "click", "from": "Kytoon", "to": "Autogyro", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 23, "agent": {"choice": 5}}
+{"type": "step", "step": 20, "kind": "click", "from": "Autogyro", "to": "Kytoon", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 21, "kind": "click", "from": "Kytoon", "to": "Helicopter", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 23, "agent": {"choice": 19}}
+{"type": "step", "step": 22, "kind": "click", "from": "Helicopter", "to": "Mars", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 23, "kind": "click", "from": "Mars", "to": "Ecliptic", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 24, "kind": "click", "from": "Ecliptic", "to": "Coplanarity", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 25, "kind": "click", "from": "Coplanarity", "to": "Geometry", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 6, "agent": {"choice": 5}}
+{"type": "step", "step": 26, "kind": "click", "from": "Geometry", "to": "Physics", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 27, "kind": "click", "from": "Physics", "to": "Odyssey", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 28, "kind": "click", "from": "Odyssey", "to": "Patroclus", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 29, "kind": "click", "from": "Patroclus", "to": "Statius", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 30, "kind": "click", "from": "Statius", "to": "Ciacco", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "result", "split": "easy", "game_id": 96, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 6, "progress_moves": 6, "wall_time": 0.0, "path": ["Endorphins", "Tyrosine", "Primidolol", "Pfizer", "Obesity", "OECD", "Realpolitik", "Communitarianism", "Feudalism", "Esquire", "Madam", "Inspector", "Corporal", "Tank", "T-19", "Verdeja", "Tonne", "Aircraft", "Kytoon", "Autogyro", "Kytoon", "Helicopter", "Mars", "Ecliptic", "Coplanarity", "Geometry", "Physics", "Odyssey", "Patroclus", "Statius", "Ciacco"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

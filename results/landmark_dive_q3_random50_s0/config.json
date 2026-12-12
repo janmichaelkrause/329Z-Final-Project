@@ -1,0 +1,10 @@
+{
+  "agent": "landmark",
+  "queries_per_move": 3,
+  "search": "dive",
+  "max_steps": 30,
+  "max_choices": 50,
+  "seed": 0,
+  "games": "all",
+  "choice_rule": "random"
+}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 64, "start": "Nueno", "target": "Neyshaburak", "shortest_path_len": 8, "shortest_path": ["Nueno", "Jaca", "Vancouver", "Smallville", "Deathstroke", "Khandaq", "Owrtasu", "Ortakand", "Neyshaburak"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Nueno", "to": "Antill\u00f3n", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 2, "kind": "click", "from": "Antill\u00f3n", "to": "Alcampell", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 3, "kind": "click", "from": "Alcampell", "to": "Albalatillo", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 4, "kind": "click", "from": "Albalatillo", "to": "Azlor", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 5, "kind": "click", "from": "Azlor", "to": "Canfranc", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 6, "kind": "click", "from": "Canfranc", "to": "Arguis", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 7, "kind": "click", "from": "Arguis", "to": "Antill\u00f3n", "dist_before": 8.0, "dist_after": 8.0, "revisit": true, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 8, "kind": "click", "from": "Antill\u00f3n", "to": "Benabarre", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 9, "kind": "click", "from": "Benabarre", "to": "Aurignac", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 10, "kind": "click", "from": "Aurignac", "to": "P\u00e9guilhan", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 11, "kind": "click", "from": "P\u00e9guilhan", "to": "Lux", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 12, "kind": "click", "from": "Lux", "to": "Ohm", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 13, "kind": "click", "from": "Ohm", "to": "Metrology", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 41, "agent": {"choice": 29}}
+{"type": "step", "step": 14, "kind": "click", "from": "Metrology", "to": "Metre", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 26, "agent": {"choice": 5}}
+{"type": "step", "step": 15, "kind": "click", "from": "Metre", "to": "Invar", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 16, "kind": "click", "from": "Invar", "to": "Zerodur", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 18, "agent": {"choice": 14}}
+{"type": "step", "step": 17, "kind": "click", "from": "Zerodur", "to": "Density", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 18, "kind": "click", "from": "Density", "to": "Litre", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 19, "kind": "click", "from": "Litre", "to": "Second", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 20, "kind": "click", "from": "Second", "to": "Orbit", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 21, "kind": "click", "from": "Orbit", "to": "Trajectory", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 33, "agent": {"choice": 29}}
+{"type": "step", "step": 22, "kind": "click", "from": "Trajectory", "to": "Mechanics", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 25, "agent": {"choice": 12}}
+{"type": "step", "step": 23, "kind": "click", "from": "Mechanics", "to": "Euclid", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 24, "kind": "click", "from": "Euclid", "to": "Galen", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 25, "kind": "click", "from": "Galen", "to": "Pig", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 26, "kind": "click", "from": "Pig", "to": "Artiodactyl", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 27, "kind": "click", "from": "Artiodactyl", "to": "Europe", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 28, "kind": "click", "from": "Europe", "to": "Dolphin", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 29, "kind": "click", "from": "Dolphin", "to": "Anus", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 30, "kind": "click", "from": "Anus", "to": "Invertebrate", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 48, "agent": {"choice": 7}}
+{"type": "result", "split": "hard", "game_id": 64, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 8.0, "best_dist": 7.0, "best_dist_step": 12, "progress_moves": 2, "wall_time": 0.0, "path": ["Nueno", "Antill\u00f3n", "Alcampell", "Albalatillo", "Azlor", "Canfranc", "Arguis", "Antill\u00f3n", "Benabarre", "Aurignac", "P\u00e9guilhan", "Lux", "Ohm", "Metrology", "Metre", "Invar", "Zerodur", "Density", "Litre", "Second", "Orbit", "Trajectory", "Mechanics", "Euclid", "Galen", "Pig", "Artiodactyl", "Europe", "Dolphin", "Anus", "Invertebrate"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

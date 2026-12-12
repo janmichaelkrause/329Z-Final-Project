@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 61, "start": "Khubz", "target": "Cefminox", "shortest_path_len": 3, "shortest_path": ["Khubz", "Thyme", "Antibiotic", "Cefminox"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Khubz", "to": "Kugel", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 2, "kind": "click", "from": "Kugel", "to": "Kiddush", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 3, "kind": "click", "from": "Kiddush", "to": "Kaddish", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 43, "agent": {"choice": 1}}
+{"type": "step", "step": 4, "kind": "click", "from": "Kaddish", "to": "Abayudaya", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 5, "kind": "click", "from": "Abayudaya", "to": "Yeshiva", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 26, "agent": {"choice": 13}}
+{"type": "step", "step": 6, "kind": "click", "from": "Yeshiva", "to": "Hesder", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 7, "kind": "click", "from": "Hesder", "to": "Netivot", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 19, "agent": {"choice": 10}}
+{"type": "step", "step": 8, "kind": "click", "from": "Netivot", "to": "Israel", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 25, "agent": {"choice": 22}}
+{"type": "step", "step": 9, "kind": "click", "from": "Israel", "to": "Yishuv", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 10, "kind": "click", "from": "Yishuv", "to": "Zionism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 49, "agent": {"choice": 8}}
+{"type": "step", "step": 11, "kind": "click", "from": "Zionism", "to": "Chuts", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 12, "kind": "click", "from": "Chuts", "to": "Krymchaks", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 13, "kind": "click", "from": "Krymchaks", "to": "Zionism", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 14, "kind": "click", "from": "Zionism", "to": "Cyprus", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 15, "kind": "click", "from": "Cyprus", "to": "Albania", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 16, "kind": "click", "from": "Albania", "to": "Kruj\u00eb", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 17, "kind": "click", "from": "Kruj\u00eb", "to": "Memaliaj", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 18, "kind": "click", "from": "Memaliaj", "to": "\u00c7ar\u00e7ov\u00eb", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 19, "kind": "click", "from": "\u00c7ar\u00e7ov\u00eb", "to": "Frash\u00ebr", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 29, "agent": {"choice": 18}}
+{"type": "step", "step": 20, "kind": "click", "from": "Frash\u00ebr", "to": "Ballaban", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 32, "agent": {"choice": 22}}
+{"type": "step", "step": 21, "kind": "click", "from": "Ballaban", "to": "Zagori", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 24, "agent": {"choice": 3}}
+{"type": "step", "step": 22, "kind": "click", "from": "Zagori", "to": "Flambourari", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 23, "kind": "click", "from": "Flambourari", "to": "Vradeto", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 22, "agent": {"choice": 13}}
+{"type": "step", "step": 24, "kind": "click", "from": "Vradeto", "to": "Papingo", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 29, "agent": {"choice": 7}}
+{"type": "step", "step": 25, "kind": "click", "from": "Papingo", "to": "Koukouli", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 30, "agent": {"choice": 15}}
+{"type": "step", "step": 26, "kind": "click", "from": "Koukouli", "to": "Koukouli", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 27, "kind": "click", "from": "Koukouli", "to": "Koukoulion", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 28, "kind": "click", "from": "Koukoulion", "to": "Pheta", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 29, "kind": "click", "from": "Pheta", "to": "T-shirt", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 30, "kind": "click", "from": "T-shirt", "to": "Codpiece", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "result", "split": "easy", "game_id": 61, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 0, "progress_moves": 5, "wall_time": 0.0, "path": ["Khubz", "Kugel", "Kiddush", "Kaddish", "Abayudaya", "Yeshiva", "Hesder", "Netivot", "Israel", "Yishuv", "Zionism", "Chuts", "Krymchaks", "Zionism", "Cyprus", "Albania", "Kruj\u00eb", "Memaliaj", "\u00c7ar\u00e7ov\u00eb", "Frash\u00ebr", "Ballaban", "Zagori", "Flambourari", "Vradeto", "Papingo", "Koukouli", "Koukouli", "Koukoulion", "Pheta", "T-shirt", "Codpiece"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

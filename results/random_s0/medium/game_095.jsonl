@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 95, "start": "Veteris", "target": "Phyllocrania", "shortest_path_len": 6, "shortest_path": ["Veteris", "Sexarbores", "France", "Guadeloupe", "Mantidae", "Hymenopodidae", "Phyllocrania"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Veteris", "to": "Belisama", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 2, "kind": "click", "from": "Belisama", "to": "Esus", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 3, "kind": "click", "from": "Esus", "to": "Nodens", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 4, "kind": "click", "from": "Nodens", "to": "Euhemerism", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 5, "kind": "click", "from": "Euhemerism", "to": "Unitarianism", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 6, "kind": "click", "from": "Unitarianism", "to": "Baptism", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 7, "kind": "click", "from": "Baptism", "to": "Hymn", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 8, "kind": "click", "from": "Hymn", "to": "Prayer", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 9, "kind": "click", "from": "Prayer", "to": "Communication", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 10, "kind": "click", "from": "Communication", "to": "Maple", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 11, "kind": "click", "from": "Maple", "to": "Ochroma", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 12, "kind": "click", "from": "Ochroma", "to": "Wood", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 13, "kind": "click", "from": "Wood", "to": "Juniper", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 14, "kind": "click", "from": "Juniper", "to": "Dormancy", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 15, "kind": "click", "from": "Dormancy", "to": "Ecosystem", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 47, "agent": {"choice": 3}}
+{"type": "step", "step": 16, "kind": "click", "from": "Ecosystem", "to": "Bioluminescence", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 17, "kind": "click", "from": "Bioluminescence", "to": "Camouflage", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 18, "kind": "click", "from": "Camouflage", "to": "Lichen", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 19, "kind": "click", "from": "Lichen", "to": "Microorganism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 20, "kind": "click", "from": "Microorganism", "to": "Pseudomonadota", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 21, "kind": "click", "from": "Pseudomonadota", "to": "Rickettsia", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 22, "kind": "click", "from": "Rickettsia", "to": "Ixodidae", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 23, "kind": "click", "from": "Ixodidae", "to": "Borrelia", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 24, "kind": "click", "from": "Borrelia", "to": "Genus", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 25, "kind": "click", "from": "Genus", "to": "Subfamily", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 26, "kind": "click", "from": "Subfamily", "to": "Life", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 17, "agent": {"choice": 3}}
+{"type": "step", "step": 27, "kind": "click", "from": "Life", "to": "Invertebrate", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 28, "kind": "click", "from": "Invertebrate", "to": "Exoskeleton", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 29, "kind": "click", "from": "Exoskeleton", "to": "Diatom", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 30, "kind": "click", "from": "Diatom", "to": "Quaternary", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "result", "split": "medium", "game_id": 95, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 4.0, "best_dist": 4.0, "best_dist_step": 10, "progress_moves": 4, "wall_time": 0.01, "path": ["Veteris", "Belisama", "Esus", "Nodens", "Euhemerism", "Unitarianism", "Baptism", "Hymn", "Prayer", "Communication", "Maple", "Ochroma", "Wood", "Juniper", "Dormancy", "Ecosystem", "Bioluminescence", "Camouflage", "Lichen", "Microorganism", "Pseudomonadota", "Rickettsia", "Ixodidae", "Borrelia", "Genus", "Subfamily", "Life", "Invertebrate", "Exoskeleton", "Diatom", "Quaternary"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

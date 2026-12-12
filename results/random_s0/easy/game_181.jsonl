@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 181, "start": "Pe\u010deno", "target": "Fittja", "shortest_path_len": 4, "shortest_path": ["Pe\u010deno", "\u0106ukovac", "Belgrade", "Stockholm", "Fittja"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Pe\u010deno", "to": "Milevci", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 2, "kind": "click", "from": "Milevci", "to": "Bistar", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 3, "kind": "click", "from": "Bistar", "to": "Trnava", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 4, "kind": "click", "from": "Trnava", "to": "Ukraine", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 5, "kind": "click", "from": "Ukraine", "to": "Greece", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 6, "kind": "click", "from": "Greece", "to": "Demonym", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 7, "kind": "click", "from": "Demonym", "to": "Dublin", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 8, "kind": "click", "from": "Dublin", "to": "Amsterdam", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 9, "kind": "click", "from": "Amsterdam", "to": "Belfast", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 10, "kind": "click", "from": "Belfast", "to": "Oslo", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 11, "kind": "click", "from": "Oslo", "to": "Oslo", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 12, "kind": "click", "from": "Oslo", "to": "Hamburg", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 13, "kind": "click", "from": "Hamburg", "to": "Hamburg", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 14, "kind": "click", "from": "Hamburg", "to": "Croatia", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 15, "kind": "click", "from": "Croatia", "to": "Euro", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 16, "kind": "click", "from": "Euro", "to": "Madeira", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 17, "kind": "click", "from": "Madeira", "to": "Chad", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 18, "kind": "click", "from": "Chad", "to": "Laos", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 19, "kind": "click", "from": "Laos", "to": "Cameroon", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 20, "kind": "click", "from": "Cameroon", "to": "Kazakhstan", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 21, "kind": "click", "from": "Kazakhstan", "to": "Bolsheviks", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 22, "kind": "click", "from": "Bolsheviks", "to": "Vpered", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 23, "kind": "click", "from": "Vpered", "to": "Duma", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 7, "agent": {"choice": 2}}
+{"type": "step", "step": 24, "kind": "click", "from": "Duma", "to": "Emperor", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 5, "agent": {"choice": 0}}
+{"type": "step", "step": 25, "kind": "click", "from": "Emperor", "to": "Ostrogoths", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 26, "kind": "click", "from": "Ostrogoths", "to": "Ulfilas", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 27, "kind": "click", "from": "Ulfilas", "to": "Jordanes", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 40, "agent": {"choice": 12}}
+{"type": "step", "step": 28, "kind": "click", "from": "Jordanes", "to": "Scandza", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 32, "agent": {"choice": 21}}
+{"type": "step", "step": 29, "kind": "click", "from": "Scandza", "to": "Cimbri", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 30, "kind": "click", "from": "Cimbri", "to": "Heruli", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "result", "split": "easy", "game_id": 181, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 6, "progress_moves": 4, "wall_time": 0.0, "path": ["Pe\u010deno", "Milevci", "Bistar", "Trnava", "Ukraine", "Greece", "Demonym", "Dublin", "Amsterdam", "Belfast", "Oslo", "Oslo", "Hamburg", "Hamburg", "Croatia", "Euro", "Madeira", "Chad", "Laos", "Cameroon", "Kazakhstan", "Bolsheviks", "Vpered", "Duma", "Emperor", "Ostrogoths", "Ulfilas", "Jordanes", "Scandza", "Cimbri", "Heruli"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

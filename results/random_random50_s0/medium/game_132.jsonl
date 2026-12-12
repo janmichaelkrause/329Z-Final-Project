@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 132, "start": "Lonchurus", "target": "Golli", "shortest_path_len": 6, "shortest_path": ["Lonchurus", "Acanthuriformes", "Paleogene", "Tibet", "Guge", "Gugeh", "Golli"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Lonchurus", "to": "Animal", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 15, "agent": {"choice": 9}}
+{"type": "step", "step": 2, "kind": "click", "from": "Animal", "to": "Pospiviroidae", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 3, "kind": "click", "from": "Pospiviroidae", "to": "Pospiviroid", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 11, "agent": {"choice": 4}}
+{"type": "step", "step": 4, "kind": "click", "from": "Pospiviroid", "to": "Genus", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 7, "agent": {"choice": 1}}
+{"type": "step", "step": 5, "kind": "click", "from": "Genus", "to": "Virus", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 6, "kind": "click", "from": "Virus", "to": "Protein", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 7, "kind": "click", "from": "Protein", "to": "Anabolism", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 8, "kind": "click", "from": "Anabolism", "to": "Biosynthesis", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 9, "kind": "click", "from": "Biosynthesis", "to": "Magnetochemistry", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 10, "kind": "click", "from": "Magnetochemistry", "to": "Spectroscopy", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 11, "kind": "click", "from": "Spectroscopy", "to": "Silane", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 12, "kind": "click", "from": "Silane", "to": "Argon", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 13, "kind": "click", "from": "Argon", "to": "Niobium", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 14, "kind": "click", "from": "Niobium", "to": "Ilmenium", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 15, "kind": "click", "from": "Ilmenium", "to": "Tantalum", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 16, "kind": "click", "from": "Tantalum", "to": "Hydrogen", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 17, "kind": "click", "from": "Hydrogen", "to": "Arsenic", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 18, "kind": "click", "from": "Arsenic", "to": "Vanadium", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 19, "kind": "click", "from": "Vanadium", "to": "Bohrium", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 20, "kind": "click", "from": "Bohrium", "to": "Tungsten", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 21, "kind": "click", "from": "Tungsten", "to": "Amethyst", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 22, "kind": "click", "from": "Amethyst", "to": "Fulgurite", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 23, "kind": "click", "from": "Fulgurite", "to": "Lechatelierite", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 24, "kind": "click", "from": "Lechatelierite", "to": "Chrysoprase", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 46, "agent": {"choice": 31}}
+{"type": "step", "step": 25, "kind": "click", "from": "Chrysoprase", "to": "Brazil", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 26, "kind": "click", "from": "Brazil", "to": "Dominica", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 27, "kind": "click", "from": "Dominica", "to": "Guinea", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 28, "kind": "click", "from": "Guinea", "to": "Dictyna", "dist_before": 4.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 29, "kind": "click", "from": "Dictyna", "to": "Arthropod", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 14, "agent": {"choice": 8}}
+{"type": "step", "step": 30, "kind": "click", "from": "Arthropod", "to": "Wikidata", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "result", "split": "medium", "game_id": 132, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 5.0, "best_dist": 4.0, "best_dist_step": 25, "progress_moves": 6, "wall_time": 0.0, "path": ["Lonchurus", "Animal", "Pospiviroidae", "Pospiviroid", "Genus", "Virus", "Protein", "Anabolism", "Biosynthesis", "Magnetochemistry", "Spectroscopy", "Silane", "Argon", "Niobium", "Ilmenium", "Tantalum", "Hydrogen", "Arsenic", "Vanadium", "Bohrium", "Tungsten", "Amethyst", "Fulgurite", "Lechatelierite", "Chrysoprase", "Brazil", "Dominica", "Guinea", "Dictyna", "Arthropod", "Wikidata"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

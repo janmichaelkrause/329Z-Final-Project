@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 77, "start": "Tabalangut", "target": "Stylah", "shortest_path_len": 8, "shortest_path": ["Tabalangut", "Turan", "Urbanization", "Chicago", "Bucktown", "Smif-N-Wessun", "K-Salaam", "Lowkey", "Stylah"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Tabalangut", "to": "Khongodory", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 31, "agent": {"choice": 26}}
+{"type": "step", "step": 2, "kind": "click", "from": "Khongodory", "to": "Turan", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 31, "agent": {"choice": 3}}
+{"type": "step", "step": 3, "kind": "click", "from": "Turan", "to": "Mongols", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 4, "kind": "click", "from": "Mongols", "to": "Kyrgyzstan", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 5, "kind": "click", "from": "Kyrgyzstan", "to": "Agriculture", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 6, "kind": "click", "from": "Agriculture", "to": "Patent", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 7, "kind": "click", "from": "Patent", "to": "Monopoly", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 8, "kind": "click", "from": "Monopoly", "to": "Justice", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 9, "kind": "click", "from": "Justice", "to": "Egalitarianism", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 10, "kind": "click", "from": "Egalitarianism", "to": "Lactantius", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 11, "kind": "click", "from": "Lactantius", "to": "Islamism", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 12, "kind": "click", "from": "Islamism", "to": "Jihad", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 13, "kind": "click", "from": "Jihad", "to": "Desertification", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 14, "kind": "click", "from": "Desertification", "to": "Externality", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 15, "kind": "click", "from": "Externality", "to": "Infection", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 16, "kind": "click", "from": "Infection", "to": "Polio", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 17, "kind": "click", "from": "Polio", "to": "Pandemic", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 18, "kind": "click", "from": "Pandemic", "to": "Hispaniola", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 19, "kind": "click", "from": "Hispaniola", "to": "HarperCollins", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 20, "kind": "click", "from": "HarperCollins", "to": "Sabriel", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 39, "agent": {"choice": 11}}
+{"type": "step", "step": 21, "kind": "click", "from": "Sabriel", "to": "Lirael", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 11, "agent": {"choice": 6}}
+{"type": "step", "step": 22, "kind": "click", "from": "Lirael", "to": "Sabriel", "dist_before": 8.0, "dist_after": 8.0, "revisit": true, "n_links": 5, "agent": {"choice": 3}}
+{"type": "step", "step": 23, "kind": "click", "from": "Sabriel", "to": "Judaism", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 11, "agent": {"choice": 1}}
+{"type": "step", "step": 24, "kind": "click", "from": "Judaism", "to": "Anglicanism", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 25, "kind": "click", "from": "Anglicanism", "to": "Gnosticism", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 26, "kind": "click", "from": "Gnosticism", "to": "Druze", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 27, "kind": "click", "from": "Druze", "to": "Amman", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 28, "kind": "click", "from": "Amman", "to": "Libya", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 29, "kind": "click", "from": "Libya", "to": "Chad", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 30, "kind": "click", "from": "Chad", "to": "Genocide", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "result", "split": "hard", "game_id": 77, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 7.0, "best_dist": 6.0, "best_dist_step": 27, "progress_moves": 3, "wall_time": 0.0, "path": ["Tabalangut", "Khongodory", "Turan", "Mongols", "Kyrgyzstan", "Agriculture", "Patent", "Monopoly", "Justice", "Egalitarianism", "Lactantius", "Islamism", "Jihad", "Desertification", "Externality", "Infection", "Polio", "Pandemic", "Hispaniola", "HarperCollins", "Sabriel", "Lirael", "Sabriel", "Judaism", "Anglicanism", "Gnosticism", "Druze", "Amman", "Libya", "Chad", "Genocide"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

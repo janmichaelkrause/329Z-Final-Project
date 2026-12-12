@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 22, "start": "Tilth", "target": "Modprobe", "shortest_path_len": 7, "shortest_path": ["Tilth", "Earthworm", "Wikidata", "Wikipedia", "Linux", "Toybox", "Lsmod", "Modprobe"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Tilth", "to": "Rye", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 12, "agent": {"choice": 4}}
+{"type": "step", "step": 2, "kind": "click", "from": "Rye", "to": "\u00c7atalh\u00f6y\u00fck", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 3, "kind": "click", "from": "\u00c7atalh\u00f6y\u00fck", "to": "Cretopolis", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 4, "kind": "click", "from": "Cretopolis", "to": "Conana", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 5, "kind": "click", "from": "Conana", "to": "Ioudda", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 6, "kind": "click", "from": "Ioudda", "to": "Paesus", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 7, "kind": "click", "from": "Paesus", "to": "Anchiale", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 8, "kind": "click", "from": "Anchiale", "to": "Etsyena", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 9, "kind": "click", "from": "Etsyena", "to": "Cadrema", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 10, "kind": "click", "from": "Cadrema", "to": "Selge", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 11, "kind": "click", "from": "Selge", "to": "Artaiouteichos", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 12, "kind": "click", "from": "Artaiouteichos", "to": "Hydas", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 13, "kind": "click", "from": "Hydas", "to": "Titiopolis", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 14, "kind": "click", "from": "Titiopolis", "to": "Basilinopolis", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 15, "kind": "click", "from": "Basilinopolis", "to": "Musbanda", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 16, "kind": "click", "from": "Musbanda", "to": "Erymna", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 17, "kind": "click", "from": "Erymna", "to": "Tium", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 18, "kind": "click", "from": "Tium", "to": "Rhodiapolis", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 19, "kind": "click", "from": "Rhodiapolis", "to": "Olaeis", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 20, "kind": "click", "from": "Olaeis", "to": "Rhodiapolis", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 21, "kind": "click", "from": "Rhodiapolis", "to": "Pisilis", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 22, "kind": "click", "from": "Pisilis", "to": "Oxinas", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 23, "kind": "click", "from": "Oxinas", "to": "Xanthos", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 24, "kind": "click", "from": "Xanthos", "to": "Hieria", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 25, "kind": "click", "from": "Hieria", "to": "Orestias", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 26, "kind": "click", "from": "Orestias", "to": "Basilinopolis", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 27, "kind": "click", "from": "Basilinopolis", "to": "Aperlae", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 28, "kind": "click", "from": "Aperlae", "to": "Sidamaria", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 29, "kind": "click", "from": "Sidamaria", "to": "Pisarissos", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 30, "kind": "click", "from": "Pisarissos", "to": "Cyaneae", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "result", "split": "hard", "game_id": 22, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 6.0, "best_dist": 6.0, "best_dist_step": 1, "progress_moves": 1, "wall_time": 0.01, "path": ["Tilth", "Rye", "\u00c7atalh\u00f6y\u00fck", "Cretopolis", "Conana", "Ioudda", "Paesus", "Anchiale", "Etsyena", "Cadrema", "Selge", "Artaiouteichos", "Hydas", "Titiopolis", "Basilinopolis", "Musbanda", "Erymna", "Tium", "Rhodiapolis", "Olaeis", "Rhodiapolis", "Pisilis", "Oxinas", "Xanthos", "Hieria", "Orestias", "Basilinopolis", "Aperlae", "Sidamaria", "Pisarissos", "Cyaneae"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

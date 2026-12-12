@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 24, "start": "Respirovirus", "target": "Dictyostelium", "shortest_path_len": 3, "shortest_path": ["Respirovirus", "Naldaviricetes", "Mitochondrion", "Dictyostelium"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Respirovirus", "to": "Coronaviridae", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 2, "kind": "click", "from": "Coronaviridae", "to": "Paramyxoviridae", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 3, "kind": "click", "from": "Paramyxoviridae", "to": "Zoonosis", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 4, "kind": "click", "from": "Zoonosis", "to": "Urbanization", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 5, "kind": "click", "from": "Urbanization", "to": "Pollution", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 6, "kind": "click", "from": "Pollution", "to": "Epidemiology", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 7, "kind": "click", "from": "Epidemiology", "to": "Phylogenetics", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 8, "kind": "click", "from": "Phylogenetics", "to": "Protein", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 9, "kind": "click", "from": "Protein", "to": "Proteome", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 10, "kind": "click", "from": "Proteome", "to": "Bioinformatics", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 38, "agent": {"choice": 1}}
+{"type": "step", "step": 11, "kind": "click", "from": "Bioinformatics", "to": "Climate", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 12, "kind": "click", "from": "Climate", "to": "Ecology", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 13, "kind": "click", "from": "Ecology", "to": "Energy", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 14, "kind": "click", "from": "Energy", "to": "Chemistry", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 15, "kind": "click", "from": "Chemistry", "to": "Chlorine", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 16, "kind": "click", "from": "Chlorine", "to": "Water", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 17, "kind": "click", "from": "Water", "to": "Food", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 18, "kind": "click", "from": "Food", "to": "Land", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 19, "kind": "click", "from": "Land", "to": "Flora", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 20, "kind": "click", "from": "Flora", "to": "Fauna", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 21, "kind": "click", "from": "Fauna", "to": "Spider", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 22, "kind": "click", "from": "Spider", "to": "Genus", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 23, "kind": "click", "from": "Genus", "to": "Zoology", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 24, "kind": "click", "from": "Zoology", "to": "Immunology", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 25, "kind": "click", "from": "Immunology", "to": "Speciation", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 26, "kind": "click", "from": "Speciation", "to": "Drosophila", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 27, "kind": "click", "from": "Drosophila", "to": "Chromosome", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 28, "kind": "click", "from": "Chromosome", "to": "Polyploidy", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 29, "kind": "click", "from": "Polyploidy", "to": "Macaroni", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 30, "kind": "click", "from": "Macaroni", "to": "Malaysia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "result", "split": "easy", "game_id": 24, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 5, "progress_moves": 2, "wall_time": 0.0, "path": ["Respirovirus", "Coronaviridae", "Paramyxoviridae", "Zoonosis", "Urbanization", "Pollution", "Epidemiology", "Phylogenetics", "Protein", "Proteome", "Bioinformatics", "Climate", "Ecology", "Energy", "Chemistry", "Chlorine", "Water", "Food", "Land", "Flora", "Fauna", "Spider", "Genus", "Zoology", "Immunology", "Speciation", "Drosophila", "Chromosome", "Polyploidy", "Macaroni", "Malaysia"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

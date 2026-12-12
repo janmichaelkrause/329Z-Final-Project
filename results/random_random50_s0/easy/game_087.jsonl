@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 87, "start": "Estarrona", "target": "Vestigiality", "shortest_path_len": 3, "shortest_path": ["Estarrona", "Spain", "Human", "Vestigiality"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Estarrona", "to": "Spain", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 2, "kind": "click", "from": "Spain", "to": "Menorca", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 3, "kind": "click", "from": "Menorca", "to": "Canada", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 4, "kind": "click", "from": "Canada", "to": "Malawi", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 5, "kind": "click", "from": "Malawi", "to": "Ritual", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 6, "kind": "click", "from": "Ritual", "to": "Sacrament", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 7, "kind": "click", "from": "Sacrament", "to": "Deacon", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 8, "kind": "click", "from": "Deacon", "to": "Oremus", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 9, "kind": "click", "from": "Oremus", "to": "Sacramentary", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 10, "kind": "click", "from": "Sacramentary", "to": "Regensburg", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 11, "kind": "click", "from": "Regensburg", "to": "Rottweil", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 12, "kind": "click", "from": "Rottweil", "to": "Schmalkalden", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 13, "kind": "click", "from": "Schmalkalden", "to": "Prussia", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 14, "kind": "click", "from": "Prussia", "to": "Belgium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 15, "kind": "click", "from": "Belgium", "to": "Cambodia", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 16, "kind": "click", "from": "Cambodia", "to": "Indonesia", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 17, "kind": "click", "from": "Indonesia", "to": "Tunisia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 18, "kind": "click", "from": "Tunisia", "to": "Guinea", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 19, "kind": "click", "from": "Guinea", "to": "UNESCO", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 20, "kind": "click", "from": "UNESCO", "to": "Knesset", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 21, "kind": "click", "from": "Knesset", "to": "L\u00f8gting", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 22, "kind": "click", "from": "L\u00f8gting", "to": "Sandoy", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 23, "kind": "click", "from": "Sandoy", "to": "Peat", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 42, "agent": {"choice": 5}}
+{"type": "step", "step": 24, "kind": "click", "from": "Peat", "to": "Soil", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 25, "kind": "click", "from": "Soil", "to": "Plaxis", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 26, "kind": "click", "from": "Plaxis", "to": "Trench", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 49, "agent": {"choice": 20}}
+{"type": "step", "step": 27, "kind": "click", "from": "Trench", "to": "Hole", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 28, "kind": "click", "from": "Hole", "to": "Aperture", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 40, "agent": {"choice": 18}}
+{"type": "step", "step": 29, "kind": "click", "from": "Aperture", "to": "Luminogram", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 30, "kind": "click", "from": "Luminogram", "to": "Mordan\u00e7age", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 43, "agent": {"choice": 40}}
+{"type": "result", "split": "easy", "game_id": 87, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 1, "progress_moves": 5, "wall_time": 0.0, "path": ["Estarrona", "Spain", "Menorca", "Canada", "Malawi", "Ritual", "Sacrament", "Deacon", "Oremus", "Sacramentary", "Regensburg", "Rottweil", "Schmalkalden", "Prussia", "Belgium", "Cambodia", "Indonesia", "Tunisia", "Guinea", "UNESCO", "Knesset", "L\u00f8gting", "Sandoy", "Peat", "Soil", "Plaxis", "Trench", "Hole", "Aperture", "Luminogram", "Mordan\u00e7age"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

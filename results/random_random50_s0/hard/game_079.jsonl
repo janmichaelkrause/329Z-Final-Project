@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 79, "start": "El-Flaye", "target": "Yinoceras", "shortest_path_len": 8, "shortest_path": ["El-Flaye", "Sidi-Ayad", "Olive", "Permian", "Changhsingian", "Neoaganides", "Pseudohaloritidae", "Yinoceratinae", "Yinoceras"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "El-Flaye", "to": "Tibane", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 37, "agent": {"choice": 32}}
+{"type": "step", "step": 2, "kind": "click", "from": "Tibane", "to": "Tifra", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 37, "agent": {"choice": 34}}
+{"type": "step", "step": 3, "kind": "click", "from": "Tifra", "to": "Bouhamza", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 39, "agent": {"choice": 13}}
+{"type": "step", "step": 4, "kind": "click", "from": "Bouhamza", "to": "Mecisna", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 37, "agent": {"choice": 25}}
+{"type": "step", "step": 5, "kind": "click", "from": "Mecisna", "to": "Barbacha", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 37, "agent": {"choice": 9}}
+{"type": "step", "step": 6, "kind": "click", "from": "Barbacha", "to": "Blockade", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 46, "agent": {"choice": 5}}
+{"type": "step", "step": 7, "kind": "click", "from": "Blockade", "to": "Stay-behind", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 8, "kind": "click", "from": "Stay-behind", "to": "Projekt-27", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 9, "kind": "click", "from": "Projekt-27", "to": "Projekt-26", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 3, "agent": {"choice": 2}}
+{"type": "step", "step": 10, "kind": "click", "from": "Projekt-26", "to": "Projekt-27", "dist_before": 8.0, "dist_after": 8.0, "revisit": true, "n_links": 16, "agent": {"choice": 13}}
+{"type": "step", "step": 11, "kind": "click", "from": "Projekt-27", "to": "Projekt-26", "dist_before": 8.0, "dist_after": 8.0, "revisit": true, "n_links": 3, "agent": {"choice": 2}}
+{"type": "step", "step": 12, "kind": "click", "from": "Projekt-26", "to": "Bayonet", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 16, "agent": {"choice": 7}}
+{"type": "step", "step": 13, "kind": "click", "from": "Bayonet", "to": "Pepper-box", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 14, "kind": "click", "from": "Pepper-box", "to": "Artillery", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 34, "agent": {"choice": 0}}
+{"type": "step", "step": 15, "kind": "click", "from": "Artillery", "to": "Siege", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 16, "kind": "click", "from": "Siege", "to": "Citadel", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 17, "kind": "click", "from": "Citadel", "to": "Acrocorinth", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 18, "kind": "click", "from": "Acrocorinth", "to": "Hippeis", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 19, "kind": "click", "from": "Hippeis", "to": "Stirrup", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 21, "agent": {"choice": 15}}
+{"type": "step", "step": 20, "kind": "click", "from": "Stirrup", "to": "Budenheim", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 21, "kind": "click", "from": "Budenheim", "to": "Horrweiler", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 22, "kind": "click", "from": "Horrweiler", "to": "Breitscheid", "dist_before": 7.0, "dist_after": 9.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 23, "kind": "click", "from": "Breitscheid", "to": "Breitscheid", "dist_before": 9.0, "dist_after": 9.0, "revisit": true, "n_links": 3, "agent": {"choice": 0}}
+{"type": "step", "step": 24, "kind": "click", "from": "Breitscheid", "to": "Breitscheid", "dist_before": 9.0, "dist_after": 9.0, "revisit": true, "n_links": 3, "agent": {"choice": 0}}
+{"type": "step", "step": 25, "kind": "click", "from": "Breitscheid", "to": "Breitscheid", "dist_before": 9.0, "dist_after": 9.0, "revisit": true, "n_links": 3, "agent": {"choice": 0}}
+{"type": "step", "step": 26, "kind": "click", "from": "Breitscheid", "to": "Ratingen-Breitscheid", "dist_before": 9.0, "dist_after": 8.0, "revisit": false, "n_links": 3, "agent": {"choice": 2}}
+{"type": "step", "step": 27, "kind": "click", "from": "Ratingen-Breitscheid", "to": "Germany", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 28, "kind": "click", "from": "Germany", "to": "Jordan", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 29, "kind": "click", "from": "Jordan", "to": "Egypt", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 30, "kind": "click", "from": "Egypt", "to": "Niger", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "result", "split": "hard", "game_id": 79, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 5, "backtracks": 0, "max_visits": 4, "final_dist": 8.0, "best_dist": 7.0, "best_dist_step": 14, "progress_moves": 4, "wall_time": 0.0, "path": ["El-Flaye", "Tibane", "Tifra", "Bouhamza", "Mecisna", "Barbacha", "Blockade", "Stay-behind", "Projekt-27", "Projekt-26", "Projekt-27", "Projekt-26", "Bayonet", "Pepper-box", "Artillery", "Siege", "Citadel", "Acrocorinth", "Hippeis", "Stirrup", "Budenheim", "Horrweiler", "Breitscheid", "Breitscheid", "Breitscheid", "Breitscheid", "Ratingen-Breitscheid", "Germany", "Jordan", "Egypt", "Niger"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 177, "start": "Priansus", "target": "Quintilis", "shortest_path_len": 4, "shortest_path": ["Priansus", "Pergamon", "Augustus", "Sextilis", "Quintilis"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Priansus", "to": "Pergamon", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 6, "agent": {"choice": 0}}
+{"type": "step", "step": 2, "kind": "click", "from": "Pergamon", "to": "Paphlagonia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 3, "kind": "click", "from": "Paphlagonia", "to": "Hurrians", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 4, "kind": "click", "from": "Hurrians", "to": "Mitanni", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 5, "kind": "click", "from": "Mitanni", "to": "Sobekneferu", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 6, "kind": "click", "from": "Sobekneferu", "to": "Akhenaten", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 7, "kind": "click", "from": "Akhenaten", "to": "Hatshepsut", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 8, "kind": "click", "from": "Hatshepsut", "to": "Otho", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 9, "kind": "click", "from": "Otho", "to": "Pannonia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 10, "kind": "click", "from": "Pannonia", "to": "Suetonius", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 11, "kind": "click", "from": "Suetonius", "to": "Equites", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 12, "kind": "click", "from": "Equites", "to": "Sallust", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 13, "kind": "click", "from": "Sallust", "to": "Imperium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 14, "kind": "click", "from": "Imperium", "to": "Strabo", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 15, "kind": "click", "from": "Strabo", "to": "Dioptra", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 16, "kind": "click", "from": "Dioptra", "to": "Samos", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 40, "agent": {"choice": 35}}
+{"type": "step", "step": 17, "kind": "click", "from": "Samos", "to": "Epicurus", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 18, "kind": "click", "from": "Epicurus", "to": "Christianity", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 19, "kind": "click", "from": "Christianity", "to": "Easter", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 20, "kind": "click", "from": "Easter", "to": "Halloween", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 21, "kind": "click", "from": "Halloween", "to": "Celts", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 22, "kind": "click", "from": "Celts", "to": "Apollo", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 23, "kind": "click", "from": "Apollo", "to": "Alchemy", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 24, "kind": "click", "from": "Alchemy", "to": "Al-Kindi", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 25, "kind": "click", "from": "Al-Kindi", "to": "Al-Qabisi", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 26, "kind": "click", "from": "Al-Qabisi", "to": "Muwaqqit", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 27, "kind": "click", "from": "Muwaqqit", "to": "Supernova", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 28, "kind": "click", "from": "Supernova", "to": "Pion", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 29, "kind": "click", "from": "Pion", "to": "Anyon", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 30, "kind": "click", "from": "Anyon", "to": "Particle", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "result", "split": "easy", "game_id": 177, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 1, "progress_moves": 3, "wall_time": 0.0, "path": ["Priansus", "Pergamon", "Paphlagonia", "Hurrians", "Mitanni", "Sobekneferu", "Akhenaten", "Hatshepsut", "Otho", "Pannonia", "Suetonius", "Equites", "Sallust", "Imperium", "Strabo", "Dioptra", "Samos", "Epicurus", "Christianity", "Easter", "Halloween", "Celts", "Apollo", "Alchemy", "Al-Kindi", "Al-Qabisi", "Muwaqqit", "Supernova", "Pion", "Anyon", "Particle"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

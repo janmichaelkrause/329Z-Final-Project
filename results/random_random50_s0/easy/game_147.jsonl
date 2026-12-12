@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 147, "start": "Rhein-Emscher-Express", "target": "Pantherophis", "shortest_path_len": 4, "shortest_path": ["Rhein-Emscher-Express", "Rhein-Hellweg-Express", "Rhine", "Miocene", "Pantherophis"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Rhein-Emscher-Express", "to": "Keolis", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 14, "agent": {"choice": 2}}
+{"type": "step", "step": 2, "kind": "click", "from": "Keolis", "to": "Amtrak", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 3, "kind": "click", "from": "Amtrak", "to": "Concord", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 4, "kind": "click", "from": "Concord", "to": "Harmony", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 4, "agent": {"choice": 1}}
+{"type": "step", "step": 5, "kind": "click", "from": "Harmony", "to": "Octave", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 6, "kind": "click", "from": "Octave", "to": "Solf\u00e8ge", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 30, "agent": {"choice": 8}}
+{"type": "step", "step": 7, "kind": "click", "from": "Solf\u00e8ge", "to": "Hungary", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 25, "agent": {"choice": 2}}
+{"type": "step", "step": 8, "kind": "click", "from": "Hungary", "to": "Merlot", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 9, "kind": "click", "from": "Merlot", "to": "Coahuila", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 10, "kind": "click", "from": "Coahuila", "to": "Pitcher", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 11, "kind": "click", "from": "Pitcher", "to": "Outfielder", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 19, "agent": {"choice": 14}}
+{"type": "step", "step": 12, "kind": "click", "from": "Outfielder", "to": "Catcher", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 11, "agent": {"choice": 5}}
+{"type": "step", "step": 13, "kind": "click", "from": "Catcher", "to": "Baseball", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 29, "agent": {"choice": 1}}
+{"type": "step", "step": 14, "kind": "click", "from": "Baseball", "to": "Iomain", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 15, "kind": "click", "from": "Iomain", "to": "Futsal", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 16, "kind": "click", "from": "Futsal", "to": "Goalkeeper", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 17, "kind": "click", "from": "Goalkeeper", "to": "Handball", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 16, "agent": {"choice": 3}}
+{"type": "step", "step": 18, "kind": "click", "from": "Handball", "to": "Torball", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 19, "kind": "click", "from": "Torball", "to": "Llargues", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 20, "kind": "click", "from": "Llargues", "to": "Alcoi\u00e0", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 6, "agent": {"choice": 2}}
+{"type": "step", "step": 21, "kind": "click", "from": "Alcoi\u00e0", "to": "Onil", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 12, "agent": {"choice": 9}}
+{"type": "step", "step": 22, "kind": "click", "from": "Onil", "to": "Benifato", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 23, "kind": "click", "from": "Benifato", "to": "Fageca", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 24, "kind": "click", "from": "Fageca", "to": "Orihuela", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 25, "kind": "click", "from": "Orihuela", "to": "Pen\u00e0guila", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 26, "kind": "click", "from": "Pen\u00e0guila", "to": "Tibi", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 27, "kind": "click", "from": "Tibi", "to": "Tibicos", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 3, "agent": {"choice": 1}}
+{"type": "step", "step": 28, "kind": "click", "from": "Tibicos", "to": "Probiotic", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 20, "agent": {"choice": 12}}
+{"type": "step", "step": 29, "kind": "click", "from": "Probiotic", "to": "Breastfeeding", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 30, "kind": "click", "from": "Breastfeeding", "to": "Mother", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "result", "split": "easy", "game_id": 147, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 1, "progress_moves": 6, "wall_time": 0.0, "path": ["Rhein-Emscher-Express", "Keolis", "Amtrak", "Concord", "Harmony", "Octave", "Solf\u00e8ge", "Hungary", "Merlot", "Coahuila", "Pitcher", "Outfielder", "Catcher", "Baseball", "Iomain", "Futsal", "Goalkeeper", "Handball", "Torball", "Llargues", "Alcoi\u00e0", "Onil", "Benifato", "Fageca", "Orihuela", "Pen\u00e0guila", "Tibi", "Tibicos", "Probiotic", "Breastfeeding", "Mother"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

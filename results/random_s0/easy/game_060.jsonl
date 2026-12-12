@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 60, "start": "Shinbashira", "target": "Ninja", "shortest_path_len": 3, "shortest_path": ["Shinbashira", "H\u014dry\u016b-ji", "Rennyo", "Ninja"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Shinbashira", "to": "H\u014dry\u016b-ji", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 10, "agent": {"choice": 9}}
+{"type": "step", "step": 2, "kind": "click", "from": "H\u014dry\u016b-ji", "to": "Du\u1e25kha", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 3, "kind": "click", "from": "Du\u1e25kha", "to": "\u0100nanda", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 4, "kind": "click", "from": "\u0100nanda", "to": "Du\u1e25kha", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 5, "kind": "click", "from": "Du\u1e25kha", "to": "Karma", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 6, "kind": "click", "from": "Karma", "to": "Gratitude", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 7, "kind": "click", "from": "Gratitude", "to": "Patience", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 8, "kind": "click", "from": "Patience", "to": "Righteousness", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 9, "kind": "click", "from": "Righteousness", "to": "Faith", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 10, "kind": "click", "from": "Faith", "to": "Courage", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 11, "kind": "click", "from": "Courage", "to": "P\u0101ramit\u0101", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 12, "kind": "click", "from": "P\u0101ramit\u0101", "to": "Politeness", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 13, "kind": "click", "from": "Politeness", "to": "Patience", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 14, "kind": "click", "from": "Patience", "to": "Patriotism", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 15, "kind": "click", "from": "Patriotism", "to": "Chivalry", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 16, "kind": "click", "from": "Chivalry", "to": "Heraldry", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 17, "kind": "click", "from": "Heraldry", "to": "Seigneur", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 18, "kind": "click", "from": "Seigneur", "to": "Vanniyar", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 19, "kind": "click", "from": "Vanniyar", "to": "Parvenu", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 20, "kind": "click", "from": "Parvenu", "to": "Citizenship", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 21, "kind": "click", "from": "Citizenship", "to": "Refugee", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 22, "kind": "click", "from": "Refugee", "to": "Snob", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 23, "kind": "click", "from": "Snob", "to": "Slavery", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 24, "kind": "click", "from": "Slavery", "to": "Folklore", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 25, "kind": "click", "from": "Folklore", "to": "Bunad", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 26, "kind": "click", "from": "Bunad", "to": "Pareo", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 27, "kind": "click", "from": "Pareo", "to": "Djellaba", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 28, "kind": "click", "from": "Djellaba", "to": "Kilt", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 29, "kind": "click", "from": "Kilt", "to": "Abaya", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 30, "kind": "click", "from": "Abaya", "to": "Sarafan", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "result", "split": "easy", "game_id": 60, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 2.0, "best_dist": 2.0, "best_dist_step": 1, "progress_moves": 2, "wall_time": 0.0, "path": ["Shinbashira", "H\u014dry\u016b-ji", "Du\u1e25kha", "\u0100nanda", "Du\u1e25kha", "Karma", "Gratitude", "Patience", "Righteousness", "Faith", "Courage", "P\u0101ramit\u0101", "Politeness", "Patience", "Patriotism", "Chivalry", "Heraldry", "Seigneur", "Vanniyar", "Parvenu", "Citizenship", "Refugee", "Snob", "Slavery", "Folklore", "Bunad", "Pareo", "Djellaba", "Kilt", "Abaya", "Sarafan"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

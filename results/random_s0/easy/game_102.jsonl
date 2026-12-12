@@ -1,0 +1,17 @@
+{"type": "game", "split": "easy", "game_id": 102, "start": "OPPPP", "target": "Taixing", "shortest_path_len": 4, "shortest_path": ["OPPPP", "LY-88329", "Opium", "Beijing", "Taixing"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "OPPPP", "to": "PubChem", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 6, "agent": {"choice": 2}}
+{"type": "step", "step": 2, "kind": "click", "from": "PubChem", "to": "Chemistry", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 16, "agent": {"choice": 0}}
+{"type": "step", "step": 3, "kind": "click", "from": "Chemistry", "to": "Medicine", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 4, "kind": "click", "from": "Medicine", "to": "Karachi", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 5, "kind": "click", "from": "Karachi", "to": "\u00dcr\u00fcmqi", "dist_before": 2.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 6, "kind": "click", "from": "\u00dcr\u00fcmqi", "to": "Fuzhou", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 7, "kind": "click", "from": "Fuzhou", "to": "Lijiang", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 8, "kind": "click", "from": "Lijiang", "to": "Changchun", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 9, "kind": "click", "from": "Changchun", "to": "Chongqing", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 10, "kind": "click", "from": "Chongqing", "to": "Tangshan", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 11, "kind": "click", "from": "Tangshan", "to": "Zhengzhou", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 12, "kind": "click", "from": "Zhengzhou", "to": "Qinhuangdao", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 13, "kind": "click", "from": "Qinhuangdao", "to": "Nanjing", "dist_before": 1.0, "dist_after": 1.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 14, "kind": "click", "from": "Nanjing", "to": "Fuzhou", "dist_before": 1.0, "dist_after": 1.0, "revisit": true, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 15, "kind": "click", "from": "Fuzhou", "to": "Taixing", "dist_before": 1.0, "dist_after": 0.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "result", "split": "easy", "game_id": 102, "status": "completed", "fail_reason": null, "steps": 15, "shortest_path_len": 4, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 0.0, "best_dist": 0.0, "best_dist_step": 15, "progress_moves": 4, "wall_time": 0.0, "path": ["OPPPP", "PubChem", "Chemistry", "Medicine", "Karachi", "\u00dcr\u00fcmqi", "Fuzhou", "Lijiang", "Changchun", "Chongqing", "Tangshan", "Zhengzhou", "Qinhuangdao", "Nanjing", "Fuzhou", "Taixing"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

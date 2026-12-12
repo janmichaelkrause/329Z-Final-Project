@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 33, "start": "Endcapping", "target": "Gettnau", "shortest_path_len": 7, "shortest_path": ["Endcapping", "Protonation", "Water", "Rainbow", "Gules", "Juliusbanner", "Willisau", "Gettnau"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Endcapping", "to": "Protonation", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 3, "agent": {"choice": 2}}
+{"type": "step", "step": 2, "kind": "click", "from": "Protonation", "to": "Catalysis", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 17, "agent": {"choice": 3}}
+{"type": "step", "step": 3, "kind": "click", "from": "Catalysis", "to": "Cathode", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 4, "kind": "click", "from": "Cathode", "to": "Tetrode", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 24, "agent": {"choice": 17}}
+{"type": "step", "step": 5, "kind": "click", "from": "Tetrode", "to": "Klystron", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 6, "kind": "click", "from": "Klystron", "to": "Feedback", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 7, "kind": "click", "from": "Feedback", "to": "Biosphere", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 8, "kind": "click", "from": "Biosphere", "to": "Japan", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 9, "kind": "click", "from": "Japan", "to": "Typhoon", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 10, "kind": "click", "from": "Typhoon", "to": "Waterspout", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 38, "agent": {"choice": 27}}
+{"type": "step", "step": 11, "kind": "click", "from": "Waterspout", "to": "Simoom", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 12, "kind": "click", "from": "Simoom", "to": "Amihan", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 13, "kind": "click", "from": "Amihan", "to": "Season", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 8, "agent": {"choice": 7}}
+{"type": "step", "step": 14, "kind": "click", "from": "Season", "to": "Destiny", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 15, "kind": "click", "from": "Destiny", "to": "Christianity", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 16, "kind": "click", "from": "Christianity", "to": "Renaissance", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 17, "kind": "click", "from": "Renaissance", "to": "Icon", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 18, "kind": "click", "from": "Icon", "to": "Chrismation", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 19, "kind": "click", "from": "Chrismation", "to": "Palamism", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 49, "agent": {"choice": 43}}
+{"type": "step", "step": 20, "kind": "click", "from": "Palamism", "to": "Prayer", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 21, "kind": "click", "from": "Prayer", "to": "Shiva", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 22, "kind": "click", "from": "Shiva", "to": "Jatakarma", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 23, "kind": "click", "from": "Jatakarma", "to": "Japa", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 24, "kind": "click", "from": "Japa", "to": "Rangoli", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 25, "kind": "click", "from": "Rangoli", "to": "Bihar", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 26, "kind": "click", "from": "Bihar", "to": "Chhattisgarh", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 27, "kind": "click", "from": "Chhattisgarh", "to": "Khongapani", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 28, "kind": "click", "from": "Khongapani", "to": "Jhagrakhand", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 8, "agent": {"choice": 6}}
+{"type": "step", "step": 29, "kind": "click", "from": "Jhagrakhand", "to": "Chhattisgarh", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 8, "agent": {"choice": 2}}
+{"type": "step", "step": 30, "kind": "click", "from": "Chhattisgarh", "to": "Delhi", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "result", "split": "hard", "game_id": 33, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 5.0, "best_dist": 5.0, "best_dist_step": 13, "progress_moves": 6, "wall_time": 0.0, "path": ["Endcapping", "Protonation", "Catalysis", "Cathode", "Tetrode", "Klystron", "Feedback", "Biosphere", "Japan", "Typhoon", "Waterspout", "Simoom", "Amihan", "Season", "Destiny", "Christianity", "Renaissance", "Icon", "Chrismation", "Palamism", "Prayer", "Shiva", "Jatakarma", "Japa", "Rangoli", "Bihar", "Chhattisgarh", "Khongapani", "Jhagrakhand", "Chhattisgarh", "Delhi"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

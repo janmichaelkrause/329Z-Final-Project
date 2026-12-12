@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 109, "start": "Infrabel", "target": "Matesi", "shortest_path_len": 4, "shortest_path": ["Infrabel", "Antwerp", "Patras", "Andritsaina-Krestena", "Matesi"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Infrabel", "to": "RP-Eisenbahn", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 25, "agent": {"choice": 23}}
+{"type": "step", "step": 2, "kind": "click", "from": "RP-Eisenbahn", "to": "Infrabel", "dist_before": 5.0, "dist_after": 4.0, "revisit": true, "n_links": 17, "agent": {"choice": 10}}
+{"type": "step", "step": 3, "kind": "click", "from": "Infrabel", "to": "Netherlands", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 25, "agent": {"choice": 4}}
+{"type": "step", "step": 4, "kind": "click", "from": "Netherlands", "to": "Celts", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 5, "kind": "click", "from": "Celts", "to": "Plutarch", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 6, "kind": "click", "from": "Plutarch", "to": "Metapontum", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 7, "kind": "click", "from": "Metapontum", "to": "Democritus", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 8, "kind": "click", "from": "Democritus", "to": "Corfu", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 9, "kind": "click", "from": "Corfu", "to": "Aegina", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 10, "kind": "click", "from": "Aegina", "to": "Monemvasia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 11, "kind": "click", "from": "Monemvasia", "to": "Ioannina", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 12, "kind": "click", "from": "Ioannina", "to": "Souli", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 13, "kind": "click", "from": "Souli", "to": "Skopelos", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 14, "kind": "click", "from": "Skopelos", "to": "Imathia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 15, "kind": "click", "from": "Imathia", "to": "Makedonida", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 16, "kind": "click", "from": "Makedonida", "to": "Tripotamos", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 8, "agent": {"choice": 7}}
+{"type": "step", "step": 17, "kind": "click", "from": "Tripotamos", "to": "Kroussa", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 18, "kind": "click", "from": "Kroussa", "to": "Mandres", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 17, "agent": {"choice": 2}}
+{"type": "step", "step": 19, "kind": "click", "from": "Mandres", "to": "Mandres-les-Roses", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 7, "agent": {"choice": 2}}
+{"type": "step", "step": 20, "kind": "click", "from": "Mandres-les-Roses", "to": "Ivry-sur-Seine", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 21, "kind": "click", "from": "Ivry-sur-Seine", "to": "Bondy", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 22, "kind": "click", "from": "Bondy", "to": "Mantes-la-Jolie", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 23, "kind": "click", "from": "Mantes-la-Jolie", "to": "Sarcelles", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 24, "kind": "click", "from": "Sarcelles", "to": "Noisy-le-Grand", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 25, "kind": "click", "from": "Noisy-le-Grand", "to": "Charenton-le-Pont", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 26, "kind": "click", "from": "Charenton-le-Pont", "to": "Sevran", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 27, "kind": "click", "from": "Sevran", "to": "Dreux", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 28, "kind": "click", "from": "Dreux", "to": "Sours", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 29, "kind": "click", "from": "Sours", "to": "Nogent-le-Roi", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 30, "kind": "click", "from": "Nogent-le-Roi", "to": "Barjouville", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "result", "split": "easy", "game_id": 109, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 6, "progress_moves": 5, "wall_time": 0.0, "path": ["Infrabel", "RP-Eisenbahn", "Infrabel", "Netherlands", "Celts", "Plutarch", "Metapontum", "Democritus", "Corfu", "Aegina", "Monemvasia", "Ioannina", "Souli", "Skopelos", "Imathia", "Makedonida", "Tripotamos", "Kroussa", "Mandres", "Mandres-les-Roses", "Ivry-sur-Seine", "Bondy", "Mantes-la-Jolie", "Sarcelles", "Noisy-le-Grand", "Charenton-le-Pont", "Sevran", "Dreux", "Sours", "Nogent-le-Roi", "Barjouville"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 113, "start": "Ghatshila", "target": "Barnala", "shortest_path_len": 4, "shortest_path": ["Ghatshila", "Kali", "Dalit", "Ad-Dharmi", "Barnala"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Ghatshila", "to": "Kandra", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 2, "kind": "click", "from": "Kandra", "to": "Kiriburu", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 3, "kind": "click", "from": "Kiriburu", "to": "Jhinkpani", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 4, "kind": "click", "from": "Jhinkpani", "to": "Ichagarh", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 49, "agent": {"choice": 37}}
+{"type": "step", "step": 5, "kind": "click", "from": "Ichagarh", "to": "Musabani", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 48, "agent": {"choice": 30}}
+{"type": "step", "step": 6, "kind": "click", "from": "Musabani", "to": "Rajnagar", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 49, "agent": {"choice": 13}}
+{"type": "step", "step": 7, "kind": "click", "from": "Rajnagar", "to": "Rajnagar", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 8, "kind": "click", "from": "Rajnagar", "to": "Rajanagaram", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 9, "kind": "click", "from": "Rajanagaram", "to": "India", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 10, "kind": "click", "from": "India", "to": "Kiribati", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 11, "kind": "click", "from": "Kiribati", "to": "Tokelau", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 12, "kind": "click", "from": "Tokelau", "to": "Ghana", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 13, "kind": "click", "from": "Ghana", "to": "Chad", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 14, "kind": "click", "from": "Chad", "to": "Kazakhstan", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 15, "kind": "click", "from": "Kazakhstan", "to": "Oman", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 16, "kind": "click", "from": "Oman", "to": "Muslims", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 17, "kind": "click", "from": "Muslims", "to": "Muslin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 18, "kind": "click", "from": "Muslin", "to": "Kevlar", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 19, "kind": "click", "from": "Kevlar", "to": "Sisal", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 20, "kind": "click", "from": "Sisal", "to": "Biogas", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 21, "kind": "click", "from": "Biogas", "to": "Sugarcane", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 22, "kind": "click", "from": "Sugarcane", "to": "Persians", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 23, "kind": "click", "from": "Persians", "to": "Esther", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 24, "kind": "click", "from": "Esther", "to": "Obadiah", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 25, "kind": "click", "from": "Obadiah", "to": "Zephaniah", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 26, "kind": "click", "from": "Zephaniah", "to": "Prophet", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 27, "kind": "click", "from": "Prophet", "to": "B\u00e1bism", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 28, "kind": "click", "from": "B\u00e1bism", "to": "Christianity", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 29, "kind": "click", "from": "Christianity", "to": "Iconoclasm", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 30, "kind": "click", "from": "Iconoclasm", "to": "Istanbul", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "result", "split": "easy", "game_id": 113, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 9, "progress_moves": 5, "wall_time": 0.0, "path": ["Ghatshila", "Kandra", "Kiriburu", "Jhinkpani", "Ichagarh", "Musabani", "Rajnagar", "Rajnagar", "Rajanagaram", "India", "Kiribati", "Tokelau", "Ghana", "Chad", "Kazakhstan", "Oman", "Muslims", "Muslin", "Kevlar", "Sisal", "Biogas", "Sugarcane", "Persians", "Esther", "Obadiah", "Zephaniah", "Prophet", "B\u00e1bism", "Christianity", "Iconoclasm", "Istanbul"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

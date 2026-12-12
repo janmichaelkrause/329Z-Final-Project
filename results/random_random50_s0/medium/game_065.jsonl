@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 65, "start": "Net5", "target": "Rhizanthella", "shortest_path_len": 6, "shortest_path": ["Net5", "A-Tivi", "Cura\u00e7ao", "Orchid", "Orchidoideae", "Diurideae", "Rhizanthella"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Net5", "to": "CBBC", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 2, "kind": "click", "from": "CBBC", "to": "Freely", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 3, "kind": "click", "from": "Freely", "to": "Reuters", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 4, "kind": "click", "from": "Reuters", "to": "Cairo", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 5, "kind": "click", "from": "Cairo", "to": "Tanta", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 6, "kind": "click", "from": "Tanta", "to": "Tutankhamun", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 7, "kind": "click", "from": "Tutankhamun", "to": "Atenism", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 8, "kind": "click", "from": "Atenism", "to": "Khenti-Amentiu", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 9, "kind": "click", "from": "Khenti-Amentiu", "to": "Cowroid", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 10, "kind": "click", "from": "Cowroid", "to": "Hauron", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 11, "kind": "click", "from": "Hauron", "to": "Mari", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 12, "kind": "click", "from": "Mari", "to": "Russia", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 3, "agent": {"choice": 0}}
+{"type": "step", "step": 13, "kind": "click", "from": "Russia", "to": "Millet", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 14, "kind": "click", "from": "Millet", "to": "Senegal", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 15, "kind": "click", "from": "Senegal", "to": "Greece", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 16, "kind": "click", "from": "Greece", "to": "Stoicism", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 17, "kind": "click", "from": "Stoicism", "to": "Episteme", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 18, "kind": "click", "from": "Episteme", "to": "Dispositif", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 19, "kind": "click", "from": "Dispositif", "to": "Gesamtkunstwerk", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 15, "agent": {"choice": 3}}
+{"type": "step", "step": 20, "kind": "click", "from": "Gesamtkunstwerk", "to": "Cabaletta", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 21, "kind": "click", "from": "Cabaletta", "to": "Falsettone", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 22, "kind": "click", "from": "Falsettone", "to": "Burletta", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 23, "kind": "click", "from": "Burletta", "to": "Tonadilla", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 25, "agent": {"choice": 21}}
+{"type": "step", "step": 24, "kind": "click", "from": "Tonadilla", "to": "Grana\u00edna", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 25, "kind": "click", "from": "Grana\u00edna", "to": "Tajaraste", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 26, "kind": "click", "from": "Tajaraste", "to": "Timba", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 27, "kind": "click", "from": "Timba", "to": "Chacarera", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 28, "kind": "click", "from": "Chacarera", "to": "Buler\u00edas", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 29, "kind": "click", "from": "Buler\u00edas", "to": "Danz\u00f3n", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 30, "kind": "click", "from": "Danz\u00f3n", "to": "Tinku", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "result", "split": "medium", "game_id": 65, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 6.0, "best_dist": 5.0, "best_dist_step": 4, "progress_moves": 4, "wall_time": 0.0, "path": ["Net5", "CBBC", "Freely", "Reuters", "Cairo", "Tanta", "Tutankhamun", "Atenism", "Khenti-Amentiu", "Cowroid", "Hauron", "Mari", "Russia", "Millet", "Senegal", "Greece", "Stoicism", "Episteme", "Dispositif", "Gesamtkunstwerk", "Cabaletta", "Falsettone", "Burletta", "Tonadilla", "Grana\u00edna", "Tajaraste", "Timba", "Chacarera", "Buler\u00edas", "Danz\u00f3n", "Tinku"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

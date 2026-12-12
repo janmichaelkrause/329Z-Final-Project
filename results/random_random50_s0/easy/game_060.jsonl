@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 60, "start": "Shinbashira", "target": "Ninja", "shortest_path_len": 3, "shortest_path": ["Shinbashira", "H\u014dry\u016b-ji", "Rennyo", "Ninja"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Shinbashira", "to": "Kobe", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 10, "agent": {"choice": 5}}
+{"type": "step", "step": 2, "kind": "click", "from": "Kobe", "to": "Chinatown", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 3, "kind": "click", "from": "Chinatown", "to": "Indonesia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 4, "kind": "click", "from": "Indonesia", "to": "Larantuka", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 5, "kind": "click", "from": "Larantuka", "to": "Adonara", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 25, "agent": {"choice": 18}}
+{"type": "step", "step": 6, "kind": "click", "from": "Adonara", "to": "Andorra", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 16, "agent": {"choice": 0}}
+{"type": "step", "step": 7, "kind": "click", "from": "Andorra", "to": "Arabic", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 8, "kind": "click", "from": "Arabic", "to": "Morocco", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 9, "kind": "click", "from": "Morocco", "to": "Saffron", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 10, "kind": "click", "from": "Saffron", "to": "Mastika", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 11, "kind": "click", "from": "Mastika", "to": "Stew", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 12, "kind": "click", "from": "Stew", "to": "Crow", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 13, "kind": "click", "from": "Crow", "to": "Jackdaw", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 7, "agent": {"choice": 6}}
+{"type": "step", "step": 14, "kind": "click", "from": "Jackdaw", "to": "Cyanocorax", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 15, "kind": "click", "from": "Cyanocorax", "to": "Paradisaea", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 16, "kind": "click", "from": "Paradisaea", "to": "Melampitta", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 17, "kind": "click", "from": "Melampitta", "to": "Lanius", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 18, "kind": "click", "from": "Lanius", "to": "Dendrocitta", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 19, "kind": "click", "from": "Dendrocitta", "to": "Bird", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 20, "kind": "click", "from": "Bird", "to": "Ascidiacea", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 21, "kind": "click", "from": "Ascidiacea", "to": "Ichnotaxon", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 22, "kind": "click", "from": "Ichnotaxon", "to": "Fossil", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 8, "agent": {"choice": 0}}
+{"type": "step", "step": 23, "kind": "click", "from": "Fossil", "to": "Micrograph", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 24, "kind": "click", "from": "Micrograph", "to": "Amoeba", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 15, "agent": {"choice": 14}}
+{"type": "step", "step": 25, "kind": "click", "from": "Amoeba", "to": "Tuanshanzia", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 26, "kind": "click", "from": "Tuanshanzia", "to": "Species", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 7, "agent": {"choice": 4}}
+{"type": "step", "step": 27, "kind": "click", "from": "Species", "to": "Volcano", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 28, "kind": "click", "from": "Volcano", "to": "Obsidian", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 29, "kind": "click", "from": "Obsidian", "to": "Diamictite", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 30, "kind": "click", "from": "Diamictite", "to": "Charnockite", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "result", "split": "easy", "game_id": 60, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 4.0, "best_dist": 2.0, "best_dist_step": 1, "progress_moves": 8, "wall_time": 0.0, "path": ["Shinbashira", "Kobe", "Chinatown", "Indonesia", "Larantuka", "Adonara", "Andorra", "Arabic", "Morocco", "Saffron", "Mastika", "Stew", "Crow", "Jackdaw", "Cyanocorax", "Paradisaea", "Melampitta", "Lanius", "Dendrocitta", "Bird", "Ascidiacea", "Ichnotaxon", "Fossil", "Micrograph", "Amoeba", "Tuanshanzia", "Species", "Volcano", "Obsidian", "Diamictite", "Charnockite"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

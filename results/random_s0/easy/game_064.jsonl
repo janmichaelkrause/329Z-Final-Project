@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 64, "start": "Wi\u015blinka", "target": "Wola", "shortest_path_len": 3, "shortest_path": ["Wi\u015blinka", "Gmina", "Warsaw", "Wola"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Wi\u015blinka", "to": "Juszkowo", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 20, "agent": {"choice": 10}}
+{"type": "step", "step": 2, "kind": "click", "from": "Juszkowo", "to": "Arciszewo", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 19, "agent": {"choice": 5}}
+{"type": "step", "step": 3, "kind": "click", "from": "Arciszewo", "to": "Miko\u0142ajki", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 15, "agent": {"choice": 3}}
+{"type": "step", "step": 4, "kind": "click", "from": "Miko\u0142ajki", "to": "Villard-de-Lans", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 29, "agent": {"choice": 11}}
+{"type": "step", "step": 5, "kind": "click", "from": "Villard-de-Lans", "to": "France", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 6, "kind": "click", "from": "France", "to": "Alemanni", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 7, "kind": "click", "from": "Alemanni", "to": "Cherusci", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 8, "kind": "click", "from": "Cherusci", "to": "Chlodio", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 9, "kind": "click", "from": "Chlodio", "to": "Duisburg", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 27, "agent": {"choice": 11}}
+{"type": "step", "step": 10, "kind": "click", "from": "Duisburg", "to": "China", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 11, "kind": "click", "from": "China", "to": "Cycling", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 12, "kind": "click", "from": "Cycling", "to": "BMX", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 13, "kind": "click", "from": "BMX", "to": "Crosskart", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 14, "kind": "click", "from": "Crosskart", "to": "Belgium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 33, "agent": {"choice": 0}}
+{"type": "step", "step": 15, "kind": "click", "from": "Belgium", "to": "Cyprus", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 16, "kind": "click", "from": "Cyprus", "to": "Monaco", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 17, "kind": "click", "from": "Monaco", "to": "Prague", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 18, "kind": "click", "from": "Prague", "to": "Aarau", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 19, "kind": "click", "from": "Aarau", "to": "Hanover", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 20, "kind": "click", "from": "Hanover", "to": "Geneva", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 21, "kind": "click", "from": "Geneva", "to": "Wiesbaden", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 22, "kind": "click", "from": "Wiesbaden", "to": "Belfast", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 23, "kind": "click", "from": "Belfast", "to": "Vilnius", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 24, "kind": "click", "from": "Vilnius", "to": "Berlin", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 25, "kind": "click", "from": "Berlin", "to": "Geneva", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 26, "kind": "click", "from": "Geneva", "to": "Mainz", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 27, "kind": "click", "from": "Mainz", "to": "Berlin", "dist_before": 2.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 28, "kind": "click", "from": "Berlin", "to": "Lisbon", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 29, "kind": "click", "from": "Lisbon", "to": "Bucharest", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 30, "kind": "click", "from": "Bucharest", "to": "Dublin", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "result", "split": "easy", "game_id": 64, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 2.0, "best_dist": 2.0, "best_dist_step": 16, "progress_moves": 1, "wall_time": 0.0, "path": ["Wi\u015blinka", "Juszkowo", "Arciszewo", "Miko\u0142ajki", "Villard-de-Lans", "France", "Alemanni", "Cherusci", "Chlodio", "Duisburg", "China", "Cycling", "BMX", "Crosskart", "Belgium", "Cyprus", "Monaco", "Prague", "Aarau", "Hanover", "Geneva", "Wiesbaden", "Belfast", "Vilnius", "Berlin", "Geneva", "Mainz", "Berlin", "Lisbon", "Bucharest", "Dublin"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

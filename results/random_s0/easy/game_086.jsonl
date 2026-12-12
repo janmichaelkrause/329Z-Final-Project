@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 86, "start": "Hamrzysko", "target": "SnorriCam", "shortest_path_len": 3, "shortest_path": ["Hamrzysko", "Poland", "Cinematography", "SnorriCam"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Hamrzysko", "to": "Gieczynek", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 17, "agent": {"choice": 10}}
+{"type": "step", "step": 2, "kind": "click", "from": "Gieczynek", "to": "Mia\u0142y", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 17, "agent": {"choice": 15}}
+{"type": "step", "step": 3, "kind": "click", "from": "Mia\u0142y", "to": "Gmina", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 17, "agent": {"choice": 6}}
+{"type": "step", "step": 4, "kind": "click", "from": "Gmina", "to": "Mayor", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 5, "kind": "click", "from": "Mayor", "to": "Alberta", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 6, "kind": "click", "from": "Alberta", "to": "Alaska", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 7, "kind": "click", "from": "Alaska", "to": "Butte", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 8, "kind": "click", "from": "Butte", "to": "Road", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 9, "kind": "click", "from": "Road", "to": "Archaeology", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 10, "kind": "click", "from": "Archaeology", "to": "Topography", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 11, "kind": "click", "from": "Topography", "to": "Stowe", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 46, "agent": {"choice": 28}}
+{"type": "step", "step": 12, "kind": "click", "from": "Stowe", "to": "Dominica", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 4, "agent": {"choice": 2}}
+{"type": "step", "step": 13, "kind": "click", "from": "Dominica", "to": "Moldova", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 14, "kind": "click", "from": "Moldova", "to": "Goths", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 15, "kind": "click", "from": "Goths", "to": "Slavs", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 16, "kind": "click", "from": "Slavs", "to": "Bambers", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 17, "kind": "click", "from": "Bambers", "to": "Czarnk\u00f3w", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 7, "agent": {"choice": 6}}
+{"type": "step", "step": 18, "kind": "click", "from": "Czarnk\u00f3w", "to": "Silesia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 38, "agent": {"choice": 7}}
+{"type": "step", "step": 19, "kind": "click", "from": "Silesia", "to": "Sudetes", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 20, "kind": "click", "from": "Sudetes", "to": "\u015awiebodzice", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 21, "kind": "click", "from": "\u015awiebodzice", "to": "Waldbr\u00f6l", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 16, "agent": {"choice": 12}}
+{"type": "step", "step": 22, "kind": "click", "from": "Waldbr\u00f6l", "to": "Marienheide", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 34, "agent": {"choice": 29}}
+{"type": "step", "step": 23, "kind": "click", "from": "Marienheide", "to": "H\u00fcckeswagen", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 44, "agent": {"choice": 34}}
+{"type": "step", "step": 24, "kind": "click", "from": "H\u00fcckeswagen", "to": "Siegen-Wittgenstein", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 38, "agent": {"choice": 13}}
+{"type": "step", "step": 25, "kind": "click", "from": "Siegen-Wittgenstein", "to": "M\u00fcnster", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 26, "kind": "click", "from": "M\u00fcnster", "to": "Munich", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 27, "kind": "click", "from": "Munich", "to": "Bonn", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 28, "kind": "click", "from": "Bonn", "to": "Romania", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 29, "kind": "click", "from": "Romania", "to": "Folklore", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 30, "kind": "click", "from": "Folklore", "to": "Storytelling", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "result", "split": "easy", "game_id": 86, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 0, "progress_moves": 4, "wall_time": 0.0, "path": ["Hamrzysko", "Gieczynek", "Mia\u0142y", "Gmina", "Mayor", "Alberta", "Alaska", "Butte", "Road", "Archaeology", "Topography", "Stowe", "Dominica", "Moldova", "Goths", "Slavs", "Bambers", "Czarnk\u00f3w", "Silesia", "Sudetes", "\u015awiebodzice", "Waldbr\u00f6l", "Marienheide", "H\u00fcckeswagen", "Siegen-Wittgenstein", "M\u00fcnster", "Munich", "Bonn", "Romania", "Folklore", "Storytelling"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

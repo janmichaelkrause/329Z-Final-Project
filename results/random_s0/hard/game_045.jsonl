@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 45, "start": "Herington", "target": "Buforania", "shortest_path_len": 7, "shortest_path": ["Herington", "Surname", "Heracles", "Locust", "Acrididae", "Catantopinae", "Catantopini", "Buforania"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Herington", "to": "Herington", "dist_before": 7.0, "dist_after": 7.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 2, "kind": "click", "from": "Herington", "to": "Surname", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 3, "kind": "click", "from": "Surname", "to": "Lucca", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 4, "kind": "click", "from": "Lucca", "to": "Basilica", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 5, "kind": "click", "from": "Basilica", "to": "Euphrates", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 6, "kind": "click", "from": "Euphrates", "to": "Kuwait", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 7, "kind": "click", "from": "Kuwait", "to": "Aleppo", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 8, "kind": "click", "from": "Aleppo", "to": "Osmangazi", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 9, "kind": "click", "from": "Osmangazi", "to": "B\u00fcy\u00fckorhan", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 10, "kind": "click", "from": "B\u00fcy\u00fckorhan", "to": "\u0130znik", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 24, "agent": {"choice": 19}}
+{"type": "step", "step": 11, "kind": "click", "from": "\u0130znik", "to": "Germany", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 12, "kind": "click", "from": "Germany", "to": "Latvia", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 13, "kind": "click", "from": "Latvia", "to": "Lithuania", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 14, "kind": "click", "from": "Lithuania", "to": "Latvia", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 15, "kind": "click", "from": "Latvia", "to": "Niger", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 16, "kind": "click", "from": "Niger", "to": "Slovenia", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 17, "kind": "click", "from": "Slovenia", "to": "Ontario", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 18, "kind": "click", "from": "Ontario", "to": "Municipality", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 19, "kind": "click", "from": "Municipality", "to": "Manorialism", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 20, "kind": "click", "from": "Manorialism", "to": "Hansard", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 21, "kind": "click", "from": "Hansard", "to": "Alberta", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 7, "agent": {"choice": 0}}
+{"type": "step", "step": 22, "kind": "click", "from": "Alberta", "to": "Manitoba", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 23, "kind": "click", "from": "Manitoba", "to": "Tundra", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 24, "kind": "click", "from": "Tundra", "to": "Plain", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 25, "kind": "click", "from": "Plain", "to": "Svalbard", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 26, "kind": "click", "from": "Svalbard", "to": "Tourism", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 27, "kind": "click", "from": "Tourism", "to": "Athens", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 28, "kind": "click", "from": "Athens", "to": "Brussels", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 29, "kind": "click", "from": "Brussels", "to": "Europe", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 30, "kind": "click", "from": "Europe", "to": "Alps", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "result", "split": "hard", "game_id": 45, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 6.0, "best_dist": 6.0, "best_dist_step": 2, "progress_moves": 4, "wall_time": 0.0, "path": ["Herington", "Herington", "Surname", "Lucca", "Basilica", "Euphrates", "Kuwait", "Aleppo", "Osmangazi", "B\u00fcy\u00fckorhan", "\u0130znik", "Germany", "Latvia", "Lithuania", "Latvia", "Niger", "Slovenia", "Ontario", "Municipality", "Manorialism", "Hansard", "Alberta", "Manitoba", "Tundra", "Plain", "Svalbard", "Tourism", "Athens", "Brussels", "Europe", "Alps"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

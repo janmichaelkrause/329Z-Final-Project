@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 99, "start": "Netherton", "target": "Orienteering", "shortest_path_len": 3, "shortest_path": ["Netherton", "Nethertown", "Cumbria", "Orienteering"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Netherton", "to": "Netherton", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 2, "kind": "click", "from": "Netherton", "to": "Nethertown", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 3, "kind": "click", "from": "Nethertown", "to": "Cumbria", "dist_before": 2.0, "dist_after": 1.0, "revisit": false, "n_links": 3, "agent": {"choice": 1}}
+{"type": "step", "step": 4, "kind": "click", "from": "Cumbria", "to": "Windermere", "dist_before": 1.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 5, "kind": "click", "from": "Windermere", "to": "Loweswater", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 30, "agent": {"choice": 23}}
+{"type": "step", "step": 6, "kind": "click", "from": "Loweswater", "to": "Cumbria", "dist_before": 2.0, "dist_after": 1.0, "revisit": true, "n_links": 14, "agent": {"choice": 1}}
+{"type": "step", "step": 7, "kind": "click", "from": "Cumbria", "to": "Windermere", "dist_before": 1.0, "dist_after": 2.0, "revisit": true, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 8, "kind": "click", "from": "Windermere", "to": "Swallowdale", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 30, "agent": {"choice": 24}}
+{"type": "step", "step": 9, "kind": "click", "from": "Swallowdale", "to": "Matterhorn", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 7, "agent": {"choice": 3}}
+{"type": "step", "step": 10, "kind": "click", "from": "Matterhorn", "to": "Unterrothorn", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 11, "kind": "click", "from": "Unterrothorn", "to": "Valais", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 7, "agent": {"choice": 2}}
+{"type": "step", "step": 12, "kind": "click", "from": "Valais", "to": "Agaunum", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 13, "kind": "click", "from": "Agaunum", "to": "Etymology", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 14, "agent": {"choice": 10}}
+{"type": "step", "step": 14, "kind": "click", "from": "Etymology", "to": "Entomology", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 15, "kind": "click", "from": "Entomology", "to": "Protelytroptera", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 16, "kind": "click", "from": "Protelytroptera", "to": "Thrips", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 17, "kind": "click", "from": "Thrips", "to": "Neogene", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 18, "kind": "click", "from": "Neogene", "to": "Bison", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 19, "kind": "click", "from": "Bison", "to": "Vegetarianism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 20, "kind": "click", "from": "Vegetarianism", "to": "Perspicacity", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 21, "kind": "click", "from": "Perspicacity", "to": "Yamas", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 22, "kind": "click", "from": "Yamas", "to": "Sophrosyne", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 23, "kind": "click", "from": "Sophrosyne", "to": "Kladeos", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 24, "kind": "click", "from": "Kladeos", "to": "Greece", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 7, "agent": {"choice": 0}}
+{"type": "step", "step": 25, "kind": "click", "from": "Greece", "to": "Taverna", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 26, "kind": "click", "from": "Taverna", "to": "Tsipouro", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 29, "agent": {"choice": 12}}
+{"type": "step", "step": 27, "kind": "click", "from": "Tsipouro", "to": "Pancetta", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 28, "kind": "click", "from": "Pancetta", "to": "Antioxidant", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 33, "agent": {"choice": 1}}
+{"type": "step", "step": 29, "kind": "click", "from": "Antioxidant", "to": "Selenium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 30, "kind": "click", "from": "Selenium", "to": "Microgram", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "result", "split": "easy", "game_id": 99, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 3, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 1.0, "best_dist_step": 3, "progress_moves": 6, "wall_time": 0.0, "path": ["Netherton", "Netherton", "Nethertown", "Cumbria", "Windermere", "Loweswater", "Cumbria", "Windermere", "Swallowdale", "Matterhorn", "Unterrothorn", "Valais", "Agaunum", "Etymology", "Entomology", "Protelytroptera", "Thrips", "Neogene", "Bison", "Vegetarianism", "Perspicacity", "Yamas", "Sophrosyne", "Kladeos", "Greece", "Taverna", "Tsipouro", "Pancetta", "Antioxidant", "Selenium", "Microgram"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

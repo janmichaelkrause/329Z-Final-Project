@@ -18,6 +18,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest>=8.0"]
+figures = ["matplotlib>=3.8"]   # for scripts/make_*figures.py, make_slide_charts.py and make_diagrams.py
 
 [build-system]
 requires = ["setuptools>=61.0", "wheel"]

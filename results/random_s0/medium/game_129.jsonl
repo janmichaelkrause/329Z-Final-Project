@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 129, "start": "Dours", "target": "Aturus", "shortest_path_len": 6, "shortest_path": ["Dours", "France", "Agriculture", "Mite", "Parasitengona", "Aturidae", "Aturus"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Dours", "to": "Bun", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 2, "kind": "click", "from": "Bun", "to": "Rusk", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 29, "agent": {"choice": 19}}
+{"type": "step", "step": 3, "kind": "click", "from": "Rusk", "to": "Soup", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 4, "kind": "click", "from": "Soup", "to": "Sinigang", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 45, "agent": {"choice": 34}}
+{"type": "step", "step": 5, "kind": "click", "from": "Sinigang", "to": "Pinakbet", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 6, "kind": "click", "from": "Pinakbet", "to": "Nilaga", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 7, "kind": "click", "from": "Nilaga", "to": "Pinakbet", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 8, "kind": "click", "from": "Pinakbet", "to": "Bagoong", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 9, "kind": "click", "from": "Bagoong", "to": "Pinakbet", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 10, "kind": "click", "from": "Pinakbet", "to": "Picadillo", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 11, "kind": "click", "from": "Picadillo", "to": "Pea", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 12, "kind": "click", "from": "Pea", "to": "Faboideae", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 13, "kind": "click", "from": "Faboideae", "to": "Phaseoleae", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 14, "kind": "click", "from": "Phaseoleae", "to": "Faboideae", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 15, "kind": "click", "from": "Faboideae", "to": "Coursetia", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 16, "kind": "click", "from": "Coursetia", "to": "Fabaceae", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 15, "agent": {"choice": 3}}
+{"type": "step", "step": 17, "kind": "click", "from": "Fabaceae", "to": "Brassicaceae", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 18, "kind": "click", "from": "Brassicaceae", "to": "Lamiaceae", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 19, "kind": "click", "from": "Lamiaceae", "to": "Rubiaceae", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 20, "kind": "click", "from": "Rubiaceae", "to": "Lamiales", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 21, "kind": "click", "from": "Lamiales", "to": "Neogene", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 22, "kind": "click", "from": "Neogene", "to": "Hadean", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 23, "kind": "click", "from": "Hadean", "to": "Sunlight", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 24, "kind": "click", "from": "Sunlight", "to": "Climate", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 25, "kind": "click", "from": "Climate", "to": "Latitude", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 26, "kind": "click", "from": "Latitude", "to": "Sphere", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 26, "agent": {"choice": 7}}
+{"type": "step", "step": 27, "kind": "click", "from": "Sphere", "to": "Torus", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 28, "kind": "click", "from": "Torus", "to": "Fractal", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 38, "agent": {"choice": 4}}
+{"type": "step", "step": 29, "kind": "click", "from": "Fractal", "to": "Divination", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 30, "kind": "click", "from": "Divination", "to": "Anime", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "result", "split": "medium", "game_id": 129, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 3, "backtracks": 0, "max_visits": 3, "final_dist": 5.0, "best_dist": 5.0, "best_dist_step": 2, "progress_moves": 2, "wall_time": 0.0, "path": ["Dours", "Bun", "Rusk", "Soup", "Sinigang", "Pinakbet", "Nilaga", "Pinakbet", "Bagoong", "Pinakbet", "Picadillo", "Pea", "Faboideae", "Phaseoleae", "Faboideae", "Coursetia", "Fabaceae", "Brassicaceae", "Lamiaceae", "Rubiaceae", "Lamiales", "Neogene", "Hadean", "Sunlight", "Climate", "Latitude", "Sphere", "Torus", "Fractal", "Divination", "Anime"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

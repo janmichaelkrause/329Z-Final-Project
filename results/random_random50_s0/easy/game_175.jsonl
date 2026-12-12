@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 175, "start": "Bidsar", "target": "K\u00f6nigslutter", "shortest_path_len": 4, "shortest_path": ["Bidsar", "Sankhu", "Palace", "Kaiserpfalz", "K\u00f6nigslutter"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Bidsar", "to": "Sarpanch", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 22, "agent": {"choice": 17}}
+{"type": "step", "step": 2, "kind": "click", "from": "Sarpanch", "to": "Hindi", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 36, "agent": {"choice": 1}}
+{"type": "step", "step": 3, "kind": "click", "from": "Hindi", "to": "Proverb", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 4, "kind": "click", "from": "Proverb", "to": "Aphorism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 5, "kind": "click", "from": "Aphorism", "to": "Eloquence", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 6, "kind": "click", "from": "Eloquence", "to": "Encomium", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 7, "kind": "click", "from": "Encomium", "to": "Hypsos", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 8, "kind": "click", "from": "Hypsos", "to": "Kairos", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 9, "kind": "click", "from": "Kairos", "to": "Suasoria", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 10, "kind": "click", "from": "Suasoria", "to": "Controversia", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 11, "kind": "click", "from": "Controversia", "to": "Declamation", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 12, "kind": "click", "from": "Declamation", "to": "Juvenal", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 13, "kind": "click", "from": "Juvenal", "to": "Ovid", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 14, "kind": "click", "from": "Ovid", "to": "SPQR", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 15, "kind": "click", "from": "SPQR", "to": "Equites", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 16, "kind": "click", "from": "Equites", "to": "Ravenna", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 17, "kind": "click", "from": "Ravenna", "to": "Berytus", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 18, "kind": "click", "from": "Berytus", "to": "Piacenza", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 19, "kind": "click", "from": "Piacenza", "to": "Carthage", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 20, "kind": "click", "from": "Carthage", "to": "Hadrumetum", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 21, "kind": "click", "from": "Hadrumetum", "to": "Safita", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 22, "kind": "click", "from": "Safita", "to": "Marsala", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 23, "kind": "click", "from": "Marsala", "to": "Erice", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 24, "kind": "click", "from": "Erice", "to": "T\u00e9n\u00e8s", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 25, "kind": "click", "from": "T\u00e9n\u00e8s", "to": "Tadjena", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 27, "agent": {"choice": 7}}
+{"type": "step", "step": 26, "kind": "click", "from": "Tadjena", "to": "Bouzghaia", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 15, "agent": {"choice": 6}}
+{"type": "step", "step": 27, "kind": "click", "from": "Bouzghaia", "to": "Talassa", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 15, "agent": {"choice": 12}}
+{"type": "step", "step": 28, "kind": "click", "from": "Talassa", "to": "Dahra", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 15, "agent": {"choice": 2}}
+{"type": "step", "step": 29, "kind": "click", "from": "Dahra", "to": "Senegal", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 30, "kind": "click", "from": "Senegal", "to": "Djibouti", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "result", "split": "easy", "game_id": 175, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 12, "progress_moves": 2, "wall_time": 0.0, "path": ["Bidsar", "Sarpanch", "Hindi", "Proverb", "Aphorism", "Eloquence", "Encomium", "Hypsos", "Kairos", "Suasoria", "Controversia", "Declamation", "Juvenal", "Ovid", "SPQR", "Equites", "Ravenna", "Berytus", "Piacenza", "Carthage", "Hadrumetum", "Safita", "Marsala", "Erice", "T\u00e9n\u00e8s", "Tadjena", "Bouzghaia", "Talassa", "Dahra", "Senegal", "Djibouti"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

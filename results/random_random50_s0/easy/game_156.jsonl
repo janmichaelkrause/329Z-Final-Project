@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 156, "start": "Uzelothrips", "target": "Kumbhkot", "shortest_path_len": 4, "shortest_path": ["Uzelothrips", "Eukaryote", "Zinc", "Udaipur", "Kumbhkot"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Uzelothrips", "to": "Precambrian", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 42, "agent": {"choice": 12}}
+{"type": "step", "step": 2, "kind": "click", "from": "Precambrian", "to": "Ribozyme", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 3, "kind": "click", "from": "Ribozyme", "to": "Coacervate", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 4, "kind": "click", "from": "Coacervate", "to": "Phagemid", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 5, "kind": "click", "from": "Phagemid", "to": "Anelloviridae", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 6, "kind": "click", "from": "Anelloviridae", "to": "Clavaviridae", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 7, "kind": "click", "from": "Clavaviridae", "to": "Wikidata", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 7, "agent": {"choice": 6}}
+{"type": "step", "step": 8, "kind": "click", "from": "Wikidata", "to": "Wikibooks", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 30, "agent": {"choice": 8}}
+{"type": "step", "step": 9, "kind": "click", "from": "Wikibooks", "to": "FanFiction.Net", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 10, "kind": "click", "from": "FanFiction.Net", "to": "Mpreg", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 11, "kind": "click", "from": "Mpreg", "to": "Drarry", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 22, "agent": {"choice": 14}}
+{"type": "step", "step": 12, "kind": "click", "from": "Drarry", "to": "Self-insertion", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 29, "agent": {"choice": 10}}
+{"type": "step", "step": 13, "kind": "click", "from": "Self-insertion", "to": "Fascism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 14, "kind": "click", "from": "Fascism", "to": "Mozi", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 15, "kind": "click", "from": "Mozi", "to": "Innovation", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 16, "kind": "click", "from": "Innovation", "to": "Platinum", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 17, "kind": "click", "from": "Platinum", "to": "Dubnium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 18, "kind": "click", "from": "Dubnium", "to": "Terbium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 19, "kind": "click", "from": "Terbium", "to": "Californium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 20, "kind": "click", "from": "Californium", "to": "Iron", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 21, "kind": "click", "from": "Iron", "to": "Halide", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 22, "kind": "click", "from": "Halide", "to": "Chloride", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 14, "agent": {"choice": 5}}
+{"type": "step", "step": 23, "kind": "click", "from": "Chloride", "to": "Carbide", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 24, "kind": "click", "from": "Carbide", "to": "Titanium", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 25, "kind": "click", "from": "Titanium", "to": "Ivory", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 26, "kind": "click", "from": "Ivory", "to": "Arthritis", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 27, "kind": "click", "from": "Arthritis", "to": "Suffix", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 28, "kind": "click", "from": "Suffix", "to": "Suprafix", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 17, "agent": {"choice": 8}}
+{"type": "step", "step": 29, "kind": "click", "from": "Suprafix", "to": "Affix", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 21, "agent": {"choice": 0}}
+{"type": "step", "step": 30, "kind": "click", "from": "Affix", "to": "Elision", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 27, "agent": {"choice": 6}}
+{"type": "result", "split": "easy", "game_id": 156, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 12, "progress_moves": 4, "wall_time": 0.0, "path": ["Uzelothrips", "Precambrian", "Ribozyme", "Coacervate", "Phagemid", "Anelloviridae", "Clavaviridae", "Wikidata", "Wikibooks", "FanFiction.Net", "Mpreg", "Drarry", "Self-insertion", "Fascism", "Mozi", "Innovation", "Platinum", "Dubnium", "Terbium", "Californium", "Iron", "Halide", "Chloride", "Carbide", "Titanium", "Ivory", "Arthritis", "Suffix", "Suprafix", "Affix", "Elision"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

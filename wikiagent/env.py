@@ -7,8 +7,18 @@ WikiRaceEngine._get_choices so the candidate lists match the benchmark:
     If a page has more than `max_choices` links, the benchmark keeps the `max_choices`
     links with the SHORTEST true distance to the target and shuffles them. So the
     candidate list itself leaks oracle distance information whenever a page has
-    more than 50 links. We keep this behavior for comparability with the paper,
-    and note it in the report.
+    more than 50 links. We keep this behavior for comparability with the paper
+    (choice_rule="closest", the default).
+
+choice_rule="random" removes the leak: pages with more than 50 links show a fixed random
+sample of 50 (the same sample every time the page is visited in a game), plus the target
+whenever the page links to it, since a human would always spot the target on the page.
+But it also hides links: in about a quarter of the states agents visit, none of the shown
+links gets closer to the target (scripts/analyze_leak.py).
+
+choice_rule="all" shows every link, in a fixed shuffled order, as on real Wikipedia: no leak
+and no hidden links. Comparing closest vs all isolates the leak; all vs random isolates the
+cost of hiding links.
 """
 
 from __future__ import annotations
@@ -18,6 +28,14 @@ from collections import Counter
 from dataclasses import dataclass, field
 
 import numpy as np
+
+
+CHOICE_RULES = ("closest", "random", "all")
+
+
+def norm_title(title: str) -> str:
+    """Title key for matching what an agent typed: case, underscores and extra spaces ignored."""
+    return " ".join(str(title).replace("_", " ").split()).casefold()
 
 
 class InvalidAction(ValueError):
@@ -52,6 +70,7 @@ class WikiRaceGame:
     seed: int = 0
     game_id: int | None = None
     split: str | None = None
+    choice_rule: str = "closest"
 
     current_id: int = field(init=False)
     path_ids: list[int] = field(init=False)
@@ -63,6 +82,7 @@ class WikiRaceGame:
     fail_reason: str | None = field(init=False)
 
     def __post_init__(self):
+        assert self.choice_rule in CHOICE_RULES, f"choice_rule must be one of {CHOICE_RULES}"
         self.rng = random.Random(self.seed)
         # Distance from every page to the target (one reverse BFS per game). Oracle info:
         # used for candidate selection (as in the benchmark) and for logging, never shown to agents.
@@ -70,6 +90,7 @@ class WikiRaceGame:
         self._dist = sp["dist_matrix"][0]
         self._predecessors = sp["predecessors"]
         self._choice_cache: dict[int, list[Candidate]] = {}
+        self._all_cache: dict[int, list[Candidate]] = {}
         self.current_id = self.start_id
         self.path_ids = [self.start_id]
         self.moves = []
@@ -153,9 +174,18 @@ class WikiRaceGame:
         page_id = self.current_id if page_id is None else int(page_id)
         if page_id not in self._choice_cache:
             neighbors = [int(n) for n in self.graph.get_children(page_id)]
-            if len(neighbors) > self.max_choices:
-                neighbors = sorted(neighbors, key=lambda n: self._dist[n])[: self.max_choices]
-                self.rng.shuffle(neighbors)
+            if len(neighbors) > self.max_choices and self.choice_rule == "all":
+                random.Random(self.seed * 1_000_003 + page_id).shuffle(neighbors)
+            elif len(neighbors) > self.max_choices:
+                if self.choice_rule == "closest":
+                    neighbors = sorted(neighbors, key=lambda n: self._dist[n])[: self.max_choices]
+                    self.rng.shuffle(neighbors)
+                else:  # "random": no distance information; seeded per page so revisits see the same links
+                    rng = random.Random(self.seed * 1_000_003 + page_id)
+                    keep = [n for n in neighbors if n == self.target_id]
+                    rest = [n for n in neighbors if n != self.target_id]
+                    neighbors = keep + rng.sample(rest, self.max_choices - len(keep))
+                    rng.shuffle(neighbors)
             seen, cands = set(), []
             for n in neighbors:
                 t = self.title(n)
@@ -165,6 +195,42 @@ class WikiRaceGame:
                 cands.append(Candidate(len(cands), t, n))
             self._choice_cache[page_id] = cands
         return self._choice_cache[page_id]
+
+    def all_links(self, page_id: int | None = None) -> list[Candidate]:
+        """Every link on a page, not only the shown ones (deduplicated by title). For Ctrl-F style search."""
+        page_id = self.current_id if page_id is None else int(page_id)
+        if page_id not in self._all_cache:
+            seen, out = set(), []
+            for n in self.graph.get_children(page_id):
+                t = self.title(int(n))
+                if t is None or t in seen:
+                    continue
+                seen.add(t)
+                out.append(Candidate(len(out), t, int(n)))
+            self._all_cache[page_id] = out
+        return self._all_cache[page_id]
+
+    def out_degree(self, page_id: int) -> int:
+        """Number of links on a page (all of them, not just the ones shown). Visible to anyone viewing the page."""
+        return int(self.graph.row_ptr[int(page_id) + 1] - self.graph.row_ptr[int(page_id)])
+
+    def find_page(self, title: str) -> int | None:
+        """Page id for a title (case and underscores ignored), or None if the snapshot has no such page."""
+        index = getattr(self.graph, "_title_index", None)
+        if index is None:
+            index = {norm_title(t): int(i) for i, t in self.graph.id_to_title.items() if t}
+            self.graph._title_index = index  # built once per graph, shared by all games
+        return index.get(norm_title(title))
+
+    def backlinks(self, page_id: int | None = None) -> list[int]:
+        """Pages that link to a page (Wikipedia's "What links here"), the target by default."""
+        page_id = self.target_id if page_id is None else int(page_id)
+        return [int(p) for p in self.graph.get_ancestors(page_id)]
+
+    def links_to(self, src: int, dst: int) -> bool:
+        """Whether page src has a direct link to page dst."""
+        rp, ci = self.graph.row_ptr, self.graph.col_indices
+        return bool(np.any(ci[rp[int(src)]:rp[int(src) + 1]] == int(dst)))
 
     def backtrack_options(self) -> list[str]:
         """Earlier pages on the path the agent may jump back to (most recent first)."""
@@ -185,6 +251,14 @@ class WikiRaceGame:
     def click_title(self, title: str) -> Move:
         for c in self.candidates():
             if c.title == title:
+                return self._move("click", c.page_id)
+        raise InvalidAction(f"'{title}' is not a link on the current page.")
+
+    def follow(self, title: str) -> Move:
+        """Click any link on the current page by its title, shown or not (like Ctrl-F, then click). One move."""
+        key = norm_title(title)
+        for c in self.all_links():
+            if norm_title(c.title) == key:
                 return self._move("click", c.page_id)
         raise InvalidAction(f"'{title}' is not a link on the current page.")
 

@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 157, "start": "Chiperceni", "target": "Lobo", "shortest_path_len": 4, "shortest_path": ["Chiperceni", "Moldova", "UNESCO", "Yaound\u00e9", "Lobo"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Chiperceni", "to": "Isacova", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 37, "agent": {"choice": 13}}
+{"type": "step", "step": 2, "kind": "click", "from": "Isacova", "to": "Podgoreni", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 37, "agent": {"choice": 5}}
+{"type": "step", "step": 3, "kind": "click", "from": "Podgoreni", "to": "Bie\u0219ti", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 37, "agent": {"choice": 26}}
+{"type": "step", "step": 4, "kind": "click", "from": "Bie\u0219ti", "to": "Susleni", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 37, "agent": {"choice": 17}}
+{"type": "step", "step": 5, "kind": "click", "from": "Susleni", "to": "Ivancea", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 37, "agent": {"choice": 31}}
+{"type": "step", "step": 6, "kind": "click", "from": "Ivancea", "to": "Step-Soci", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 38, "agent": {"choice": 27}}
+{"type": "step", "step": 7, "kind": "click", "from": "Step-Soci", "to": "Ivancea", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 37, "agent": {"choice": 31}}
+{"type": "step", "step": 8, "kind": "click", "from": "Ivancea", "to": "M\u00eerze\u0219ti", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 38, "agent": {"choice": 24}}
+{"type": "step", "step": 9, "kind": "click", "from": "M\u00eerze\u0219ti", "to": "Bolohan", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 37, "agent": {"choice": 9}}
+{"type": "step", "step": 10, "kind": "click", "from": "Bolohan", "to": "Chiperceni", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 37, "agent": {"choice": 27}}
+{"type": "step", "step": 11, "kind": "click", "from": "Chiperceni", "to": "Isacova", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 37, "agent": {"choice": 13}}
+{"type": "step", "step": 12, "kind": "click", "from": "Isacova", "to": "Chiperceni", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 37, "agent": {"choice": 27}}
+{"type": "step", "step": 13, "kind": "click", "from": "Chiperceni", "to": "Cli\u0219ova", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 37, "agent": {"choice": 12}}
+{"type": "step", "step": 14, "kind": "click", "from": "Cli\u0219ova", "to": "Tele\u0219eu", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 37, "agent": {"choice": 17}}
+{"type": "step", "step": 15, "kind": "click", "from": "Tele\u0219eu", "to": "Piatra", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 40, "agent": {"choice": 4}}
+{"type": "step", "step": 16, "kind": "click", "from": "Piatra", "to": "Reme\u021bi", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 14, "agent": {"choice": 12}}
+{"type": "step", "step": 17, "kind": "click", "from": "Reme\u021bi", "to": "Bulz", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 18, "kind": "click", "from": "Bulz", "to": "Petreu", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 19, "kind": "click", "from": "Petreu", "to": "C\u0103be\u0219ti", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 20, "kind": "click", "from": "C\u0103be\u0219ti", "to": "M\u0103d\u0103ras", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 21, "kind": "click", "from": "M\u0103d\u0103ras", "to": "Nucet", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 22, "kind": "click", "from": "Nucet", "to": "Municipiu", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 23, "kind": "click", "from": "Municipiu", "to": "Media\u0219", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 24, "kind": "click", "from": "Media\u0219", "to": "T\u00e2rnava", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 25, "kind": "click", "from": "T\u00e2rnava", "to": "Chindeni", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 26, "kind": "click", "from": "Chindeni", "to": "Terebici", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 48, "agent": {"choice": 29}}
+{"type": "step", "step": 27, "kind": "click", "from": "Terebici", "to": "Ampoi", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 49, "agent": {"choice": 8}}
+{"type": "step", "step": 28, "kind": "click", "from": "Ampoi", "to": "Pietrosul", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 49, "agent": {"choice": 45}}
+{"type": "step", "step": 29, "kind": "click", "from": "Pietrosul", "to": "Chindeni", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 49, "agent": {"choice": 21}}
+{"type": "step", "step": 30, "kind": "click", "from": "Chindeni", "to": "Grosul", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 48, "agent": {"choice": 14}}
+{"type": "result", "split": "easy", "game_id": 157, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 5, "backtracks": 0, "max_visits": 3, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 22, "progress_moves": 1, "wall_time": 0.0, "path": ["Chiperceni", "Isacova", "Podgoreni", "Bie\u0219ti", "Susleni", "Ivancea", "Step-Soci", "Ivancea", "M\u00eerze\u0219ti", "Bolohan", "Chiperceni", "Isacova", "Chiperceni", "Cli\u0219ova", "Tele\u0219eu", "Piatra", "Reme\u021bi", "Bulz", "Petreu", "C\u0103be\u0219ti", "M\u0103d\u0103ras", "Nucet", "Municipiu", "Media\u0219", "T\u00e2rnava", "Chindeni", "Terebici", "Ampoi", "Pietrosul", "Chindeni", "Grosul"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

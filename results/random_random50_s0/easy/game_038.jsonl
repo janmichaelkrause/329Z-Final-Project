@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 38, "start": "Glaucostolella", "target": "OpenRefine", "shortest_path_len": 3, "shortest_path": ["Glaucostolella", "Wikidata", "Google", "OpenRefine"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Glaucostolella", "to": "INaturalist", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 7, "agent": {"choice": 6}}
+{"type": "step", "step": 2, "kind": "click", "from": "INaturalist", "to": "Zooniverse", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 36, "agent": {"choice": 28}}
+{"type": "step", "step": 3, "kind": "click", "from": "Zooniverse", "to": "Mars", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 4, "kind": "click", "from": "Mars", "to": "Counter-Earth", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 5, "kind": "click", "from": "Counter-Earth", "to": "Hicetas", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 46, "agent": {"choice": 29}}
+{"type": "step", "step": 6, "kind": "click", "from": "Hicetas", "to": "Hypsicles", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 35, "agent": {"choice": 34}}
+{"type": "step", "step": 7, "kind": "click", "from": "Hypsicles", "to": "Xenocrates", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 8, "kind": "click", "from": "Xenocrates", "to": "Triangle", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 9, "kind": "click", "from": "Triangle", "to": "Rectangle", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 10, "kind": "click", "from": "Rectangle", "to": "Octadecagon", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 11, "kind": "click", "from": "Octadecagon", "to": "Quadrilateral", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 49, "agent": {"choice": 1}}
+{"type": "step", "step": 12, "kind": "click", "from": "Quadrilateral", "to": "Midpoint", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 13, "kind": "click", "from": "Midpoint", "to": "Diagonal", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 23, "agent": {"choice": 19}}
+{"type": "step", "step": 14, "kind": "click", "from": "Diagonal", "to": "Polyhedron", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 17, "agent": {"choice": 3}}
+{"type": "step", "step": 15, "kind": "click", "from": "Polyhedron", "to": "Diagonal", "dist_before": 3.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 16, "kind": "click", "from": "Diagonal", "to": "Heptagon", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 17, "agent": {"choice": 13}}
+{"type": "step", "step": 17, "kind": "click", "from": "Heptagon", "to": "Heptadecagon", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 18, "kind": "click", "from": "Heptadecagon", "to": "Octagon", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 45, "agent": {"choice": 13}}
+{"type": "step", "step": 19, "kind": "click", "from": "Octagon", "to": "257-gon", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 20, "kind": "click", "from": "257-gon", "to": "Pentagon", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 46, "agent": {"choice": 42}}
+{"type": "step", "step": 21, "kind": "click", "from": "Pentagon", "to": "Hendecagon", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 22, "kind": "click", "from": "Hendecagon", "to": "Antiparallelogram", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 46, "agent": {"choice": 34}}
+{"type": "step", "step": 23, "kind": "click", "from": "Antiparallelogram", "to": "Geometry", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 24, "kind": "click", "from": "Geometry", "to": "Al-Mahani", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 25, "kind": "click", "from": "Al-Mahani", "to": "Euclid", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 32, "agent": {"choice": 3}}
+{"type": "step", "step": 26, "kind": "click", "from": "Euclid", "to": "Anaxagoras", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 27, "kind": "click", "from": "Anaxagoras", "to": "Dionysodorus", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 28, "kind": "click", "from": "Dionysodorus", "to": "Ostomachion", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 43, "agent": {"choice": 41}}
+{"type": "step", "step": 29, "kind": "click", "from": "Ostomachion", "to": "Cyrene", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 41, "agent": {"choice": 17}}
+{"type": "step", "step": 30, "kind": "click", "from": "Cyrene", "to": "Cyrenaica", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 5, "agent": {"choice": 0}}
+{"type": "result", "split": "easy", "game_id": 38, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 2.0, "best_dist_step": 2, "progress_moves": 7, "wall_time": 0.0, "path": ["Glaucostolella", "INaturalist", "Zooniverse", "Mars", "Counter-Earth", "Hicetas", "Hypsicles", "Xenocrates", "Triangle", "Rectangle", "Octadecagon", "Quadrilateral", "Midpoint", "Diagonal", "Polyhedron", "Diagonal", "Heptagon", "Heptadecagon", "Octagon", "257-gon", "Pentagon", "Hendecagon", "Antiparallelogram", "Geometry", "Al-Mahani", "Euclid", "Anaxagoras", "Dionysodorus", "Ostomachion", "Cyrene", "Cyrenaica"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

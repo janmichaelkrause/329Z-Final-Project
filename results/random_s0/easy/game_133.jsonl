@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 133, "start": "Moylgrove", "target": "Time-hopping", "shortest_path_len": 4, "shortest_path": ["Moylgrove", "Normans", "Norsemen", "Bluetooth", "Time-hopping"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Moylgrove", "to": "Cardigan", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 7, "agent": {"choice": 4}}
+{"type": "step", "step": 2, "kind": "click", "from": "Cardigan", "to": "Cardigan", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 3, "kind": "click", "from": "Cardigan", "to": "Wonstein", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 4, "kind": "click", "from": "Wonstein", "to": "SSAK3", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 32, "agent": {"choice": 26}}
+{"type": "step", "step": 5, "kind": "click", "from": "SSAK3", "to": "Hynn", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 15, "agent": {"choice": 12}}
+{"type": "step", "step": 6, "kind": "click", "from": "Hynn", "to": "Car", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 21, "agent": {"choice": 4}}
+{"type": "step", "step": 7, "kind": "click", "from": "Car", "to": "Carputer", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 8, "kind": "click", "from": "Carputer", "to": "Carburetor", "dist_before": 2.0, "dist_after": 4.0, "revisit": false, "n_links": 22, "agent": {"choice": 3}}
+{"type": "step", "step": 9, "kind": "click", "from": "Carburetor", "to": "Flywheel", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 31, "agent": {"choice": 7}}
+{"type": "step", "step": 10, "kind": "click", "from": "Flywheel", "to": "Intercooler", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 28, "agent": {"choice": 11}}
+{"type": "step", "step": 11, "kind": "click", "from": "Intercooler", "to": "Dynamo", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 26, "agent": {"choice": 24}}
+{"type": "step", "step": 12, "kind": "click", "from": "Dynamo", "to": "Redline", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 46, "agent": {"choice": 30}}
+{"type": "step", "step": 13, "kind": "click", "from": "Redline", "to": "Crankcase", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 22, "agent": {"choice": 14}}
+{"type": "step", "step": 14, "kind": "click", "from": "Crankcase", "to": "Flywheel", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 21, "agent": {"choice": 5}}
+{"type": "step", "step": 15, "kind": "click", "from": "Flywheel", "to": "Crankpin", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 28, "agent": {"choice": 21}}
+{"type": "step", "step": 16, "kind": "click", "from": "Crankpin", "to": "Muffler", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 22, "agent": {"choice": 11}}
+{"type": "step", "step": 17, "kind": "click", "from": "Muffler", "to": "Distributor", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 27, "agent": {"choice": 13}}
+{"type": "step", "step": 18, "kind": "click", "from": "Distributor", "to": "Crankpin", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 19, "agent": {"choice": 13}}
+{"type": "step", "step": 19, "kind": "click", "from": "Crankpin", "to": "Tappet", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 22, "agent": {"choice": 13}}
+{"type": "step", "step": 20, "kind": "click", "from": "Tappet", "to": "Muffler", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 22, "agent": {"choice": 11}}
+{"type": "step", "step": 21, "kind": "click", "from": "Muffler", "to": "Airbox", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 27, "agent": {"choice": 18}}
+{"type": "step", "step": 22, "kind": "click", "from": "Airbox", "to": "Motorcycle", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 23, "kind": "click", "from": "Motorcycle", "to": "Monowheel", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 24, "kind": "click", "from": "Monowheel", "to": "Velomobile", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 25, "kind": "click", "from": "Velomobile", "to": "Cycling", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 26, "kind": "click", "from": "Cycling", "to": "BMX", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 27, "kind": "click", "from": "BMX", "to": "Climbing", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 28, "kind": "click", "from": "Climbing", "to": "Orienteering", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 29, "kind": "click", "from": "Orienteering", "to": "Semiotics", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 30, "kind": "click", "from": "Semiotics", "to": "Humanities", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "result", "split": "easy", "game_id": 133, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 4, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 7, "progress_moves": 5, "wall_time": 0.0, "path": ["Moylgrove", "Cardigan", "Cardigan", "Wonstein", "SSAK3", "Hynn", "Car", "Carputer", "Carburetor", "Flywheel", "Intercooler", "Dynamo", "Redline", "Crankcase", "Flywheel", "Crankpin", "Muffler", "Distributor", "Crankpin", "Tappet", "Muffler", "Airbox", "Motorcycle", "Monowheel", "Velomobile", "Cycling", "BMX", "Climbing", "Orienteering", "Semiotics", "Humanities"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

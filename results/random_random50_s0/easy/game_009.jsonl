@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 9, "start": "Khawlan", "target": "Tsunami", "shortest_path_len": 3, "shortest_path": ["Khawlan", "Tihamah", "Sea", "Tsunami"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Khawlan", "to": "Bakil", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 16, "agent": {"choice": 14}}
+{"type": "step", "step": 2, "kind": "click", "from": "Bakil", "to": "Al-Ansi", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 10, "agent": {"choice": 6}}
+{"type": "step", "step": 3, "kind": "click", "from": "Al-Ansi", "to": "Khawlan", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 11, "agent": {"choice": 10}}
+{"type": "step", "step": 4, "kind": "click", "from": "Khawlan", "to": "Islam", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 16, "agent": {"choice": 13}}
+{"type": "step", "step": 5, "kind": "click", "from": "Islam", "to": "Proto-Protestantism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 6, "kind": "click", "from": "Proto-Protestantism", "to": "Gallicanism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 7, "kind": "click", "from": "Gallicanism", "to": "Josephines", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 8, "kind": "click", "from": "Josephines", "to": "Circumcision", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 8, "agent": {"choice": 6}}
+{"type": "step", "step": 9, "kind": "click", "from": "Circumcision", "to": "Mother", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 10, "kind": "click", "from": "Mother", "to": "Birmingham", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 11, "kind": "click", "from": "Birmingham", "to": "Ely", "dist_before": 2.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 12, "kind": "click", "from": "Ely", "to": "Ely", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 13, "kind": "click", "from": "Ely", "to": "Ely", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 14, "kind": "click", "from": "Ely", "to": "\u00c9ile", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 15, "kind": "click", "from": "\u00c9ile", "to": "Maryland", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 27, "agent": {"choice": 2}}
+{"type": "step", "step": 16, "kind": "click", "from": "Maryland", "to": "Ferndale", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 17, "kind": "click", "from": "Ferndale", "to": "Ferndale", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 18, "kind": "click", "from": "Ferndale", "to": "Brackenfell", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 19, "kind": "click", "from": "Brackenfell", "to": "Goodwood", "dist_before": 2.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 20, "kind": "click", "from": "Goodwood", "to": "Goodwood", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 21, "kind": "click", "from": "Goodwood", "to": "Palmerston", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 22, "kind": "click", "from": "Palmerston", "to": "Darwin", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 4, "agent": {"choice": 0}}
+{"type": "step", "step": 23, "kind": "click", "from": "Darwin", "to": "XDarwin", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 3, "agent": {"choice": 1}}
+{"type": "step", "step": 24, "kind": "click", "from": "XDarwin", "to": "Xterm", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 47, "agent": {"choice": 20}}
+{"type": "step", "step": 25, "kind": "click", "from": "Xterm", "to": "Tvtwm", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 26, "kind": "click", "from": "Tvtwm", "to": "WindowLab", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 40, "agent": {"choice": 29}}
+{"type": "step", "step": 27, "kind": "click", "from": "WindowLab", "to": "Xfce", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 47, "agent": {"choice": 3}}
+{"type": "step", "step": 28, "kind": "click", "from": "Xfce", "to": "IceWM", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 29, "kind": "click", "from": "IceWM", "to": "Unix-like", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 30, "kind": "click", "from": "Unix-like", "to": "Yacc", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "result", "split": "easy", "game_id": 9, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 5, "backtracks": 0, "max_visits": 3, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 9, "progress_moves": 7, "wall_time": 0.0, "path": ["Khawlan", "Bakil", "Al-Ansi", "Khawlan", "Islam", "Proto-Protestantism", "Gallicanism", "Josephines", "Circumcision", "Mother", "Birmingham", "Ely", "Ely", "Ely", "\u00c9ile", "Maryland", "Ferndale", "Ferndale", "Brackenfell", "Goodwood", "Goodwood", "Palmerston", "Darwin", "XDarwin", "Xterm", "Tvtwm", "WindowLab", "Xfce", "IceWM", "Unix-like", "Yacc"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

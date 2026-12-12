@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 41, "start": "Agias", "target": "Lasselsberger", "shortest_path_len": 3, "shortest_path": ["Agias", "Athens", "Veszpr\u00e9m", "Lasselsberger"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Agias", "to": "Athens", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 13, "agent": {"choice": 0}}
+{"type": "step", "step": 2, "kind": "click", "from": "Athens", "to": "Dorians", "dist_before": 2.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 3, "kind": "click", "from": "Dorians", "to": "Trachis", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 4, "kind": "click", "from": "Trachis", "to": "Thermopylae", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 14, "agent": {"choice": 10}}
+{"type": "step", "step": 5, "kind": "click", "from": "Thermopylae", "to": "Messina", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 6, "kind": "click", "from": "Messina", "to": "Ficarra", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 7, "kind": "click", "from": "Ficarra", "to": "Falcone", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 8, "kind": "click", "from": "Falcone", "to": "Soko\u0142owski", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 17, "agent": {"choice": 15}}
+{"type": "step", "step": 9, "kind": "click", "from": "Soko\u0142owski", "to": "Shahin", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 15, "agent": {"choice": 8}}
+{"type": "step", "step": 10, "kind": "click", "from": "Shahin", "to": "Faulks", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 14, "agent": {"choice": 5}}
+{"type": "step", "step": 11, "kind": "click", "from": "Faulks", "to": "Valcke", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 15, "agent": {"choice": 11}}
+{"type": "step", "step": 12, "kind": "click", "from": "Valcke", "to": "Falcao", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 16, "agent": {"choice": 2}}
+{"type": "step", "step": 13, "kind": "click", "from": "Falcao", "to": "Shahin", "dist_before": 4.0, "dist_after": 5.0, "revisit": true, "n_links": 16, "agent": {"choice": 8}}
+{"type": "step", "step": 14, "kind": "click", "from": "Shahin", "to": "Sokolow", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 14, "agent": {"choice": 2}}
+{"type": "step", "step": 15, "kind": "click", "from": "Sokolow", "to": "Sokolenko", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 16, "agent": {"choice": 12}}
+{"type": "step", "step": 16, "kind": "click", "from": "Sokolenko", "to": "Do\u011fan", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 15, "agent": {"choice": 11}}
+{"type": "step", "step": 17, "kind": "click", "from": "Do\u011fan", "to": "Dugan", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 15, "agent": {"choice": 3}}
+{"type": "step", "step": 18, "kind": "click", "from": "Dugan", "to": "Surname", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 6, "agent": {"choice": 2}}
+{"type": "step", "step": 19, "kind": "click", "from": "Surname", "to": "Sibling-in-law", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 20, "kind": "click", "from": "Sibling-in-law", "to": "Godparent", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 49, "agent": {"choice": 24}}
+{"type": "step", "step": 21, "kind": "click", "from": "Godparent", "to": "Parent-in-law", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 22, "kind": "click", "from": "Parent-in-law", "to": "Parent", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 23, "kind": "click", "from": "Parent", "to": "Aunt", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 24, "kind": "click", "from": "Aunt", "to": "Father", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 25, "kind": "click", "from": "Father", "to": "Swan", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 26, "kind": "click", "from": "Swan", "to": "Australotadorna", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 27, "kind": "click", "from": "Australotadorna", "to": "Malacorhynchus", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 28, "kind": "click", "from": "Malacorhynchus", "to": "Sharganetta", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 29, "kind": "click", "from": "Sharganetta", "to": "Triassic", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 22, "agent": {"choice": 14}}
+{"type": "step", "step": 30, "kind": "click", "from": "Triassic", "to": "Scleractinia", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "result", "split": "easy", "game_id": 41, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 2.0, "best_dist_step": 1, "progress_moves": 6, "wall_time": 0.0, "path": ["Agias", "Athens", "Dorians", "Trachis", "Thermopylae", "Messina", "Ficarra", "Falcone", "Soko\u0142owski", "Shahin", "Faulks", "Valcke", "Falcao", "Shahin", "Sokolow", "Sokolenko", "Do\u011fan", "Dugan", "Surname", "Sibling-in-law", "Godparent", "Parent-in-law", "Parent", "Aunt", "Father", "Swan", "Australotadorna", "Malacorhynchus", "Sharganetta", "Triassic", "Scleractinia"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

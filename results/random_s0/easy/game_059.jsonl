@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 59, "start": "Sauksaik", "target": "Pekarangan", "shortest_path_len": 3, "shortest_path": ["Sauksaik", "Myanmar", "Plant", "Pekarangan"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Sauksaik", "to": "Thaungdut", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 2, "kind": "click", "from": "Thaungdut", "to": "Kawya", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 3, "kind": "click", "from": "Kawya", "to": "Nawngsansaing", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 4, "kind": "click", "from": "Nawngsansaing", "to": "Onbet", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 5, "kind": "click", "from": "Onbet", "to": "Maingwe", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 6, "kind": "click", "from": "Maingwe", "to": "Htawng-u", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 7, "kind": "click", "from": "Htawng-u", "to": "Sinlamaung", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 8, "kind": "click", "from": "Sinlamaung", "to": "Hehkam", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 9, "kind": "click", "from": "Hehkam", "to": "Htawng-u", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 10, "kind": "click", "from": "Htawng-u", "to": "Hpanaing", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 11, "kind": "click", "from": "Hpanaing", "to": "Htedanshi", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 12, "kind": "click", "from": "Htedanshi", "to": "Htonmalut", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 13, "kind": "click", "from": "Htonmalut", "to": "Htingu", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 14, "kind": "click", "from": "Htingu", "to": "Hwein", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 15, "kind": "click", "from": "Hwein", "to": "Wetka", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 16, "kind": "click", "from": "Wetka", "to": "Henutsen", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 9, "agent": {"choice": 7}}
+{"type": "step", "step": 17, "kind": "click", "from": "Henutsen", "to": "Nakhtneith", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 18, "kind": "click", "from": "Nakhtneith", "to": "Isetnofret", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 19, "kind": "click", "from": "Isetnofret", "to": "Tiaa", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 20, "kind": "click", "from": "Tiaa", "to": "Peksater", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 21, "kind": "click", "from": "Peksater", "to": "Atossa", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 22, "kind": "click", "from": "Atossa", "to": "Herodotus", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 23, "kind": "click", "from": "Herodotus", "to": "Byzantium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 24, "kind": "click", "from": "Byzantium", "to": "Erythrae", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 25, "kind": "click", "from": "Erythrae", "to": "Troy", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 26, "kind": "click", "from": "Troy", "to": "Earthquake", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 27, "kind": "click", "from": "Earthquake", "to": "Flood", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 28, "kind": "click", "from": "Flood", "to": "Mesopotamia", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 29, "kind": "click", "from": "Mesopotamia", "to": "Enlil", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 30, "kind": "click", "from": "Enlil", "to": "Nippur", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "result", "split": "easy", "game_id": 59, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 27, "progress_moves": 2, "wall_time": 0.0, "path": ["Sauksaik", "Thaungdut", "Kawya", "Nawngsansaing", "Onbet", "Maingwe", "Htawng-u", "Sinlamaung", "Hehkam", "Htawng-u", "Hpanaing", "Htedanshi", "Htonmalut", "Htingu", "Hwein", "Wetka", "Henutsen", "Nakhtneith", "Isetnofret", "Tiaa", "Peksater", "Atossa", "Herodotus", "Byzantium", "Erythrae", "Troy", "Earthquake", "Flood", "Mesopotamia", "Enlil", "Nippur"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

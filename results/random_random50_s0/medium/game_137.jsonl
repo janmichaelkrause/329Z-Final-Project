@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 137, "start": "Teojusin", "target": "Litorilituus", "shortest_path_len": 6, "shortest_path": ["Teojusin", "Taste", "Magnetoreception", "Gammaproteobacteria", "Colwellia", "Colwelliaceae", "Litorilituus"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Teojusin", "to": "Dragon", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 27, "agent": {"choice": 0}}
+{"type": "step", "step": 2, "kind": "click", "from": "Dragon", "to": "Midgard", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 3, "kind": "click", "from": "Midgard", "to": "V\u00e1r", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 4, "kind": "click", "from": "V\u00e1r", "to": "Eldir", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 5, "kind": "click", "from": "Eldir", "to": "Ymir", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 6, "kind": "click", "from": "Ymir", "to": "\u00c1lfabl\u00f3t", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 7, "kind": "click", "from": "\u00c1lfabl\u00f3t", "to": "Troll", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 8, "kind": "click", "from": "Troll", "to": "Changeling", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 9, "kind": "click", "from": "Changeling", "to": "Bunyip", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 10, "kind": "click", "from": "Bunyip", "to": "Dromornithidae", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 39, "agent": {"choice": 23}}
+{"type": "step", "step": 11, "kind": "click", "from": "Dromornithidae", "to": "Moa", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 12, "kind": "click", "from": "Moa", "to": "T\u0101kaka", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 13, "kind": "click", "from": "T\u0101kaka", "to": "Limestone", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 41, "agent": {"choice": 2}}
+{"type": "step", "step": 14, "kind": "click", "from": "Limestone", "to": "Trachybasalt", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 15, "kind": "click", "from": "Trachybasalt", "to": "Kenyte", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 16, "kind": "click", "from": "Kenyte", "to": "Lherzolite", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 17, "kind": "click", "from": "Lherzolite", "to": "Spinel", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 18, "kind": "click", "from": "Spinel", "to": "Asia", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 19, "kind": "click", "from": "Asia", "to": "Atlantica", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 20, "kind": "click", "from": "Atlantica", "to": "Greenland", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 47, "agent": {"choice": 5}}
+{"type": "step", "step": 21, "kind": "click", "from": "Greenland", "to": "Denmark\u2013Norway", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 22, "kind": "click", "from": "Denmark\u2013Norway", "to": "Gl\u00fcckstadt", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 23, "kind": "click", "from": "Gl\u00fcckstadt", "to": "Hodorf", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 24, "kind": "click", "from": "Hodorf", "to": "Nutteln", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 25, "kind": "click", "from": "Nutteln", "to": "Schleswig-Holstein", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 26, "kind": "click", "from": "Schleswig-Holstein", "to": "Asparagus", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 27, "kind": "click", "from": "Asparagus", "to": "Chicken", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 28, "kind": "click", "from": "Chicken", "to": "Animal", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 29, "kind": "click", "from": "Animal", "to": "Ochrophyte", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 30, "kind": "click", "from": "Ochrophyte", "to": "Collodictyonidae", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "result", "split": "medium", "game_id": 137, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 5.0, "best_dist": 5.0, "best_dist_step": 11, "progress_moves": 5, "wall_time": 0.0, "path": ["Teojusin", "Dragon", "Midgard", "V\u00e1r", "Eldir", "Ymir", "\u00c1lfabl\u00f3t", "Troll", "Changeling", "Bunyip", "Dromornithidae", "Moa", "T\u0101kaka", "Limestone", "Trachybasalt", "Kenyte", "Lherzolite", "Spinel", "Asia", "Atlantica", "Greenland", "Denmark\u2013Norway", "Gl\u00fcckstadt", "Hodorf", "Nutteln", "Schleswig-Holstein", "Asparagus", "Chicken", "Animal", "Ochrophyte", "Collodictyonidae"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

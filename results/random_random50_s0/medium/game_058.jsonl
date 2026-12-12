@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 58, "start": "Nesoddtangen", "target": "Zybu\u0142towo", "shortest_path_len": 6, "shortest_path": ["Nesoddtangen", "Molde", "Demonym", "Masuria", "Olsztynek", "St\u0119bark", "Zybu\u0142towo"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Nesoddtangen", "to": "UTC+02:00", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 27, "agent": {"choice": 16}}
+{"type": "step", "step": 2, "kind": "click", "from": "UTC+02:00", "to": "Liep\u0101ja", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 3, "kind": "click", "from": "Liep\u0101ja", "to": "Einsatzgruppen", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 4, "kind": "click", "from": "Einsatzgruppen", "to": "\u017begota", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 5, "kind": "click", "from": "\u017begota", "to": "Vilnius", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 10, "agent": {"choice": 3}}
+{"type": "step", "step": 6, "kind": "click", "from": "Vilnius", "to": "Orthodoxy", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 7, "kind": "click", "from": "Orthodoxy", "to": "Heterodoxy", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 8, "kind": "click", "from": "Heterodoxy", "to": "Heresy", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 16, "agent": {"choice": 15}}
+{"type": "step", "step": 9, "kind": "click", "from": "Heresy", "to": "Marcionism", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 10, "kind": "click", "from": "Marcionism", "to": "Trinity", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 11, "kind": "click", "from": "Trinity", "to": "Dystheism", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 12, "kind": "click", "from": "Dystheism", "to": "Polytheism", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 13, "kind": "click", "from": "Polytheism", "to": "Angel", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 14, "kind": "click", "from": "Angel", "to": "Logos", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 15, "kind": "click", "from": "Logos", "to": "Fallacy", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 16, "kind": "click", "from": "Fallacy", "to": "Cicero", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 17, "kind": "click", "from": "Cicero", "to": "Contractualism", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 18, "kind": "click", "from": "Contractualism", "to": "Totalitarianism", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 19, "kind": "click", "from": "Totalitarianism", "to": "Format18", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 20, "kind": "click", "from": "Format18", "to": "Artgemeinschaft", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 46, "agent": {"choice": 20}}
+{"type": "step", "step": 21, "kind": "click", "from": "Artgemeinschaft", "to": "Pegida", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 28, "agent": {"choice": 26}}
+{"type": "step", "step": 22, "kind": "click", "from": "Pegida", "to": "Thuringia", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 23, "kind": "click", "from": "Thuringia", "to": "Grabfeld", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 24, "kind": "click", "from": "Grabfeld", "to": "Thuringia", "dist_before": 6.0, "dist_after": 5.0, "revisit": true, "n_links": 6, "agent": {"choice": 2}}
+{"type": "step", "step": 25, "kind": "click", "from": "Thuringia", "to": "Ostsiedlung", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 26, "kind": "click", "from": "Ostsiedlung", "to": "Palatines", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 27, "kind": "click", "from": "Palatines", "to": "Maryland", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 28, "kind": "click", "from": "Maryland", "to": "Philippines", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 29, "kind": "click", "from": "Philippines", "to": "Sinulog", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 30, "kind": "click", "from": "Sinulog", "to": "Maasin", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 31, "agent": {"choice": 24}}
+{"type": "result", "split": "medium", "game_id": 58, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 5.0, "best_dist": 5.0, "best_dist_step": 1, "progress_moves": 7, "wall_time": 0.0, "path": ["Nesoddtangen", "UTC+02:00", "Liep\u0101ja", "Einsatzgruppen", "\u017begota", "Vilnius", "Orthodoxy", "Heterodoxy", "Heresy", "Marcionism", "Trinity", "Dystheism", "Polytheism", "Angel", "Logos", "Fallacy", "Cicero", "Contractualism", "Totalitarianism", "Format18", "Artgemeinschaft", "Pegida", "Thuringia", "Grabfeld", "Thuringia", "Ostsiedlung", "Palatines", "Maryland", "Philippines", "Sinulog", "Maasin"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

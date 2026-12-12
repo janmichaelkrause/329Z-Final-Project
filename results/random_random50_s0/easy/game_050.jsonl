@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 50, "start": "Skoptsy", "target": "Foligno", "shortest_path_len": 3, "shortest_path": ["Skoptsy", "Flagellant", "Perugia", "Foligno"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Skoptsy", "to": "Emasculation", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 17, "agent": {"choice": 12}}
+{"type": "step", "step": 2, "kind": "click", "from": "Emasculation", "to": "Salve", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 36, "agent": {"choice": 23}}
+{"type": "step", "step": 3, "kind": "click", "from": "Salve", "to": "Humorism", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 4, "agent": {"choice": 3}}
+{"type": "step", "step": 4, "kind": "click", "from": "Humorism", "to": "Menander", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 5, "kind": "click", "from": "Menander", "to": "Catania", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 6, "kind": "click", "from": "Catania", "to": "Apollonia", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 7, "kind": "click", "from": "Apollonia", "to": "Vigan\u00f2", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 13, "agent": {"choice": 10}}
+{"type": "step", "step": 8, "kind": "click", "from": "Vigan\u00f2", "to": "Barzio", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 9, "kind": "click", "from": "Barzio", "to": "Introzzo", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 10, "kind": "click", "from": "Introzzo", "to": "Oggiono", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 11, "kind": "click", "from": "Oggiono", "to": "Civate", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 12, "kind": "click", "from": "Civate", "to": "Robbiate", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 13, "kind": "click", "from": "Robbiate", "to": "Comune", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 14, "kind": "click", "from": "Comune", "to": "Messina", "dist_before": 2.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 15, "kind": "click", "from": "Messina", "to": "Cyrene", "dist_before": 2.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 16, "kind": "click", "from": "Cyrene", "to": "Cyrene", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 5, "agent": {"choice": 1}}
+{"type": "step", "step": 17, "kind": "click", "from": "Cyrene", "to": "Cyrenaics", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 5, "agent": {"choice": 2}}
+{"type": "step", "step": 18, "kind": "click", "from": "Cyrenaics", "to": "Euphantus", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 19, "kind": "click", "from": "Euphantus", "to": "Ichthyas", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 12, "agent": {"choice": 11}}
+{"type": "step", "step": 20, "kind": "click", "from": "Ichthyas", "to": "Eristic", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 12, "agent": {"choice": 7}}
+{"type": "step", "step": 21, "kind": "click", "from": "Eristic", "to": "Atticism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 22, "kind": "click", "from": "Atticism", "to": "Erasmus", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 23, "kind": "click", "from": "Erasmus", "to": "Analogy", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 24, "kind": "click", "from": "Analogy", "to": "Memory", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 25, "kind": "click", "from": "Memory", "to": "Fatigue", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 26, "kind": "click", "from": "Fatigue", "to": "Hypothermia", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 27, "kind": "click", "from": "Hypothermia", "to": "Jagdkommando", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 28, "kind": "click", "from": "Jagdkommando", "to": "Darfur", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 29, "kind": "click", "from": "Darfur", "to": "Sahara", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 30, "kind": "click", "from": "Sahara", "to": "Fezzan", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "result", "split": "easy", "game_id": 50, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 2.0, "best_dist_step": 5, "progress_moves": 6, "wall_time": 0.0, "path": ["Skoptsy", "Emasculation", "Salve", "Humorism", "Menander", "Catania", "Apollonia", "Vigan\u00f2", "Barzio", "Introzzo", "Oggiono", "Civate", "Robbiate", "Comune", "Messina", "Cyrene", "Cyrene", "Cyrenaics", "Euphantus", "Ichthyas", "Eristic", "Atticism", "Erasmus", "Analogy", "Memory", "Fatigue", "Hypothermia", "Jagdkommando", "Darfur", "Sahara", "Fezzan"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 137, "start": "Teojusin", "target": "Litorilituus", "shortest_path_len": 6, "shortest_path": ["Teojusin", "Taste", "Magnetoreception", "Gammaproteobacteria", "Colwellia", "Colwelliaceae", "Litorilituus"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Teojusin", "to": "Skirt", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 27, "agent": {"choice": 10}}
+{"type": "step", "step": 2, "kind": "click", "from": "Skirt", "to": "Denim", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 3, "kind": "click", "from": "Denim", "to": "Bangladesh", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 4, "kind": "click", "from": "Bangladesh", "to": "Naan", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 5, "kind": "click", "from": "Naan", "to": "Coriander", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 6, "kind": "click", "from": "Coriander", "to": "Sumac", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 7, "kind": "click", "from": "Sumac", "to": "Hypertension", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 8, "kind": "click", "from": "Hypertension", "to": "Disease", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 9, "kind": "click", "from": "Disease", "to": "Malnutrition", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 10, "kind": "click", "from": "Malnutrition", "to": "Malabsorption", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 11, "kind": "click", "from": "Malabsorption", "to": "Antibiotic", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 12, "kind": "click", "from": "Antibiotic", "to": "Cefalexin", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 13, "kind": "click", "from": "Cefalexin", "to": "Diarrhea", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 14, "kind": "click", "from": "Diarrhea", "to": "Chloride", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 15, "kind": "click", "from": "Chloride", "to": "Hexachloroethane", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 16, "kind": "click", "from": "Hexachloroethane", "to": "ChEBI", "dist_before": 5.0, "dist_after": 7.0, "revisit": false, "n_links": 30, "agent": {"choice": 20}}
+{"type": "step", "step": 17, "kind": "click", "from": "ChEBI", "to": "ChemSpider", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 10, "agent": {"choice": 5}}
+{"type": "step", "step": 18, "kind": "click", "from": "ChemSpider", "to": "PubChem", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 18, "agent": {"choice": 4}}
+{"type": "step", "step": 19, "kind": "click", "from": "PubChem", "to": "GenBank", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 16, "agent": {"choice": 5}}
+{"type": "step", "step": 20, "kind": "click", "from": "GenBank", "to": "WormBase", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 37, "agent": {"choice": 35}}
+{"type": "step", "step": 21, "kind": "click", "from": "WormBase", "to": "ChEMBL", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 33, "agent": {"choice": 28}}
+{"type": "step", "step": 22, "kind": "click", "from": "ChEMBL", "to": "Rfam", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 17, "agent": {"choice": 7}}
+{"type": "step", "step": 23, "kind": "click", "from": "Rfam", "to": "Pfam", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 12, "agent": {"choice": 3}}
+{"type": "step", "step": 24, "kind": "click", "from": "Pfam", "to": "Farmcare", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 13, "agent": {"choice": 8}}
+{"type": "step", "step": 25, "kind": "click", "from": "Farmcare", "to": "Pfam", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 22, "agent": {"choice": 13}}
+{"type": "step", "step": 26, "kind": "click", "from": "Pfam", "to": "Organism", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 13, "agent": {"choice": 7}}
+{"type": "step", "step": 27, "kind": "click", "from": "Organism", "to": "Mitochondrion", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 28, "kind": "click", "from": "Mitochondrion", "to": "Nucleolus", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 29, "kind": "click", "from": "Nucleolus", "to": "Glyoxysome", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 30, "kind": "click", "from": "Glyoxysome", "to": "Phagosome", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 49, "agent": {"choice": 39}}
+{"type": "result", "split": "medium", "game_id": 137, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 5.0, "best_dist": 4.0, "best_dist_step": 12, "progress_moves": 5, "wall_time": 0.0, "path": ["Teojusin", "Skirt", "Denim", "Bangladesh", "Naan", "Coriander", "Sumac", "Hypertension", "Disease", "Malnutrition", "Malabsorption", "Antibiotic", "Cefalexin", "Diarrhea", "Chloride", "Hexachloroethane", "ChEBI", "ChemSpider", "PubChem", "GenBank", "WormBase", "ChEMBL", "Rfam", "Pfam", "Farmcare", "Pfam", "Organism", "Mitochondrion", "Nucleolus", "Glyoxysome", "Phagosome"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

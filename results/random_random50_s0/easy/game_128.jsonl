@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 128, "start": "Byssomerulius", "target": "Alfredtown", "shortest_path_len": 4, "shortest_path": ["Byssomerulius", "Genus", "Platypus", "Tumut", "Alfredtown"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Byssomerulius", "to": "Basidiomycota", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 13, "agent": {"choice": 1}}
+{"type": "step", "step": 2, "kind": "click", "from": "Basidiomycota", "to": "Nebulidia", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 3, "kind": "click", "from": "Nebulidia", "to": "Apicomplexa", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 4, "kind": "click", "from": "Apicomplexa", "to": "Discosea", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 5, "kind": "click", "from": "Discosea", "to": "Diaphoretickes", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 6, "kind": "click", "from": "Diaphoretickes", "to": "Pluriformea", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 7, "kind": "click", "from": "Pluriformea", "to": "Ciliate", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 8, "kind": "click", "from": "Ciliate", "to": "Ventrata", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 9, "kind": "click", "from": "Ventrata", "to": "Taxon", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 17, "agent": {"choice": 5}}
+{"type": "step", "step": 10, "kind": "click", "from": "Taxon", "to": "Exaptation", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 11, "kind": "click", "from": "Exaptation", "to": "Ergonomics", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 12, "kind": "click", "from": "Ergonomics", "to": "Emotion", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 13, "kind": "click", "from": "Emotion", "to": "Compassion", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 14, "kind": "click", "from": "Compassion", "to": "Insignificance", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 15, "kind": "click", "from": "Insignificance", "to": "Self-esteem", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 14, "agent": {"choice": 6}}
+{"type": "step", "step": 16, "kind": "click", "from": "Self-esteem", "to": "D\u0101na", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 17, "kind": "click", "from": "D\u0101na", "to": "CharityWatch", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 18, "kind": "click", "from": "CharityWatch", "to": "Zakat", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 21, "agent": {"choice": 3}}
+{"type": "step", "step": 19, "kind": "click", "from": "Zakat", "to": "Dasvandh", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 20, "kind": "click", "from": "Dasvandh", "to": "Guru", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 43, "agent": {"choice": 5}}
+{"type": "step", "step": 21, "kind": "click", "from": "Guru", "to": "Monotheism", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 22, "kind": "click", "from": "Monotheism", "to": "Israelites", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 23, "kind": "click", "from": "Israelites", "to": "Canaan", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 24, "kind": "click", "from": "Canaan", "to": "Ajam", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 25, "kind": "click", "from": "Ajam", "to": "Beaner", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 26, "kind": "click", "from": "Beaner", "to": "Mestizo", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 27, "kind": "click", "from": "Mestizo", "to": "Montilla", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 28, "kind": "click", "from": "Montilla", "to": "Montoro", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 42, "agent": {"choice": 14}}
+{"type": "step", "step": 29, "kind": "click", "from": "Montoro", "to": "A\u00f1ora", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 47, "agent": {"choice": 29}}
+{"type": "step", "step": 30, "kind": "click", "from": "A\u00f1ora", "to": "Villaharta", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 36, "agent": {"choice": 32}}
+{"type": "result", "split": "easy", "game_id": 128, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 4.0, "best_dist": 3.0, "best_dist_step": 2, "progress_moves": 5, "wall_time": 0.0, "path": ["Byssomerulius", "Basidiomycota", "Nebulidia", "Apicomplexa", "Discosea", "Diaphoretickes", "Pluriformea", "Ciliate", "Ventrata", "Taxon", "Exaptation", "Ergonomics", "Emotion", "Compassion", "Insignificance", "Self-esteem", "D\u0101na", "CharityWatch", "Zakat", "Dasvandh", "Guru", "Monotheism", "Israelites", "Canaan", "Ajam", "Beaner", "Mestizo", "Montilla", "Montoro", "A\u00f1ora", "Villaharta"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

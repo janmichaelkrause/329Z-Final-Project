@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 196, "start": "Microstructure", "target": "Shikona", "shortest_path_len": 4, "shortest_path": ["Microstructure", "Ceramography", "Volume", "Metonymy", "Shikona"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Microstructure", "to": "Fractography", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 13, "agent": {"choice": 11}}
+{"type": "step", "step": 2, "kind": "click", "from": "Fractography", "to": "Glass", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 12, "agent": {"choice": 2}}
+{"type": "step", "step": 3, "kind": "click", "from": "Glass", "to": "Corrosion", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 4, "kind": "click", "from": "Corrosion", "to": "Hydrogen", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 5, "kind": "click", "from": "Hydrogen", "to": "Reionization", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 6, "kind": "click", "from": "Reionization", "to": "Baryon", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 36, "agent": {"choice": 2}}
+{"type": "step", "step": 7, "kind": "click", "from": "Baryon", "to": "Quarkonium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 8, "kind": "click", "from": "Quarkonium", "to": "Anyon", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 9, "kind": "click", "from": "Anyon", "to": "Positron", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 10, "kind": "click", "from": "Positron", "to": "Polaron", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 11, "kind": "click", "from": "Polaron", "to": "Glueball", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 12, "kind": "click", "from": "Glueball", "to": "Particle", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 13, "kind": "click", "from": "Particle", "to": "Tornado", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 14, "kind": "click", "from": "Tornado", "to": "Cloud", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 15, "kind": "click", "from": "Cloud", "to": "Wildfire", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 16, "kind": "click", "from": "Wildfire", "to": "Woodworking", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 17, "kind": "click", "from": "Woodworking", "to": "Copper", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 18, "kind": "click", "from": "Copper", "to": "Plutonium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 19, "kind": "click", "from": "Plutonium", "to": "Tennessine", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 20, "kind": "click", "from": "Tennessine", "to": "Holmium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 21, "kind": "click", "from": "Holmium", "to": "Cerium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 22, "kind": "click", "from": "Cerium", "to": "Sodium", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 23, "kind": "click", "from": "Sodium", "to": "Neuron", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 24, "kind": "click", "from": "Neuron", "to": "Transdifferentiation", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 25, "kind": "click", "from": "Transdifferentiation", "to": "Transcriptome", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 34, "agent": {"choice": 22}}
+{"type": "step", "step": 26, "kind": "click", "from": "Transcriptome", "to": "Pollen", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 27, "kind": "click", "from": "Pollen", "to": "Bulb", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 28, "kind": "click", "from": "Bulb", "to": "Tepal", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 29, "kind": "click", "from": "Tepal", "to": "Hellebore", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 30, "kind": "click", "from": "Hellebore", "to": "Petal", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "result", "split": "easy", "game_id": 196, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 14, "progress_moves": 2, "wall_time": 0.0, "path": ["Microstructure", "Fractography", "Glass", "Corrosion", "Hydrogen", "Reionization", "Baryon", "Quarkonium", "Anyon", "Positron", "Polaron", "Glueball", "Particle", "Tornado", "Cloud", "Wildfire", "Woodworking", "Copper", "Plutonium", "Tennessine", "Holmium", "Cerium", "Sodium", "Neuron", "Transdifferentiation", "Transcriptome", "Pollen", "Bulb", "Tepal", "Hellebore", "Petal"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

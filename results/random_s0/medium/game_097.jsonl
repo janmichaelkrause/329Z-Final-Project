@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 97, "start": "Yerra", "target": "Photis", "shortest_path_len": 6, "shortest_path": ["Yerra", "Antigua", "Barbuda", "Amphipoda", "Caprellidira", "Photidae", "Photis"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Yerra", "to": "Queensland", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 30, "agent": {"choice": 1}}
+{"type": "step", "step": 2, "kind": "click", "from": "Queensland", "to": "Vietnam", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 3, "kind": "click", "from": "Vietnam", "to": "Karachi", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 4, "kind": "click", "from": "Karachi", "to": "Philippines", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 5, "kind": "click", "from": "Philippines", "to": "Democracy", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 6, "kind": "click", "from": "Democracy", "to": "Iceland", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 7, "kind": "click", "from": "Iceland", "to": "Vestmannaeyjar", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 8, "kind": "click", "from": "Vestmannaeyjar", "to": "Handball", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 9, "kind": "click", "from": "Handball", "to": "Mannheim", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 10, "kind": "click", "from": "Mannheim", "to": "Leipzig", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 11, "kind": "click", "from": "Leipzig", "to": "Crayfish", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 12, "kind": "click", "from": "Crayfish", "to": "Dendrobranchiata", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 13, "kind": "click", "from": "Dendrobranchiata", "to": "Cambrian", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 14, "kind": "click", "from": "Cambrian", "to": "Protichnites", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 15, "kind": "click", "from": "Protichnites", "to": "Wisconsin", "dist_before": 5.0, "dist_after": 6.0, "revisit": false, "n_links": 27, "agent": {"choice": 14}}
+{"type": "step", "step": 16, "kind": "click", "from": "Wisconsin", "to": "Perch", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 17, "kind": "click", "from": "Perch", "to": "Haddock", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 18, "kind": "click", "from": "Haddock", "to": "Trout", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 19, "kind": "click", "from": "Trout", "to": "Slaughterhouse", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 20, "kind": "click", "from": "Slaughterhouse", "to": "Mahi-mahi", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 21, "kind": "click", "from": "Mahi-mahi", "to": "Yak", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 22, "kind": "click", "from": "Yak", "to": "Seafood", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 23, "kind": "click", "from": "Seafood", "to": "Catfish", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 24, "kind": "click", "from": "Catfish", "to": "Ham", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 25, "kind": "click", "from": "Ham", "to": "Trout", "dist_before": 5.0, "dist_after": 5.0, "revisit": true, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 26, "kind": "click", "from": "Trout", "to": "Tuna", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 27, "kind": "click", "from": "Tuna", "to": "Octopus", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 28, "kind": "click", "from": "Octopus", "to": "Shrimp", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 29, "kind": "click", "from": "Shrimp", "to": "Carp", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 30, "kind": "click", "from": "Carp", "to": "Shrimp", "dist_before": 5.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 41}}
+{"type": "result", "split": "medium", "game_id": 97, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 4.0, "best_dist_step": 17, "progress_moves": 7, "wall_time": 0.0, "path": ["Yerra", "Queensland", "Vietnam", "Karachi", "Philippines", "Democracy", "Iceland", "Vestmannaeyjar", "Handball", "Mannheim", "Leipzig", "Crayfish", "Dendrobranchiata", "Cambrian", "Protichnites", "Wisconsin", "Perch", "Haddock", "Trout", "Slaughterhouse", "Mahi-mahi", "Yak", "Seafood", "Catfish", "Ham", "Trout", "Tuna", "Octopus", "Shrimp", "Carp", "Shrimp"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

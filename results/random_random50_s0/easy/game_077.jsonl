@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 77, "start": "Kahl\u00faa", "target": "Ramnagar", "shortest_path_len": 3, "shortest_path": ["Kahl\u00faa", "Cholai", "Hindi", "Ramnagar"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Kahl\u00faa", "to": "Makgeolli", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 2, "kind": "click", "from": "Makgeolli", "to": "Tongba", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 3, "kind": "click", "from": "Tongba", "to": "Millet", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 10, "agent": {"choice": 4}}
+{"type": "step", "step": 4, "kind": "click", "from": "Millet", "to": "Erebidae", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 5, "kind": "click", "from": "Erebidae", "to": "Immidae", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 6, "kind": "click", "from": "Immidae", "to": "Noctuidae", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 7, "kind": "click", "from": "Noctuidae", "to": "Stiriina", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 8, "kind": "click", "from": "Stiriina", "to": "Noctuidae", "dist_before": 4.0, "dist_after": 3.0, "revisit": true, "n_links": 3, "agent": {"choice": 1}}
+{"type": "step", "step": 9, "kind": "click", "from": "Noctuidae", "to": "Neotheora", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 10, "kind": "click", "from": "Neotheora", "to": "Phiditiidae", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 11, "kind": "click", "from": "Phiditiidae", "to": "Incurvariidae", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 12, "kind": "click", "from": "Incurvariidae", "to": "Adelidae", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 13, "kind": "click", "from": "Adelidae", "to": "Callidulidae", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 14, "kind": "click", "from": "Callidulidae", "to": "Phiditiidae", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 15, "kind": "click", "from": "Phiditiidae", "to": "Apatelodidae", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 16, "kind": "click", "from": "Apatelodidae", "to": "Lepidoptera", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 26, "agent": {"choice": 0}}
+{"type": "step", "step": 17, "kind": "click", "from": "Lepidoptera", "to": "Drepanoidea", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 18, "kind": "click", "from": "Drepanoidea", "to": "Geometroidea", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 19, "kind": "click", "from": "Geometroidea", "to": "Eriocraniidae", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 20, "kind": "click", "from": "Eriocraniidae", "to": "Eriocraniella", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 21, "kind": "click", "from": "Eriocraniella", "to": "Arthropod", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 13, "agent": {"choice": 6}}
+{"type": "step", "step": 22, "kind": "click", "from": "Arthropod", "to": "Rotifer", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 23, "kind": "click", "from": "Rotifer", "to": "Arthropod", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 24, "kind": "click", "from": "Arthropod", "to": "Pluriformea", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 25, "kind": "click", "from": "Pluriformea", "to": "Parabasalid", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 26, "kind": "click", "from": "Parabasalid", "to": "Dientamoeba", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 27, "kind": "click", "from": "Dientamoeba", "to": "Oxymonad", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 28, "kind": "click", "from": "Oxymonad", "to": "Oxymonas", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 29, "kind": "click", "from": "Oxymonas", "to": "Chilomastix", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 44, "agent": {"choice": 30}}
+{"type": "step", "step": 30, "kind": "click", "from": "Chilomastix", "to": "Goose", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "result", "split": "easy", "game_id": 77, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 3, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 2.0, "best_dist_step": 16, "progress_moves": 4, "wall_time": 0.0, "path": ["Kahl\u00faa", "Makgeolli", "Tongba", "Millet", "Erebidae", "Immidae", "Noctuidae", "Stiriina", "Noctuidae", "Neotheora", "Phiditiidae", "Incurvariidae", "Adelidae", "Callidulidae", "Phiditiidae", "Apatelodidae", "Lepidoptera", "Drepanoidea", "Geometroidea", "Eriocraniidae", "Eriocraniella", "Arthropod", "Rotifer", "Arthropod", "Pluriformea", "Parabasalid", "Dientamoeba", "Oxymonad", "Oxymonas", "Chilomastix", "Goose"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

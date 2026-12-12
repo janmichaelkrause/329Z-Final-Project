@@ -1,0 +1,32 @@
+{"type": "game", "split": "medium", "game_id": 90, "start": "Tangail", "target": "Teli\u015fli", "shortest_path_len": 6, "shortest_path": ["Tangail", "Kaliakair", "Mayor", "Novosibirsk", "Kuybyshev", "\u00d6lc\u0259l\u0259r", "Teli\u015fli"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Tangail", "to": "Bangladesh", "dist_before": 6.0, "dist_after": 5.0, "revisit": false, "n_links": 21, "agent": {"choice": 0}}
+{"type": "step", "step": 2, "kind": "click", "from": "Bangladesh", "to": "Belize", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 3, "kind": "click", "from": "Belize", "to": "Hinduism", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 4, "kind": "click", "from": "Hinduism", "to": "Monasticism", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 5, "kind": "click", "from": "Monasticism", "to": "Evangelicalism", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 6, "kind": "click", "from": "Evangelicalism", "to": "Mithraism", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 7, "kind": "click", "from": "Mithraism", "to": "Graffiti", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 8, "kind": "click", "from": "Graffiti", "to": "Advertising", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 9, "kind": "click", "from": "Advertising", "to": "Friedrichshafen", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 10, "kind": "click", "from": "Friedrichshafen", "to": "Lochau", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 11, "kind": "click", "from": "Lochau", "to": "Uhldingen-M\u00fchlhofen", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 12, "kind": "click", "from": "Uhldingen-M\u00fchlhofen", "to": "Konstanz", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 13, "kind": "click", "from": "Konstanz", "to": "Bavaria", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 14, "kind": "click", "from": "Bavaria", "to": "Berlin", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 15, "kind": "click", "from": "Berlin", "to": "Baku", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 16, "kind": "click", "from": "Baku", "to": "Seville", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 17, "kind": "click", "from": "Seville", "to": "Moscow", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 18, "kind": "click", "from": "Moscow", "to": "Munich", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 19, "kind": "click", "from": "Munich", "to": "Aarau", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 20, "kind": "click", "from": "Aarau", "to": "Lausanne", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 21, "kind": "click", "from": "Lausanne", "to": "Lisbon", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 22, "kind": "click", "from": "Lisbon", "to": "Erfurt", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 23, "kind": "click", "from": "Erfurt", "to": "Wiesbaden", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 24, "kind": "click", "from": "Wiesbaden", "to": "Ankara", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 25, "kind": "click", "from": "Ankara", "to": "Stockholm", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 26, "kind": "click", "from": "Stockholm", "to": "Moscow", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 27, "kind": "click", "from": "Moscow", "to": "Basel", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 28, "kind": "click", "from": "Basel", "to": "Erfurt", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 29, "kind": "click", "from": "Erfurt", "to": "Tallinn", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 30, "kind": "click", "from": "Tallinn", "to": "Monaco", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "result", "split": "medium", "game_id": 90, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 6, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 4.0, "best_dist": 4.0, "best_dist_step": 14, "progress_moves": 2, "wall_time": 0.0, "path": ["Tangail", "Bangladesh", "Belize", "Hinduism", "Monasticism", "Evangelicalism", "Mithraism", "Graffiti", "Advertising", "Friedrichshafen", "Lochau", "Uhldingen-M\u00fchlhofen", "Konstanz", "Bavaria", "Berlin", "Baku", "Seville", "Moscow", "Munich", "Aarau", "Lausanne", "Lisbon", "Erfurt", "Wiesbaden", "Ankara", "Stockholm", "Moscow", "Basel", "Erfurt", "Tallinn", "Monaco"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

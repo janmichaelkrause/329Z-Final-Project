@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 23, "start": "Neuvecelle", "target": "Kru\u0161eani", "shortest_path_len": 7, "shortest_path": ["Neuvecelle", "France", "Caen", "Ohrid", "Kuratica", "Laktinje", "Godivje", "Kru\u0161eani"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Neuvecelle", "to": "Lullin", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 2, "kind": "click", "from": "Lullin", "to": "Gaillard", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 3, "kind": "click", "from": "Gaillard", "to": "Chavanod", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 4, "kind": "click", "from": "Chavanod", "to": "Lathuile", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 5, "kind": "click", "from": "Lathuile", "to": "Cluses", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 6, "kind": "click", "from": "Cluses", "to": "Vulbens", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 7, "kind": "click", "from": "Vulbens", "to": "Savoy", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 8, "kind": "click", "from": "Savoy", "to": "Austria", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 9, "kind": "click", "from": "Austria", "to": "Euro", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 10, "kind": "click", "from": "Euro", "to": "Portugal", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 11, "kind": "click", "from": "Portugal", "to": "Finland", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 12, "kind": "click", "from": "Finland", "to": "Iceland", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 13, "kind": "click", "from": "Iceland", "to": "Romanticism", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 14, "kind": "click", "from": "Romanticism", "to": "Carcassonne", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 15, "kind": "click", "from": "Carcassonne", "to": "Neolithic", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 16, "kind": "click", "from": "Neolithic", "to": "Metallurgy", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 17, "kind": "click", "from": "Metallurgy", "to": "Dolmen", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 18, "kind": "click", "from": "Dolmen", "to": "Stonehenge", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 19, "kind": "click", "from": "Stonehenge", "to": "Paganism", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 20, "kind": "click", "from": "Paganism", "to": "Laicism", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 21, "kind": "click", "from": "Laicism", "to": "Christmas", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 22, "kind": "click", "from": "Christmas", "to": "Aurelian", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 23, "kind": "click", "from": "Aurelian", "to": "Heraclonas", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 24, "kind": "click", "from": "Heraclonas", "to": "Galba", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 25, "kind": "click", "from": "Galba", "to": "Demosthenes", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 34}}
+{"type": "step", "step": 26, "kind": "click", "from": "Demosthenes", "to": "Aristophanes", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 27, "kind": "click", "from": "Aristophanes", "to": "Anaximander", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 28, "kind": "click", "from": "Anaximander", "to": "Dardanelles", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 29, "kind": "click", "from": "Dardanelles", "to": "Bosporus", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 30, "kind": "click", "from": "Bosporus", "to": "Russia", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "result", "split": "hard", "game_id": 23, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 6.0, "best_dist": 6.0, "best_dist_step": 8, "progress_moves": 3, "wall_time": 0.0, "path": ["Neuvecelle", "Lullin", "Gaillard", "Chavanod", "Lathuile", "Cluses", "Vulbens", "Savoy", "Austria", "Euro", "Portugal", "Finland", "Iceland", "Romanticism", "Carcassonne", "Neolithic", "Metallurgy", "Dolmen", "Stonehenge", "Paganism", "Laicism", "Christmas", "Aurelian", "Heraclonas", "Galba", "Demosthenes", "Aristophanes", "Anaximander", "Dardanelles", "Bosporus", "Russia"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

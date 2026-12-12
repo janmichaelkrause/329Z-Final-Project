@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 25, "start": "Oryctes", "target": "Dinardilla", "shortest_path_len": 3, "shortest_path": ["Oryctes", "Beetle", "Aleocharinae", "Dinardilla"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Oryctes", "to": "Arthropod", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 18, "agent": {"choice": 11}}
+{"type": "step", "step": 2, "kind": "click", "from": "Arthropod", "to": "Nitrogen", "dist_before": 3.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 3, "kind": "click", "from": "Nitrogen", "to": "Nihonium", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 4, "kind": "click", "from": "Nihonium", "to": "Xenon", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 5, "kind": "click", "from": "Xenon", "to": "Propanidid", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 6, "kind": "click", "from": "Propanidid", "to": "Ro48-8684", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 7, "kind": "click", "from": "Ro48-8684", "to": "Nonbenzodiazepine", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 8, "kind": "click", "from": "Nonbenzodiazepine", "to": "Monastrol", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 9, "kind": "click", "from": "Monastrol", "to": "Apalutamide", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 10, "kind": "click", "from": "Apalutamide", "to": "Vinclozolin", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 11, "kind": "click", "from": "Vinclozolin", "to": "3", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 12, "kind": "click", "from": "3", "to": "Yogh", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 13, "kind": "click", "from": "Yogh", "to": "McFadzean", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 14, "kind": "click", "from": "McFadzean", "to": "Surname", "dist_before": 5.0, "dist_after": 4.0, "revisit": false, "n_links": 1, "agent": {"choice": 0}}
+{"type": "step", "step": 15, "kind": "click", "from": "Surname", "to": "Clan", "dist_before": 4.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 16, "kind": "click", "from": "Clan", "to": "Cousin", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 17, "kind": "click", "from": "Cousin", "to": "Girlfriend", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 18, "kind": "click", "from": "Girlfriend", "to": "Engagement", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 9}}
+{"type": "step", "step": 19, "kind": "click", "from": "Engagement", "to": "Lychgate", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 20, "kind": "click", "from": "Lychgate", "to": "Gotland", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 22, "agent": {"choice": 13}}
+{"type": "step", "step": 21, "kind": "click", "from": "Gotland", "to": "Pellinki", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 22, "kind": "click", "from": "Pellinki", "to": "Ruhnu", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 23, "kind": "click", "from": "Ruhnu", "to": "Munaderahu", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 24, "kind": "click", "from": "Munaderahu", "to": "Umblu", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 25, "kind": "click", "from": "Umblu", "to": "Pedassaar", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 15}}
+{"type": "step", "step": 26, "kind": "click", "from": "Pedassaar", "to": "V\u00e4inameri", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 27, "kind": "click", "from": "V\u00e4inameri", "to": "Rohuk\u00fcla", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 6, "agent": {"choice": 5}}
+{"type": "step", "step": 28, "kind": "click", "from": "Rohuk\u00fcla", "to": "Paralepa", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 29, "kind": "click", "from": "Paralepa", "to": "Taebla", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 40}}
+{"type": "step", "step": 30, "kind": "click", "from": "Taebla", "to": "Leedik\u00fcla", "dist_before": 5.0, "dist_after": 5.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "result", "split": "easy", "game_id": 25, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 5.0, "best_dist": 3.0, "best_dist_step": 0, "progress_moves": 2, "wall_time": 0.0, "path": ["Oryctes", "Arthropod", "Nitrogen", "Nihonium", "Xenon", "Propanidid", "Ro48-8684", "Nonbenzodiazepine", "Monastrol", "Apalutamide", "Vinclozolin", "3", "Yogh", "McFadzean", "Surname", "Clan", "Cousin", "Girlfriend", "Engagement", "Lychgate", "Gotland", "Pellinki", "Ruhnu", "Munaderahu", "Umblu", "Pedassaar", "V\u00e4inameri", "Rohuk\u00fcla", "Paralepa", "Taebla", "Leedik\u00fcla"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

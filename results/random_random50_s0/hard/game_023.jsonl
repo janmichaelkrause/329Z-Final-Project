@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 23, "start": "Neuvecelle", "target": "Kru\u0161eani", "shortest_path_len": 7, "shortest_path": ["Neuvecelle", "France", "Caen", "Ohrid", "Kuratica", "Laktinje", "Godivje", "Kru\u0161eani"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Neuvecelle", "to": "Monnetier-Mornex", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 2, "kind": "click", "from": "Monnetier-Mornex", "to": "Doussard", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 3, "kind": "click", "from": "Doussard", "to": "Saint-Andr\u00e9-de-Bo\u00ebge", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 4, "kind": "click", "from": "Saint-Andr\u00e9-de-Bo\u00ebge", "to": "Bellevaux", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 5, "kind": "click", "from": "Bellevaux", "to": "Dingy-Saint-Clair", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 6, "kind": "click", "from": "Dingy-Saint-Clair", "to": "Marin", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 7, "kind": "click", "from": "Marin", "to": "MaRin", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 8, "agent": {"choice": 6}}
+{"type": "step", "step": 8, "kind": "click", "from": "MaRin", "to": "Shanghai", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 3, "agent": {"choice": 0}}
+{"type": "step", "step": 9, "kind": "click", "from": "Shanghai", "to": "Lingwu", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 10, "kind": "click", "from": "Lingwu", "to": "Ningxia", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 16, "agent": {"choice": 5}}
+{"type": "step", "step": 11, "kind": "click", "from": "Ningxia", "to": "Gansu", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 12, "kind": "click", "from": "Gansu", "to": "Jiuquan", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 5}}
+{"type": "step", "step": 13, "kind": "click", "from": "Jiuquan", "to": "Cathay", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 14, "kind": "click", "from": "Cathay", "to": "Kashgar", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 31, "agent": {"choice": 28}}
+{"type": "step", "step": 15, "kind": "click", "from": "Kashgar", "to": "Zhangjiagang", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 16, "kind": "click", "from": "Zhangjiagang", "to": "Yichang", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 23}}
+{"type": "step", "step": 17, "kind": "click", "from": "Yichang", "to": "Bazhong", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 18, "kind": "click", "from": "Bazhong", "to": "Yongzhou", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 19, "kind": "click", "from": "Yongzhou", "to": "Leshan", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 20, "kind": "click", "from": "Leshan", "to": "Baoshan", "dist_before": 6.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 21, "kind": "click", "from": "Baoshan", "to": "Fengcheng", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 4, "agent": {"choice": 0}}
+{"type": "step", "step": 22, "kind": "click", "from": "Fengcheng", "to": "Hsinchu", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 3, "agent": {"choice": 1}}
+{"type": "step", "step": 23, "kind": "click", "from": "Hsinchu", "to": "Fairfield", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 41, "agent": {"choice": 17}}
+{"type": "step", "step": 24, "kind": "click", "from": "Fairfield", "to": "Bury", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 4, "agent": {"choice": 2}}
+{"type": "step", "step": 25, "kind": "click", "from": "Bury", "to": "Bury", "dist_before": 7.0, "dist_after": 7.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 26, "kind": "click", "from": "Bury", "to": "Bury", "dist_before": 7.0, "dist_after": 7.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 27, "kind": "click", "from": "Bury", "to": "Burial", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 28, "kind": "click", "from": "Burial", "to": "Chabad.org", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 29, "kind": "click", "from": "Chabad.org", "to": "Kopust", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 44, "agent": {"choice": 27}}
+{"type": "step", "step": 30, "kind": "click", "from": "Kopust", "to": "Jerusalem", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 34, "agent": {"choice": 1}}
+{"type": "result", "split": "hard", "game_id": 23, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 7, "revisits": 2, "backtracks": 0, "max_visits": 3, "final_dist": 7.0, "best_dist": 6.0, "best_dist_step": 8, "progress_moves": 7, "wall_time": 0.0, "path": ["Neuvecelle", "Monnetier-Mornex", "Doussard", "Saint-Andr\u00e9-de-Bo\u00ebge", "Bellevaux", "Dingy-Saint-Clair", "Marin", "MaRin", "Shanghai", "Lingwu", "Ningxia", "Gansu", "Jiuquan", "Cathay", "Kashgar", "Zhangjiagang", "Yichang", "Bazhong", "Yongzhou", "Leshan", "Baoshan", "Fengcheng", "Hsinchu", "Fairfield", "Bury", "Bury", "Bury", "Burial", "Chabad.org", "Kopust", "Jerusalem"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

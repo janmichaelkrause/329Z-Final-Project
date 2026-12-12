@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 84, "start": "MECR", "target": "Pontodytes", "shortest_path_len": 8, "shortest_path": ["MECR", "Wikidata", "Linguistics", "Prehistory", "Pyrenees", "Anophthalmus", "Trechinae", "Trechini", "Pontodytes"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "MECR", "to": "HomoloGene", "dist_before": 8.0, "dist_after": 8.0, "revisit": false, "n_links": 14, "agent": {"choice": 9}}
+{"type": "step", "step": 2, "kind": "click", "from": "HomoloGene", "to": "Wikidata", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 3, "kind": "click", "from": "Wikidata", "to": "ShEx", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 30, "agent": {"choice": 27}}
+{"type": "step", "step": 4, "kind": "click", "from": "ShEx", "to": "HCalendar", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 33, "agent": {"choice": 11}}
+{"type": "step", "step": 5, "kind": "click", "from": "HCalendar", "to": "HReview", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 37, "agent": {"choice": 24}}
+{"type": "step", "step": 6, "kind": "click", "from": "HReview", "to": "Metadata", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 30, "agent": {"choice": 21}}
+{"type": "step", "step": 7, "kind": "click", "from": "Metadata", "to": "Curator", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 8, "kind": "click", "from": "Curator", "to": "Curate", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 9, "kind": "click", "from": "Curate", "to": "Novice", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 10, "kind": "click", "from": "Novice", "to": "Starets", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 29, "agent": {"choice": 22}}
+{"type": "step", "step": 11, "kind": "click", "from": "Starets", "to": "Prophet", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 11, "agent": {"choice": 2}}
+{"type": "step", "step": 12, "kind": "click", "from": "Prophet", "to": "Novatianism", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 13, "kind": "click", "from": "Novatianism", "to": "Ambrose", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 14, "kind": "click", "from": "Ambrose", "to": "Alcuin", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 15, "kind": "click", "from": "Alcuin", "to": "Ambrose", "dist_before": 6.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 16, "kind": "click", "from": "Ambrose", "to": "Cicero", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 17, "kind": "click", "from": "Cicero", "to": "Nationalism", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 18, "kind": "click", "from": "Nationalism", "to": "Distributism", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "step", "step": 19, "kind": "click", "from": "Distributism", "to": "Erasmus", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 20, "kind": "click", "from": "Erasmus", "to": "Vulgate", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 21, "kind": "click", "from": "Vulgate", "to": "Charlemagne", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 22, "kind": "click", "from": "Charlemagne", "to": "Veneto", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 23, "kind": "click", "from": "Veneto", "to": "Christianity", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 24, "kind": "click", "from": "Christianity", "to": "Alexandria", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 25, "kind": "click", "from": "Alexandria", "to": "Crete", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 26, "kind": "click", "from": "Crete", "to": "Greece", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 27, "kind": "click", "from": "Greece", "to": "Ecuador", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 20}}
+{"type": "step", "step": 28, "kind": "click", "from": "Ecuador", "to": "Quipu", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 29, "kind": "click", "from": "Quipu", "to": "Prusik", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 30, "kind": "click", "from": "Prusik", "to": "Angling", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 25, "agent": {"choice": 7}}
+{"type": "result", "split": "hard", "game_id": 84, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 7.0, "best_dist": 6.0, "best_dist_step": 12, "progress_moves": 2, "wall_time": 0.0, "path": ["MECR", "HomoloGene", "Wikidata", "ShEx", "HCalendar", "HReview", "Metadata", "Curator", "Curate", "Novice", "Starets", "Prophet", "Novatianism", "Ambrose", "Alcuin", "Ambrose", "Cicero", "Nationalism", "Distributism", "Erasmus", "Vulgate", "Charlemagne", "Veneto", "Christianity", "Alexandria", "Crete", "Greece", "Ecuador", "Quipu", "Prusik", "Angling"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

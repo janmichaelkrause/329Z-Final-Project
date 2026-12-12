@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 183, "start": "Victorias", "target": "Glycobiology", "shortest_path_len": 4, "shortest_path": ["Victorias", "Mu\u00f1oz", "Argentina", "Carbohydrate", "Glycobiology"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Victorias", "to": "Iligan", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 2, "kind": "click", "from": "Iligan", "to": "Mayor", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 3, "kind": "click", "from": "Mayor", "to": "Incumbent", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 4, "kind": "click", "from": "Incumbent", "to": "Election", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 6, "agent": {"choice": 0}}
+{"type": "step", "step": 5, "kind": "click", "from": "Election", "to": "Psephology", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 6, "kind": "click", "from": "Psephology", "to": "Geography", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 33, "agent": {"choice": 29}}
+{"type": "step", "step": 7, "kind": "click", "from": "Geography", "to": "Biogeography", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 7}}
+{"type": "step", "step": 8, "kind": "click", "from": "Biogeography", "to": "Microevolution", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 9, "kind": "click", "from": "Microevolution", "to": "Biology", "dist_before": 3.0, "dist_after": 2.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 10, "kind": "click", "from": "Biology", "to": "Leaf", "dist_before": 2.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 11, "kind": "click", "from": "Leaf", "to": "Fenestraria", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 12, "kind": "click", "from": "Fenestraria", "to": "Tropicos", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 12, "agent": {"choice": 11}}
+{"type": "step", "step": 13, "kind": "click", "from": "Tropicos", "to": "Database", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 5, "agent": {"choice": 1}}
+{"type": "step", "step": 14, "kind": "click", "from": "Database", "to": "MySQL", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 15, "kind": "click", "from": "MySQL", "to": "OCFS2", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 16, "kind": "click", "from": "OCFS2", "to": "ECryptfs", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 17, "kind": "click", "from": "ECryptfs", "to": "FileVault", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 10, "agent": {"choice": 4}}
+{"type": "step", "step": 18, "kind": "click", "from": "FileVault", "to": "IChat", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 31, "agent": {"choice": 6}}
+{"type": "step", "step": 19, "kind": "click", "from": "IChat", "to": "Videotelephony", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 20, "kind": "click", "from": "Videotelephony", "to": "Textboard", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 21, "kind": "click", "from": "Textboard", "to": "Imageboard", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 5, "agent": {"choice": 4}}
+{"type": "step", "step": 22, "kind": "click", "from": "Imageboard", "to": "Malware", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 23, "kind": "click", "from": "Malware", "to": "Cybercrime", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 24, "kind": "click", "from": "Cybercrime", "to": "Concurrence", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 25, "kind": "click", "from": "Concurrence", "to": "Mischief", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 26, "kind": "click", "from": "Mischief", "to": "Crime", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 8, "agent": {"choice": 0}}
+{"type": "step", "step": 27, "kind": "click", "from": "Crime", "to": "Conspiracy", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 28, "kind": "click", "from": "Conspiracy", "to": "Cambridge", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 9, "agent": {"choice": 4}}
+{"type": "step", "step": 29, "kind": "click", "from": "Cambridge", "to": "Methodism", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 30, "kind": "click", "from": "Methodism", "to": "Magisterium", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "result", "split": "easy", "game_id": 183, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 4.0, "best_dist": 2.0, "best_dist_step": 7, "progress_moves": 6, "wall_time": 0.0, "path": ["Victorias", "Iligan", "Mayor", "Incumbent", "Election", "Psephology", "Geography", "Biogeography", "Microevolution", "Biology", "Leaf", "Fenestraria", "Tropicos", "Database", "MySQL", "OCFS2", "ECryptfs", "FileVault", "IChat", "Videotelephony", "Textboard", "Imageboard", "Malware", "Cybercrime", "Concurrence", "Mischief", "Crime", "Conspiracy", "Cambridge", "Methodism", "Magisterium"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

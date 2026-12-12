@@ -1,0 +1,32 @@
+{"type": "game", "split": "hard", "game_id": 60, "start": "Mojokerto", "target": "METALmorphosis", "shortest_path_len": 8, "shortest_path": ["Mojokerto", "Blitar", "Sukarno", "Portugal", "Ibercivis", "FightAIDS@Home", "Entropia", "Entropa", "METALmorphosis"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Mojokerto", "to": "Java", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 10, "agent": {"choice": 1}}
+{"type": "step", "step": 2, "kind": "click", "from": "Java", "to": "Spice", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 3, "kind": "click", "from": "Spice", "to": "Oregano", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 4, "kind": "click", "from": "Oregano", "to": "Tamarind", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 5, "kind": "click", "from": "Tamarind", "to": "Caraway", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 6, "kind": "click", "from": "Caraway", "to": "Cinnamon", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 7, "kind": "click", "from": "Cinnamon", "to": "Tinyatoxin", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 8, "kind": "click", "from": "Tinyatoxin", "to": "Mentha", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 19}}
+{"type": "step", "step": 9, "kind": "click", "from": "Mentha", "to": "ML2-SA1", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 10, "kind": "click", "from": "ML2-SA1", "to": "4-Hydroxynonenal", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 24}}
+{"type": "step", "step": 11, "kind": "click", "from": "4-Hydroxynonenal", "to": "Paclitaxel", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 1}}
+{"type": "step", "step": 12, "kind": "click", "from": "Paclitaxel", "to": "Vindesine", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 36}}
+{"type": "step", "step": 13, "kind": "click", "from": "Vindesine", "to": "Tioguanine", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 32}}
+{"type": "step", "step": 14, "kind": "click", "from": "Tioguanine", "to": "Nelarabine", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 15, "kind": "click", "from": "Nelarabine", "to": "Ribociclib", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 26}}
+{"type": "step", "step": 16, "kind": "click", "from": "Ribociclib", "to": "Placebo", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 6}}
+{"type": "step", "step": 17, "kind": "click", "from": "Placebo", "to": "Autonomy", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 26, "agent": {"choice": 11}}
+{"type": "step", "step": 18, "kind": "click", "from": "Autonomy", "to": "Legislator", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 19, "kind": "click", "from": "Legislator", "to": "Denmark", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 20, "kind": "click", "from": "Denmark", "to": "Hare", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 21, "kind": "click", "from": "Hare", "to": "Chordate", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 22, "kind": "click", "from": "Chordate", "to": "Neogene", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 49}}
+{"type": "step", "step": 23, "kind": "click", "from": "Neogene", "to": "Cretaceous", "dist_before": 7.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 11}}
+{"type": "step", "step": 24, "kind": "click", "from": "Cretaceous", "to": "Lopingian", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 25, "kind": "click", "from": "Lopingian", "to": "Cretaceous", "dist_before": 7.0, "dist_after": 6.0, "revisit": true, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 26, "kind": "click", "from": "Cretaceous", "to": "Climate", "dist_before": 6.0, "dist_after": 6.0, "revisit": false, "n_links": 50, "agent": {"choice": 12}}
+{"type": "step", "step": 27, "kind": "click", "from": "Climate", "to": "Dendrochronology", "dist_before": 6.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 28, "kind": "click", "from": "Dendrochronology", "to": "Coppicing", "dist_before": 7.0, "dist_after": 7.0, "revisit": false, "n_links": 50, "agent": {"choice": 8}}
+{"type": "step", "step": 29, "kind": "click", "from": "Coppicing", "to": "Lignotuber", "dist_before": 7.0, "dist_after": 8.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 30, "kind": "click", "from": "Lignotuber", "to": "Manzanita", "dist_before": 8.0, "dist_after": 7.0, "revisit": false, "n_links": 18, "agent": {"choice": 8}}
+{"type": "result", "split": "hard", "game_id": 60, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 8, "revisits": 1, "backtracks": 0, "max_visits": 2, "final_dist": 7.0, "best_dist": 6.0, "best_dist_step": 2, "progress_moves": 9, "wall_time": 0.0, "path": ["Mojokerto", "Java", "Spice", "Oregano", "Tamarind", "Caraway", "Cinnamon", "Tinyatoxin", "Mentha", "ML2-SA1", "4-Hydroxynonenal", "Paclitaxel", "Vindesine", "Tioguanine", "Nelarabine", "Ribociclib", "Placebo", "Autonomy", "Legislator", "Denmark", "Hare", "Chordate", "Neogene", "Cretaceous", "Lopingian", "Cretaceous", "Climate", "Dendrochronology", "Coppicing", "Lignotuber", "Manzanita"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

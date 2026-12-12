@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 181, "start": "Pe\u010deno", "target": "Fittja", "shortest_path_len": 4, "shortest_path": ["Pe\u010deno", "\u0106ukovac", "Belgrade", "Stockholm", "Fittja"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Pe\u010deno", "to": "Vu\u010dadelce", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 46}}
+{"type": "step", "step": 2, "kind": "click", "from": "Vu\u010dadelce", "to": "\u0160ajince", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 3, "kind": "click", "from": "\u0160ajince", "to": "Kunovo", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 4, "kind": "click", "from": "Kunovo", "to": "Fo\u010da", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 5, "kind": "click", "from": "Fo\u010da", "to": "Travnik", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 6, "kind": "click", "from": "Travnik", "to": "Osmaci", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 28}}
+{"type": "step", "step": 7, "kind": "click", "from": "Osmaci", "to": "Derventa", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 8, "kind": "click", "from": "Derventa", "to": "Bile\u0107a", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 9, "kind": "click", "from": "Bile\u0107a", "to": "Pelagi\u0107evo", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 10, "kind": "click", "from": "Pelagi\u0107evo", "to": "Srebrenik", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 39}}
+{"type": "step", "step": 11, "kind": "click", "from": "Srebrenik", "to": "Prnjavor", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 12, "kind": "click", "from": "Prnjavor", "to": "Prnjavor", "dist_before": 4.0, "dist_after": 4.0, "revisit": true, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 13, "kind": "click", "from": "Prnjavor", "to": "Oprisavci", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 2, "agent": {"choice": 0}}
+{"type": "step", "step": 14, "kind": "click", "from": "Oprisavci", "to": "Cernik", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 17, "agent": {"choice": 4}}
+{"type": "step", "step": 15, "kind": "click", "from": "Cernik", "to": "\u010cavle", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 2, "agent": {"choice": 1}}
+{"type": "step", "step": 16, "kind": "click", "from": "\u010cavle", "to": "Ilovik", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 35, "agent": {"choice": 18}}
+{"type": "step", "step": 17, "kind": "click", "from": "Ilovik", "to": "Lavdara", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 18, "kind": "click", "from": "Lavdara", "to": "Zadar", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 19, "kind": "click", "from": "Zadar", "to": "Italy", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 38}}
+{"type": "step", "step": 20, "kind": "click", "from": "Italy", "to": "Eni", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 21, "kind": "click", "from": "Eni", "to": "A2A", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 48}}
+{"type": "step", "step": 22, "kind": "click", "from": "A2A", "to": "Italy", "dist_before": 3.0, "dist_after": 3.0, "revisit": true, "n_links": 22, "agent": {"choice": 1}}
+{"type": "step", "step": 23, "kind": "click", "from": "Italy", "to": "Frecciargento", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 24, "kind": "click", "from": "Frecciargento", "to": "Frecciabianca", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 5, "agent": {"choice": 4}}
+{"type": "step", "step": 25, "kind": "click", "from": "Frecciabianca", "to": "Trenitalia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 14, "agent": {"choice": 9}}
+{"type": "step", "step": 26, "kind": "click", "from": "Trenitalia", "to": "Deregulation", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 26, "agent": {"choice": 7}}
+{"type": "step", "step": 27, "kind": "click", "from": "Deregulation", "to": "Connecticut", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 25}}
+{"type": "step", "step": 28, "kind": "click", "from": "Connecticut", "to": "BioScience", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 29, "kind": "click", "from": "BioScience", "to": "Biology", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 5, "agent": {"choice": 4}}
+{"type": "step", "step": 30, "kind": "click", "from": "Biology", "to": "Root", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "result", "split": "easy", "game_id": 181, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 4, "revisits": 2, "backtracks": 0, "max_visits": 2, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 4, "progress_moves": 6, "wall_time": 0.0, "path": ["Pe\u010deno", "Vu\u010dadelce", "\u0160ajince", "Kunovo", "Fo\u010da", "Travnik", "Osmaci", "Derventa", "Bile\u0107a", "Pelagi\u0107evo", "Srebrenik", "Prnjavor", "Prnjavor", "Oprisavci", "Cernik", "\u010cavle", "Ilovik", "Lavdara", "Zadar", "Italy", "Eni", "A2A", "Italy", "Frecciargento", "Frecciabianca", "Trenitalia", "Deregulation", "Connecticut", "BioScience", "Biology", "Root"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}

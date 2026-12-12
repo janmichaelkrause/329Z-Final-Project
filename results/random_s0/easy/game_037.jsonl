@@ -1,0 +1,32 @@
+{"type": "game", "split": "easy", "game_id": 37, "start": "Braga", "target": "Frumu\u0219ani", "shortest_path_len": 3, "shortest_path": ["Braga", "Cluj-Napoca", "C\u0103l\u0103ra\u0219i", "Frumu\u0219ani"], "agent": "random"}
+{"type": "step", "step": 1, "kind": "click", "from": "Braga", "to": "Glass", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 44}}
+{"type": "step", "step": 2, "kind": "click", "from": "Glass", "to": "China", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 33}}
+{"type": "step", "step": 3, "kind": "click", "from": "China", "to": "Cambodia", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 42}}
+{"type": "step", "step": 4, "kind": "click", "from": "Cambodia", "to": "Slovenia", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 5, "kind": "click", "from": "Slovenia", "to": "Christianity", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 35}}
+{"type": "step", "step": 6, "kind": "click", "from": "Christianity", "to": "Vandals", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 47}}
+{"type": "step", "step": 7, "kind": "click", "from": "Vandals", "to": "Campania", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 8, "kind": "click", "from": "Campania", "to": "Comune", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 37}}
+{"type": "step", "step": 9, "kind": "click", "from": "Comune", "to": "Trieste", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 29}}
+{"type": "step", "step": 10, "kind": "click", "from": "Trieste", "to": "Oslo", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 31}}
+{"type": "step", "step": 11, "kind": "click", "from": "Oslo", "to": "Dublin", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 16}}
+{"type": "step", "step": 12, "kind": "click", "from": "Dublin", "to": "Amsterdam", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 45}}
+{"type": "step", "step": 13, "kind": "click", "from": "Amsterdam", "to": "Lisbon", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 30}}
+{"type": "step", "step": 14, "kind": "click", "from": "Lisbon", "to": "Erfurt", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 13}}
+{"type": "step", "step": 15, "kind": "click", "from": "Erfurt", "to": "Gda\u0144sk", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 21}}
+{"type": "step", "step": 16, "kind": "click", "from": "Gda\u0144sk", "to": "Seychelles", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 17}}
+{"type": "step", "step": 17, "kind": "click", "from": "Seychelles", "to": "Comoros", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 18, "kind": "click", "from": "Comoros", "to": "Country", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 2}}
+{"type": "step", "step": 19, "kind": "click", "from": "Country", "to": "Vexillology", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 3}}
+{"type": "step", "step": 20, "kind": "click", "from": "Vexillology", "to": "Unicorn", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 10}}
+{"type": "step", "step": 21, "kind": "click", "from": "Unicorn", "to": "Dragon", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 22}}
+{"type": "step", "step": 22, "kind": "click", "from": "Dragon", "to": "Demon", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 23, "kind": "click", "from": "Demon", "to": "Midrash", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 18}}
+{"type": "step", "step": 24, "kind": "click", "from": "Midrash", "to": "Tosefta", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 41}}
+{"type": "step", "step": 25, "kind": "click", "from": "Tosefta", "to": "Kodashim", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 0}}
+{"type": "step", "step": 26, "kind": "click", "from": "Kodashim", "to": "Kohen", "dist_before": 3.0, "dist_after": 4.0, "revisit": false, "n_links": 45, "agent": {"choice": 8}}
+{"type": "step", "step": 27, "kind": "click", "from": "Kohen", "to": "Abraham", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 4}}
+{"type": "step", "step": 28, "kind": "click", "from": "Abraham", "to": "Jerome", "dist_before": 4.0, "dist_after": 4.0, "revisit": false, "n_links": 50, "agent": {"choice": 27}}
+{"type": "step", "step": 29, "kind": "click", "from": "Jerome", "to": "Valletta", "dist_before": 4.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 43}}
+{"type": "step", "step": 30, "kind": "click", "from": "Valletta", "to": "Brussels", "dist_before": 3.0, "dist_after": 3.0, "revisit": false, "n_links": 50, "agent": {"choice": 14}}
+{"type": "result", "split": "easy", "game_id": 37, "status": "failed", "fail_reason": "step_limit", "steps": 30, "shortest_path_len": 3, "revisits": 0, "backtracks": 0, "max_visits": 1, "final_dist": 3.0, "best_dist": 3.0, "best_dist_step": 0, "progress_moves": 3, "wall_time": 0.0, "path": ["Braga", "Glass", "China", "Cambodia", "Slovenia", "Christianity", "Vandals", "Campania", "Comune", "Trieste", "Oslo", "Dublin", "Amsterdam", "Lisbon", "Erfurt", "Gda\u0144sk", "Seychelles", "Comoros", "Country", "Vexillology", "Unicorn", "Dragon", "Demon", "Midrash", "Tosefta", "Kodashim", "Kohen", "Abraham", "Jerome", "Valletta", "Brussels"], "input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "tool_calls": 0, "cost_usd": null}
